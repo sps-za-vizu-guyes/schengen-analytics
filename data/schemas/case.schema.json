@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/sps-za-vizu-guyes/schengen-analytics/data/schemas/case.schema.json",
+  "title": "VisaCase",
+  "description": "Кейс подачи на шенгенскую визу, извлечённый из поста форума или сообщения Telegram. Все поля обязательны, неизвестное значение передаётся как null (совместимо со strict structured outputs). Проверки между полями (result_date >= submit_date, appointment_date <= submit_date, даты в диапазоне 2022-01-01 .. сегодня) делает Pydantic-модель, JSON Schema их не выражает.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "country",
+    "consulate_city",
+    "vac_operator",
+    "appointment_date",
+    "submit_date",
+    "result_date",
+    "outcome",
+    "visa_validity_days",
+    "entries",
+    "refusal_reason",
+    "documents_notes",
+    "source",
+    "source_post_id",
+    "is_case_report",
+    "confidence",
+    "model_version"
+  ],
+  "properties": {
+    "country": {
+      "description": "Страна Шенгена, в консульство которой подавались, ISO 3166-1 alpha-2.",
+      "type": ["string", "null"],
+      "enum": [
+        "AT", "BE", "BG", "CH", "CZ", "DE", "DK", "EE", "ES", "FI",
+        "FR", "GR", "HR", "HU", "IS", "IT", "LI", "LT", "LU", "LV",
+        "MT", "NL", "NO", "PL", "PT", "RO", "SE", "SI", "SK", null
+      ]
+    },
+    "consulate_city": {
+      "description": "Город подачи в РФ, как в тексте; нормализация к справочнику делается после извлечения.",
+      "type": ["string", "null"]
+    },
+    "vac_operator": {
+      "description": "Оператор визового центра или прямая подача в консульство.",
+      "type": ["string", "null"],
+      "enum": ["vfs_global", "bls", "vms", "almaviva", "gvcw", "visametric", "consulate", "other", null]
+    },
+    "appointment_date": {
+      "description": "Дата, когда удалось записаться (получен слот).",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "submit_date": {
+      "description": "Дата сдачи документов.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "result_date": {
+      "description": "Дата решения или получения паспорта.",
+      "type": ["string", "null"],
+      "format": "date"
+    },
+    "outcome": {
+      "type": ["string", "null"],
+      "enum": ["approved", "refused", "pending", null]
+    },
+    "visa_validity_days": {
+      "description": "Длина выданного коридора в днях.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 1826
+    },
+    "entries": {
+      "type": ["string", "null"],
+      "enum": ["single", "multiple", null]
+    },
+    "refusal_reason": {
+      "description": "Причина отказа своими словами или по пункту формы отказа.",
+      "type": ["string", "null"]
+    },
+    "documents_notes": {
+      "description": "Нюансы по документам: что запросили дополнительно, какие справки сработали.",
+      "type": ["string", "null"]
+    },
+    "source": {
+      "type": "string",
+      "enum": ["forum", "telegram"]
+    },
+    "source_post_id": {
+      "description": "Идентификатор поста: для форума topic_id:post_id, для Telegram chat:message_id корня reply-цепочки.",
+      "type": "string",
+      "minLength": 1
+    },
+    "is_case_report": {
+      "description": "Решение роутера: текст является отчётом о подаче.",
+      "type": "boolean"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "model_version": {
+      "description": "Модель и версия промпта, например provider/model@prompt-v1.",
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

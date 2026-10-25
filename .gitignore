@@ -1,1 +1,19 @@
 !CLAUDE.md
+
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Сырые и промежуточные данные (тексты постов не коммитим)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
