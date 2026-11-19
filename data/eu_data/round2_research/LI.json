@@ -1,0 +1,130 @@
+{
+  "country": "LI",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "observations": [],
+  "contextual_observations": [],
+  "sources": [
+    {
+      "source_id": "LI-R2-government2025",
+      "url": "https://www.llv.li/serviceportal2/amtsstellen/stabstelle-regierungskanzlei/rb_2025_ii-03-inneres-wirtschaft-sport-mi-2025.pdf",
+      "path": "data/eu_data/LI/round2/LI-round2-2025-visa-web-extract.json",
+      "sha256": "57c0cd644e5033785d15b3eea0c552e3aa97dd251ee9e46963789435092924a8",
+      "title": "Rechenschaftsbericht2025, Ministry of Interior/APA",
+      "scope": "Official PDF web text establishes separate destination Liechtenstein visa statistic, combined short/long and all citizenships. Swiss/APA decision authority and other representation explained.",
+      "locator": "PDFpp33–34(printed247–248),Visa,lines2655–2677",
+      "representation": "official_pdf_web_text_extract",
+      "access_status": "web_readable_original_curl403"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "source_id": "LI-R2-government2025",
+      "year": 2025,
+      "metric": "issued",
+      "value": 1083,
+      "citizenship": "ALL",
+      "visa_scope": "short visit or long-stay visa for destination Liechtenstein",
+      "source_locator": "PDFp33line2660–p34line2662;paragraph Visa",
+      "reason": "All citizenships and mixed duration; proves destination-specific measure exists but not RUS C."
+    },
+    {
+      "source_id": "LI-R2-government2025",
+      "year": 2024,
+      "metric": "issued",
+      "value": 1050,
+      "citizenship": "ALL",
+      "visa_scope": "short visit or long-stay visa for destination Liechtenstein",
+      "source_locator": "PDFp34line2662;Vorjahr1050",
+      "reason": "All citizenships and mixed duration; no RUS C split."
+    },
+    {
+      "url": "https://www.llv.li/serviceportal2/amtsstellen/stabstelle-regierungskanzlei/rechenschaftsbericht_2022-web.pdf",
+      "reason": "New2022report download403; not inspected as originalPDF and no numeric claim made."
+    },
+    {
+      "url": "https://archiv.llv.li/files/as/migrationsstatistik-2020.pdf",
+      "reason": "Citizenship tables concern asylum/migration, not visa applications or visa refusals."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "Liechtenstein Visumgesuche Statistik Staatsangehörigkeit Russland; APA Rechenschaftsbericht",
+      "checked_at": "2026-10-27",
+      "outcome": "Located2025 official government report and separate LI destination measure; no citizenship breakdown."
+    },
+    {
+      "query": "Liechtenstein government annual report2025 APA Visa section",
+      "checked_at": "2026-10-27",
+      "outcome": "Read officialPDF pp33–34 byweb;originalcurl403;newreport bytes not asserted. Swiss totals not substituted."
+    },
+    {
+      "query": "Liechtenstein Migrationsstatistik2020 Russland",
+      "checked_at": "2026-10-27",
+      "outcome": "Asylum refusals excluded from visa refusals."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "years": [
+        2009,
+        2010
+      ],
+      "citizenship": "RUS",
+      "visa_scope": "Liechtenstein Schengen C",
+      "status": "pre_Schengen_not_applicable",
+      "reason": "Liechtenstein entered Schengen19December2011; not zero visas."
+    },
+    {
+      "years": [
+        2011
+      ],
+      "citizenship": "RUS",
+      "visa_scope": "Liechtenstein Schengen C",
+      "metrics_missing": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "status": "partial_regime_year_not_verified",
+      "reason": "Schengen participation began19December2011; full-year nationalC series not assumed."
+    },
+    {
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "citizenship": "RUS",
+      "visa_scope": "Schengen C",
+      "metrics_missing": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "status": "no_citizenship_duration_cross_tab_verified"
+    }
+  ],
+  "verification": {
+    "shared_manifests_edited": false,
+    "prior_raw_files_modified": false,
+    "refusals_inferred_by_subtraction": false,
+    "requests_sent": false,
+    "eligible_count": 0,
+    "context_count": 0
+  },
+  "status": "Distinct Liechtenstein-destination count established, but published figures combine short/long visas and all citizenships; no RUS C observation.",
+  "next_action": "APA/representing states need destination=LI × citizenship=RUS × C outcomes; a separately measured destination total exists, but Switzerland total is not a substitute.",
+  "research_note": "docs/research/eu_round2_liechtenstein.md"
+}

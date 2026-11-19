@@ -1,0 +1,26 @@
+{
+  "retrieved_at": "2026-10-27",
+  "kind": "official_indexed_web_evidence_and_access_audit",
+  "checks": [
+    {
+      "url": "https://www.parlament.mt/",
+      "result": "curl403in sandbox and again after explicit require_escalated run; no original HTML saved."
+    },
+    {
+      "url": "https://familja.gov.mt/wp-content/uploads/2023/04/Annual-Report-2011.pdf",
+      "result": "curl403after escalation; indexed web text reviewed for CVU section around printed194, no RUS numeric citizenship table established."
+    },
+    {
+      "url": "https://www.parlament.gv.at/dokument/XXVI/EU/26066/imfname_10818870.pdf",
+      "result": "Official Council document12663/1/06REV1declassified2018. Actual evaluation occurred11May2006, outside2009–2025. PDF physicalp8, section5.3says applicants mostly Russian but some other nationalities; this is not an exact citizenship count."
+    },
+    {
+      "url": "https://missions.foreign.gov.mt/embassies/russian-federation/services/",
+      "result": "Official embassy service page describes C/Dcompetence and applications lodged through Russian VFS; no nationality statistics."
+    },
+    {
+      "url": "https://parlament.mt/media/130619/04258.pdf",
+      "result": "Webopen unavailable; prior search says superseded appendix, no numeric values extracted."
+    }
+  ]
+}

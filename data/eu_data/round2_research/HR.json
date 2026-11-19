@@ -1,0 +1,379 @@
+{
+  "country": "HR",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "round": 2,
+  "status": "No new admissible citizenship RUS × short-stay observations in bounded round-2 checks. This is not a finding that underlying registers lack such records.",
+  "sources": [
+    {
+      "url": "https://data.gov.hr/ckan/api/3/action/package_search?q=vize&rows=100",
+      "path": "data/eu_data/HR/round2/HR-open-data-api-vize.json",
+      "sha256": "738654d8c33ae92e6df319bed521133a597cf0d7fe623d051935d512b25fdd51",
+      "title": "Croatian open data CKAN keyword search vize",
+      "locator": "JSON result.count/result.results",
+      "scope": "No datasets for vize. HVIS query returned identical bytes and references this file; deduplicated response.",
+      "primary_source": true,
+      "representation": "original downloaded bytes",
+      "admitted": false
+    },
+    {
+      "url": "https://data.gov.hr/ckan/api/3/action/package_search?q=visa&rows=100",
+      "path": "data/eu_data/HR/round2/HR-open-data-api-visa.json",
+      "sha256": "b69b77483c863163c82af12a308152c8aa5173db4bfef85dcb8925906c09f72f",
+      "title": "Croatian CKAN keyword search visa",
+      "locator": "JSON result.count=1, result.results[0].name=kontakt",
+      "scope": "Sole hit is a municipal contact record caused by text matching; no visa statistical resource.",
+      "primary_source": true,
+      "representation": "original downloaded bytes",
+      "admitted": false
+    },
+    {
+      "url": "https://www.unodc.org/documents/southeasterneurope/cards-guidelines-local/Programme_Guidelines_Croatia_final-2010-06-30_CRO.pdf",
+      "path": "data/eu_data/HR/round2/HR-UNODC-statistics-guidelines-2010.pdf",
+      "sha256": "800ca6268f4bda6aa87b9bb2c7d447ac611bb5417e5c3aba1eb5e27d6de4db58",
+      "title": "UNODC Croatia programme guidelines, June2010",
+      "locator": "PDF/printed p17, §6.1.1.2, recommendation50",
+      "scope": "Contemporaneous primary assessment says detailed visa statistics collected annually and distributed internally within MVPEI/MUP; recommends citizenship/type/outcome indicators. Not a numeric series or proof of present-day access.",
+      "primary_source": true,
+      "representation": "original downloaded bytes",
+      "admitted": false
+    },
+    {
+      "url": "https://mvep.gov.hr/vizni-rezim/188723?big=0",
+      "path": "data/eu_data/HR/round2/HR-visa-regime-2013.html",
+      "sha256": "ff7093a291e88e28ff93edb21869791f5b44c693ec0e1ff80e70b4aabdfb932e",
+      "title": "MVEP: Vizni režim,18 June2013",
+      "locator": "Body: Veleposlanstvo RH u Moskvi; 01.04.–18.06.; Ukraine section and final paragraph",
+      "scope": "New official partial-period operational counts tied to Moscow embassy, not explicit citizenship. The ministry expressly states Croatia cannot issue Schengen visas at that time. Excluded from RUS statistics.",
+      "primary_source": true,
+      "representation": "original downloaded bytes",
+      "admitted": false
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "rejected_candidates": [
+    {
+      "source_url": "https://mvep.gov.hr/vizni-rezim/188723?big=0",
+      "source_file": "data/eu_data/HR/round2/HR-visa-regime-2013.html",
+      "source_sha256": "ff7093a291e88e28ff93edb21869791f5b44c693ec0e1ff80e70b4aabdfb932e",
+      "locator": "Moscow embassy bullets",
+      "candidate": "24,057 issued01April–18June2013;6,436 issued10–18June;1,003 issued17June",
+      "reason": "Partial-period official national visas at a post, citizenship not identified. The procedures allow Russian citizens and other lawful residents, so post cannot stand for citizenship."
+    },
+    {
+      "source_url": "https://mvep.gov.hr/konzularne-konzultacije/157013",
+      "locator": "2012 announcement",
+      "candidate": "About150,000 visas annually planned in Russian Federation",
+      "reason": "Future capacity/planning number and geography, not realised outcomes by citizenship."
+    },
+    {
+      "source_url": "https://www.imamopravoznati.org/request/vize_za_indijce",
+      "reason": "FOI platform returns a2024 response about Indian visa policy; wrong citizenship and no RUS outcome table."
+    },
+    {
+      "source_url": "https://www.unodc.org/documents/southeasterneurope/cards-guidelines-local/Programme_Guidelines_Croatia_final-2010-06-30_CRO.pdf",
+      "reason": "Recommendation and description of internal processing; no actual RUS counts in §6."
+    }
+  ],
+  "checked_searches": [
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.imamopravoznati.org vize ruski",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"viza\" \"Ministarstvo vanjskih\" site.imamopravoznati.org",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vize\" \"Rus\" site.sabor.hr",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vize\" \"državljanstvo\" \"Ruska\" \"statistika\" Hrvatska",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vize\" \"Ruske Federacije\" \"izdano\" mvep",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mvep.gov.hr \"ruskih državljana\" \"viza\" \"2013\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mvep.gov.hr \"ruskim državljanima\" \"viza\" \"2014\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.sabor.hr \"viza\" \"državljanstvu\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mvep.gov.hr \"viza\" \"statistički\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vize\" site.data.gov.hr",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "official CKAN API via curl",
+      "query": "https://data.gov.hr/ckan/api/3/action/package_search?q=vize&rows=100",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "official CKAN API via curl",
+      "query": "https://data.gov.hr/ckan/api/3/action/package_search?q=visa&rows=100",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "official CKAN API via curl",
+      "query": "https://data.gov.hr/ckan/api/3/action/package_search?q=HVIS&rows=100",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2009,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2010,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2011,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2012,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2013,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2014,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2015,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2016,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2017,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2018,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2019,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2020,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2021,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2022,
+      "visa_scope": "national short-stay, pre-Schengen",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2023,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2024,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2025,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new citizenship RUS short-stay outcome found in fresh FOI/CKAN/internal-statistics-trail checks. Pre2023 national short-stay remains separate from Schengen C."
+    }
+  ],
+  "concrete_next_paths": [
+    {
+      "path": "MVEP/HVIS annual statistical outputs held with MUP",
+      "basis_url": "https://www.unodc.org/documents/southeasterneurope/cards-guidelines-local/Programme_Guidelines_Croatia_final-2010-06-30_CRO.pdf",
+      "action_needed": "Request published or disclosable aggregate citizenship×visa-type×decision/application year×outcome; historical national C through2022 and Schengen C from2023 separately; include/exclude borders and representation explicitly. No request sent."
+    }
+  ],
+  "handling_rules": [
+    "No zero assigned from a missing row or policy restriction.",
+    "Consular location and residence are not citizenship.",
+    "Refusals not calculated by subtracting issued visas from applications.",
+    "D visas, residence permits and border refusals do not replace C outcomes."
+  ],
+  "letters_sent": false
+}

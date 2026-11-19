@@ -1,0 +1,401 @@
+{
+  "country": "HU",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "status": "No new admissible citizenship-based Schengen C observations found in checked public sources. Negative result is bounded to documented checks, not a claim that data does not exist.",
+  "sources": [
+    {
+      "url": "https://2010-2014.kormany.hu/download/e/64/00000/magyar_kulpolitikai_evkonyv_2009.pdf",
+      "path": "data/eu_data/HU/expansion/HU-exp-foreign-policy-yearbook-2009.pdf",
+      "sha256": "7c6a0e296784334ed7757f450a4be5ad5d4030b8ceb0e59cc0ffce2a2424e4da",
+      "title": "Magyar Külpolitikai Évkönyv 2009",
+      "scope": "Official foreign-policy chronology/documents. All 681 pages text-extracted; no visa applications/issued/refused statistical table by citizenship found.",
+      "methodology": "Official foreign-policy chronology/documents. All 681 pages text-extracted; no visa applications/issued/refused statistical table by citizenship found.",
+      "admitted": false
+    },
+    {
+      "url": "https://2010-2014.kormany.hu/download/e/0b/60000/kulpolitikai_evkonyv_2010.pdf",
+      "path": "data/eu_data/HU/expansion/HU-exp-foreign-policy-yearbook-2010.pdf",
+      "sha256": "dd38c8ea9c70f591378841b8ad8cc21f476847ec2b5bf7a8af5e7e6492c1ce5c",
+      "title": "Magyar Külpolitikai Évkönyv 2010",
+      "scope": "Official foreign-policy chronology/documents. All 564 pages text-extracted; no visa applications/issued/refused statistical table by citizenship found.",
+      "methodology": "Official foreign-policy chronology/documents. All 564 pages text-extracted; no visa applications/issued/refused statistical table by citizenship found.",
+      "admitted": false
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/document/download/20c1cf95-e3b4-4ed3-9508-d74387d3f9f6_en?filename=EMN-factsheet-Hungary-2023_en.pdf",
+      "path": "data/eu_data/HU/expansion/HU-exp-emn-factsheet-2023.pdf",
+      "sha256": "97ba25f8e0c01a38532bee73439e05c47dc8116e345f590667f3e21be4d660eb",
+      "title": "EMN Country Factsheet Hungary 2023",
+      "scope": "PDF page 14: uniform short-stay C visas, 2020–2023; top consulate countries. Explicitly notes consulate country may differ from applicant citizenship. Excluded as consular geography, not Russian citizenship.",
+      "methodology": "PDF page 14: uniform short-stay C visas, 2020–2023; top consulate countries. Explicitly notes consulate country may differ from applicant citizenship. Excluded as consular geography, not Russian citizenship.",
+      "admitted": false
+    },
+    {
+      "url": "https://oif.gov.hu/storage/media/K%C3%B6z%C3%A9rdek%C5%B1%20adatok/Gazd%C3%A1lkod%C3%A1si%20adatok/kiadv%C3%A1nyf%C3%BCzetek/2013_2014%20statisztika.pdf",
+      "path": "data/eu_data/HU/expansion/HU-exp-oif-statistics-2013-2014.pdf",
+      "sha256": "0deb4498e04b47c2e81e5d58d3b0ec5ae17e505be2059bc725006eff5eb183c2",
+      "title": "BÁH statistical booklet 2013–2014",
+      "scope": "13-page official immigration statistics booklet; residence, asylum and policing. No consular Schengen C series by citizenship found.",
+      "methodology": "13-page official immigration statistics booklet; residence, asylum and policing. No consular Schengen C series by citizenship found.",
+      "admitted": false
+    },
+    {
+      "url": "https://oif.gov.hu/storage/media/K%C3%B6z%C3%A9rdek%C5%B1%20adatok/Gazd%C3%A1lkod%C3%A1si%20adatok/kiadv%C3%A1nyf%C3%BCzetek/2025%20statisztik%C3%A1k.pdf",
+      "path": "data/eu_data/HU/expansion/HU-exp-oif-statistics-2025.pdf",
+      "sha256": "d3521f523981f503580a9ce7bde7dfa4858688c917aa8dba19558c133c878290",
+      "title": "OIF statistical booklet 2025",
+      "scope": "11-page full-year immigration statistics booklet published after 2025; residence, asylum and policing, not consular short-stay C visas.",
+      "methodology": "11-page full-year immigration statistics booklet published after 2025; residence, asylum and policing, not consular short-stay C visas.",
+      "admitted": false
+    },
+    {
+      "url": "https://kimittud.hu/request/schengeni-vizumkiadas",
+      "path": "data/eu_data/HU/expansion/HU-exp-foi-mfa-2013.html",
+      "sha256": "0d250e690315c577e748bf3fdf78b85e123ec169d9df5a2076d8ecab4f753c50",
+      "title": "MFA official reply, 2013, reproduced on KiMitTud",
+      "scope": "Official MFA reply gives visa counts by post for Riyadh/Abu Dhabi/Kuwait/Doha, and directs citizenship enquiries to the Immigration and Citizenship Office (BÁH). No Russia citizen count. Public original correspondence; third-party archive, not a secondary calculation.",
+      "methodology": "Official MFA reply gives visa counts by post for Riyadh/Abu Dhabi/Kuwait/Doha, and directs citizenship enquiries to the Immigration and Citizenship Office (BÁH). No Russia citizen count. Public original correspondence; third-party archive, not a secondary calculation.",
+      "admitted": false
+    },
+    {
+      "url": "https://www.parlament.hu/documents/static/biz40/bizjkv40/KUB/1704181.pdf",
+      "path": "data/eu_data/HU/expansion/HU-exp-parliament-committee-20170418-captcha.html",
+      "sha256": "a4527efcf501316d5afd7b12011963651b01c436e1e3ca68764bcfe548fab479",
+      "title": "Parliament foreign-affairs committee minutes 2017-04-18, blocked",
+      "scope": "Download returned a CAPTCHA/HTML challenge, not PDF; preserved as retrieval failure evidence only. Search-index excerpt discusses Russia/Ukraine consular relations but is insufficient for citizenship extraction.",
+      "methodology": "Download returned a CAPTCHA/HTML challenge, not PDF; preserved as retrieval failure evidence only. Search-index excerpt discusses Russia/Ukraine consular relations but is insufficient for citizenship extraction.",
+      "admitted": false
+    }
+  ],
+  "observations": [],
+  "gaps": [
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    },
+    {
+      "country": "HU",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public national source with explicit Russian citizenship and Schengen C scope found in this expansion search; consular geography, national/residence and asylum counts excluded."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "site.konzinfo.mfa.gov.hu vízum statisztika orosz állampolgár 2024",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "site.kormany.hu schengeni vízum statisztika állampolgárság Oroszország",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "site.kormany.hu vízum statisztika orosz",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "site.parlament.hu vízum orosz állampolgár",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "site.ksh.hu vízum kiadott",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "Hungary Russian citizens visas issued foreign ministry 2023 2024 statistics nationality",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízumstatisztika Magyarország",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízumkiadás statisztikai Külügyminisztérium",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "konzuli vízum statisztika minisztérium",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "konzuli orosz kiadott vízumok",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "külpolitikai évkönyv vízum",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum orosz (domain: parlament.hu)",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum statisztika (domain: konzuliszolgalat.kormany.hu)",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum statisztika (domain: 2010-2014.kormany.hu)",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum statisztika állampolgárság (domain: ksh.hu)",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum (domain: data.gov.hu)",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "Венгрия выдала виз россиянам 2025 посол консул статистика",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "Венгрия визы гражданам России 2024 Сийярто данные",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "kiadott vízumok száma Magyarország",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízumok állampolgárság szerint Magyarország",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízumkérelmek statisztikai Külgazdasági",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "Konzuli éves jelentés vízum",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum állampolgárság statisztika OIF",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum Oroszország Bevándorlási statisztika",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "kimittud vízum",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum orosz statisztikai adatok",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum állampolgárság site:oif.gov.hu",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    },
+    {
+      "query": "vízum statisztikák site:bmbah.hu",
+      "outcome": "No admissible RUS/citizenship Schengen C annual observations found; see exclusions and sources."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://belugyialapok.hu/alapok/sites/default/files/MMIA_.pdf",
+      "scope": "2013 migration strategy; 2010–2012 Schengen issued/refused totals only, followed by nationality tables expressly headed Nemzeti vízum kérelmek.",
+      "reason": "C tables all citizenships combined; citizenship table national visas, not C. Download failed self-signed TLS certificate; not extracted as data."
+    },
+    {
+      "url": "https://ugyeszseg.hu/wp-content/uploads/sajto5/2018/12/k-3796-kerdes.pdf",
+      "scope": "Parliamentary question K/3796 cites about four thousand business Schengen visas to Russian citizens in first half 2013 at Moscow for invitees of Monte Tokaj.",
+      "reason": "Parliamentary question repeats an investigation claim concerning a selected inviter and a partial period; not official annual statistical release. Not admitted as country-year total or exact observation."
+    },
+    {
+      "url": "https://www.ksh.hu/stadat_files/nep/hu/nep0023.html",
+      "scope": "Resident foreign citizens by citizenship and sex on January 1.",
+      "reason": "Population stock, not visa applications or decisions."
+    },
+    {
+      "url": "https://moszkva.mfa.gov.hu/hu/idopontfoglalas_",
+      "scope": "Consular booking rules explicitly distinguish C Schengen applications and D residence permit applications.",
+      "reason": "Procedural page, no statistical counts."
+    },
+    {
+      "url": "https://thevisaexperts.com/europe/hungary/visa-statistics",
+      "reason": "Non-primary page labels EC per-consulate geography as nationality; not accepted."
+    }
+  ]
+}

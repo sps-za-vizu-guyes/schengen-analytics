@@ -1,0 +1,110 @@
+{
+  "country": "EU",
+  "researched_at": "2026-10-27T13:55:23.713814+00:00",
+  "sources": [
+    {
+      "source_id": "EU-R2-01",
+      "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/91241",
+      "path": "data/eu_data/EU/round2/EU-Schengen-Barometer-2026-register.html",
+      "sha256": "b2b262b466c48f51ddf87b259452a059db71a53f1ded9124c6efd515dde35b76",
+      "title": "Schengen Barometer October 2026, register entry",
+      "locator": "Heading and same-number revision metadata:12837/26,REV1,LIMITE; no linked public statistical annex.",
+      "scope": "Cross-country methodology / official aggregate context; does not fill any of12country series.",
+      "source_format": "html",
+      "admitted": false
+    },
+    {
+      "source_id": "EU-R2-02",
+      "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/11933",
+      "path": "data/eu_data/EU/round2/EU-Schengen-Barometer-2025-register.html",
+      "sha256": "c1c50a4ec18acfbb11407a0c606dd239fab6dad8d0ca8c4242a2c8a3512647cd",
+      "title": "Schengen Barometer February2025, register entry",
+      "locator": "Metadata6174/25 and6174/25ADD1; no public country-by-nationality statistical table linked.",
+      "scope": "Cross-country methodology / official aggregate context; does not fill any of12country series.",
+      "source_format": "html",
+      "admitted": false
+    },
+    {
+      "source_id": "EU-R2-03",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/schengen-governance/schengen-cycle_en",
+      "path": "data/eu_data/EU/round2/EU-Schengen-cycle.html",
+      "sha256": "d983eef726d4333f3ac848297444ba8e737d93d23418d53767e2ddfc77332d9e",
+      "title": "European Commission Schengen Cycle",
+      "locator": "Schengen Council / What is the Schengen Barometer+: explains monitoring instrument, not country visa table.",
+      "scope": "Cross-country methodology / official aggregate context; does not fill any of12country series.",
+      "source_format": "html",
+      "admitted": false
+    },
+    {
+      "source_id": "EU-R2-04",
+      "url": "https://www.government.se/contentassets/dd37675e837f4b5eaa8a45e93a84a404/joint-ministerial-statement-on-proposing-new-measures-to-limit-eu-tourist-visas-for-russian-citizens.pdf",
+      "path": "data/eu_data/EU/round2/EU-joint-ministerial-letter-2026.pdf",
+      "sha256": "091eea9b90a0f0e5469b8f64a69d74936a6ac6d5b2ba1979db007324f5b00c51",
+      "title": "Joint ministerial letter,2June2026",
+      "locator": "PDF p2,paragraph According to the Schengen Barometer:477878 tourist Schengen visas issued to Russian citizens in2025; no issuing-country breakdown.",
+      "scope": "Cross-country methodology / official aggregate context; does not fill any of12country series.",
+      "source_format": "pdf",
+      "admitted": false
+    },
+    {
+      "source_id": "EU-02",
+      "url": "https://home-affairs.ec.europa.eu/document/download/56816949-e59f-442b-9091-5d03360bf860_en",
+      "path": "data/eu_data/EU/EU-02.xlsx",
+      "sha256": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+      "title": "EC short-stay visa statistics2025",
+      "locator": "Data for consulates!B1; Totals - third country!B2; Description!B3:B5",
+      "scope": "Explicit consulate-country dimension, not applicant citizenship.",
+      "source_format": "xlsx",
+      "admitted": false
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [
+    {
+      "country": "SCHENGEN",
+      "citizenship": "RUS",
+      "year": 2025,
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "full_year": true,
+      "visa_scope": "Schengen_tourist_visas_as_reported",
+      "metric": "issued",
+      "value": 477878,
+      "unit": "visas",
+      "precision": "exact_integer_as_quoted",
+      "coverage_type": "Schengen_aggregate_tourism_only",
+      "purpose_original": "tourism",
+      "canonical_c_eligible": false,
+      "source_url": "https://www.government.se/contentassets/dd37675e837f4b5eaa8a45e93a84a404/joint-ministerial-statement-on-proposing-new-measures-to-limit-eu-tourist-visas-for-russian-citizens.pdf",
+      "source_file": "data/eu_data/EU/round2/EU-joint-ministerial-letter-2026.pdf",
+      "source_sha256": "091eea9b90a0f0e5469b8f64a69d74936a6ac6d5b2ba1979db007324f5b00c51",
+      "source_page": 2,
+      "source_locator": "PDF p2,paragraph According to the Schengen Barometer:477878 tourist Schengen visas issued to Russian citizens in2025; no issuing-country breakdown.",
+      "source_citizenship_locator": "PDF p2: issued to Russian citizens for tourism purposes in2025",
+      "caveat": "Официальное письмо министров цитирует Schengen Barometer. Это общий туристический итог Шенгена, а не значение любой отдельной страны и не все цели поездок. Исходная статистическая таблица Barometer не получена."
+    }
+  ],
+  "status": "Public metadata/official aggregate inspected; no country-by-RUS table acquired.",
+  "rejected_candidates": [
+    {
+      "candidate": "Standard EC2025 consulate table",
+      "reason": "Consulate location is not nationality; current header explicitly verified."
+    },
+    {
+      "candidate": "Schengen Barometer2025/2026 metadata",
+      "reason": "Register metadata only; no underlying country table publicly obtained, no inferred values."
+    },
+    {
+      "candidate": "LatviaPMLP statistics image",
+      "reason": "HTTP/2 internal error then HTTP/1.1 SSL timeout; image not obtained, no claims about its contents."
+    }
+  ],
+  "checked_searches": [
+    "site.asktheeu.org/request Schengen Russian",
+    "site.eulisa.europa.eu visas nationality2025statistics",
+    "site.data.consilium.europa.eu Russian visas2025Italy",
+    "site.parlament.gv.at SchengenBarometer March2026",
+    "site.home-affairs.ec.europa.eu visa statistics nationality"
+  ],
+  "remaining_gaps": "Aggregate477878 cannot be allocated to countries; citizenship-based applications/issued/refusals remain country-research tasks."
+}

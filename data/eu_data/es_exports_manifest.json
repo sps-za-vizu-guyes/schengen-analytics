@@ -1,0 +1,59 @@
+{
+  "parent_source_id": "ES-03",
+  "parent_page": "ES/ES-03.html",
+  "scope": "Full official XLSX table linked by the export dialog; no filters or transformations applied",
+  "sources": [
+    {
+      "source_id": "ES-full-table",
+      "parent_source_id": "ES-03",
+      "source_url": "https://expinterweb.inclusion.gob.es/jaxiPx/files/_px/es/xlsx/visados/l0/VI_CO_NAC_SX_TI.xlsx",
+      "title": "OPI Visados full table by nationality, sex and visa type",
+      "expected_format": "xlsx",
+      "subdirectory": "ES/exports",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:25:44+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "ES/exports/ES-full-table.xlsx",
+      "sha256": "1b0cf7626e8ded1f1f89503eee6bb75d385bc0ea6c8b444ba84a08eb6c9dc344",
+      "bytes": 288875,
+      "http_status": 200,
+      "final_url": "https://expinterweb.inclusion.gob.es/jaxiPx/files/_px/es/xlsx/visados/l0/VI_CO_NAC_SX_TI.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=ISO-8859-15",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:25:44+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "1b0cf7626e8ded1f1f89503eee6bb75d385bc0ea6c8b444ba84a08eb6c9dc344",
+        "bytes": 288875,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "tabla-0"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_uniform_C_LTV_2010_2025_extracted_and_verified",
+      "extracted_observations": 32,
+      "extraction_outputs": [
+        "data/processed/eu/spain_ru_uniform_ltv_2009_2025.csv"
+      ],
+      "extraction_verified_at": "2026-10-27T10:44:36+00:00",
+      "data_validation_notes": "Rusia; Ambos sexos; published parent categories Visado uniforme and Validez territorial limitada; 2023 flagged provisional according to catalogue",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 64,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    }
+  ],
+  "updated_at": "2026-10-27T11:26:01+00:00",
+  "integrity_verified_at": "2026-10-27T10:12:27+00:00"
+}

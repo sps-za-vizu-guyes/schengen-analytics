@@ -1,0 +1,18 @@
+[
+  {
+    "edition_label": 2013,
+    "url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2013_Annuario_statistico.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2013.pdf",
+    "sha256": "df23e6515c39fa8696c66d407dab43093e7fb0ffa7cfb5be389d6c5ad354cc7b",
+    "bytes": 2224750,
+    "pdf": true
+  },
+  {
+    "edition_label": 2016,
+    "url": "https://www.esteri.it/mae/resource/doc/2016/07/Annuario_Statistico2016_R_070716.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2016.pdf",
+    "sha256": "8d5606cc841473e948c91c4937205f09768cc837ed621493e28d78a29fc037c3",
+    "bytes": 7713181,
+    "pdf": true
+  }
+]

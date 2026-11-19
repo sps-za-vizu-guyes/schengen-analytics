@@ -1,0 +1,291 @@
+{
+  "country": "PT",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "status": "No new admissible short-stay observations established in the scoped second-round search.",
+  "sources": [
+    {
+      "url": "https://portaldascomunidades.mne.gov.pt/images/GADG/Relatorio_da_Emigra%C3%A7%C3%A3o_2016.pdf",
+      "path": "data/eu_data/PT/round2/PT-web-and-download-audit.json",
+      "sha256": "24d41e7609dfc1ecb7689d86cf8f81517aaa561b10ff3234fb91747577edc1af",
+      "title": "New Portugal report/FOI/EMN access audit",
+      "scope": "Research audit only. Exact2016report inaccessible; no primary RUS x C count verified.",
+      "methodology": "Research audit only. Exact2016report inaccessible; no primary RUS x C count verified.",
+      "locator": "Relatório da Emigração2016, original not read",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "research_access_audit_not_original_report"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "rejected_candidates": [
+    {
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/um-em-cada-tres-vistos-emitidos-por-portugal-em-2017-foi-para-angolanos-9064927.html",
+      "candidate": "18609short-stay issues2016to Russia",
+      "reason": "Secondary evidence only; exact report inaccessible and nationality dimension not confirmed. No value promoted to observations/context."
+    },
+    {
+      "url": "https://portaldascomunidades.mne.gov.pt/images/GADG/Relatorio_da_Emigra%C3%A7%C3%A3o_2016.pdf",
+      "candidate": "MNE2016consular/emigration report visa appendix",
+      "reason": "curl403after explicit escalation and web403. Specific report found, not read; no absent-data claim."
+    },
+    {
+      "url": "https://ces.uc.pt/pt/ces/pessoas/investigadoras-es/pedro-gois/publicacoes/relatorios",
+      "candidate": "Góis/Marques2012SEF national Visa Policy as Migration Channel report",
+      "reason": "Bibliographic presence confirmed; no original table located. Synthesis lists21participating states without Portugal, cannot substitute synthesis for missing national report."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "Portugal \"política de vistos\" \"Rússia\" estatísticas",
+      "checked_at": "2026-10-27",
+      "outcome": "New open-data/FOI route scoped; no relevant primary citizenship x C dataset located."
+    },
+    {
+      "query": "Portugal \"Visa policy\" \"Russian\" \"2010\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New open-data/FOI route scoped; no relevant primary citizenship x C dataset located."
+    },
+    {
+      "query": "site.dados.gov.pt \"vistos\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New open-data/FOI route scoped; no relevant primary citizenship x C dataset located."
+    },
+    {
+      "query": "site.cada.pt \"vistos\" \"estatísticas\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New open-data/FOI route scoped; no relevant primary citizenship x C dataset located."
+    },
+    {
+      "query": "\"vistos\" \"russa\" site:cada.pt",
+      "checked_at": "2026-10-27",
+      "outcome": "New open-data/FOI route scoped; no relevant primary citizenship x C dataset located."
+    },
+    {
+      "query": "\"relatório da emigração\" \"2016\" \"vistos\" \"18.609\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New specific report2016trail: secondary short-stay18609claim found, exactMNEPDFURL identified but blocked403. No primary number admitted."
+    },
+    {
+      "query": "\"Portugal\" \"18609\" \"vistos\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New specific report2016trail: secondary short-stay18609claim found, exactMNEPDFURL identified but blocked403. No primary number admitted."
+    },
+    {
+      "query": "\"Vistos de curta duração\" \"nacionalidade\" \"2016\" \"Russa\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New specific report2016trail: secondary short-stay18609claim found, exactMNEPDFURL identified but blocked403. No primary number admitted."
+    },
+    {
+      "query": "\"Relatório da Emigração 2016\" pdf",
+      "checked_at": "2026-10-27",
+      "outcome": "New specific report2016trail: secondary short-stay18609claim found, exactMNEPDFURL identified but blocked403. No primary number admitted."
+    },
+    {
+      "query": "\"Relatorio_da_Emigração_2016.pdf\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New specific report2016trail: secondary short-stay18609claim found, exactMNEPDFURL identified but blocked403. No primary number admitted."
+    },
+    {
+      "query": "\"Relatório da Emigração\" \"2016\" site:parlamento.pt",
+      "checked_at": "2026-10-27",
+      "outcome": "New specific report2016trail: secondary short-stay18609claim found, exactMNEPDFURL identified but blocked403. No primary number admitted."
+    },
+    {
+      "query": "\"Visa Policy as Migration Channel\" \"Portugal\" pdf Gois",
+      "checked_at": "2026-10-27",
+      "outcome": "New EMN/SEFbibliographic route: national study exists in author bibliography, source table not located. No count admitted."
+    },
+    {
+      "query": "\"visa policy as migration channel\" \"Portugal\" site:home-affairs.ec.europa.eu",
+      "checked_at": "2026-10-27",
+      "outcome": "New EMN/SEFbibliographic route: national study exists in author bibliography, source table not located. No count admitted."
+    },
+    {
+      "query": "\"vistos\" \"nacionalidade\" site:idi.mne.gov.pt",
+      "checked_at": "2026-10-27",
+      "outcome": "New EMN/SEFbibliographic route: national study exists in author bibliography, source table not located. No count admitted."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    }
+  ],
+  "research_note": "docs/research/eu_round2_portugal.md",
+  "verification": {
+    "eligible_count": 0,
+    "shared_manifests_edited": false,
+    "refusals_inferred_by_subtraction": false,
+    "raw_existing_files_modified": false,
+    "new_paths_only_under_country_round2": true
+  }
+}

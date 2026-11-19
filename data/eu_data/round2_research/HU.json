@@ -1,0 +1,160 @@
+{
+  "country": "HU",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "observations": [],
+  "contextual_observations": [],
+  "sources": [
+    {
+      "source_id": "HU-R2-OIF-impresszum",
+      "url": "https://www.oif.gov.hu/impresszum",
+      "path": "data/eu_data/HU/round2/HU-round2-oif-impresszum.html",
+      "sha256": "8a70415a82b35f4062a4d8330d9cb5d6f08f51ead3f8a441482c38791a621c0a",
+      "title": "OIF Impresszum",
+      "scope": "Current short-stay visa questions directed to Ministry of Foreign Affairs; no numerical table.",
+      "locator": "item 2; short-stay visa bullet"
+    },
+    {
+      "source_id": "HU-R2-OIF-szmsz",
+      "url": "https://www.oif.gov.hu/szmsz",
+      "path": "data/eu_data/HU/round2/HU-round2-oif-szmsz.html",
+      "sha256": "c098a455f02461dcfe232bbe6ea66573a7cd6287b80e8c989f3c27b0d3c6b319",
+      "title": "OIF organisational rules 2/2024",
+      "scope": "Section 40 retains central-visa consultation/registry responsibilities; does not publish citizenship totals.",
+      "locator": "section 40(d)–(g)"
+    },
+    {
+      "source_id": "HU-R2-KiMitTud-BAH",
+      "url": "https://kimittud.hu/body/bah",
+      "path": "data/eu_data/HU/round2/HU-round2-kimittud-bah.html",
+      "sha256": "a24a148b121196eecc85508731d8730b8e72459af343e597de41194af813e8b8",
+      "title": "Published BÁH/OIF FOI catalogue, page 1",
+      "scope": "Catalogue inspected for existing citizenship visa replies; visible visa cases concern other nationalities or residence procedures.",
+      "locator": null
+    },
+    {
+      "source_id": "HU-R2-KiMitTud-BAH-p2",
+      "url": "https://kimittud.hu/body/bah?page=2",
+      "path": "data/eu_data/HU/round2/HU-round2-kimittud-bah-p2.html",
+      "sha256": "bca52797dfd2281d8d006f24a762ccebdd2577111d8f86a1dbf8f10b6f2e1663",
+      "title": "Published BÁH/OIF FOI catalogue, page 2",
+      "scope": "Remaining published catalogue inspected; no RUS C count located.",
+      "locator": null
+    },
+    {
+      "source_id": "HU-R2-migration-FOI",
+      "url": "https://kimittud.hu/request/migracios-strategia",
+      "path": "data/eu_data/HU/round2/HU-round2-foi-migration-strategy.html",
+      "sha256": "61d0c73e4b731d0d691b493e8bed0b89b253198aea071eb864c7d08c025dfeed",
+      "title": "BÁH migration strategy reply, 11 August 2014",
+      "scope": "Published original reply links the government document catalogue; no statistical attachment or RUS C values.",
+      "locator": "#incoming-5027"
+    },
+    {
+      "source_id": "HU-R2-EMN-archive-catalog",
+      "url": "https://web.archive.org/web/20140118042140id_/http://ec.europa.eu/dgs/home-affairs/what-we-do/networks/european_migration_network/reports/studies/results/visa-policy/index_en.htm",
+      "path": "data/eu_data/HU/round2/HU-round2-emn-visa-catalog-2014.html",
+      "sha256": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+      "title": "Archived European Commission EMN Visa policy catalogue",
+      "scope": "Verified precise filenames for HU, SE and LV national reports.",
+      "locator": "HU 2012 EN/HU links; HTML lines 336,339"
+    },
+    {
+      "source_id": "HU-R2-EMN-CDX",
+      "url": "https://web.archive.org/cdx/search/cdx?url=ec.europa.eu%2Fhome-affairs%2Fsites%2Fhomeaffairs%2Ffiles%2Fwhat-we-do%2Fnetworks%2Feuropean_migration_network%2Freports%2Fdocs%2Femn-studies%2Fmigration-channel%2Fhu_visa_policy_as_migration_channel_en.pdf&output=json&collapse=digest",
+      "path": "data/eu_data/HU/round2/HU-round2-emn-visa2011-cdx-sites.json",
+      "sha256": "36aee7cee9a3733b070fd1cc473c92bee1c01bbd617578579403424899be0e85",
+      "title": "Archive lookup for HU EMN national report",
+      "scope": "Only archived 301 redirects located; following recovered URL returned 404. No claim that PDF contents were inspected.",
+      "locator": null
+    },
+    {
+      "source_id": "HU-R2-EMN-national-unavailable",
+      "url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/hu_visa_policy_as_migration_channel_en.pdf",
+      "path": null,
+      "sha256": null,
+      "title": "Visa Policy as Migration Channel, Hungary, 2011",
+      "scope": "Exact report identified; original and old dgs URL returned404, archived301 target not recovered.",
+      "locator": null,
+      "access_status": "not_retrieved"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "source_id": "HU-R2-EMN-national-unavailable",
+      "reason": "Unretrieved document: no numbers extracted."
+    },
+    {
+      "source_id": "HU-R2-KiMitTud-BAH",
+      "reason": "Catalogue titles and residence/naturalisation cases do not establish RUS citizenship × C."
+    },
+    {
+      "url": "https://www.parlament.hu/irom41/03120/03120-0001.pdf",
+      "reason": "Prosecutor answer concerns a selected individual visa refusal, with no verified citizenship/type aggregate; not a national annual count."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "site:kimittud.hu vízum állampolgárság; published BÁH catalogue pages1–2",
+      "checked_at": "2026-10-27",
+      "outcome": "Read new published FOI catalogue pages and migration-strategy reply; no eligible figures."
+    },
+    {
+      "query": "orosz állampolgár vízum statisztika; vízumkérelmek állampolgárság Oroszország; parliament official sources",
+      "checked_at": "2026-10-27",
+      "outcome": "No newly verified aggregate RUS C figure; individual-investigation/geographic results rejected."
+    },
+    {
+      "query": "Hungary Visa Policy as Migration Channel national report2011; exact filename",
+      "checked_at": "2026-10-27",
+      "outcome": "Recovered 2014 EC catalogue through Wayback; HU English report filename identified but PDF not obtained."
+    },
+    {
+      "query": "OIF Impresszum and SZMSZ current authority",
+      "checked_at": "2026-10-27",
+      "outcome": "Clarified present short-stay enquiries to MFA while OIF still has central consultation/registry role; old2013 BÁH referral not treated as current-exclusive ownership."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "citizenship": "RUS",
+      "visa_scope": "Schengen C (short-stay)",
+      "metrics_missing": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "status": "not_verified_not_zero"
+    }
+  ],
+  "verification": {
+    "shared_manifests_edited": false,
+    "prior_raw_files_modified": false,
+    "refusals_inferred_by_subtraction": false,
+    "requests_sent": false,
+    "eligible_count": 0,
+    "context_count": 0
+  },
+  "status": "No new eligible RUS short-stay observations; archived EMN report located but PDF not retrieved.",
+  "next_action": "A future separately authorised archive request should identify the HU EMN2011 English/Hungarian report and its statistical annex, and ask MFA/OIF for citizenship=RUS × C × annual outcomes with representation coverage.",
+  "research_note": "docs/research/eu_round2_hungary.md"
+}

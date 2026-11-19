@@ -1,0 +1,1320 @@
+{
+  "country": "GR",
+  "country_name": "Greece",
+  "citizenship": "RUS",
+  "checked_at": "2026-10-27",
+  "result": "verified_public_gap",
+  "observations": [],
+  "sources": [
+    {
+      "source_id": "GR-EXP-01",
+      "url": "https://home-affairs.ec.europa.eu/document/download/fa86c20b-e978-4083-b000-11f2bacf5202_en?filename=2024_EMN-ESTAT_EL_countryfactsheet.pdf",
+      "path": "data/eu_data/GR/expansion/GR-EMN-2024-countryfactsheet.pdf",
+      "publisher": "European Commission / EMN",
+      "title": "Country factsheet 2024: Greece",
+      "scope": "C uniform short-stay visa issues by consulate country, 2021–2024; not applicant citizenship",
+      "methodology": "Page 17 explicitly warns that consulate country might not be country of citizenship. Re-fetched file equals existing GR/GR-01.pdf byte-for-byte.",
+      "page": 17,
+      "duplicate_of": "data/eu_data/GR/GR-01.pdf",
+      "eligible_for_citizenship_observations": false,
+      "download_status": "success",
+      "sha256": "1ddca7c4114d650e1d0ca4dc8f554e03cbb6d0ef3c865a552a373ce52bba1e56",
+      "retrieved_at": "2026-10-27",
+      "local_path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/GR/expansion/GR-EMN-2024-countryfactsheet.pdf"
+    },
+    {
+      "source_id": "GR-EXP-02",
+      "url": "https://www.eulisa.europa.eu/sites/default/files/documents/vis_2021-2023_report.pdf",
+      "path": "data/eu_data/GR/expansion/EU-VIS-2021-2023-report.pdf",
+      "publisher": "eu-LISA",
+      "title": "VIS Report, October 2021 – September 2023",
+      "scope": "Technical functioning of VIS; operations and annex of aggregate system use",
+      "methodology": "All 26 PDF pages inspected by text extraction; report has no Greek-by-Russian-citizenship series and no occurrences of nationality/Russian matching the requested breakdown. Page 4 states reporting period and technical scope.",
+      "page": 4,
+      "eligible_for_citizenship_observations": false,
+      "download_status": "success",
+      "sha256": "488424302705f5befa5e796932643f3d6726ef8453ac829bda00acf8fcef6e87",
+      "retrieved_at": "2026-10-27",
+      "local_path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/GR/expansion/EU-VIS-2021-2023-report.pdf"
+    },
+    {
+      "source_id": "GR-EXP-03",
+      "url": "https://www.parlament.gv.at/dokument/XXVI/EU/15082/imfname_10794808.pdf",
+      "original_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52018SC0077",
+      "path": "data/eu_data/GR/expansion/EU-SWD-2018-77-parliament-mirror.pdf",
+      "publisher": "European Commission, official Austrian Parliament mirror",
+      "title": "SWD(2018) 77 final: Visa Code impact assessment",
+      "scope": "Definitions and limitations of official Commission short-stay visa statistics",
+      "methodology": "Printed page 67 / PDF page 68 says official visa statistics compiled under Article 46 do not contain applicant nationality; consulate location is a proxy. This is evidence about published statistics, not proof that administrative citizenship data do not exist.",
+      "page": 68,
+      "eligible_for_citizenship_observations": false,
+      "download_status": "success",
+      "sha256": "5a2a857d591bd9f3a9f1001e734e024bae7d1c7a56d66fcb1d8c142237a02c17",
+      "retrieved_at": "2026-10-27",
+      "local_path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/GR/expansion/EU-SWD-2018-77-parliament-mirror.pdf"
+    },
+    {
+      "source_id": "GR-EXP-04",
+      "url": "https://www.mfa.gr/statistika/",
+      "path": "data/eu_data/GR/expansion/official-pages-web-extraction-2026-10-27.json",
+      "publisher": "Greek MFA",
+      "title": "Greek MFA: Statistics",
+      "scope": "Statistics governance/programme landing page, updated 31 March 2025",
+      "methodology": "Inspected current page through web extraction. No applicant-citizenship visa table was found. Direct original HTML download returned HTTP 403; preserved file is tool textual extraction, not original HTML.",
+      "eligible_for_citizenship_observations": false,
+      "download_status": "web_extraction_captured",
+      "file_format": "web.run extraction JSON, not original HTML",
+      "sha256": "ed1b7a1c17233fcf63cdfd9cf25a989291d2c6baebf8ad02100830337b5c6c76",
+      "retrieved_at": "2026-10-27",
+      "local_path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/GR/expansion/official-pages-web-extraction-2026-10-27.json"
+    },
+    {
+      "source_id": "GR-EXP-05",
+      "url": "https://www.mfa.gr/apantese-upourgou-exoterikon-nikou-kotzia-sten-upar-1800-apo-09122015-erotese-omadas-kk-bouleuton-tes-ko-tou-suriza-skhetika-me-ta-ellenika-kentra-theoreseon-sten-rosike-omospondia-kai-ten-dimere-sune/",
+      "path": "data/eu_data/GR/expansion/official-pages-web-extraction-2026-10-27.json",
+      "publisher": "Greek MFA",
+      "title": "MFA reply to parliamentary question 1800 of 9 December 2015",
+      "scope": "MFA official reply of 12 January 2016 about Greek visa centres in Russia",
+      "methodology": "Mentions service capacity and 20 visa centres, but contains no annual applications/issues/refusals counts for Russian citizens.",
+      "eligible_for_citizenship_observations": false,
+      "download_status": "web_extraction_captured",
+      "file_format": "web.run extraction JSON, not original HTML",
+      "sha256": "ed1b7a1c17233fcf63cdfd9cf25a989291d2c6baebf8ad02100830337b5c6c76",
+      "retrieved_at": "2026-10-27",
+      "local_path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/GR/expansion/official-pages-web-extraction-2026-10-27.json"
+    },
+    {
+      "source_id": "GR-EXP-06",
+      "url": "https://www.mfa.gr/russia/presveia/news/to-geniko-proxeneio-moskhas-einai-se-these-na-ekdidei-kai-na-paradidei-stous-rosous-touristes-perissoteres-theoreseis-eisodou-apo-oses-zetountai-moskha-31052016.html",
+      "path": "data/eu_data/GR/expansion/official-pages-web-extraction-2026-10-27.json",
+      "publisher": "Greek MFA",
+      "title": "Greek Embassy Moscow: visa issuance capacity, 31 May 2016",
+      "scope": "Official discussion of Russian tourists and issues by three consulates in Russia",
+      "methodology": "The reported count of more than 85,000 issues in May 2016 is explicitly by three consular authorities in Russia; surrounding discussion of Russian citizens does not establish that all counted applicants had Russian citizenship. Capacity is not actual issuance. Excluded.",
+      "eligible_for_citizenship_observations": false,
+      "download_status": "web_extraction_captured",
+      "file_format": "web.run extraction JSON, not original HTML",
+      "sha256": "ed1b7a1c17233fcf63cdfd9cf25a989291d2c6baebf8ad02100830337b5c6c76",
+      "retrieved_at": "2026-10-27",
+      "local_path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/GR/expansion/official-pages-web-extraction-2026-10-27.json"
+    },
+    {
+      "source_id": "GR-EXP-07",
+      "url": "https://www.statistics.gr/en/statistics/-/publication/SPO15/",
+      "path": "data/eu_data/GR/expansion/official-pages-web-extraction-2026-10-27.json",
+      "publisher": "ELSTAT",
+      "title": "ELSTAT: Migration flows / 2024",
+      "scope": "Immigration by citizenship, country of birth or previous residence, 2008–2024",
+      "methodology": "This is migration-flow population statistics, not visa applications/issues/refusals. Excluded from visa observations.",
+      "eligible_for_citizenship_observations": false,
+      "download_status": "web_extraction_captured",
+      "file_format": "web.run extraction JSON, not original HTML",
+      "sha256": "ed1b7a1c17233fcf63cdfd9cf25a989291d2c6baebf8ad02100830337b5c6c76",
+      "retrieved_at": "2026-10-27",
+      "local_path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/GR/expansion/official-pages-web-extraction-2026-10-27.json"
+    }
+  ],
+  "gaps": [
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2009,
+      "period": "2009",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2009,
+      "period": "2009",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2009,
+      "period": "2009",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2010,
+      "period": "2010",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2010,
+      "period": "2010",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2010,
+      "period": "2010",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2011,
+      "period": "2011",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2011,
+      "period": "2011",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2011,
+      "period": "2011",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2012,
+      "period": "2012",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2012,
+      "period": "2012",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2012,
+      "period": "2012",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2013,
+      "period": "2013",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2013,
+      "period": "2013",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2013,
+      "period": "2013",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2014,
+      "period": "2014",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2014,
+      "period": "2014",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2014,
+      "period": "2014",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2015,
+      "period": "2015",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2015,
+      "period": "2015",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2015,
+      "period": "2015",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2016,
+      "period": "2016",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2016,
+      "period": "2016",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2016,
+      "period": "2016",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2017,
+      "period": "2017",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2017,
+      "period": "2017",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2017,
+      "period": "2017",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2018,
+      "period": "2018",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2018,
+      "period": "2018",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2018,
+      "period": "2018",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2019,
+      "period": "2019",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2019,
+      "period": "2019",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2019,
+      "period": "2019",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2020,
+      "period": "2020",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2020,
+      "period": "2020",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2020,
+      "period": "2020",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2021,
+      "period": "2021",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2021,
+      "period": "2021",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2021,
+      "period": "2021",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2022,
+      "period": "2022",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2022,
+      "period": "2022",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2022,
+      "period": "2022",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2023,
+      "period": "2023",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2023,
+      "period": "2023",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2023,
+      "period": "2023",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2024,
+      "period": "2024",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2024,
+      "period": "2024",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2024,
+      "period": "2024",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2025,
+      "period": "2025",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "applications",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2025,
+      "period": "2025",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "issued",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2025,
+      "period": "2025",
+      "full_year": true,
+      "visa_scope": "requested visa series; C/D/LTV not collapsed",
+      "metric": "refused",
+      "value": null,
+      "status": "not_found_in_checked_public_sources",
+      "reason": "No verified Greek official publication located with this metric explicitly scoped to Russian citizenship. Consulate-location statistics excluded; no subtraction of issues from applications to invent refusals.",
+      "checked_at": "2026-10-27"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://home-affairs.ec.europa.eu/document/download/fa86c20b-e978-4083-b000-11f2bacf5202_en?filename=2024_EMN-ESTAT_EL_countryfactsheet.pdf",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "values": [
+        172870,
+        61840,
+        54289,
+        59703
+      ],
+      "metric": "issued",
+      "reason": "Explicit consulate-country geography, not citizenship. Values retained only in exclusion audit, not observations.",
+      "source_id": "GR-EXP-01",
+      "page": 17
+    },
+    {
+      "url": "https://www.hellenicparliament.gr/UserFiles/a08fc2dd-61a9-4a83-b09a-09f4c564609d/es20130603.pdf",
+      "year": 2012,
+      "metric": "issued",
+      "values": [
+        581984,
+        34090,
+        41142
+      ],
+      "reason": "Official parliamentary transcript identifies consulates Moscow, Novorossiysk and Saint Petersburg; no citizenship restriction attached to the counts. Direct PDF fetch returned HTTP 403; web search excerpt inspected."
+    },
+    {
+      "url": "https://www.mfa.gr/russia/presveia/news/to-geniko-proxeneio-moskhas-einai-se-these-na-ekdidei-kai-na-paradidei-stous-rosous-touristes-perissoteres-theoreseis-eisodou-apo-oses-zetountai-moskha-31052016.html",
+      "year": 2016,
+      "period": "May",
+      "metric": "issued",
+      "value": 85000,
+      "precision": "more_than",
+      "reason": "Three consulates located in Russia; surrounding reference to Russian tourists does not redefine the counted population as citizenship.",
+      "source_id": "GR-EXP-06"
+    },
+    {
+      "url": "https://www.europarl.europa.eu/doceo/document/CRE-10-2024-09-18_PT.html",
+      "year": 2023,
+      "metric": "issued",
+      "value": 54289,
+      "reason": "Speech calls this Russian citizens, but number equals the official EC consulate-country figure. Parliamentary speech is not issuing-authority citizenship table; excluded."
+    },
+    {
+      "url": "https://www.government.se/statements/2026/06/joint-ministerial-statement-on-proposing-new-measures-to-limit-eu-tourist-visas-for-russian-citizens/",
+      "year": 2025,
+      "metric": "issued",
+      "value": 477878,
+      "reason": "Official statement cites Russian-citizenship tourism total across Schengen, not Greek country-specific amount. Underlying Schengen Barometer country table not located publicly; no Greek number inferred."
+    }
+  ],
+  "checked_searches": [
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr θεωρήσεις Ρώσους 2024 στατιστικά",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.statistics.gr θεωρήσεις ρωσική υπηκοότητα visa",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr θεωρήσεις Ρώσων υπηκόων",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Russian citizens\" \"visas\" \"2017\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους\" \"θεωρήσεις\" \"2014\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"россиянам\" \"виз\" \"2019\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"θεωρήσεων\" \"στατιστικά\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr Russia visas issued statistics Greece consulate 2023 2024",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσία\" \"αριθμός\" \"θεωρήσεων\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρώσους\" \"βίζας\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρωσία\" \"θεωρήσεων\" \"2016\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους\" \"εξέδωσε\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους πολίτες\" \"θεωρήσεων\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρώσων\" \"θεωρήσεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.statistics.gr \"θεωρήσεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.gov.gr \"θεωρήσεων\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"visas\" \"statistics\" \"Russian\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσία\" \"Στατιστικά στοιχεία\" \"θεωρήσεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσία\" \"θεωρήσεων\" \"2017\" \"πολίτες\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσικής\" \"υπηκόους\" \"θεωρήσεις\" \"αριθμός\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρώσοι\" \"βίζες\" \"2023\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"εθνικές θεωρήσεις\" \"Ρωσία\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.migration.gov.gr \"θεωρήσεις\" \"Ρωσία\" στατιστικά",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Russia\" \"visas issued\" \"nationality\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "Greece national visas statistics nationality Russian citizens 2024 Ministry Foreign Affairs",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visas\" \"citizenship\" \"statistics\" ministry",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεις\" \"υπηκοότητα\" \"στατιστικά\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεων\" \"Ρωσία\" \"απορρίψεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεις\" \"ανά ιθαγένεια\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεις\" \"Ρώσους\" site.gov.gr",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους\" \"χιλιάδες\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Russian\" \"visas\" \"issued\" \"2015\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Россия\" \"выдано\" \"виз\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.migration.gov.gr \"Ρωσία\" \"ψηφιακ\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.gr/russia/ru \"виз\" \"тысяч\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.gr/russia \"visas\" \"citizens\" \"issued\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.gr \"Ρώσους υπηκόους\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.gr \"Ρωσία\" \"θεωρήσεων\" \"2019\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"θεωρήσεων\" \"Ρωσικής\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"θεωρήσεις\" \"υπηκοότητα\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.synigoros.gr \"βίζες\" \"Ρώσους\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"θεωρήσεων\" \"υπηκοότητα\" \"στατισ\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Schengen Barometer\" \"Greece\" \"Russian\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.consilium.europa.eu \"Greece\" \"Russian\" \"visas\" \"2025\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.consilium.europa.eu \"visa\" \"Russian nationals\" \"Greece\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.gv.at \"visas issued to Russian\" \"Greece\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "Greece \"Visa Policy as Migration Channel\" \"Russian\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"Visa Policy\" \"2011\" EMN report nationality",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.migration.gov.gr \"Visa Policy\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visas\" \"Russia\" \"nationality\" \"2009\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"Visa Policy as Migration Channel\" pdf",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"GREECE\" \"VISA POLICY AS MIGRATION CHANNEL\" national",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"el\" \"visa\" \"2011\" \"emn\" \"national\" Greece",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.emn.at \"Greece\" \"visa\" \"2011\" national",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"visa policy\" \"greece\" \"national report\" \"2011\" pdf",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"visa policy as migration\" \"el_\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.emn.ie \"greece\" \"visa policy\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.eulisa.europa.eu VIS statistics nationality Greece Russian 2024",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.eulisa.europa.eu \"visas\" \"nationality\" \"Greece\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"VIS\" \"Russian Federation\" \"Greece\" \"2023\" statistics",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.consilium.europa.eu \"barometer\" \"2025\" \"visa\" \"Russian\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visa policy\" \"EMN NCP\" \"statistics\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visa policy\" \"2011\" \"report\" Russia statistics",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Visa Policy\" \"Greek\" \"EMN\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"el 2011\" \"visa\" \"migration\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"2018\" \"0077\" \"nationality of the applicants\" visa pdf",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.gv.at \"official visa statistics\" \"nationality\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.consilium.europa.eu \"official visa statistics\" \"nationality\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσ\" \"Στατιστικό Προϊόν\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους πολίτες\" \"θεωρήσεις\" \"2013\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους πολίτες\" \"θεωρήσεις\" \"2017\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσων πολιτών\" \"θεωρήσεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσων υπηκόων\" \"θεωρήσεων\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"581.984\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"581984\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"143.221\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"РФ\" \"виз\" \"2012\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    }
+  ],
+  "download_failures": [
+    {
+      "url": "https://www.mfa.gr/statistika/",
+      "status": "HTTP 403",
+      "workaround": "web textual extraction preserved, not original HTML"
+    },
+    {
+      "url": "https://www.hellenicparliament.gr/UserFiles/a08fc2dd-61a9-4a83-b09a-09f4c564609d/es20130603.pdf",
+      "status": "HTTP 403",
+      "workaround": "web search extraction inspected"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=SWD%3A2018%3A0077%3AFIN%3AEN%3APDF",
+      "status": "empty response, 0 bytes",
+      "path": "data/eu_data/GR/expansion/EU-SWD-2018-77-visa-metadata.download-empty",
+      "workaround": "valid official Parliament mirror downloaded and verified"
+    }
+  ]
+}

@@ -1,0 +1,643 @@
+Representation: exact web.run textual result excerpt, not original HTML/PDF bytes.
+Retrieved 2026-10-27.
+
+Slovenija Rusom izdaja vse manj vizumov (https://n1info.si/novice/slovenija/slovenija-rusom-izdaja-vse-manj-vizumov/)
+citeturn243view0 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: open({"ref_id":"https://n1info.si/novice/slovenija/slovenija-rusom-izdaja-vse-manj-vizumov/","lineno":null}); Total lines: 637
+L0:   * 【0†Najnovejše】
+L1:   * 【1†Novice】
+L2:   *   *   * 【2†Podkast】
+L3:   * 【3†Poglobljeno】
+L4:   * 【4†Video】
+L5:   * 【5†ZDRAVJE】
+L6:   * 【6†Magazin】
+L7: 
+L8: 【7†Image: Slovenija】
+L9: 
+L10:   * 【8†Srbija†n1info.rs】
+L11:   * 【9†Hrvatska†n1info.hr】
+L12:   * 【10†Bosna i Hercegovina†n1info.ba】
+L13:   * 【11†Slovenija】
+L14: 
+L15:   * 【12†Slovenija】
+L16:   * 【13†Svet】
+L17:   * 【14†Črna kronika】
+L18:   * 【15†Intervjuji】
+L19:   * 【16†Kultura】
+L20:   * 【17†Mnenja】
+L21:   * 【18†Gospodarstvo】
+L22:   * 【19†Nepremičnine】
+L23: # Slovenija Rusom izdaja vse manj vizumov
+L24: 
+L25: 【20†STA】
+L26: 
+L27: |
+L28: 
+L29: 13. nov 2025. 13:16
+L30: 
+L31: | 【12†Slovenija】
+L32: 
+L33: | 【21†2】
+L34: 
+L35: 【22†Dodajte N1 med priljubljene vire na Googlu†www.google.com】 【23†Več o tem】
+L36: 
+L37: 【24†Image: Ruski potni list】 Foto: PROFIMEDIA
+L38: 
+L39: Število vizumov ruskim državljanom za vstop v Slovenijo od leta 2022, ko je Rusija napadla Ukrajino, upada, kažejo podatki ministrstva za zunanje in evropske zadeve. Le letos je število v primerjavi z letom prej nekoliko naraslo.
+L40: EU je že septembra 2022 zaradi ruske agresije na Ukrajino Rusom otežila dostop do vizumov, in sicer z zamrznitvijo sporazuma o poenostavljenem izdajanju vizumov. Število teh na ravni Evropske unije se je po podatkih komisije med leti 2019 in 2023 zmanjšalo z več kot štirih milijonov na okoli 500.000, je prejšnji teden povedal tiskovni predstavnik komisije Markus Lammert.
+L41: Podatki ministrstva za zunanje zadeve kažejo, da je v enakem obdobju tudi Slovenija ruskim državljanom izdala bistveno manj vizumov. Leta 2019 jim je Slovenija izdala 11.435 vizumov za enkratni, dvakratni in večkratni vstop, leta 2023 pa 2.890. V letih 2020 in 2021, ko se je svet spopadal z epidemijo covida-19, je bilo število vizumov, izdanih ruskim državljanom, bistveno nižje kot leta 2019.
+L42: Podatki zunanjega ministrstva od leta 2022 naprej kažejo, da je število vseh vizumov, izdanih ruskim državljanom, do vključno leta 2024 upadalo. Letos do vključno oktobra, ko je Slovenija Rusom izdala 2.932 vizumov, je glede na celo leto 2024 opaziti rahlo povečanje (62 vizumov več kot lani).
+L43: Iz podatkov ministrstva za zadnjih deset let je razviden obrat med številom vizumov, izdanih za enkratni in večkrat vstop. V letu 2017, ko je Slovenija Rusom v desetletnem obdobju izdala največ vizumov (12.298), je kar 12.212 Rusov pridobilo vizume za večkratni vstop in le 76 za enkratni vstop. Letos je Slovenija v prvih desetih mesecih Rusom izdala 2.674 vizumov za enkratni vstop in le 221 za večkratni.
+L44: 
+L45: 【25†Image: Ministrstvo za zunanje in evropske zadeve, mzz】 Aljaž Uršej/N1
+L46: ## EU še dodatno zaostrila pogoje
+L47: 
+L48: Evropska unija je 6. novembra še dodatno zaostrila pravila za izdajo schengenskih vizumov ruskim državljanom. Ruski prosilci ne bodo več upravičeni do vizumov za večkratni vstop v schengensko območje, temveč bodo pred vsakim potovanjem morali zaprositi za nov vizum. Na ta način bodo pristojne oblasti temeljito in redno preverjale prosilce iz Rusije, so minuli teden pojasnili na Evropski komisiji.
+L49: Ruski državljani bodo le izjemoma lahko pridobili vizum za večkratni vstop v schengensko območje. Izjema bo veljala denimo za neodvisne novinarje, borce za človekove pravice in ožje družinske člane ruskih državljanov z bivališčem znotraj EU in državljanov članic unije.
+L50: V zadnjih letih je opazen porast števila ruskih državljanov s stalnim ali začasnim dovoljenjem za prebivanje v Sloveniji. Najstarejši na spletni strani ministrstva objavljeni podatki segajo v leto 2021, ko je bilo 4.093 Rusov z dovoljenjem za prebivanje v Sloveniji. Letos do vključno oktobra ima tovrstno dovoljenje že 6.570 Rusov.
+L51: 
+L52: Teme
+L53: 
+L54: 【26†rusija】 【27†ministrstvo za zunanje in evropske zadeve】 【28†ruski državljani】 【29†vizum】 【30†vojna v ukrajini】
+L55: ### Kakšno je tvoje mnenje o tem?
+L56: 
+L57: Sodeluj v razpravi ali preberi komentarje
+L58: 
+L59: 【21†Bodi prvi, ki bo pustil komentar】
+L60: 
+L61: 【21†Pošlji komentar】 【21†Preberi komentarje (2)】
+L62: 
+L63: Spremljajte nas tudi na družbenih omrežjih
+L64: 
+L65: ### Kakšno je tvoje mnenje o tem?
+L66: 
+L67: Sodeluj v razpravi ali preberi komentarje
+L68: 
+L69: 【21†Bodi prvi, ki bo pustil komentar】
+L70: 
+L71: 【21†Pošlji komentar】 【21†Preberi komentarje (2)】
+L72: 
+L73: Spremljajte nas tudi na družbenih omrežjih
+L74: 
+L75: ## Najbolj brano
+L76: ### 【31†Že leta jo kuhamo narobe: Turek razkril, kje grešimo pri pripravi kave in ji uničimo okus】
+L77: 
+L78: 【6†Magazin】
+L79: 
+L80: |
+L81: 
+L82: pred 8 h
+L83: 
+L84: |
+L85: 
+L86: 【32†0】
+L87: 
+L88: ### 【33†Sreča trka na vrata: dve znamenji čaka čudovit konec leta】
+L89: 
+L90: 【6†Magazin】
+L91: 
+L92: |
+L93: 
+L94: 4. okt
+L95: 
+L96: |
+L97: 
+L98: 【34†0】
+L99: 
+L100: ### 【35†Na dnu slikovitega jezera na švicarsko-francoski meji klic na pomoč】
+L101: 
+L102: 【13†Svet】
+L103: 
+L104: |
+L105: 
+L106: pred 5 h
+L107: 
+L108: |
+L109: 
+L110: 【36†0】
+L111: 
+L112: ### 【37†Fašisti pred našimi vrati】
+L113: 
+L114: 【2†Podkast】
+L115: 
+L116: |
+L117: 
+L118: 3. okt
+L119: ### 【38†Prvi odzivi sindikatov na premierjevo napoved: Besede malo drugačne, a cilj vlade ostaja enak】
+L120: 
+L121: 【12†Slovenija】
+L122: 
+L123: |
+L124: 
+L125: 4. okt
+L126: 
+L127: |
+L128: 
+L129: 【39†31】
+L130: 
+L131: ### 【40†Na Ljubljanskem barju opazili nevsakdanji vremenski pojav】
+L132: 
+L133: 【12†Slovenija】
+L134: 
+L135: |
+L136: 
+L137: pred 11 h
+L138: 
+L139: |
+L140: 
+L141: 【41†0】
+L142: 
+L143: ### 【42†Sončni dnevi se počasi poslavljajo: hladna fronta ta teden prinaša dež, v gore tudi sneg】
+L144: 
+L145: 【12†Slovenija】
+L146: 
+L147: |
+L148: 
+L149: pred 14 h
+L150: 
+L151: |
+L152: 
+L153: 【43†0】
+L154: ### 【44†Kardiolog prof. dr. Zlatko Fras, vodja priprave umaknjenih prehranskih smernic: "Nisem aktivist"】
+L155: 
+L156: 【15†Intervjuji】
+L157: 
+L158: |
+L159: 
+L160: pred 14 h
+L161: 
+L162: |
+L163: 
+L164: 【45†5】
+L165: 
+L166: ### 【46†Janez Janša napovedal referendum o javnem sektorju: Četrtič vodim vlado, pa sem za nekatere agencije prvič slišal】
+L167: 
+L168: 【12†Slovenija】
+L169: 
+L170: |
+L171: 
+L172: 4. okt
+L173: 
+L174: |
+L175: 
+L176: 【47†33】
+L177: 
+L178: ### 【48†Kučan pozval h glasovanju na referendumu: Premislite, kaj se nam v resnici dogaja】
+L179: 
+L180: 【12†Slovenija】
+L181: 
+L182: |
+L183: 
+L184: pred 4 h
+L185: 
+L186: |
+L187: 
+L188: 【49†0】
+L189: 
+L190: ## 【50†Šport†sportklub.n1info.si】
+L191: ### 【51†Nespametna poteza Rusa Đokoviću še olajšala delo (VIDEO)†sportklub.si】
+L192: 
+L193: 【50†SK†sportklub.n1info.si】 |
+L194: 
+L195: pred 3 h
+L196: 
+L197: ### 【51†Nespametna poteza Rusa Đokoviću še olajšala delo (VIDEO)†sportklub.si】
+L198: 
+L199: 【50†SK†sportklub.n1info.si】 |
+L200: 
+L201: pred 3 h
+L202: 
+L203: ### 【52†Zgodovinski odbojkarski spektakel v Ljubljani†sportklub.si】
+L204: 
+L205: 【50†SK†sportklub.n1info.si】
+L206: 
+L207: |
+L208: 
+L209: pred 6 h
+L210: 
+L211: ### 【53†Potrjeno: Slovenke bodo znova igrale na največjem odru†sportklub.si】
+L212: 
+L213: 【50†SK†sportklub.n1info.si】
+L214: 
+L215: |
+L216: 
+L217: pred 2 h
+L218: ### 【54†Policistka, ki je pomagala Remcu: Sploh nisem vedela, da je to on (VIDEO)†sportklub.si】
+L219: 
+L220: 【50†SK†sportklub.n1info.si】
+L221: 
+L222: |
+L223: 
+L224: pred 6 h
+L225: 
+L226: ### 【55†Alcaraz za lovoriko v Tokiu z Lehečko (VIDEO)†sportklub.si】
+L227: 
+L228: 【50†SK†sportklub.n1info.si】
+L229: 
+L230: |
+L231: 
+L232: pred 2 h
+L233: 
+L234: ### 【56†Stefan Kraft razmišlja o upokojitvi†sportklub.si】
+L235: 
+L236: 【50†SK†sportklub.n1info.si】
+L237: 
+L238: |
+L239: 
+L240: pred 7 h
+L241: 
+L242: ### 【57†“Če bom gledal posnetek, bom zadnji ovinek preskočil”†sportklub.si】
+L243: 
+L244: 【50†SK†sportklub.n1info.si】
+L245: 
+L246: |
+L247: 
+L248: pred 9 h
+L249: ### 【58†Nogometna matematika: Slovenije ne bo na Euru 2028†sportklub.si】
+L250: 
+L251: 【50†SK†sportklub.n1info.si】
+L252: 
+L253: |
+L254: 
+L255: pred 10 h
+L256: 
+L257: ### 【59†Izraelci med polčasom pljunili irskega kondicijskega trenerja (VIDEO)†sportklub.si】
+L258: 
+L259: 【50†SK†sportklub.n1info.si】
+L260: 
+L261: |
+L262: 
+L263: pred 8 h
+L264: 
+L265: 【50†Pojdi na Šport†sportklub.n1info.si】
+L266: 
+L267: ## Najnovejše
+L268: 
+L269: ### 【60†Nekdanja Trumpova tiskovna predstavnica ima novo službo】
+L270: 
+L271: 【13†Svet】
+L272: 
+L273: |
+L274: 
+L275: pred 47 min.
+L276: 
+L277: |
+L278: 
+L279: 【61†0】
+L280: ### 【62†Janša napovedal še en referendum, opozicija mu očita preusmerjanje pozornosti】
+L281: 
+L282: 【12†Slovenija】
+L283: 
+L284: |
+L285: 
+L286: pred 56 min.
+L287: 
+L288: |
+L289: 
+L290: 【63†0】
+L291: 
+L292: ### 【64†Kdo bo vodil UKC Ljubljana? Za položaj se poteguje tudi sedanji v. d. Tomaž Erjavec】
+L293: 
+L294: 【12†Slovenija】
+L295: 
+L296: |
+L297: 
+L298: 5. okt
+L299: 
+L300: |
+L301: 
+L302: 【65†0】
+L303: 
+L304: ### 【66†Policisti prijeli dvojec, ki je na Koroškem trčil v kolesarja in nato peš zbežal】
+L305: 
+L306: 【12†Slovenija】
+L307: 
+L308: |
+L309: 
+L310: 5. okt
+L311: 
+L312: |
+L313: 
+L314: 【67†0】
+L315: ### 【68†Mijičeva izjava presenetila Stevanovića: Za take ljudi v Resnici težko najdemo prostor】
+L316: 
+L317: 【12†Slovenija】
+L318: 
+L319: |
+L320: 
+L321: pred 3 h
+L322: 
+L323: |
+L324: 
+L325: 【69†2】
+L326: 
+L327: ### 【70†Papež v Vatikanu sprejel premierja Janeza Janšo】
+L328: 
+L329: 【12†Slovenija】
+L330: 
+L331: |
+L332: 
+L333: pred 3 h
+L334: 
+L335: |
+L336: 
+L337: 【71†0】
+L338: 
+L339: ### 【72†V enem od domov za starejše izbruhnile garje】
+L340: 
+L341: 【12†Slovenija】
+L342: 
+L343: |
+L344: 
+L345: pred 3 h
+L346: 
+L347: |
+L348: 
+L349: 【73†0】
+L350: 
+L351: ### 【74†Dron zadel ladjo na poti v italijansko pristanišče, poročajo o žrtvah (VIDEO)】
+L352: 
+L353: 【13†Svet】
+L354: 
+L355: |
+L356: 
+L357: pred 3 h
+L358: 
+L359: |
+L360: 
+L361: 【75†0】
+L362: ### 【76†Francoski industrijski velikan v najdražji prevzem v svoji zgodovini†forbes.n1info.si】
+L363: 
+L364: 【77†Forbes†forbes.n1info.si】 |
+L365: 
+L366: pred 3 h
+L367: 
+L368: ### 【78†GZS opozarja na nujnost interventnega zakona, a pričakovanja ima tudi do vlade†forbes.n1info.si】
+L369: 
+L370: 【77†Forbes†forbes.n1info.si】 |
+L371: 
+L372: pred 5 h
+L373: 
+L374: ### 【79†Kadrovski razrez za javni sektor: na večini ministrstev brez sprememb, na enem zmanjšanje†forbes.n1info.si】
+L375: 
+L376: 【77†Forbes†forbes.n1info.si】 |
+L377: 
+L378: pred 5 h
+L379: ### 【80†Omejitev obrestne mere, nova pravila oglaševanja … Kaj bo drugače pri potrošniških posojilih†forbes.n1info.si】
+L380: 
+L381: 【77†Forbes†forbes.n1info.si】 |
+L382: 
+L383: pred 7 h
+L384: 
+L385: ## NAVDIH
+L386: 
+L387: ### 【81†Kuharski trik, ki je navdušil splet: pomfrit iz pečice bo neverjetno hrustljav】
+L388: 
+L389: 【82†Navdih】
+L390: 
+L391: |
+L392: 
+L393: pred 14 h
+L394: 
+L395: |
+L396: 
+L397: 【83†0】
+L398: 
+L399: ### 【84†Domači sušeni paradižniki? Recept je veliko preprostejši, kot si mislite】
+L400: 
+L401: 【82†Navdih】
+L402: 
+L403: |
+L404: 
+L405: 4. okt
+L406: 
+L407: |
+L408: 
+L409: 【85†0】
+L410: ### 【86†Jesenski recept, ki diši po gozdu: ta gobova pita je pravi hit】
+L411: 
+L412: 【82†Navdih】
+L413: 
+L414: |
+L415: 
+L416: 4. okt
+L417: 
+L418: |
+L419: 
+L420: 【87†0】
+L421: 
+L422: ### 【88†Ta kuhinjska sestavina lahko upočasni nastajanje ledu v zamrzovalniku】
+L423: 
+L424: 【82†Navdih】
+L425: 
+L426: |
+L427: 
+L428: 4. okt
+L429: 
+L430: |
+L431: 
+L432: 【89†1】
+L433: 
+L434: ### 【90†Jesenski kolač, ki uspe vsem: sočen, okusen in preprost】
+L435: 
+L436: 【82†Navdih】
+L437: 
+L438: |
+L439: 
+L440: 4. okt
+L441: 
+L442: |
+L443: 
+L444: 【91†0】
+L445: 
+L446: ## Digitalno
+L447: 
+L448: ### 【92†Spletne strani z domeno .si naprodaj tudi za več kot milijon dolarjev】
+L449: 
+L450: 【93†Digitalno】
+L451: 
+L452: |
+L453: 
+L454: 30. sep
+L455: 
+L456: |
+L457: 
+L458: 【94†0】
+L459: ### 【95†"Arhitekti umetne inteligence" s Trumpom podpisali varnostne zaveze】
+L460: 
+L461: 【93†Digitalno】
+L462: 
+L463: |
+L464: 
+L465: 30. sep
+L466: 
+L467: |
+L468: 
+L469: 【96†2】
+L470: 
+L471: ### 【97†Botri UI opozarjajo na "eksplozijo inteligence", ki bi lahko bila pogubna】
+L472: 
+L473: 【93†Digitalno】
+L474: 
+L475: |
+L476: 
+L477: 29. sep
+L478: 
+L479: |
+L480: 
+L481: 【98†0】
+L482: 
+L483: ### 【99†Po Trumpovih besedah močno naraslo zanimanje za slovensko domeno .si】
+L484: 
+L485: 【93†Digitalno】
+L486: 
+L487: |
+L488: 
+L489: 25. sep
+L490: 
+L491: |
+L492: 
+L493: 【100†1】
+L494: 
+L495: ### 【101†Ste prejeli sodni poziv? Policija svetuje, kako ravnati】
+L496: 
+L497: 【93†Digitalno】
+L498: 
+L499: |
+L500: 
+L501: 22. sep
+L502: 
+L503: |
+L504: 
+L505: 【102†2】
+L506: 
+L507: ## Poglobljeno
+L508: ### 【103†"Slovenijo hočejo spremeniti"】
+L509: 
+L510: 【2†Podkast】
+L511: 
+L512: |
+L513: 
+L514: pred 4 h
+L515: 
+L516: |
+L517: 
+L518: 【104†0】
+L519: 
+L520: ### 【105†Varuhinja Simona Drenik Bavdek: "Mogoče si lahko dovolj sprejemljiv za vse ali pa ravno prav za nikogar"】
+L521: 
+L522: 【3†Poglobljeno】
+L523: 
+L524: |
+L525: 
+L526: 4. okt
+L527: 
+L528: |
+L529: 
+L530: 【106†0】
+L531: 
+L532: ### 【107†"Nismo roboti. Tudi mi smo ljudje s čustvi, sanjami, družinami"】
+L533: 
+L534: 【3†Poglobljeno】
+L535: 
+L536: |
+L537: 
+L538: 27. sep
+L539: 
+L540: ### 【108†Iz kosti davno preminulih ljudi sestavljajo sestavljanko】
+L541: 
+L542: 【2†Podkast】
+L543: 
+L544: |
+L545: 
+L546: 26. sep
+L547: 
+L548: |
+L549: 
+L550: 【109†1】
+L551: ### 【110†Od libijskega zapora preko Sredozemskega morja do svobode. Kaj nam je povedala v Ljubljani?】
+L552: 
+L553: 【3†Poglobljeno】
+L554: 
+L555: |
+L556: 
+L557: 26. sep
+L558: 
+L559: ## Potovanja
+L560: 
+L561: ### 【111†Z električnim avtom sta se odpravila na pot po Italiji, a dopust se je hitro sprevrgel v dramo】
+L562: 
+L563: 【112†Potovanja】
+L564: 
+L565: |
+L566: 
+L567: 30. sep
+L568: 
+L569: |
+L570: 
+L571: 【113†8】
+L572: 
+L573: ### 【114†Na letošnjem seznamu najbolj priljubljenih gradov tudi hrvaški, slovenskih biserov ni】
+L574: 
+L575: 【112†Potovanja】
+L576: 
+L577: |
+L578: 
+L579: 18. sep
+L580: 
+L581: |
+L582: 
+L583: 【115†2】
+L584: ### 【116†Američanka po dopustu: "Hrvaška mi je na neki način uničila življenje" (VIDEO)】
+L585: 
+L586: 【112†Potovanja】
+L587: 
+L588: |
+L589: 
+L590: 12. sep
+L591: 
+L592: |
+L593: 
+L594: 【117†3】
+L595: 
+L596: ### 【118†Prihajajo nova pravila na letališčih: prepovedana bo pogosta navada】
+L597: 
+L598: 【112†Potovanja】
+L599: 
+L600: |
+L601: 
+L602: 11. sep
+L603: 
+L604: |
+L605: 
+L606: 【119†7】
+L607: ### 【120†Hotelska sobarica razkrila skrivnosti gostov: "Že nekaj podrobnosti pove zelo veliko"】
+L608: 
+L609: 【112†Potovanja】
+L610: 
+L611: |
+L612: 
+L613: 7. sep
+L614: 
+L615: |
+L616: 
+L617: 【121†2】
+L618: 
+L619:   * 【0†Najnovejše】
+L620:   * 【1†Novice】
+L621:   * 【77†Forbes†forbes.n1info.si】
+L622:   * 【50†Šport†sportklub.n1info.si】
+L623:   * 【2†Podkast】
+L624:   * 【3†Poglobljeno】
+L625:   * 【4†Video】
+L626:   * 【6†Magazin】
+L627: 
+L628:   * 【122†Kontakt】
+L629:   * 【123†O nas】
+L630:   * 【124†Uredniška načela】
+L631:   * 【125†Oglaševanje】
+L632:   * 【126†Impresum】
+L633:   * 【127†Politika zasebnosti】
+L634:   * 【128†Pravila uporabe】
+L635:   * 【129†RSS】
+L636: Member of 【130†United Media†unitedmedia.net】 - Copyright 2026
+

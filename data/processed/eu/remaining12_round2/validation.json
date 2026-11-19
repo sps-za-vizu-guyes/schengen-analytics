@@ -1,0 +1,895 @@
+{
+  "validated_at": "2026-10-27T14:23:37.260685+00:00",
+  "status": "pass",
+  "visual_review": "pass",
+  "checks": [
+    {
+      "name": "unchanged599row baseline SHA",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all original observations exact",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all original and derived points exact",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all12 research JSON exist",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all12 country research notes exist",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "CSVintegrity:remaining12_ru_short_stay_additions",
+      "passed": true,
+      "details": {
+        "rows": 0,
+        "columns": 68
+      }
+    },
+    {
+      "name": "CSVintegrity:remaining12_ru_contextual_observations",
+      "passed": true,
+      "details": {
+        "rows": 10,
+        "columns": 36
+      }
+    },
+    {
+      "name": "CSVintegrity:remaining12_ru_coverage_2009_2025",
+      "passed": true,
+      "details": {
+        "rows": 612,
+        "columns": 15
+      }
+    },
+    {
+      "name": "CSVintegrity:remaining12_sources",
+      "passed": true,
+      "details": {
+        "rows": 59,
+        "columns": 11
+      }
+    },
+    {
+      "name": "zero new eligible shortstay rows",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "10 context rows exactly reflect metadata",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "context never enters original dataset",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "context ineligible flags explicit",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "LU3populationambiguous citizenshipblank",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "LUsource values unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "LV6exact values and citizenship",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "LVlongstay versus PMLP preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "LV2023page not fabricated",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "official Schengen tourism aggregate isolated",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "612 coverage cells, unique12x17x3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "coverage missing values blank, no zeros",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "context refs in coverage resolve",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "all58savedsource entries SHA verified",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "everycontext URL/file/hash resolves exactly",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "23figures, old20 unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_BE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_BG",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_DE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_DK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_ES",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_LT",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_NL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_NO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_PL",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_RO",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_SK",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_FI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_FR",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_CZ",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_CH",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_EE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_AT_part1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:country_AT_part2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:overview",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:context_LV",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:context_LU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PNG:round2_coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "noharmonisedcontextline:context_LV",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "noharmonisedcontextline:context_LV",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "noharmonisedcontextline:context_LU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "noharmonisedcontextline:context_LU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "noharmonisedcontextline:context_LU",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "599originals rendered once",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "85original line edges unchanged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "9countrycontext observations rendered once, aggregate textonly",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "204round2 coverage cells",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S01",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S02",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S03",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S04",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S05",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S06",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S07",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S08",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S09",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S10",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S11",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S12",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S13",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S14",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S15",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S16",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S17",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S18",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S19",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S20",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S21",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S22",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S23",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S24",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S25",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S26",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S27",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S28",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S29",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S30",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S31",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S32",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S33",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S34",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S35",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S36",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S37",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S38",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S39",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S40",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S41",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S42",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S43",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S44",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S45",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S46",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S47",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S48",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S49",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S50",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S51",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S52",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S53",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S54",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S55",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S56",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S57",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S58",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S59",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S60",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S61",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S62",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S63",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S64",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S65",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S66",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S67",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S68",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S69",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S70",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S71",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S72",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S73",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S74",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S75",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S76",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S77",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S78",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S79",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S80",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S81",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S82",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S83",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S84",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S85",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S86",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S87",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S88",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S89",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S90",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S91",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S92",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S93",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S94",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S95",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S96",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S97",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S98",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S99",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "citation-source:S100",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "allPDFpages nonempty",
+      "passed": true,
+      "details": {
+        "pages": 30
+      }
+    },
+    {
+      "name": "report discloses zero eligible additions",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "no tool-citation tokens in report",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "allcatalogofficialURLs inPDF annotations",
+      "passed": true,
+      "details": {
+        "unique_URLs": 100
+      }
+    },
+    {
+      "name": "allMDlocal links exist",
+      "passed": true,
+      "details": {
+        "links": 140
+      }
+    },
+    {
+      "name": "ZIPCRC and exact25members",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ZIP23PNGs bytes equal current",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "ZIPcurrentmanifest",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "counts": {
+    "checks": 165,
+    "passed": 165,
+    "baseline_rows": 599,
+    "new_short_stay_rows": 0,
+    "context_rows": 10,
+    "coverage_cells": 612,
+    "figures": 23,
+    "saved_source_entries": 58,
+    "source_citations": 100,
+    "PDF_pages": 30
+  },
+  "artifacts": {
+    "output/pdf/eu_visa_trends_2009_2025_report.pdf": "97b0c976017b0b34bb816fc46cfa6bba92135f2c011b78ff1fa1c9882acde567",
+    "docs/research/eu_visa_trends_2009_2025_report.md": "09c0d97feb241b7f7fe323fd3966115c6d2cddcdf38329ffe7f27d5208a2181c",
+    "data/processed/eu/trends_2009_2025/plot_manifest.json": "793dfbbfddcb1d9440f515e48a396688ad5814cfbdb0305f99cfb8b66e0b58bd",
+    "data/processed/eu/trends_2009_2025/country_trend_charts_2009_2025.zip": "7719ed3598201775862abef9dff34dad2ff28e6d2edb8679e4c033cbf22f10f7",
+    "data/processed/eu/remaining12_round2/collection.metadata.json": "61c0dc95a4201c5d6b5c661c4140b0625a241aa5c42a3f5beae6018c80e9e118"
+  },
+  "limits": [
+    "No complete RUS short-stay country series acquired for the12remaining countries.",
+    "LV2023verified by indexed official-PDF text with no verified physical page.",
+    "Some sources are text extractions or truncated/rejected candidates; representation is explicit."
+  ],
+  "visual_review_details": {
+    "reviewer": "root",
+    "reviewed_at": "2026-10-27T14:24:18.763014+00:00",
+    "pdf_pages_reviewed": 30,
+    "figures_reviewed": 23,
+    "new_figures_reviewed_individually": 3,
+    "source_appendix_final_pages_reinspected": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "unmodified_original_figure_hashes": 20,
+    "result": "All pages and figures inspected. No clipping, overlaps or missing marker glyphs. New context is explicitly outside the short-stay analysis."
+  },
+  "independent_review": {
+    "path": "data/processed/eu/remaining12_round2/independent_review.json",
+    "sha256": "393ca0d70db759cd9f88844317dcfef76c3fcb1b84d3dc92853013e0b358ed3e",
+    "issues": [],
+    "result": "27independent checks; no outstanding issues"
+  }
+}

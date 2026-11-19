@@ -1,0 +1,9 @@
+{
+  "kind": "official_indexed_web_evidence_not_original_pdf",
+  "retrieved_at": "2026-10-27",
+  "url": "https://home-affairs.ec.europa.eu/system/files/2020-09/it_20120113_visa_policy_as_migration_channel_en_version_final_en.pdf",
+  "locator": "PhysicalPDFp73, lines3068–3071in web parser; empirical data chapter; annex beginsphysicalp79",
+  "finding": "Official EN national report104pages checked with webfind for Russia, nationalities and statisticalannex. Citizenship unavailable; nationality defined as consular office sums. RUS numbers later in report are border refusals, not visa refusals. Original curl download403after escalation.",
+  "short_quote": "nationality is not intended here as the citizenship of the applicant (data not available)",
+  "local_equivalent": "data/eu_data/IT/round2/IT-emn-visa-policy-2012.pdf, physicalp92"
+}

@@ -1,0 +1,456 @@
+{
+  "policy_version": "eu-analysis-selection-1.0",
+  "created_at": "2026-10-27T11:57:20.868845Z",
+  "input": {
+    "path": "data/processed/eu/all_verified_observations.csv",
+    "sha256": "fc8a2708e32ebb328ede50a26d1c41f8c3b2000ccca8d244dbf9b5bd67659a74",
+    "rows": 751,
+    "columns": 37
+  },
+  "counts": {
+    "retained": 586,
+    "excluded": 165,
+    "countries": 14,
+    "partial_period": 319,
+    "limited_coverage": 521,
+    "source_conflict": 2,
+    "provisional": 2,
+    "by_country": {
+      "AT": 468,
+      "BE": 30,
+      "CH": 7,
+      "CZ": 5,
+      "DE": 1,
+      "DK": 2,
+      "ES": 32,
+      "FI": 1,
+      "FR": 2,
+      "LT": 3,
+      "NL": 1,
+      "NO": 10,
+      "PL": 8,
+      "SK": 16
+    },
+    "by_exclusion_reason": {
+      "context_outside_verified_short_stay_measure": 41,
+      "decisions_total_outcome_partition_retained": 1,
+      "geographic_or_monthly_subset_partial_total_retained": 7,
+      "overlapping_alternative_series_first_instance_preferred": 13,
+      "parent_total_complete_partition_retained": 16,
+      "purpose_subset_total_retained": 78,
+      "superseded_report_edition": 6,
+      "territorial_subtype_total_retained": 1,
+      "version_preference_with_scope_definition_difference": 2
+    },
+    "by_limitation_reason": {
+      "border_only": 1,
+      "first_instance_only": 8,
+      "representation_exclusions": 38,
+      "restricted_geography": 473,
+      "third_country_stable_residence_condition": 1
+    }
+  },
+  "key_dimensions": [
+    "issuer_country",
+    "citizenship",
+    "metric",
+    "metric_normalized",
+    "unit",
+    "visa_scope",
+    "coverage_type",
+    "observation_scope",
+    "granularity",
+    "application_country",
+    "consulate",
+    "purpose_original",
+    "scope_regime",
+    "year",
+    "period_start",
+    "period_end"
+  ],
+  "series_key_dimensions": [
+    "issuer_country",
+    "citizenship",
+    "metric",
+    "metric_normalized",
+    "unit",
+    "visa_scope",
+    "coverage_type",
+    "observation_scope",
+    "granularity",
+    "application_country",
+    "consulate",
+    "purpose_original",
+    "scope_regime"
+  ],
+  "metric_normalization": {
+    "applications_approximate": "applications",
+    "applications_narrative": "applications",
+    "visas_issued_partial_period": "visas_issued",
+    "mev_count": "multiple_entry_visas",
+    "refusal_share_percent": "refusal_rate",
+    "approval_share_percent": "approval_rate",
+    "issuance_share_percent": "issued_visas_nationality_share"
+  },
+  "sk_preferred_sources": {
+    "2012": "SK-05",
+    "2013": "SK-05",
+    "2020": "SK-yearbook-2021",
+    "2021": "SK-04",
+    "2022": "SK-yearbook-2023",
+    "2023": "SK-03",
+    "2024": "SK-02",
+    "2025": "SK-02"
+  },
+  "sk_report_years": {
+    "SK-05": 2013,
+    "SK-yearbook-2021": 2021,
+    "SK-04": 2022,
+    "SK-yearbook-2023": 2023,
+    "SK-03": 2024,
+    "SK-02": 2025
+  },
+  "sk_report_year_evidence": [
+    {
+      "source_id": "SK-05",
+      "report_year": 2013,
+      "source_file": "data/eu_data/SK/SK-05.pdf",
+      "evidence_locator": "physical p1 cover, visually verified from current PDF render",
+      "title_value": "2013"
+    },
+    {
+      "source_id": "SK-yearbook-2021",
+      "report_year": 2021,
+      "source_file": "data/eu_data/SK/additional/SK-yearbook-2021.pdf",
+      "evidence_locator": "physical p1 cover, visually verified from current PDF render",
+      "title_value": "2021"
+    },
+    {
+      "source_id": "SK-04",
+      "report_year": 2022,
+      "source_file": "data/eu_data/SK/SK-04.pdf",
+      "evidence_locator": "physical p1 cover, visually verified from current PDF render",
+      "title_value": "2022"
+    },
+    {
+      "source_id": "SK-yearbook-2023",
+      "report_year": 2023,
+      "source_file": "data/eu_data/SK/additional/SK-yearbook-2023.xlsx",
+      "evidence_locator": "TITULNÁ STRÁNKA!A11",
+      "title_value": "ROK 2023"
+    },
+    {
+      "source_id": "SK-03",
+      "report_year": 2024,
+      "source_file": "data/eu_data/SK/SK-03.xlsx",
+      "evidence_locator": "TITULNÁ STRÁNKA!A11",
+      "title_value": "ROK 2024"
+    },
+    {
+      "source_id": "SK-02",
+      "report_year": 2025,
+      "source_file": "data/eu_data/SK/SK-02.xlsx",
+      "evidence_locator": "TITULNÁ STRÁNKA!A11",
+      "title_value": "ROK 2025"
+    }
+  ],
+  "validation": {
+    "all_input_rows_accounted_once": true,
+    "unique_analysis_keys": true,
+    "all_exclusion_replacements_retained": true,
+    "all_original_source_columns_retained": true,
+    "no_imputation_or_annualisation": true,
+    "AT_source_zeros_retained": 185,
+    "purpose_partitions": [
+      {
+        "country": "CZ",
+        "year": 2020,
+        "parts": 13,
+        "sum": "47005",
+        "published_total": "47005",
+        "parts_exhaust_total": true,
+        "total_input_id": "obs_000514"
+      },
+      {
+        "country": "CZ",
+        "year": 2021,
+        "parts": 13,
+        "sum": "1254",
+        "published_total": "1254",
+        "parts_exhaust_total": true,
+        "total_input_id": "obs_000528"
+      },
+      {
+        "country": "CZ",
+        "year": 2022,
+        "parts": 13,
+        "sum": "630",
+        "published_total": "630",
+        "parts_exhaust_total": true,
+        "total_input_id": "obs_000542"
+      },
+      {
+        "country": "CZ",
+        "year": 2023,
+        "parts": 13,
+        "sum": "262",
+        "published_total": "262",
+        "parts_exhaust_total": true,
+        "total_input_id": "obs_000556"
+      },
+      {
+        "country": "CZ",
+        "year": 2024,
+        "parts": 13,
+        "sum": "124",
+        "published_total": "124",
+        "parts_exhaust_total": true,
+        "total_input_id": "obs_000570"
+      },
+      {
+        "country": "DK",
+        "year": 2019,
+        "parts": 6,
+        "sum": "7678",
+        "published_total": "7832",
+        "parts_exhaust_total": false,
+        "total_input_id": "obs_000586"
+      },
+      {
+        "country": "CH",
+        "year": 2022,
+        "parts": 7,
+        "sum": "10491",
+        "published_total": "10491",
+        "parts_exhaust_total": true,
+        "total_input_id": "obs_000506"
+      }
+    ],
+    "ES_partitions": [
+      {
+        "year": 2010,
+        "parent_value": "516659",
+        "component_input_ids": [
+          "obs_000597",
+          "obs_000595"
+        ]
+      },
+      {
+        "year": 2011,
+        "parent_value": "753467",
+        "component_input_ids": [
+          "obs_000601",
+          "obs_000599"
+        ]
+      },
+      {
+        "year": 2012,
+        "parent_value": "910749",
+        "component_input_ids": [
+          "obs_000605",
+          "obs_000603"
+        ]
+      },
+      {
+        "year": 2013,
+        "parent_value": "1058161",
+        "component_input_ids": [
+          "obs_000609",
+          "obs_000607"
+        ]
+      },
+      {
+        "year": 2014,
+        "parent_value": "828272",
+        "component_input_ids": [
+          "obs_000613",
+          "obs_000611"
+        ]
+      },
+      {
+        "year": 2015,
+        "parent_value": "427888",
+        "component_input_ids": [
+          "obs_000617",
+          "obs_000615"
+        ]
+      },
+      {
+        "year": 2016,
+        "parent_value": "426122",
+        "component_input_ids": [
+          "obs_000621",
+          "obs_000619"
+        ]
+      },
+      {
+        "year": 2017,
+        "parent_value": "476075",
+        "component_input_ids": [
+          "obs_000625",
+          "obs_000623"
+        ]
+      },
+      {
+        "year": 2018,
+        "parent_value": "469228",
+        "component_input_ids": [
+          "obs_000629",
+          "obs_000627"
+        ]
+      },
+      {
+        "year": 2019,
+        "parent_value": "513981",
+        "component_input_ids": [
+          "obs_000633",
+          "obs_000631"
+        ]
+      },
+      {
+        "year": 2020,
+        "parent_value": "56199",
+        "component_input_ids": [
+          "obs_000637",
+          "obs_000635"
+        ]
+      },
+      {
+        "year": 2021,
+        "parent_value": "45697",
+        "component_input_ids": [
+          "obs_000641",
+          "obs_000639"
+        ]
+      },
+      {
+        "year": 2022,
+        "parent_value": "129924",
+        "component_input_ids": [
+          "obs_000645",
+          "obs_000643"
+        ]
+      },
+      {
+        "year": 2023,
+        "parent_value": "80405",
+        "component_input_ids": [
+          "obs_000649",
+          "obs_000647"
+        ]
+      },
+      {
+        "year": 2024,
+        "parent_value": "94179",
+        "component_input_ids": [
+          "obs_000653",
+          "obs_000651"
+        ]
+      },
+      {
+        "year": 2025,
+        "parent_value": "96742",
+        "component_input_ids": [
+          "obs_000657",
+          "obs_000655"
+        ]
+      }
+    ],
+    "NO_2009_outcomes_sum": 41536,
+    "NO_2025_month_sum": 1457,
+    "NL_published_total": 2460,
+    "NL_RU_plus_non_RU": 2451,
+    "NL_difference": 9
+  },
+  "field_semantics_ru": {
+    "is_partial_period": "true, если период не равен полному календарному году или full_year=false. Период не достраивается.",
+    "has_limited_coverage": "Есть явно указанное ограничение географии, канала, подгруппы или уровня решений. false не доказывает полноту. Неполный период отмечается отдельно.",
+    "has_representation_exclusions": "Выведено только из явного исходного флага excludes_other_states_processing_for_* или notes_ru representation_excluded_both_directions; не переносится на соседние показатели.",
+    "has_source_conflict": "NL: конфликт наблюдения с частями. LT2024: внутренний конфликт общих итогов источника, а не альтернативные значения российской строки2034.",
+    "has_observation_value_conflict": "true только у NL2460: само наблюдение расходится с суммой опубликованных частей. Контекстный конфликт общего итога LT не объявляет российские2034 противоречивыми.",
+    "has_scope_definition_caveat": "BE2024–2025: изменение C/D для брака/сожительства. SK2022–2025: новое опубликованное определение uniform C; эквивалентность старому C+LTV не установлена.",
+    "quality_flags": "Дословные флаги входного набора; некоторые описывают перекрытия, устранённые выбором строк. Актуальные флаги — analysis_quality_flags.",
+    "input_csv_record_number": "Логический номер CSV-записи с учётом заголовка. input_record_id obs_000001 обозначает первую запись данных; это не гарантированный физический номер строки файла.",
+    "input_row_sha256": "SHA256 исходного словаря37 полей в UTF-8 JSON: sort_keys=true, ensure_ascii=false, separators=(comma,colon).",
+    "metric_normalized": "Навигационное переименование без изменения значения/единицы; исходный metric сохранён. Положительные решения не становятся выдачами.",
+    "metric_kind": "count или percent. Доли и количества нельзя складывать.",
+    "analysis_row_id": "Первые20 hex SHA256 от словаря key_dimensions, до преобразования year в число; исходное значение year — строка.",
+    "analysis_series_id": "Та же процедура по series_key_dimensions; не разрешает автоматически складывать значения.",
+    "preferred_report_year": "Год редакции проверен для SK; пустое значение не означает год наблюдения.",
+    "replacement_analysis_row_ids": "Ссылки через точку с запятой на выбранные строки. Несколько ссылок означают сохранённую полную непересекающуюся разбивку.",
+    "preferred_version_input_record_id": "Предпочтительная версия, в том числе среди исключённого FR all-types контекста; её нельзя автоматически добавлять в основной набор."
+  },
+  "aggregation_rules_ru": [
+    "Файл в длинном формате; одна строка — один показатель в заданном периоде и охвате. Это не готовые национальные итоги для всех стран.",
+    "Не складывать разные metric/unit, не складывать заявления с решениями, выдачами и MEV; не суммировать проценты.",
+    "Для годовых национальных сравнений исключать is_partial_period=true, ограниченный охват и has_observation_value_conflict=true; отдельно согласовать visa_scope и исходные определения. LT2024 сохраняет флаг конфликта общих итогов источника, который сам по себе не опровергает российские2034.",
+    "Даже после этих фильтров международная сопоставимость автоматически не установлена: C/LTV, A+C, представительство и территориальные исключения различаются.",
+    "Нули сохранены. Отсутствие страны/года/показателя — пропуск, а не ноль. ES2009 остаётся неподтверждённым для uniform C/LTV.",
+    "AT468 строк — отдельные консульства, включая185 нулей. Национальный итог из них не создаётся.",
+    "PL полугодия не объединяются автоматически; годовой positive_decisions и полугодовой visas_issued не заменяют друг друга.",
+    "NO2025 NO-01 и NO-02 — перекрывающиеся альтернативные серии, а не полностью одинаковые наборы.",
+    "CH10491 включаетLTV; uniform10336 не вычисляется. NO2009 MEV сохранён как отдельная метрика, его не добавляют к одобрениям."
+  ],
+  "original_columns": [
+    "issuer_country",
+    "citizenship",
+    "year",
+    "period_start",
+    "period_end",
+    "full_year",
+    "visa_category_original",
+    "visa_scope",
+    "metric",
+    "metric_family",
+    "metric_original",
+    "value",
+    "value_original",
+    "unit",
+    "precision",
+    "coverage_type",
+    "observation_scope",
+    "coverage_bucket",
+    "granularity",
+    "application_country",
+    "consulate",
+    "purpose_original",
+    "source_id",
+    "source_id_original",
+    "source_url",
+    "source_file",
+    "source_sheet",
+    "source_cell",
+    "source_page",
+    "source_locator",
+    "source_citizenship_locator",
+    "source_sha256",
+    "quality_flags",
+    "notes_ru",
+    "verification_method",
+    "analysis_note",
+    "analysed_at"
+  ],
+  "preserved_prior_files": {
+    "data/processed/eu/belgium_ru_2016_2025.csv": "f19179fd0965c261d03c665d2db5e0264e3a0d65bf187510eaf4334914b231f8",
+    "data/processed/eu/spain_ru_uniform_ltv_2009_2025.csv": "77e43850b4049c2e034a165f6d4f21592777d36141815f41e438e365d20d28ee"
+  },
+  "outputs": [
+    {
+      "path": "data/processed/eu/analysis_ready_observations.csv",
+      "rows": 586,
+      "columns": 64,
+      "sha256": "2da4c83c771f84e4410d9850e744aefa1ddf8457854def1adf7c58bba62a46dd"
+    },
+    {
+      "path": "data/processed/eu/analysis_exclusions.csv",
+      "rows": 165,
+      "columns": 47,
+      "sha256": "3ad0aedcab9b5d30c852c92d65d13f4149cf964fe9fd6ce0e53fd9b47a77a34f"
+    }
+  ],
+  "csv_encoding": "UTF-8 with BOM",
+  "csv_delimiter": ",",
+  "source_paths_relative_to": "repository root",
+  "original_source_columns_preserved": true,
+  "rules_document": "docs/research/eu_analysis_selection_rules.md"
+}

@@ -1,0 +1,305 @@
+{
+  "country": "MT",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "status": "No new admissible short-stay observations established in the scoped second-round search.",
+  "sources": [
+    {
+      "url": "https://www.parlament.gv.at/dokument/XXVI/EU/26066/imfname_10818870.pdf",
+      "path": "data/eu_data/MT/round2/MT-web-and-download-audit.json",
+      "sha256": "44631c31f153614d2007994b5094295acf0051e56c7593cf7fc51a2f8fd70e2b",
+      "title": "New Malta primary-source paths/access audit",
+      "scope": "Audit only; no downloaded original PDFs and no admitted numeric observation.",
+      "methodology": "Audit only; no downloaded original PDFs and no admitted numeric observation.",
+      "locator": "Council evaluation physicalpp1,4,8; actual2006date",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "official_indexed_web_evidence_and_access_audit"
+    },
+    {
+      "url": "https://www.pfcmalta.org/publications-and-research.html",
+      "path": "data/eu_data/MT/round2/MT-pfc-publications.html",
+      "sha256": "4768455eeb19097d8ddb340fb1817e616b0818192e0b9261b303245c336c97e0",
+      "title": "People for Change Foundation: Publications and Research",
+      "scope": "Author-owned catalog places the Malta EMN Visa Policy report under Unpublished Reports and Input; no visa count present.",
+      "methodology": "Author catalog is primary evidence for bibliographic status only, not for absence of copies elsewhere.",
+      "locator": "HTML lines1081–1084; Unpublished Reports and Input, final item",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "downloaded_author_catalog_html"
+    },
+    {
+      "url": "https://ec.europa.eu/dgs/home-affairs/what-we-do/networks/european_migration_network/reports/studies/results/visa-policy/2011/index_en.htm",
+      "path": "data/eu_data/HU/round2/HU-round2-emn-visa-catalog-2014.html",
+      "sha256": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+      "title": "Archived EC EMN visa-policy national-report catalog2014, shared downloaded artifact",
+      "scope": "Exact national-report filenames. ItalyEN/ITandLUEN/FRpresent; noMTlinkin preservedcatalog. Lackoflinknotproof ofglobalabsence. Existingrawfile referencedwithoutduplication.",
+      "methodology": "Shared original catalog preserved by HUresearchagent, read locally for targeted IT/MT follow-up.",
+      "locator": "HTML lines350–378 Italy/LU; LUfolloweddirectlybyNL; noMTpdfentry",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "existing_shared_official_catalog_html"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "rejected_candidates": [
+    {
+      "url": "https://www.parlament.gv.at/dokument/XXVI/EU/26066/imfname_10818870.pdf",
+      "candidate": "Moscow embassy Schengen evaluation declassified2018",
+      "reason": "Actual report2006outside target period. Majority Russian nationality is not all applicants; no exact RUS count."
+    },
+    {
+      "url": "https://www.maltatoday.com.mt/news/national/91395/one_in_four_malta_visas_issued_to_russians",
+      "candidate": "2017Russians claims of9161applications and110refusals",
+      "reason": "Secondary report explicitly reconstructs EC consular geography, even labels applications lodged in Spain as Spanish citizenship. Not admissible RUS numeric evidence."
+    },
+    {
+      "url": "https://pq.gov.mt/pqweb.nsf/06d013e9f9ab0283c12568f50054014f/c1257d2e0046dfa1c1258be80056fcab/$FILE/Papers%20Laid%20-%20PQ%2021877.pdf",
+      "candidate": "Revised student appendix PL4667/PQ21877",
+      "reason": "No accessible new official mirror found in this round. Existing found-but-unread appendix remains unresolved, no numbers assigned."
+    },
+    {
+      "url": "https://familja.gov.mt/wp-content/uploads/2023/04/Annual-Report-2011.pdf",
+      "candidate": "Annual Government Departments2011CVU section",
+      "reason": "New annual-report primary path found but direct original download403; index excerpt contains operations narrative, not exact RUS statistics."
+    },
+    {
+      "url": "https://www.pfcmalta.org/publications-and-research.html",
+      "candidate": "EMN Malta national report2011author record",
+      "reason": "Catalog confirms report commissioned for EMN/Malta Ministry of Justice and Home Affairs and places it among unpublished work; it supplies no statistical appendix or visa numbers."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "site.foi.gov.mt visa nationality Russia",
+      "checked_at": "2026-10-27",
+      "outcome": "New FOI/nationality/EMN and declassified-Council paths checked. No exact new RUS x C count verified;2006Council report is outside target years."
+    },
+    {
+      "query": "site.parlament.mt viżi Russi nazzjonalità",
+      "checked_at": "2026-10-27",
+      "outcome": "New FOI/nationality/EMN and declassified-Council paths checked. No exact new RUS x C count verified;2006Council report is outside target years."
+    },
+    {
+      "query": "site.parlament.mt \"Tabella\" \"4667\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New FOI/nationality/EMN and declassified-Council paths checked. No exact new RUS x C count verified;2006Council report is outside target years."
+    },
+    {
+      "query": "site.parlament.mt \"visas\" \"Russian\" -site:parlament.mt/media/132273",
+      "checked_at": "2026-10-27",
+      "outcome": "New FOI/nationality/EMN and declassified-Council paths checked. No exact new RUS x C count verified;2006Council report is outside target years."
+    },
+    {
+      "query": "Malta \"Visa Policy as Migration Channel\" Russian",
+      "checked_at": "2026-10-27",
+      "outcome": "New FOI/nationality/EMN and declassified-Council paths checked. No exact new RUS x C count verified;2006Council report is outside target years."
+    },
+    {
+      "query": "\"malta\" \"national_report\" \"visa\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New FOI/nationality/EMN and declassified-Council paths checked. No exact new RUS x C count verified;2006Council report is outside target years."
+    },
+    {
+      "query": "\"Malta\" \"4667\" \"2024\" \"visa\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Targeted alternate appendix/citizenship search did not locate accessible revised student table. Prior found PL4667 remains download_required, not filled from secondary data."
+    },
+    {
+      "query": "site.parlament.mt \"viżi\" \"maħruġa\" \"Russi\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Targeted alternate appendix/citizenship search did not locate accessible revised student table. Prior found PL4667 remains download_required, not filled from secondary data."
+    },
+    {
+      "query": "site.parlament.mt \"visas\" \"nationality\" \"refused\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Targeted alternate appendix/citizenship search did not locate accessible revised student table. Prior found PL4667 remains download_required, not filled from secondary data."
+    },
+    {
+      "query": "\"Visa Policy as Migration Channel\" \"Malta\" \"national report\"; \"Malta\" \"visa_policy\" pdf; \"malta\" \"national_report\" \"2011\" \"visas\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New author-owned People for Change catalog located and downloaded. Malta national EMN report explicitly under Unpublished Reports and Input. No source report or numeric table obtained, no request sent to author."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    }
+  ],
+  "research_note": "docs/research/eu_round2_malta.md",
+  "verification": {
+    "eligible_count": 0,
+    "shared_manifests_edited": false,
+    "refusals_inferred_by_subtraction": false,
+    "raw_existing_files_modified": false,
+    "new_paths_only_under_country_round2": true
+  }
+}

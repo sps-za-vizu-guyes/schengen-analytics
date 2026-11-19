@@ -1,0 +1,1776 @@
+{
+  "country": "IT",
+  "checked_at": "2026-10-27",
+  "status": "no_new_eligible_citizenship_short_stay_counts",
+  "sources": [
+    {
+      "source_id": "IT-EXP-abuja2026",
+      "url": "https://ambabuja.esteri.it/it/news/dall_ambasciata/2026/08/annuario-statistico-maeci-2026/",
+      "path": "data/eu_data/IT/expansion/abuja2026.html",
+      "sha256": "03080e0178e111f1a08a108a239239960a0a5292643625bec253a30602c7736b",
+      "retrieved_at": "2026-10-27",
+      "bytes": 76584,
+      "scope": "source_catalog_or_context",
+      "methodology": "No eligible citizenship RUS x short-stay visa count established."
+    },
+    {
+      "source_id": "IT-EXP-archive",
+      "url": "https://www.esteri.it/it/sala_stampa/pubblicazioni-e-book/archivio_annuario/",
+      "path": "data/eu_data/IT/expansion/archive.html",
+      "sha256": "c341d2fc3fde4106fbe9e9c4b3bf400afe8c2343d9e31cdc7ed98e7fe4c845e6",
+      "retrieved_at": "2026-10-27",
+      "bytes": 102214,
+      "scope": "source_catalog_or_context",
+      "methodology": "No eligible citizenship RUS x short-stay visa count established."
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2010",
+      "url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2010_capitolo_secondo.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2010.pdf",
+      "sha256": "66de9665c6bec678b9e0117d38336eb7f0dd24355fcc7e3e59ebea0f38f21787",
+      "retrieved_at": "2026-10-27",
+      "bytes": 430209,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2010",
+          "page": 88,
+          "years": [
+            "2008",
+            "2009"
+          ],
+          "tables": [
+            "tavola 2.40.1"
+          ],
+          "russia_row": "Federazione Russa 434.236 431.534 338.638 335.352"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2011",
+      "url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2011_capitolo_secondo_def.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2011.pdf",
+      "sha256": "e354940d177a8cdaab894a795de1759908a9295b7573f26412b82e8eabc8d298",
+      "retrieved_at": "2026-10-27",
+      "bytes": 445522,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2011",
+          "page": 90,
+          "years": [
+            "2010",
+            "2010"
+          ],
+          "tables": [
+            "tavola 2.40.1",
+            "Tavola 2.40.2"
+          ],
+          "russia_row": "Federazione Russa 464.211 459.967"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2013",
+      "url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2013_Annuario_statistico.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2013.pdf",
+      "sha256": "df23e6515c39fa8696c66d407dab43093e7fb0ffa7cfb5be389d6c5ad354cc7b",
+      "retrieved_at": "2026-10-27",
+      "bytes": 2224750,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2013",
+          "page": 137,
+          "years": [
+            "2011",
+            "2012"
+          ],
+          "tables": [
+            "TAVOLA 2.42.2",
+            "TAVOLA 2.42.3"
+          ],
+          "russia_row": "Federazione Russa 587.276 583.611 635.445 631.353"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2015",
+      "url": "https://www.esteri.it/mae/resource/doc/2016/04/annuario_statistico_2015_interattivo_aprile2016.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2015.pdf",
+      "sha256": "327d65330728546db09deb660939a471f10961b5332e0a2e17ebd71fced1bb44",
+      "retrieved_at": "2026-10-27",
+      "bytes": 4951068,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2015",
+          "page": 172,
+          "years": [
+            "2013",
+            "2014"
+          ],
+          "tables": [
+            "Tavola 2.50.2",
+            "Tavola 2.50.3"
+          ],
+          "russia_row": "Federazione Russa 775.305 770.605 831.674 824.106"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2016",
+      "url": "https://www.esteri.it/mae/resource/doc/2016/07/Annuario_Statistico2016_R_070716.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2016.pdf",
+      "sha256": "8d5606cc841473e948c91c4937205f09768cc837ed621493e28d78a29fc037c3",
+      "retrieved_at": "2026-10-27",
+      "bytes": 7713181,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2016",
+          "page": 174,
+          "years": [
+            "2016",
+            "2014",
+            "2015"
+          ],
+          "tables": [],
+          "russia_row": "Federazione Russa 831.674 824.106 501.525 492.739 "
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2017",
+      "url": "https://www.esteri.it/mae/resource/pubblicazioni/2017/07/annuario_statistico_2017_web3.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2017.pdf",
+      "sha256": "2141118454a3d070dcd9991c8cfa9c36252202ba3b3600b0da0c0ba535a5f808",
+      "retrieved_at": "2026-10-27",
+      "bytes": 2088237,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2017",
+          "page": 177,
+          "years": [
+            "2015",
+            "2016"
+          ],
+          "tables": [
+            "TAVOLA 2.50.2",
+            "TAVOLA 2.50.3"
+          ],
+          "russia_row": "Federazione Russa 501.525 492.739 483.071 473.439"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2018",
+      "url": "https://www.esteri.it/mae/resource/doc/2018/10/annuario_statistico_2018_WEB_pass.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2018.pdf",
+      "sha256": "c339b834e9b77cb0d632666a73a8a4b74f60614a2de5b0de381eb2c881873831",
+      "retrieved_at": "2026-10-27",
+      "bytes": 3008692,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2018",
+          "page": 176,
+          "years": [
+            "2018",
+            "2016",
+            "2017"
+          ],
+          "tables": [
+            "TAVOLA 2.51.2",
+            "TAVOLA 2.51.3"
+          ],
+          "russia_row": "Federazione Russa 483.071 473.439 543.583 530.856"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2019",
+      "url": "https://www.esteri.it/mae/resource/doc/2019/07/annuario_statistico_2019_web.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2019.pdf",
+      "sha256": "739d2fe4add33bc9934b4fb779efd0b30681efe010670e4a492797c490cdeb27",
+      "retrieved_at": "2026-10-27",
+      "bytes": 3185569,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2019",
+          "page": 173,
+          "years": [
+            "2019",
+            "2017",
+            "2018"
+          ],
+          "tables": [
+            "TAVOLA 2.51.2",
+            "TAVOLA 2.51.3"
+          ],
+          "russia_row": "Federazione Russa 543.583 530.856 501.407 493.284"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2020",
+      "url": "https://www.esteri.it/mae/resource/doc/2021/05/annuario_statistico_2020_04052021_web.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2020.pdf",
+      "sha256": "d909db1b171857f89572551901fded61b4226eea224a3c0087bf6c31dea357a7",
+      "retrieved_at": "2026-10-27",
+      "bytes": 1750489,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2020",
+          "page": 222,
+          "years": [
+            "2018",
+            "2019"
+          ],
+          "tables": [
+            "Tavola 2.49.2"
+          ],
+          "russia_row": "Federazione Russa 501.407 493.284 557.712 550.304"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2021",
+      "url": "https://www.esteri.it/wp-content/uploads/2021/11/annuario_statistico_2021_WEB_04112021.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2021.pdf",
+      "sha256": "ec4aa6a9a0b5c2375d952511ccf903f350ca759fd40246f49e0f4f8c5303d570",
+      "retrieved_at": "2026-10-27",
+      "bytes": 1646161,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2021",
+          "page": 233,
+          "years": [
+            "2021",
+            "2019",
+            "2020"
+          ],
+          "tables": [
+            "Tavola 2.49.2"
+          ],
+          "russia_row": "Federazione Russa 557.712 550.304 96.355 95.068"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2022",
+      "url": "https://www.esteri.it/wp-content/uploads/2023/05/annuario_statistico_2022_WEB_psw16052023.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2022.pdf",
+      "sha256": "b4e0b3c88b70a3b615fdb5b0523f980372562425bfbc167dccb34e14561a667c",
+      "retrieved_at": "2026-10-27",
+      "bytes": 1687093,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2022",
+          "page": 239,
+          "years": [
+            "2022",
+            "2020",
+            "2021"
+          ],
+          "tables": [
+            "Tavola 2.49.2"
+          ],
+          "russia_row": "Federazione Russa 96.355 95.068 68.547 67.333"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2023",
+      "url": "https://www.esteri.it/wp-content/uploads/2024/02/annuario_statistico__web_28022024.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2023.pdf",
+      "sha256": "1f6feaefc733a55fdd5221f9aed033a0c85dd8cf233000f6e3d616291e40495d",
+      "retrieved_at": "2026-10-27",
+      "bytes": 3363579,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2023",
+          "page": 244,
+          "years": [
+            "2023",
+            "2021",
+            "2022"
+          ],
+          "tables": [
+            "Tavola 2.51.2"
+          ],
+          "russia_row": "Federazione Russa 68.547 67.333 116.611 104.181"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2024",
+      "url": "https://www.esteri.it/wp-content/uploads/2024/12/ANNUARIO_STATISTICO_2024_integrale_WEB.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2024.pdf",
+      "sha256": "1d0619f2e8c3e585242c85d3849aa23bec2da92bc9e05e494a8326c255993750",
+      "retrieved_at": "2026-10-27",
+      "bytes": 2306417,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2024",
+          "page": 247,
+          "years": [
+            "2022",
+            "2023"
+          ],
+          "tables": [
+            "Tavola 2.51.2"
+          ],
+          "russia_row": "Federazione Russa 116.611 104.181 138.120 130.499"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2025",
+      "url": "https://www.esteri.it/wp-content/uploads/2026/08/ANNUARIO_STATISTICO_2025.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2025.pdf",
+      "sha256": "019f861c0619f31dfafedc3ee9b57deb54cc4dffa04116ad25b1a9a2e6aba00a",
+      "retrieved_at": "2026-10-27",
+      "bytes": 2682297,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2025",
+          "page": 251,
+          "years": [
+            "2023",
+            "2024"
+          ],
+          "tables": [
+            "Tavola 2.51.2"
+          ],
+          "russia_row": "Federazione Russa 138.120 130.499 168.319 161.574"
+        }
+      ],
+      "publication_status": "published"
+    },
+    {
+      "source_id": "IT-EXP-maeci_annuario_2026_preliminary",
+      "url": "https://www.esteri.it/wp-content/uploads/2026/07/ANNUARIO_STATISTICO_luglio-2026_-web.pdf",
+      "path": "data/eu_data/IT/expansion/maeci_annuario_2026_preliminary.pdf",
+      "sha256": "8a23d1624113e61688f2f26e09d088ae97437f0ac94f14e52b3478f242f88e2d",
+      "retrieved_at": "2026-10-27",
+      "bytes": 1832623,
+      "scope": "geographic_all_visa_types",
+      "methodology": "Visa tables classify Paese / Paese-Territorio and mix visa types. VSU, VN and VTL appear separately only by purpose, without a citizenship cross-tab. Country of application is explicit in edition2010p87 and edition2020p111; nationality must not be inferred from country labels. Preliminary July2026 edition; p1 says integral volume due by end of year; p13 sets reference year2025; p230 Russia row; pp235-237 global VSU/VN/VTL by purpose.",
+      "visa_scope": "all_visa_types_unsplit",
+      "citizenship_dimension": "not_established",
+      "russia_table_rows": [
+        {
+          "file": "maeci_annuario_2026_preliminary",
+          "page": 230,
+          "years": [
+            "2024",
+            "2025"
+          ],
+          "tables": [
+            "Tavola 2.51.2"
+          ],
+          "russia_row": "Federazione Russa 168.319 161.574 159.331 152.915"
+        }
+      ],
+      "publication_status": "preliminary"
+    },
+    {
+      "source_id": "IT-EXP-moscow_market_notice_2018",
+      "url": "https://consmosca.esteri.it/it/news/dal_consolato/2018/09/prossima-gara-di-aggiudicazione/",
+      "path": "data/eu_data/IT/expansion/moscow_market_notice_2018.html",
+      "sha256": "9b60e5df6e40a7c525c3f361e5a0990bfa9e218896d6d8fdd9cd9ce0964bfd4b",
+      "retrieved_at": "2026-10-27",
+      "bytes": 71352,
+      "scope": "source_catalog_or_context",
+      "methodology": "No eligible citizenship RUS x short-stay visa count established."
+    },
+    {
+      "source_id": "IT-EXP-moscow_tourism_2017",
+      "url": "https://consmosca.esteri.it/it/news/dal_consolato/2017/03/rassegna-fieristica-internazionale/",
+      "path": "data/eu_data/IT/expansion/moscow_tourism_2017.html",
+      "sha256": "73b4bcb6364a30c72111a021cc3d2362d6507e7f32cbbfc81c5c01f09d277697",
+      "retrieved_at": "2026-10-27",
+      "bytes": 72701,
+      "scope": "russian_citizens_tourism_growth_only",
+      "methodology": "Headline explicitly refers to tourism visas issued for Russian citizens by Moscow Consulate General. Body gives approximately80% year-on-year growth in first months2017; no count, precise interval or explicit C/LTV split. Retained as context only."
+    },
+    {
+      "source_id": "IT-EXP-moscow_tourism_2024",
+      "url": "https://consmosca.esteri.it/ru/news/dal_consolato/2024/09/%D1%82%D1%83%D1%80%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D0%B2%D0%B8%D0%B7%D1%8B/",
+      "path": "data/eu_data/IT/expansion/moscow_tourism_2024.html",
+      "sha256": "f9d21f2f3f45b3261c3577f47c08a4c645f8b565c29fb9fb2aa43b57c5349acd",
+      "retrieved_at": "2026-10-27",
+      "bytes": 83091,
+      "scope": "moscow_visa_processing_without_citizenship",
+      "methodology": "02Sept2024 notice:118000 visa applications processed in2023 and36% growth for first7months2024; nationality unspecified. Not assigned RUS; processed applications not issuance."
+    },
+    {
+      "source_id": "IT-EXP-statistica2026",
+      "url": "https://www.esteri.it/it/ministero/statistica/",
+      "path": "data/eu_data/IT/expansion/statistica2026.html",
+      "sha256": "b701c22f156880c337f551858139328e5a0ff55b3d70ed2359579c16181f5603",
+      "retrieved_at": "2026-10-27",
+      "bytes": 96254,
+      "scope": "source_catalog_or_context",
+      "methodology": "No eligible citizenship RUS x short-stay visa count established."
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2009,
+      "period": "2009-01-01/2009-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 338638,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2010_capitolo_secondo.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2010.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 88,
+      "source_locator": "tavola 2.40.1, Federazione Russa, 2009, richiesti",
+      "source_sha256": "66de9665c6bec678b9e0117d38336eb7f0dd24355fcc7e3e59ebea0f38f21787",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2009,
+      "period": "2009-01-01/2009-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 335352,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2010_capitolo_secondo.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2010.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 88,
+      "source_locator": "tavola 2.40.1, Federazione Russa, 2009, rilasciati",
+      "source_sha256": "66de9665c6bec678b9e0117d38336eb7f0dd24355fcc7e3e59ebea0f38f21787",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 464211,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2011_capitolo_secondo_def.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 90,
+      "source_locator": "tavola 2.40.1, Federazione Russa, 2010, richiesti",
+      "source_sha256": "e354940d177a8cdaab894a795de1759908a9295b7573f26412b82e8eabc8d298",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 459967,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2011_capitolo_secondo_def.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 90,
+      "source_locator": "tavola 2.40.1, Federazione Russa, 2010, rilasciati",
+      "source_sha256": "e354940d177a8cdaab894a795de1759908a9295b7573f26412b82e8eabc8d298",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2011,
+      "period": "2011-01-01/2011-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 587276,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2013_Annuario_statistico.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2013.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 137,
+      "source_locator": "TAVOLA 2.42.2, Federazione Russa, 2011, richiesti",
+      "source_sha256": "df23e6515c39fa8696c66d407dab43093e7fb0ffa7cfb5be389d6c5ad354cc7b",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2011,
+      "period": "2011-01-01/2011-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 583611,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2013_Annuario_statistico.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2013.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 137,
+      "source_locator": "TAVOLA 2.42.2, Federazione Russa, 2011, rilasciati",
+      "source_sha256": "df23e6515c39fa8696c66d407dab43093e7fb0ffa7cfb5be389d6c5ad354cc7b",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2012,
+      "period": "2012-01-01/2012-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 635445,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2013_Annuario_statistico.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2013.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 137,
+      "source_locator": "TAVOLA 2.42.2, Federazione Russa, 2012, richiesti",
+      "source_sha256": "df23e6515c39fa8696c66d407dab43093e7fb0ffa7cfb5be389d6c5ad354cc7b",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2012,
+      "period": "2012-01-01/2012-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 631353,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2013_Annuario_statistico.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2013.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 137,
+      "source_locator": "TAVOLA 2.42.2, Federazione Russa, 2012, rilasciati",
+      "source_sha256": "df23e6515c39fa8696c66d407dab43093e7fb0ffa7cfb5be389d6c5ad354cc7b",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2013,
+      "period": "2013-01-01/2013-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 775305,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/doc/2016/04/annuario_statistico_2015_interattivo_aprile2016.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2015.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 172,
+      "source_locator": "Tavola 2.50.2, Federazione Russa, 2013, richiesti",
+      "source_sha256": "327d65330728546db09deb660939a471f10961b5332e0a2e17ebd71fced1bb44",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2013,
+      "period": "2013-01-01/2013-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 770605,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/doc/2016/04/annuario_statistico_2015_interattivo_aprile2016.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2015.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 172,
+      "source_locator": "Tavola 2.50.2, Federazione Russa, 2013, rilasciati",
+      "source_sha256": "327d65330728546db09deb660939a471f10961b5332e0a2e17ebd71fced1bb44",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2014,
+      "period": "2014-01-01/2014-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 831674,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/doc/2016/04/annuario_statistico_2015_interattivo_aprile2016.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2015.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 172,
+      "source_locator": "Tavola 2.50.2, Federazione Russa, 2014, richiesti",
+      "source_sha256": "327d65330728546db09deb660939a471f10961b5332e0a2e17ebd71fced1bb44",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2014,
+      "period": "2014-01-01/2014-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 824106,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/doc/2016/04/annuario_statistico_2015_interattivo_aprile2016.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2015.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 172,
+      "source_locator": "Tavola 2.50.2, Federazione Russa, 2014, rilasciati",
+      "source_sha256": "327d65330728546db09deb660939a471f10961b5332e0a2e17ebd71fced1bb44",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2015,
+      "period": "2015-01-01/2015-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 501525,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/pubblicazioni/2017/07/annuario_statistico_2017_web3.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2017.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 177,
+      "source_locator": "TAVOLA 2.50.2, Federazione Russa, 2015, richiesti",
+      "source_sha256": "2141118454a3d070dcd9991c8cfa9c36252202ba3b3600b0da0c0ba535a5f808",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2015,
+      "period": "2015-01-01/2015-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 492739,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/pubblicazioni/2017/07/annuario_statistico_2017_web3.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2017.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 177,
+      "source_locator": "TAVOLA 2.50.2, Federazione Russa, 2015, rilasciati",
+      "source_sha256": "2141118454a3d070dcd9991c8cfa9c36252202ba3b3600b0da0c0ba535a5f808",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2016,
+      "period": "2016-01-01/2016-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 483071,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/pubblicazioni/2017/07/annuario_statistico_2017_web3.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2017.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 177,
+      "source_locator": "TAVOLA 2.50.2, Federazione Russa, 2016, richiesti",
+      "source_sha256": "2141118454a3d070dcd9991c8cfa9c36252202ba3b3600b0da0c0ba535a5f808",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2016,
+      "period": "2016-01-01/2016-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 473439,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/pubblicazioni/2017/07/annuario_statistico_2017_web3.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2017.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 177,
+      "source_locator": "TAVOLA 2.50.2, Federazione Russa, 2016, rilasciati",
+      "source_sha256": "2141118454a3d070dcd9991c8cfa9c36252202ba3b3600b0da0c0ba535a5f808",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2017,
+      "period": "2017-01-01/2017-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 543583,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/doc/2019/07/annuario_statistico_2019_web.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2019.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 173,
+      "source_locator": "TAVOLA 2.51.2, Federazione Russa, 2017, richiesti",
+      "source_sha256": "739d2fe4add33bc9934b4fb779efd0b30681efe010670e4a492797c490cdeb27",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2017,
+      "period": "2017-01-01/2017-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 530856,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/doc/2019/07/annuario_statistico_2019_web.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2019.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 173,
+      "source_locator": "TAVOLA 2.51.2, Federazione Russa, 2017, rilasciati",
+      "source_sha256": "739d2fe4add33bc9934b4fb779efd0b30681efe010670e4a492797c490cdeb27",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2018,
+      "period": "2018-01-01/2018-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 501407,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/doc/2019/07/annuario_statistico_2019_web.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2019.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 173,
+      "source_locator": "TAVOLA 2.51.2, Federazione Russa, 2018, richiesti",
+      "source_sha256": "739d2fe4add33bc9934b4fb779efd0b30681efe010670e4a492797c490cdeb27",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2018,
+      "period": "2018-01-01/2018-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 493284,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/mae/resource/doc/2019/07/annuario_statistico_2019_web.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2019.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 173,
+      "source_locator": "TAVOLA 2.51.2, Federazione Russa, 2018, rilasciati",
+      "source_sha256": "739d2fe4add33bc9934b4fb779efd0b30681efe010670e4a492797c490cdeb27",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2019,
+      "period": "2019-01-01/2019-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 557712,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2021/11/annuario_statistico_2021_WEB_04112021.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2021.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 233,
+      "source_locator": "Tavola 2.49.2, Federazione Russa, 2019, richiesti",
+      "source_sha256": "ec4aa6a9a0b5c2375d952511ccf903f350ca759fd40246f49e0f4f8c5303d570",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2019,
+      "period": "2019-01-01/2019-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 550304,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2021/11/annuario_statistico_2021_WEB_04112021.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2021.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 233,
+      "source_locator": "Tavola 2.49.2, Federazione Russa, 2019, rilasciati",
+      "source_sha256": "ec4aa6a9a0b5c2375d952511ccf903f350ca759fd40246f49e0f4f8c5303d570",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2020,
+      "period": "2020-01-01/2020-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 96355,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2021/11/annuario_statistico_2021_WEB_04112021.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2021.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 233,
+      "source_locator": "Tavola 2.49.2, Federazione Russa, 2020, richiesti",
+      "source_sha256": "ec4aa6a9a0b5c2375d952511ccf903f350ca759fd40246f49e0f4f8c5303d570",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2020,
+      "period": "2020-01-01/2020-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 95068,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2021/11/annuario_statistico_2021_WEB_04112021.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2021.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 233,
+      "source_locator": "Tavola 2.49.2, Federazione Russa, 2020, rilasciati",
+      "source_sha256": "ec4aa6a9a0b5c2375d952511ccf903f350ca759fd40246f49e0f4f8c5303d570",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2021,
+      "period": "2021-01-01/2021-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 68547,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2024/02/annuario_statistico__web_28022024.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2023.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 244,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2021, richiesti",
+      "source_sha256": "1f6feaefc733a55fdd5221f9aed033a0c85dd8cf233000f6e3d616291e40495d",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2021,
+      "period": "2021-01-01/2021-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 67333,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2024/02/annuario_statistico__web_28022024.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2023.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 244,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2021, rilasciati",
+      "source_sha256": "1f6feaefc733a55fdd5221f9aed033a0c85dd8cf233000f6e3d616291e40495d",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2022,
+      "period": "2022-01-01/2022-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_applications_requested",
+      "metric_original": "Visti richiesti",
+      "value": 116611,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2024/02/annuario_statistico__web_28022024.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2023.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 244,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2022, richiesti",
+      "source_sha256": "1f6feaefc733a55fdd5221f9aed033a0c85dd8cf233000f6e3d616291e40495d",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2022,
+      "period": "2022-01-01/2022-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 104181,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2024/02/annuario_statistico__web_28022024.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2023.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 244,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2022, rilasciati",
+      "source_sha256": "1f6feaefc733a55fdd5221f9aed033a0c85dd8cf233000f6e3d616291e40495d",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2023,
+      "period": "2023-01-01/2023-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_cases_processed",
+      "metric_original": "Visti trattati",
+      "value": 138120,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2026/08/ANNUARIO_STATISTICO_2025.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2025.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 251,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2023, trattati",
+      "source_sha256": "019f861c0619f31dfafedc3ee9b57deb54cc4dffa04116ad25b1a9a2e6aba00a",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2023,
+      "period": "2023-01-01/2023-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 130499,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2026/08/ANNUARIO_STATISTICO_2025.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2025.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 251,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2023, rilasciati",
+      "source_sha256": "019f861c0619f31dfafedc3ee9b57deb54cc4dffa04116ad25b1a9a2e6aba00a",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2024,
+      "period": "2024-01-01/2024-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_cases_processed",
+      "metric_original": "Visti trattati",
+      "value": 168319,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2026/08/ANNUARIO_STATISTICO_2025.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2025.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 251,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2024, trattati",
+      "source_sha256": "019f861c0619f31dfafedc3ee9b57deb54cc4dffa04116ad25b1a9a2e6aba00a",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2024,
+      "period": "2024-01-01/2024-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 161574,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2026/08/ANNUARIO_STATISTICO_2025.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2025.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 251,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2024, rilasciati",
+      "source_sha256": "019f861c0619f31dfafedc3ee9b57deb54cc4dffa04116ad25b1a9a2e6aba00a",
+      "is_provisional": false,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2025,
+      "period": "2025-01-01/2025-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visa_cases_processed",
+      "metric_original": "Visti trattati",
+      "value": 159331,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2026/07/ANNUARIO_STATISTICO_luglio-2026_-web.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2026_preliminary.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 230,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2025, trattati",
+      "source_sha256": "8a23d1624113e61688f2f26e09d088ae97437f0ac94f14e52b3478f242f88e2d",
+      "is_provisional": true,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    },
+    {
+      "country": "IT",
+      "citizenship": null,
+      "application_country": "RU",
+      "year": 2025,
+      "period": "2025-01-01/2025-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_unsplit",
+      "metric": "visas_issued",
+      "metric_original": "Visti rilasciati",
+      "value": 152915,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "geographic_context_only_citizenship_not_established",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2026/07/ANNUARIO_STATISTICO_luglio-2026_-web.pdf",
+      "source_file": "data/eu_data/IT/expansion/maeci_annuario_2026_preliminary.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 230,
+      "source_locator": "Tavola 2.51.2, Federazione Russa, 2025, rilasciati",
+      "source_sha256": "8a23d1624113e61688f2f26e09d088ae97437f0ac94f14e52b3478f242f88e2d",
+      "is_provisional": true,
+      "notes": "Excluded from RUS citizenship dataset. Country-of-application classification; no C/D/LTV cross-tab by citizenship."
+    }
+  ],
+  "narrative_context": [
+    {
+      "source_id": "IT-EXP-moscow_tourism_2017",
+      "year": 2017,
+      "citizenship": "RUS",
+      "visa_scope": "tourism_visas_C_LTV_unsplit_not_explicitly_confirmed",
+      "metric": "year_on_year_issued_growth",
+      "value": 80,
+      "unit": "percent",
+      "precision": "approximate",
+      "period": "first months of2017, exact boundaries unstated",
+      "full_year": false,
+      "coverage_type": "Moscow_consulate_only",
+      "excluded_from_main_reason": "Growth percentage only, no absolute requested metric or precise period."
+    },
+    {
+      "source_id": "IT-EXP-moscow_tourism_2024",
+      "year": 2023,
+      "citizenship": null,
+      "visa_scope": "tourism_notice_scope_of_total_unconfirmed",
+      "metric": "visa_cases_processed",
+      "value": 118000,
+      "unit": "count",
+      "precision": "published_rounded_thousands",
+      "full_year": true,
+      "coverage_type": "Moscow_consulate_only",
+      "excluded_from_main_reason": "Citizenship and visa-type scope not explicitly established."
+    }
+  ],
+  "gaps_2009_2025": [
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    },
+    {
+      "country": "IT",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope_missing": [
+        "short_stay_C_uniform",
+        "LTV_separately_or_explicit_inclusion"
+      ],
+      "status": "not_found_in_checked_public_sources",
+      "reason": "Annual geographic/all-visa row cannot establish citizenship RUS or short-stay scope; no eligible count found in checked official press releases. Missing is not zero."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "site.esteri.it \"annuario statistico2026\" visti",
+      "checked_at": "2026-10-27",
+      "outcome": "Official2026 preliminary edition and Abuja11Aug2026 announcement located."
+    },
+    {
+      "query": "\"annuario statistico2026\" visti MAECI; site:esteri.it \"visti\" \"nazionalità\" statistiche",
+      "checked_at": "2026-10-27",
+      "outcome": "Official annual report archive located; country geography and mixed visa types."
+    },
+    {
+      "query": "site:istat.it \"visti\" \"cittadinanza\" \"Russia\"",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible citizenship visa-count table located; unrelated migration and citizenship publications returned."
+    },
+    {
+      "query": "site:dati.gov.it \"visti\" \"nazionalità\" open data",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible visa citizenship dataset located."
+    },
+    {
+      "query": "\"visti rilasciati\" \"cittadinanza\" \"Federazione Russa\"",
+      "checked_at": "2026-10-27",
+      "outcome": "No primary eligible short-stay nationality series located."
+    },
+    {
+      "query": "site:esteri.it \"visti\" \"statistiche\" \"cittadini russi\"",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible absolute nationality count located."
+    },
+    {
+      "query": "site:esteri.it \"visti\" \"Russia\" \"rifiutati\"",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible RUS visa refusal count located."
+    },
+    {
+      "query": "site:esteri.it \"visti\" \"nazionalità\" \"dati aperti\"",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible open citizenship series located."
+    },
+    {
+      "query": "\"Annuario statistico\" \"2016\" \"visti\" MAECI site:esteri.it",
+      "checked_at": "2026-10-27",
+      "outcome": "Working case-sensitive official PDF URL located after archive URL404."
+    },
+    {
+      "query": "\"Annuario statistico\" \"2013\" \"visti\" MAECI site:esteri.it",
+      "checked_at": "2026-10-27",
+      "outcome": "Working lower-case/mae/ official PDF URL located after archive upper-case URL404."
+    },
+    {
+      "query": "\"Annuario statistico\" \"2014\" \"visti\" MAECI site:esteri.it; \"Annuario statistico\" \"2012\" \"visti\" MAECI site:esteri.it",
+      "checked_at": "2026-10-27",
+      "outcome": "No required replacement needed: overlapping2013/2015 editions cover2011–2014."
+    },
+    {
+      "query": "\"visti\" \"nazionalità\" \"DGIT\"; \"MAE-00012\" \"cittadinanza\"",
+      "checked_at": "2026-10-27",
+      "outcome": "PSN lists MAE-00012 administrative visa statistics; no usable RUS x C numeric table located."
+    },
+    {
+      "query": "\"visti\" \"555.015\"; \"visti\" \"497.137\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Secondary Caritas-derived nationality totals surfaced; no primary C/VSU/VT L table located; not included."
+    },
+    {
+      "query": "\"visti rilasciati\" \"nazionalità\" \"Russia\" site:gov.it",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible primary count located."
+    },
+    {
+      "query": "\"visti\" \"nazionalità\" site:integrazionemigranti.gov.it",
+      "checked_at": "2026-10-27",
+      "outcome": "Official visa rules and residence/labour reports; no eligible numeric visa table located."
+    },
+    {
+      "query": "\"cittadini russi\" \"visti\" \"rilasciati\" site:ambmosca.esteri.it",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible count located."
+    },
+    {
+      "query": "\"cittadini russi\" \"visti\" \"rilasciati\" site:consmosca.esteri.it",
+      "checked_at": "2026-10-27",
+      "outcome": "Moscow2017 tourism release located: approximately80% growth only."
+    },
+    {
+      "query": "\"гражданам\" \"виз\" \"выдано\" site:ambmosca.esteri.it; \"гражданам\" \"виз\" \"выдано\" site:consmosca.esteri.it",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible absolute count with citizenship and C located."
+    },
+    {
+      "query": "\"visti\" \"mila\" site:consmosca.esteri.it; \"виз\" \"тысяч\" site:consmosca.esteri.it",
+      "checked_at": "2026-10-27",
+      "outcome": "Moscow2024 notice with118000processed applications2023 located; no citizenship dimension."
+    },
+    {
+      "query": "\"visti\" \"mila\" site:ambmosca.esteri.it; \"виз\" \"тысяч\" site:ambmosca.esteri.it",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible count located."
+    },
+    {
+      "query": "site:consmosca.esteri.it \"visti\" \"2018\"; site:consmosca.esteri.it \"visti\" \"2016\"",
+      "checked_at": "2026-10-27",
+      "outcome": "2018 outsourcing notice found; linked market-study PDF/XLSX return404."
+    },
+    {
+      "query": "site:ambmosca.esteri.it \"visti\" \"rilasciati\" \"2015\"; site:ambmosca.esteri.it \"russi\" \"visti\" \"2014\"",
+      "checked_at": "2026-10-27",
+      "outcome": "No eligible count located."
+    },
+    {
+      "query": "site:conssanpietroburgo.esteri.it \"cittadini russi\" \"visti\" \"rilasciati\"; site:conssanpietroburgo.esteri.it \"виз\" \"выдано\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Visa forms and policy announcements, no eligible count located."
+    },
+    {
+      "query": "site:ambmosca.esteri.it visti; site:ambmosca.esteri.it виз",
+      "checked_at": "2026-10-27",
+      "outcome": "Official embassy pages direct visa matters to Moscow and StPetersburg consulates."
+    }
+  ],
+  "download_failures": [
+    {
+      "edition_label": 2016,
+      "url": "https://www.esteri.it/mae/resource/doc/2016/07/annuario_statistico2016_r_070716.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "edition_label": 2014,
+      "url": "https://www.esteri.it/mae/resource/doc/2015/06/annuario_statistico_2014_-_rev5_4_giugno_2015_web.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "edition_label": 2013,
+      "url": "https://www.esteri.it/MAE/Pubblicazioni/AnnuarioStatistico/2013_Annuario_statistico.pdf",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "edition_label": 2012,
+      "url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2012_capitolo2.pdf",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "additional_unavailable_links": [
+    {
+      "url": "https://consmosca.esteri.it/consolato_mosca/resource/doc/2018/07/dtt_-_market_study_on_visa_processing_final.pdf",
+      "status": "HTTP404",
+      "referrer": "https://consmosca.esteri.it/it/news/dal_consolato/2018/09/prossima-gara-di-aggiudicazione/"
+    },
+    {
+      "url": "https://consmosca.esteri.it/consolato_mosca/resource/doc/2018/07/dtt_-_market_study_supporting_tables.xlsx",
+      "status": "HTTP404",
+      "referrer": "https://consmosca.esteri.it/it/news/dal_consolato/2018/09/prossima-gara-di-aggiudicazione/"
+    }
+  ],
+  "verification": {
+    "primary_sources_only": true,
+    "downloaded_sources_sha256_verified": true,
+    "raw_files_unchanged_after_download": true,
+    "visual_pages_checked": [
+      "maeci_annuario_2010.pdf p87",
+      "maeci_annuario_2020.pdf p111",
+      "maeci_annuario_2026_preliminary.pdf p230"
+    ],
+    "all_17_target_years_have_geographic_context_only": true,
+    "eligible_count": 0,
+    "geographic_context_count": 34,
+    "refusals_inferred_by_subtraction": false,
+    "shared_csv_or_manifests_edited": false
+  },
+  "research_note": "docs/research/eu_expansion_italy.md"
+}

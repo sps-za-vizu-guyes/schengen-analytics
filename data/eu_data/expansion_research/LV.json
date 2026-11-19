@@ -1,0 +1,252 @@
+{
+  "country": "LV",
+  "checked_at": "2026-10-27",
+  "status": "no_new_eligible_citizenship_short_stay_counts",
+  "sources": [
+    {
+      "source_id": "LV-01",
+      "url": "https://www.pmlp.gov.lv/en/visas",
+      "path": "data/eu_data/LV/LV-01.html",
+      "sha256": "1640aae86f3e748adae943b2291a2fd8a8ca1f71eca148beb1c2e8f751bec50d",
+      "scope": "external_chart_pixels_unverified",
+      "methodology": "Official PMLP Visas HTML: published03Sept2021, updated13May2026; external image alt Visa statistics2015to2025. Footnote explicitly includes visa extensions and says extensions onlyC. HTML does not itself provide numerical RUS table; image pixels not verified in this check. Invitations and letters of invitation are separate metrics.",
+      "retrieved_at": "existing_archive"
+    },
+    {
+      "source_id": "LV-EXP-chart-unavailable",
+      "url": "https://www.pmlp.gov.lv/files/pmlp-s3/s3fs-public/styles/100_style/public/gallery_images/Screenshot%202026-05-13%20110803.png?itok=92sXhOKH",
+      "path": null,
+      "sha256": null,
+      "scope": "image_not_retrieved",
+      "methodology": "Parent researcher reports curl HTTP/2 failure and HTTP/1 SSL timeout. No repeated download attempted in this follow-up. No claim that unseen chart lacks RUS; alt text is not numeric evidence.",
+      "access_status": "download_failed_prior_attempts",
+      "checked_at": "2026-10-27"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "gaps_2009_2025": [
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No verified RUS short-stay numeric table; external chart pixels unavailable and extensions are included."
+    }
+  ],
+  "checked_searches": [
+    {
+      "kind": "inherited_parent_research_summary",
+      "query": null,
+      "checked_at": "2026-10-27",
+      "outcome": "Parent researcher searched MFA and data.gov.lv and attempted external chart twice. Follow-up re-read official PMLP HTML and footnote; no image retrieval repeated."
+    }
+  ],
+  "next_action": "PMLP/MFA tabular source by citizenship RUS x short-stay C/LTV x year x outcome, separately flagging extensions, D and invitations. Retrieve image/table via ordinary permitted official access; do not infer data from image alt.",
+  "research_note": "docs/research/eu_expansion_latvia.md",
+  "verification": {
+    "eligible_count": 0,
+    "all_saved_source_hashes_verified": true,
+    "missing_not_zero": true,
+    "shared_manifests_edited": false,
+    "raw_files_modified": false,
+    "refusals_inferred_by_subtraction": false
+  }
+}

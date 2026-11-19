@@ -1,0 +1,110 @@
+{
+  "checked_at": "2026-10-27",
+  "checked_searches": [
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.mt visa Russian applications refused"
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.identita.gov.mt visas statistics nationality Russia"
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.nso.gov.mt visas nationality Russian"
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.mt \"visas\" \"2014\" \"2024\" student"
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.mt \"VIŻI\" \"RUSSI\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.mt \"Russian Federation\" \"visas\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.mt \"21877\" \"Russian\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Papers Laid\" \"21877\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.mt \"Russian Federation\" \"5961\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"21877\" Malta visas students"
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Russian Federation\" \"2014\" \"visas\" \"Malta\" \"21877\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.mt \"studenti\" \"20905\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:parlament.mt \"4667\" \"Visas\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:parlament.mt \"04667.pdf\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:parlament.mt \"21877\""
+    }
+  ],
+  "next_actions": [
+    {
+      "action": "download_required",
+      "document": "P.L.4667, answer to PQ21877",
+      "answer_url": "https://www.parlament.mt/media/131612/pq21877.pdf",
+      "minutes_url": "https://www.parlament.mt/media/131891/20241210_294m_par.pdf",
+      "attachment_url": "https://pq.gov.mt/pqweb.nsf/06d013e9f9ab0283c12568f50054014f/c1257d2e0046dfa1c1258be80056fcab/$FILE/Papers%20Laid%20-%20PQ%2021877.pdf",
+      "scope": "2014–2023 full calendar years and 2024 partial to 29 July; student C and D separate, Russian nationality row; retain revised table instead of old PQ20905",
+      "blocker": "curl HTTP 403 on parlement.mt and pq.gov.mt, including no-www/www and browser user-agent. web tool has indexed answer/minutes but not the table. In-app browser PDF navigation returned blank after about 5 minutes. No further browser attempts.",
+      "external_request_sent": false
+    }
+  ],
+  "download_failures": [
+    {
+      "url": "https://www.parlament.mt/media/131612/pq21877.pdf",
+      "status": "HTTP 403 or original PDF inaccessible"
+    },
+    {
+      "url": "https://www.parlament.mt/media/131891/20241210_294m_par.pdf",
+      "status": "HTTP 403 or original PDF inaccessible"
+    },
+    {
+      "url": "https://pq.gov.mt/pqweb.nsf/06d013e9f9ab0283c12568f50054014f/c1257d2e0046dfa1c1258be80056fcab/$FILE/Papers%20Laid%20-%20PQ%2021877.pdf",
+      "status": "HTTP 403 or original PDF inaccessible"
+    },
+    {
+      "url": "https://parlament.mt/media/130619/04258.pdf",
+      "status": "HTTP 403 or original PDF inaccessible"
+    }
+  ]
+}

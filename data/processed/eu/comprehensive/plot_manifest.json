@@ -1,0 +1,5372 @@
+{
+  "created_on": "2026-10-28",
+  "figures": [
+    {
+      "issuer_country": "AT",
+      "geography_statistic_ids": [
+        "ec-derived-891e3e6c4b8d2de1e0cf",
+        "ec-derived-bd9df30d8630cf33f7fe",
+        "ec-derived-d1427465fb41af57de41",
+        "ec-derived-942408fd69fc5fddaa58",
+        "ec-derived-fbf8af7860de143fa933",
+        "ec-derived-5beeb29bbbf1e6d65381",
+        "ec-derived-743a60eb84537b151e03",
+        "ec-derived-7f4c4ac1ad55bc93ccce",
+        "ec-derived-8f4a93c587c295e213cf",
+        "ec-derived-956cf05be7ae16358217",
+        "ec-derived-4554e6c056678edf8d20",
+        "ec-derived-0d5e7ae066cdbf2cc281",
+        "ec-derived-9bbe6ce1f02f8104cfab",
+        "ec-derived-778ecc9fbbb306f89348",
+        "ec-derived-d3a139c5814f9bcd2b4f",
+        "ec-derived-9d242190f9db641256fb",
+        "ec-derived-8699ca38c4b41c70aa7c",
+        "ec-derived-a1c3862b601a664fd3f2",
+        "ec-derived-55135c80ade82bf6e2e6",
+        "ec-derived-d2fede8e22e6e7d127fb",
+        "ec-derived-1b96192da6ddc0ab78e5",
+        "ec-derived-0686378f320352b17c52",
+        "ec-derived-d099d27b50804246acaf",
+        "ec-derived-c4934480bee96ebe72f1",
+        "ec-derived-58c6887954a67eac6222",
+        "ec-derived-df3bbaa5c2d473726346",
+        "ec-derived-3160b79ed1884c433b05",
+        "ec-derived-5f8c28c5b710519dd11d",
+        "ec-derived-8d067e2d7e0b474c39c3",
+        "ec-derived-cb19189eeb27297f101b",
+        "ec-derived-6e800d25e8e10e82ea8f",
+        "ec-derived-7958c2c4df89223ad71a",
+        "ec-derived-dc47b7dcad4415da9c51",
+        "ec-derived-e4fb5236f74b3cf020da",
+        "ec-derived-cf0ef27f782c95aa18ec",
+        "ec-derived-5f140a5306ac560b5c8c",
+        "ec-derived-211e2de02a6e70dc1f26",
+        "ec-derived-4be024b92ade1c775134",
+        "ec-derived-4b882b4c74dad66678ec",
+        "ec-derived-3febd489a13a5586c015",
+        "ec-derived-b2c4137860dbdd5c3a3b",
+        "ec-derived-d72f42246402077f75e6",
+        "ec-derived-0e1207fdb7306d5f9348",
+        "ec-derived-95cd3fbfca93fd90ac2d",
+        "ec-derived-c7c58a01a053b556343e",
+        "ec-derived-aa47a469ec82aad82f0e",
+        "ec-derived-f31f3aa7c6116e979732",
+        "ec-derived-f5a47656c4553c571544",
+        "ec-derived-ea80aa0391dd8c85ced1"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_AT",
+      "file": "data/processed/eu/comprehensive/figures/country_AT.png",
+      "png_sha256": "7248b8d34a13e45a4cdb81b0510911be810771d349e2b7d8430765b092dae07e"
+    },
+    {
+      "issuer_country": "BE",
+      "geography_statistic_ids": [
+        "ec-derived-81e5dd152d8fa84da5d7",
+        "ec-derived-bb0dd43d60fc92c6135b",
+        "ec-derived-9c1a942c483bfccdbd61",
+        "ec-derived-057b907d05b453d2770e",
+        "ec-derived-ba319c37e560997ed11a",
+        "ec-derived-4d2d0ffa59a1307049a1",
+        "ec-derived-07fa7c126184d1634893",
+        "ec-derived-a6d889c7929813b89dc3",
+        "ec-derived-0e3e1a56309dfa66e359",
+        "ec-derived-dfa4efb1e1cfad782980",
+        "ec-derived-dbcafd6e9821db9ade9c",
+        "ec-derived-e6bbf6223ac02859a406",
+        "ec-derived-caddf4de8c2e10f7c9f8",
+        "ec-derived-62b2c0bae46048a117ec",
+        "ec-derived-a45e98ce6a16a1612448",
+        "ec-derived-5bed49b44a07ad42f536",
+        "ec-derived-db1e9ce0fec45df9bd47",
+        "ec-derived-1dd7e9b3d9f34da2bcf4",
+        "ec-derived-866426589f479ab5840a",
+        "ec-derived-fabcdded9f1965947478",
+        "ec-derived-4a11d91f11795d61e34e",
+        "ec-derived-48d538437fc62d34a40e",
+        "ec-derived-31bb443c483cb426f047",
+        "ec-derived-c74f775f461cbd195ad9",
+        "ec-derived-afde2627e1685cf19835",
+        "ec-derived-d3017e0bfb4af8a327d0",
+        "ec-derived-1744bcd49de1b5e8503a",
+        "ec-derived-de20df0af2d10abe5f1b",
+        "ec-derived-8f9f9d43dfd1dd6ca1b6",
+        "ec-derived-6a33b8550e6b40bc9b1d",
+        "ec-derived-5b82c89ce1f7eb4de44a",
+        "ec-derived-0ee0dc486ed956da98b9",
+        "ec-derived-194d661cb51ec044f6e2",
+        "ec-derived-e2fcb788cbc52ff36755",
+        "ec-derived-6572f2baeddc0e26ac55",
+        "ec-derived-1a02affcda4c42b292eb",
+        "ec-derived-5ed4098af2d2570ce3a8",
+        "ec-derived-8c47d175ee473a1e3045",
+        "ec-derived-5cfb42eca019918b7900",
+        "ec-derived-1cb684c21180814188b5",
+        "ec-derived-db7f529aaa5046a892f9",
+        "ec-derived-df11a1efd7ea60e4a976",
+        "ec-derived-c3edef850f3d3e07f001",
+        "ec-derived-0cecd26c1e57841b90bd",
+        "ec-derived-386f3bb523ec469a1ca6",
+        "ec-derived-98da30c96d37486ede92",
+        "ec-derived-f13f5c01f9fce863844b",
+        "ec-derived-e6b2b796b8cdad02c842",
+        "ec-derived-34f1e1d6308f62d7d0fc"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000469",
+        "obs_000472",
+        "obs_000475",
+        "obs_000478",
+        "obs_000481",
+        "obs_000484",
+        "obs_000487",
+        "obs_000490",
+        "obs_000493",
+        "obs_000496",
+        "obs_000470",
+        "obs_000473",
+        "obs_000476",
+        "obs_000479",
+        "obs_000482",
+        "obs_000485",
+        "obs_000488",
+        "obs_000491",
+        "obs_000494",
+        "obs_000497",
+        "obs_000471",
+        "obs_000474",
+        "obs_000477",
+        "obs_000480",
+        "obs_000483",
+        "obs_000486",
+        "obs_000489",
+        "obs_000492",
+        "obs_000495",
+        "obs_000498"
+      ],
+      "figure_id": "country_BE",
+      "file": "data/processed/eu/comprehensive/figures/country_BE.png",
+      "png_sha256": "6e59ec38904d0df78204255ba56068aadde9135a09bb59be060e1df83672c2a8"
+    },
+    {
+      "issuer_country": "BG",
+      "geography_statistic_ids": [
+        "ec-derived-67f388db0182dc330e8a",
+        "ec-derived-87096b11bd5728edfbd2",
+        "ec-derived-0c9cce8a1a9fa55a1f78",
+        "ec-derived-c5a911d7ce4c5807c1ac"
+      ],
+      "citizenship_observation_ids": [
+        "expand_9d32c6f1792ccf604084"
+      ],
+      "figure_id": "country_BG",
+      "file": "data/processed/eu/comprehensive/figures/country_BG.png",
+      "png_sha256": "9b8ce91b2573a202a4e8277d5d32b0c5fc6df1acda75bfd3ec59882d3d1e6b90"
+    },
+    {
+      "issuer_country": "HU",
+      "geography_statistic_ids": [
+        "ec-derived-a2582151ee43f911142a",
+        "ec-derived-54669a541439209fba1b",
+        "ec-derived-20183b3e4c9ecf23ee37",
+        "ec-derived-a6370886a905ef5e22d2",
+        "ec-derived-ac02aa7c33db1ece0a73",
+        "ec-derived-e8aa44ee41dd779e2cb6",
+        "ec-derived-44590b6e696886e928f4",
+        "ec-derived-0396feacab82136bc6ca",
+        "ec-derived-d96d31cf14fb21ebe435",
+        "ec-derived-5ceef635408eea26846c",
+        "ec-derived-5aff5b70a13171cc80a9",
+        "ec-derived-83ed653613b6cd787824",
+        "ec-derived-321991faa2bfcf778499",
+        "ec-derived-a96c351dcc6dc415da8d",
+        "ec-derived-b1cbb8adf02abb7acbd8",
+        "ec-derived-2f2eb93cd8ebf38ebca9",
+        "ec-derived-1032d0a76c82e1f9bf4d",
+        "ec-derived-f173a805785c26b6c8e6",
+        "ec-derived-deee3a046af19989c86d",
+        "ec-derived-37ea93ef747be69a3637",
+        "ec-derived-e2296e4117c6c9852d85",
+        "ec-derived-62105a65a1c485e61bee",
+        "ec-derived-a3593b7e995213f8e2f4",
+        "ec-derived-41530f43ae3dcaac4b03",
+        "ec-derived-9c690b9ad8324d87bd50",
+        "ec-derived-40f983d0f6cf3df3001f",
+        "ec-derived-ef88ec8ac9a690397df0",
+        "ec-derived-e21f32c6ece516ea1755",
+        "ec-derived-e0b1c70dca214df39131",
+        "ec-derived-5fcc99750f22a7f06790",
+        "ec-derived-1651a6a54d489eafa5ee",
+        "ec-derived-77cd1c24350c435fa28f",
+        "ec-derived-319160cf6295e5dedd88",
+        "ec-derived-11e3efa347e7313089b7",
+        "ec-derived-1f66645fada7e9843e0e",
+        "ec-derived-708742f4eea6506ffbff",
+        "ec-derived-4a7116901ce709ef9f04",
+        "ec-derived-a05aae4386e183b315ec",
+        "ec-derived-fa4950b97db58ae6e269",
+        "ec-derived-b12d10014ac00663090c",
+        "ec-derived-4655e0931114fb75645d",
+        "ec-derived-bca6d140da82d33b3413",
+        "ec-derived-c6bd2c5a5c5a6b766639",
+        "ec-derived-c4700eb8344b069d1af7",
+        "ec-derived-a367cf731272f31e852f",
+        "ec-derived-dce926a879fa02af9b78",
+        "ec-derived-e9e65ebc7233c1ed1ddc",
+        "ec-derived-7468ad2327ac2a9ed3dd",
+        "ec-derived-9de8d7e194f222806b35"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_HU",
+      "file": "data/processed/eu/comprehensive/figures/country_HU.png",
+      "png_sha256": "0214fa9e5945e993ed4a5ae73af228b9a383e1781307706b1d660f55ab8f2722"
+    },
+    {
+      "issuer_country": "DE",
+      "geography_statistic_ids": [
+        "ec-derived-d488acc0e98d9430c9f4",
+        "ec-derived-9230015aec6724641870",
+        "ec-derived-b7326723febf66835dec",
+        "ec-derived-67b73f09c32056eb69ac",
+        "ec-derived-8826168b555e2a25cb98",
+        "ec-derived-b16314c2680653f3a734",
+        "ec-derived-9b5bf5dd35ad0e205ec7",
+        "ec-derived-1188e96f2effc3b130a8",
+        "ec-derived-2fc73ed6395092134248",
+        "ec-derived-0dbcb99ee73cfc0b43f4",
+        "ec-derived-5b664ffe70d1cf83f84a",
+        "ec-derived-3057b412f1bbab734855",
+        "ec-derived-7360d0eed869efa47aad",
+        "ec-derived-ed01bb33877117d00af6",
+        "ec-derived-8239d9ea175e016c8c85",
+        "ec-derived-68585488df77978afc77",
+        "ec-derived-f21e6a041ad3fbce5fbf",
+        "ec-derived-1dfb42cc3475db6ff2a4",
+        "ec-derived-0a904790b20a3065ae3e",
+        "ec-derived-4eaad99d1e2fc2a2e112",
+        "ec-derived-4cbc9e52dd5fa0b5b571",
+        "ec-derived-429e03dc47d291980e46",
+        "ec-derived-fd49af219a2ad2422636",
+        "ec-derived-390dbe3f1e8c07e70f18",
+        "ec-derived-236d34b964cc142f2367",
+        "ec-derived-889b0547d5900b2b7b52",
+        "ec-derived-040cf2ea042cfd7b1030",
+        "ec-derived-5b9f29b87b7b3df50351",
+        "ec-derived-9cba47986b79582c3b5a",
+        "ec-derived-e002f3f063586cb56385",
+        "ec-derived-8782f15832b2b126a19d",
+        "ec-derived-f1d1fab9f6a58500ec02",
+        "ec-derived-e2846a53f83749f9a73b",
+        "ec-derived-036362391fa57cf2d440",
+        "ec-derived-32c35c7b0da5a09bb98d",
+        "ec-derived-f3762f53a18dff045322",
+        "ec-derived-633c1a42797d11eabc92",
+        "ec-derived-e4b8b05068ebc4ac6554",
+        "ec-derived-d3db2e7ef2db1471b084",
+        "ec-derived-b0bf59089830f83a1c53",
+        "ec-derived-4ed79f3619e567fd3d10",
+        "ec-derived-3ecaf611e817dfb65557",
+        "ec-derived-7a6e5aa8dedc40dfcaa2",
+        "ec-derived-6998ea6bc868b325c5e9",
+        "ec-derived-f3326258344b66239763",
+        "ec-derived-09a80fb5e402a2901282",
+        "ec-derived-17cfa55890ae5fb26cc5",
+        "ec-derived-3213c80642412df9cc8d"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000584"
+      ],
+      "figure_id": "country_DE",
+      "file": "data/processed/eu/comprehensive/figures/country_DE.png",
+      "png_sha256": "045967a681fd57ee1aac83439982f531c5b53405dbce31b4835f1fc9dbae1fd8"
+    },
+    {
+      "issuer_country": "GR",
+      "geography_statistic_ids": [
+        "ec-derived-f7fb82867db398b74554",
+        "ec-derived-0d75e2be824f4277166f",
+        "ec-derived-97f5f8439e9926662e56",
+        "ec-derived-cd17637e513f14374841",
+        "ec-derived-5052d6c9ae22346a2f66",
+        "ec-derived-8440d1b3588900dbe4c2",
+        "ec-derived-4ad6621933c382d33824",
+        "ec-derived-9eafdafde1b4ca88b4b3",
+        "ec-derived-5588377623e900d8c96b",
+        "ec-derived-85d51b39a220a47eefc8",
+        "ec-derived-8fd27916cc721ae6b083",
+        "ec-derived-17ed45814fb05cefe116",
+        "ec-derived-809eb3ffcdfa884cae96",
+        "ec-derived-ae121f0837ab14a7af7b",
+        "ec-derived-b83dac33fa3894968147",
+        "ec-derived-43f4b39dd6cd98716f59",
+        "ec-derived-31b9ab69427f65fca292",
+        "ec-derived-23321b2e9fbf5335733c",
+        "ec-derived-6440d7660dfc18cf03ec",
+        "ec-derived-772fc50567915f1cb84a",
+        "ec-derived-6d1fff80cfdc8f7742ad",
+        "ec-derived-a67c7006f27faf1fdbad",
+        "ec-derived-f311e75a9722feea231e",
+        "ec-derived-966f312073e105bfed93",
+        "ec-derived-86dea53615ab887d4f97",
+        "ec-derived-70fd177ded7b4c99ce91",
+        "ec-derived-e879ecc9fe006372823c",
+        "ec-derived-6ee239ce4f058c213575",
+        "ec-derived-69e24a4aa6141981cf69",
+        "ec-derived-faf9ba7ad5977d9cb443",
+        "ec-derived-d5e4c286d6e239dcd2ba",
+        "ec-derived-d7934c20c8846273e2b2",
+        "ec-derived-df4116ed9aa3fc0fe3dd",
+        "ec-derived-fd58ebfb191e3a88641a",
+        "ec-derived-0a667638d778785e5f56",
+        "ec-derived-85fcc8a07a0b0b9d6718",
+        "ec-derived-f6a3b9af00f432014a1e",
+        "ec-derived-4b3754f671ded00ced94",
+        "ec-derived-5c8a856068daffa79a0d",
+        "ec-derived-c6de90c53008b0a638f4",
+        "ec-derived-4230c28f2767ee02a591",
+        "ec-derived-d40a888eb2c365e96911",
+        "ec-derived-5b2c1d4607218d5b4afe",
+        "ec-derived-946095dbf55be6b3f643",
+        "ec-derived-9b5fdde3d8e694e82aa9",
+        "ec-derived-d34740363efaf862e9da",
+        "ec-derived-d02eb5205ce37c53c719",
+        "ec-derived-9b53d0f2dd683aaec5ad",
+        "ec-derived-2a421712ec50b49a2ca2"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_GR",
+      "file": "data/processed/eu/comprehensive/figures/country_GR.png",
+      "png_sha256": "b0747fb84c66af86d45cfb55677bb4df769ab1bbcdb8f69975e891391c57ea8e"
+    },
+    {
+      "issuer_country": "DK",
+      "geography_statistic_ids": [
+        "ec-derived-abf0bff4d82a1b68537d",
+        "ec-derived-a2c86f401465ac31c26f",
+        "ec-derived-aa95244c93e5995f5d67",
+        "ec-derived-86470f561a2f4edcb31c",
+        "ec-derived-1c1cc6a696f4e061f250",
+        "ec-derived-e0b12c5e709fc15db5b8",
+        "ec-derived-5af66016da28251f4c8f",
+        "ec-derived-d660865db78de59ab3db",
+        "ec-derived-8beac564a9383b69083e",
+        "ec-derived-b2bcb8c70411b4f189ec",
+        "ec-derived-38db0644217c02c0df98",
+        "ec-derived-a616588808acdf8f5e34",
+        "ec-derived-a6c57f3f7518f237aa6d",
+        "ec-derived-2bd49fa4a3485c356ff1",
+        "ec-derived-e84301691577547991ac",
+        "ec-derived-70d5bde13d3661ad05e8",
+        "ec-derived-31942cd6eb1e5f454c40",
+        "ec-derived-0c1fbc684f5c0a149504",
+        "ec-derived-0802aeb9e78e7ebc6585",
+        "ec-derived-afbaeffb04541a1803d3",
+        "ec-derived-be9c026ba7b59b0c7edc",
+        "ec-derived-0b9812bba69bcb8463a2",
+        "ec-derived-c15614c3e69536ebc9f4",
+        "ec-derived-eb2661b08c5ae8070f2b",
+        "ec-derived-d4343e4b6c87a88d9f92",
+        "ec-derived-3f0fd5c377ca45067f94",
+        "ec-derived-959af06f7f035e780c7f",
+        "ec-derived-9fc06754fe74045e4808",
+        "ec-derived-48d9aef2d636ea68f801",
+        "ec-derived-1a6295c1bb350fcf2e59",
+        "ec-derived-52ad0091e03d8517c63a",
+        "ec-derived-6a113ad848f2a432623f",
+        "ec-derived-8ae18a6d458bc3583114",
+        "ec-derived-996276a476942d23d8e7",
+        "ec-derived-f5c9a04eaf995462706b",
+        "ec-derived-cf25dc21e9ec2dfa43d4",
+        "ec-derived-8136d3fb79baf7e8fb6d",
+        "ec-derived-3a682b3c2860a0027815",
+        "ec-derived-ac19c470dc3e62a4feb5",
+        "ec-derived-3d023e3f11314cd93471"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000585",
+        "obs_000586"
+      ],
+      "figure_id": "country_DK",
+      "file": "data/processed/eu/comprehensive/figures/country_DK.png",
+      "png_sha256": "3cfc6cd3840ec237d865e3a7eeb1383e28c2504a91a3d96bae00c58a25fc7b53"
+    },
+    {
+      "issuer_country": "IS",
+      "geography_statistic_ids": [
+        "ec-derived-0f54be1368f72ce36489",
+        "ec-derived-4e8cd6ae02300225a5e9",
+        "ec-derived-71460f2ddd1e281ddea2",
+        "ec-derived-6ac2416bb1fcb12284b3",
+        "ec-derived-277e413d5244527fd5b5",
+        "ec-derived-5c30e183c4ba15f755f7",
+        "ec-derived-dd0b8db989c1fca477ce",
+        "ec-derived-11a32ad4efaf0083e5a5",
+        "ec-derived-3e8f2e76765a2bcc3288",
+        "ec-derived-edb1fff67fa9f045800b",
+        "ec-derived-b08c67fee8d65545e1a1",
+        "ec-derived-9dd0aad95c514118e3aa",
+        "ec-derived-8cf65935ccf3cd60cc8a",
+        "ec-derived-f50754aee63d562e81d3",
+        "ec-derived-eea60282b8caaccc650f",
+        "ec-derived-2efd96d2e8cd5a45689f",
+        "ec-derived-c9f4fba4b451a96ce5b1",
+        "ec-derived-092800faa1542793bf0b",
+        "ec-derived-6c3df511d2f79e451585",
+        "ec-derived-6d30c11dea43ee2d409c",
+        "ec-derived-293854c4974c68138e81",
+        "ec-derived-bf100250ec0f8f5d38a9",
+        "ec-derived-12a9005547231ae33c5c",
+        "ec-derived-470e1b122a6761031982",
+        "ec-derived-406aac113fe4b877908e",
+        "ec-derived-8377482bac5ab34be933",
+        "ec-derived-dfa75da67161dfd89427",
+        "ec-derived-3a396b47b3689a95a783",
+        "ec-derived-5a5a5c50b8876f4165e8",
+        "ec-derived-faf3258311100668e5d2",
+        "ec-derived-c80d9acc4b23a325c3a4",
+        "ec-derived-f0162a73765c23c2f04f",
+        "ec-derived-71daa4e165e1abb59883"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_IS",
+      "file": "data/processed/eu/comprehensive/figures/country_IS.png",
+      "png_sha256": "f3308df8b98c5065941cd7eb6766014746de69dbafb518fd890eb5b218f6cdd8"
+    },
+    {
+      "issuer_country": "ES",
+      "geography_statistic_ids": [
+        "ec-derived-c7a2350c3a7505f7e363",
+        "ec-derived-b7b7b581ecd2fb6a2b76",
+        "ec-derived-898aa7bafedf3b6ee241",
+        "ec-derived-1a413066809f641e5acd",
+        "ec-derived-89cda4d2498f7828f1bc",
+        "ec-derived-6ea97f51139d48ac1f72",
+        "ec-derived-f6eff1a291af127ebdaa",
+        "ec-derived-d4e9308876bccb15d4e2",
+        "ec-derived-1940aa95e68f05f151da",
+        "ec-derived-7afeeeacedae53881b12",
+        "ec-derived-6e5606f2ef9c179e52ca",
+        "ec-derived-71d965393446feaca6af",
+        "ec-derived-6f8a3cca31e81270d515",
+        "ec-derived-b1b69e77e806d9d6c01e",
+        "ec-derived-47eb76614ac74084fbc3",
+        "ec-derived-0a674a72f8619854623d",
+        "ec-derived-1541b73922615ba5bf02",
+        "ec-derived-c5b53fc9e45dbc5fa01e",
+        "ec-derived-8b406b0d1ef742d3f4d0",
+        "ec-derived-f6db4e809df1bdc890b3",
+        "ec-derived-c154493edb0fe481e9dd",
+        "ec-derived-e6d88655a0d03e1cd1a0",
+        "ec-derived-eb9829ab7518f152f534",
+        "ec-derived-3ee9e2a9f422e389b207",
+        "ec-derived-a3a5310b6dba1ae2a264",
+        "ec-derived-0f213ba6de240c9197d6",
+        "ec-derived-75ac6df8be245c01e96b",
+        "ec-derived-f890946b249a9dedb260",
+        "ec-derived-17983b343e0367fc9279",
+        "ec-derived-b29e71a7431499045bed",
+        "ec-derived-76eb1f0dfeab6e7a44d8",
+        "ec-derived-6875b8f8d39253e411de",
+        "ec-derived-80c83a0a609205798557",
+        "ec-derived-b72ebc9d1097b9667818",
+        "ec-derived-35e806264cdddf133ed5",
+        "ec-derived-bffd8dfc979c4e43dae1",
+        "ec-derived-56428913cd6f2c823bc2",
+        "ec-derived-e5438711e90142507783",
+        "ec-derived-2513fb9b7cba335f1d17",
+        "ec-derived-62edea3acf4c013d3b58",
+        "ec-derived-14220a1d7cdb8151fe2e",
+        "ec-derived-42da652da938d4e27a15",
+        "ec-derived-4bc34718253791780eb2",
+        "ec-derived-3bb7e8daf6c383f5f340",
+        "ec-derived-ff2980fad058f2b8dfc4",
+        "ec-derived-278ade4b98b64e314725",
+        "ec-derived-35ed680cb8f7fc8ac82d",
+        "ec-derived-0339c6be0d7e7e6ebe83",
+        "ec-derived-38c70837e336c4d05636"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000594",
+        "obs_000598",
+        "obs_000602",
+        "obs_000606",
+        "obs_000610",
+        "obs_000614",
+        "obs_000618",
+        "obs_000622",
+        "obs_000626",
+        "obs_000630",
+        "obs_000634",
+        "obs_000638",
+        "obs_000642",
+        "obs_000646",
+        "obs_000650",
+        "obs_000654"
+      ],
+      "figure_id": "country_ES",
+      "file": "data/processed/eu/comprehensive/figures/country_ES.png",
+      "png_sha256": "f7afba4d5f9310c19272f65d73e0f2fee67a0cec2736902166de945686c22476"
+    },
+    {
+      "issuer_country": "IT",
+      "geography_statistic_ids": [
+        "ec-derived-dc7226ef72682529a0cd",
+        "ec-derived-ecd1b635cba4d1b96b0e",
+        "ec-derived-363f1f27caa9223edb0c",
+        "ec-derived-249f90509e7a2c2a36c3",
+        "ec-derived-28e2a401d07b6a36fb54",
+        "ec-derived-e0ee6d5c7431a81c5387",
+        "ec-derived-939879959e72cdcdcdb2",
+        "ec-derived-fec754b086aa8639cede",
+        "ec-derived-bea4429bb420de47168e",
+        "ec-derived-6430cbabdbaa8921dd23",
+        "ec-derived-bfb45b6f6dd4cb27c8df",
+        "ec-derived-3b15f36fd12f86bc4e24",
+        "ec-derived-51870e9eca17ce393eab",
+        "ec-derived-994450959bf749c39f5c",
+        "ec-derived-1d13e5120d8753e008b2",
+        "ec-derived-c4b177102f2ab999f0b6",
+        "ec-derived-e03789698c716452c4dc",
+        "ec-derived-fb75bfb27a9069a1005b",
+        "ec-derived-168766254c653bcb0e63",
+        "ec-derived-74ce00c6a89254a86d7c",
+        "ec-derived-3cb49117f2b61bd39cf7",
+        "ec-derived-adad75835cfd2f9d3328",
+        "ec-derived-13914ebbfb134ac8b800",
+        "ec-derived-2993320b2d312d654b5e",
+        "ec-derived-f08e74d0458c7d0d438c",
+        "ec-derived-6fe8af05c2fa053751b7",
+        "ec-derived-07cc8a26802731b019d2",
+        "ec-derived-6124f0e5a7a78f91a082",
+        "ec-derived-b3a73f6e96d68b40f012",
+        "ec-derived-f03b6adfeca67b46f8c1",
+        "ec-derived-c5a86676f2a3af351a9f",
+        "ec-derived-2340a23a64d936398c03",
+        "ec-derived-f7565fd9a4c11c5123c8",
+        "ec-derived-03d02ef1d4b1339e969b",
+        "ec-derived-b57c41c1975a4f3b2825",
+        "ec-derived-5733fb7c7d9238235c25",
+        "ec-derived-ba3aa56905cc0f50db14",
+        "ec-derived-a39406e025e33a27eed1",
+        "ec-derived-e8b911b1f6bfdaf691dc",
+        "ec-derived-197c8f39c860720ceaa0",
+        "ec-derived-b1c37e20e4c6913cdfce",
+        "ec-derived-3650a4dd38ed6b63ec0e",
+        "ec-derived-797192b3f02a494adb3f",
+        "ec-derived-29ef6a5e392d2bc6be80",
+        "ec-derived-14323ae56cdd5b1e52e2",
+        "ec-derived-b5c5cf1cc26aa25fd72d",
+        "ec-derived-84af005a068166635eb5",
+        "ec-derived-a0e2dc6a225be57187ec",
+        "ec-derived-829dfc84e13d2b15f025"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_IT",
+      "file": "data/processed/eu/comprehensive/figures/country_IT.png",
+      "png_sha256": "5d8accfa9347adacccc485a9dd12c9845c4961462783e9c65504977354c9ceed"
+    },
+    {
+      "issuer_country": "LV",
+      "geography_statistic_ids": [
+        "ec-derived-049d3b29b2d38db4a576",
+        "ec-derived-43c036311b506e64428c",
+        "ec-derived-3bbb3b9fe4afe6f9bb85",
+        "ec-derived-ad06d98a3c9a4218e6c4",
+        "ec-derived-9328a633fe2e3560cbcd",
+        "ec-derived-0f52b72f096fe7a1620a",
+        "ec-derived-43c66249d9cad30a341b",
+        "ec-derived-192bea2ed5eb72a5c1ab",
+        "ec-derived-b999f3b470e7c2482889",
+        "ec-derived-887216292d6aeba73d17",
+        "ec-derived-9e4f0ecad1e71a49b636",
+        "ec-derived-402ef11061a3b66d51f2",
+        "ec-derived-64a546130c3ac2730519",
+        "ec-derived-30e64ef2174d901c29df",
+        "ec-derived-d3ff074994436e5a0a0a",
+        "ec-derived-59838de08143167da4f5",
+        "ec-derived-8bcf6cc4bce735e40c0f",
+        "ec-derived-eb581f1910ce5747cd34",
+        "ec-derived-ea1cf6b606bb1654f7d3",
+        "ec-derived-4c333a7cdff00935392b",
+        "ec-derived-4bbe2f5a4964fab8365c",
+        "ec-derived-aca9cc195428a209b2a3",
+        "ec-derived-528b4928dae3f6ef3791",
+        "ec-derived-b1a64f06a71787d17a0e",
+        "ec-derived-8e8fa782db4e2cf11a39",
+        "ec-derived-a8703e8060bf31838307",
+        "ec-derived-f2e68d7cfd397b67003a",
+        "ec-derived-11efe890615e321b868e",
+        "ec-derived-7fe587282edda61edbde",
+        "ec-derived-eb374e2604523822caa0",
+        "ec-derived-5940a13150d9702d465f",
+        "ec-derived-72884ca6e0c480bdbefe",
+        "ec-derived-2253908a964baae1ccc9",
+        "ec-derived-8660b542422923eb6641",
+        "ec-derived-e79aa395331e509a6e5a",
+        "ec-derived-9b63aae2a9dde3cb09a2",
+        "ec-derived-cb93ead85d238692f426",
+        "ec-derived-fbc3f4d08f0e9bbe14c0",
+        "ec-derived-2273609046df4081763d",
+        "ec-derived-ac5ceaeee4a9e33ec734",
+        "ec-derived-6d1d7137c0b4e8dd70f8",
+        "ec-derived-0fe10f3c32ec501a1aef",
+        "ec-derived-46c365f52006663534f8",
+        "ec-derived-d9670a4479d16dcb4839",
+        "ec-derived-cf0ac694f7d36efab47a",
+        "ec-derived-f52c06cd07e758a7c8e6",
+        "ec-derived-b3c96511717d110630de",
+        "ec-derived-e9cba8d378632bd78de5"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_LV",
+      "file": "data/processed/eu/comprehensive/figures/country_LV.png",
+      "png_sha256": "c823ccdf1addb593ce9c9203f0e297bce1d3cfc0adfc67da560735bcd01bbf00"
+    },
+    {
+      "issuer_country": "LT",
+      "geography_statistic_ids": [
+        "ec-derived-dd58806789b8d63cefeb",
+        "ec-derived-d52f51a668d0e2615c4f",
+        "ec-derived-9d5d809af5e3b903831e",
+        "ec-derived-55921eb657aa9553d641",
+        "ec-derived-af78b23e465829e10fe4",
+        "ec-derived-54345bc0483313f5eda8",
+        "ec-derived-8b4cbbe0108aea7fda9e",
+        "ec-derived-8f2b96a44bec9bd6e609",
+        "ec-derived-6b87c59479ad21642800",
+        "ec-derived-6258ec5f05af1738ad93",
+        "ec-derived-8ec5197d5b483adc4e0b",
+        "ec-derived-62d9f508cef301472681",
+        "ec-derived-6ca44cf6e34447c6766e",
+        "ec-derived-cc875b8b24103a84aa56",
+        "ec-derived-475088087a2cc6936926",
+        "ec-derived-4abcef7a53906f26ea2f",
+        "ec-derived-d23f8e8c1a1b41b0fbe9",
+        "ec-derived-99e6aebe5f689581c5ca",
+        "ec-derived-4d5c096ddb9e2b8c69e7",
+        "ec-derived-c6f977c0e2d839d054f4",
+        "ec-derived-6e555b3586bbecaa55eb",
+        "ec-derived-d60f2338c80a0bba9bfe",
+        "ec-derived-548d3ef0279ad9e2dc0d",
+        "ec-derived-c17fc52e70db7910ee40",
+        "ec-derived-95696e9e7862b5b5eb98",
+        "ec-derived-141e22f9b68da6ba025d",
+        "ec-derived-afabe740593eb573adaf",
+        "ec-derived-7eb249a25027c779cef9",
+        "ec-derived-ef3ed501a3893406b59c",
+        "ec-derived-3b5e49a9cdd9c73ef6ab",
+        "ec-derived-698ac6a475047dd64e12",
+        "ec-derived-7bde72ee092088fcd8af",
+        "ec-derived-f9a981135e011c4e4c45",
+        "ec-derived-658adc92c5e334489ad5",
+        "ec-derived-1825f5bc4cceece43cd9",
+        "ec-derived-299f009ec248db08792c",
+        "ec-derived-353abadc7a07377a06f3",
+        "ec-derived-4c213b0a1c1f86f3614e",
+        "ec-derived-2c26b49fceee539d4796",
+        "ec-derived-2a8d82d4cad1f8460ecb",
+        "ec-derived-78c5424514e12da2534d",
+        "ec-derived-e919634577586d75a6cd",
+        "ec-derived-b041d9d8789e11613e09",
+        "ec-derived-8e2be35651a7f9e074be",
+        "ec-derived-cb4b3abfaaa8737a7b0c",
+        "ec-derived-8264ecba481132fbaaf4",
+        "ec-derived-6cb608c9fdbcb3c2b520",
+        "ec-derived-42ebf9df6c372752a3ce"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000684",
+        "obs_000685",
+        "obs_000686"
+      ],
+      "figure_id": "country_LT",
+      "file": "data/processed/eu/comprehensive/figures/country_LT.png",
+      "png_sha256": "dd75852e0edbb185376c39c0ef332a618f9569a236696bdef9379383d21bd06b"
+    },
+    {
+      "issuer_country": "LI",
+      "geography_statistic_ids": [],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_LI",
+      "file": "data/processed/eu/comprehensive/figures/country_LI.png",
+      "png_sha256": "8f2f58d9f5ccdbd73539931b2828a6d016f2bb33156253e4661adbabb5ea1819"
+    },
+    {
+      "issuer_country": "LU",
+      "geography_statistic_ids": [
+        "ec-derived-4f09250f92189167514d",
+        "ec-derived-c3b63984511cf59b6653",
+        "ec-derived-e90bc4e6e36cf2f7c656",
+        "ec-derived-d2bc88fd3632be6664fd",
+        "ec-derived-c5e72cbe32f131190616",
+        "ec-derived-a26492b28195b38c22f1",
+        "ec-derived-986a3a6523f47cf565bc",
+        "ec-derived-e46c9aebfeebca1188ac",
+        "ec-derived-001effa85a08fc9e081c",
+        "ec-derived-0475fa08dd3606b840c0",
+        "ec-derived-b4c99fa598faf20f5079",
+        "ec-derived-096b90a04e35f11396e7",
+        "ec-derived-c9e9c61660a170b4fad2",
+        "ec-derived-6c9c05aed1c19c4314c1",
+        "ec-derived-2c33cb433eab01a6a2a6",
+        "ec-derived-26c16b5b79e84c904b9b",
+        "ec-derived-bcb8687ec8c91444589d",
+        "ec-derived-699f1143183fb674ebf3",
+        "ec-derived-a143d4da16fe2beef301",
+        "ec-derived-93c5302bcf84e99630b8",
+        "ec-derived-8b9f4b5a254943b38ef0",
+        "ec-derived-acb8b7777293a1d17d87",
+        "ec-derived-7a4fb5284adbd2cadd89",
+        "ec-derived-7af60e47e8b03446fb8d",
+        "ec-derived-25e260ad4bf12f28a93d",
+        "ec-derived-92a1204b386d03596b6b",
+        "ec-derived-56694ad6dad8927b84a4",
+        "ec-derived-b1c64b1a173ff4b1c417",
+        "ec-derived-37d284c6915f2927296b",
+        "ec-derived-3dcbfb80398c5a759aea",
+        "ec-derived-16992bb9d2e273177434",
+        "ec-derived-797ac15983ae28150a56",
+        "ec-derived-ed6544a710843fe45f9a",
+        "ec-derived-6a14436a441e16c585c6",
+        "ec-derived-8ed6d040a1a2833ff6e9",
+        "ec-derived-6ce0aeeec6a448c1efc2",
+        "ec-derived-12103256bf05af8206e7",
+        "ec-derived-e62f026a30624590626e",
+        "ec-derived-afe3b704541ebae842a2",
+        "ec-derived-7fbe6edc09e18e9f7e98",
+        "ec-derived-b930fa4312bfce0659a1",
+        "ec-derived-94b4b864a4054b0cc5ea",
+        "ec-derived-c5518f92ecd29349f2be",
+        "ec-derived-2cccb29295ea327667a2",
+        "ec-derived-3dd5de933cf9896d71fd",
+        "ec-derived-16ad6e8824a66c2b044f",
+        "ec-derived-3c0cf513290ac610fc93",
+        "ec-derived-f89d2c615ccf565fb5bf",
+        "ec-derived-f212d90c30992fbebd7c"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_LU",
+      "file": "data/processed/eu/comprehensive/figures/country_LU.png",
+      "png_sha256": "f8b947e09b7da5fccb10bfb45e54afebee71daefbcfcc7b858491fe787c4f3e4"
+    },
+    {
+      "issuer_country": "MT",
+      "geography_statistic_ids": [
+        "ec-derived-a66515455974e57442a4",
+        "ec-derived-c0fd84e63df301fd0f4d",
+        "ec-derived-322012f6d312c8655583",
+        "ec-derived-9471dffbb6be794e9f48",
+        "ec-derived-112bc1de0e4e2ac490c8",
+        "ec-derived-7768e875ceef68d4d389",
+        "ec-derived-1a59815d033aab82a48e",
+        "ec-derived-c36a6fc2f154bd0a7630",
+        "ec-derived-ebdfcc965b86665db358",
+        "ec-derived-2f409ab18b446053ead7",
+        "ec-derived-5d44caf7bea887100c36",
+        "ec-derived-f8ce15a62e58f0cf8c4d",
+        "ec-derived-8f9f32a9103a36ce08db",
+        "ec-derived-f12aeedabf0f4fcb1744",
+        "ec-derived-220f57dce6b9d568cb73",
+        "ec-derived-2b3146cc226e18bdc3f2",
+        "ec-derived-4b9ca8809815dd89ca1e",
+        "ec-derived-18c74e3c5aa4353f0e3c",
+        "ec-derived-d07f5d0b438a6ce58b5d",
+        "ec-derived-2e96bc7a49e330a872bd",
+        "ec-derived-09cac396289b38df57f5",
+        "ec-derived-ebf92c001d3fe04922e9",
+        "ec-derived-d8d967a86605851ac66b",
+        "ec-derived-04d932aff94b42521703",
+        "ec-derived-4676432a386bf6f21423",
+        "ec-derived-20d76e9f9b9135861fef",
+        "ec-derived-185b89fe3471fbc1eacc",
+        "ec-derived-07519bf72c16ca6f31b0",
+        "ec-derived-75d2dbbdf93d1038ba9a",
+        "ec-derived-1139057e656936ad4cab",
+        "ec-derived-bb193ea65d58c9a94b30",
+        "ec-derived-4a3131b5cdc8c5c750a6",
+        "ec-derived-f4dab91e7f4b185a0eb4",
+        "ec-derived-0cddafaf05b05f0f375a",
+        "ec-derived-a90d63d4b0776f051dda",
+        "ec-derived-a37245fd562ef69cfad7",
+        "ec-derived-e39d8b001373410d1ffe",
+        "ec-derived-c71fa6f9625e37cd4666",
+        "ec-derived-3739347f8af4db2b3fee",
+        "ec-derived-8ce21605b5631da78430",
+        "ec-derived-84943e59b1886b46139b",
+        "ec-derived-6cab580524ed69db5c31",
+        "ec-derived-eb8b03b8b4ad974530af",
+        "ec-derived-ceacee8105221df49eba",
+        "ec-derived-e2caaae942319230e660",
+        "ec-derived-59ff8d62a014b2adb17f",
+        "ec-derived-209dc67683350ab82f89",
+        "ec-derived-a7c0dad9a4d6c8ea6c08",
+        "ec-derived-43844e49ec504f2f9622"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_MT",
+      "file": "data/processed/eu/comprehensive/figures/country_MT.png",
+      "png_sha256": "46c239e9f0d5aed046a3c79c552becfe3f6cdc55615af18e353736ac7724d143"
+    },
+    {
+      "issuer_country": "NL",
+      "geography_statistic_ids": [
+        "ec-derived-3624d34ccc612c59feda",
+        "ec-derived-e1944bcb548a9e462e17",
+        "ec-derived-77d74d8a681fc743fbe2",
+        "ec-derived-f0ab7ee4cd26f6264a11",
+        "ec-derived-ff75908f1afab8e796e3",
+        "ec-derived-e7c1aa2045a21ef30c9a",
+        "ec-derived-2fa5da0eb25cc5e53bb9",
+        "ec-derived-458a680f1a2f6a32697e",
+        "ec-derived-9c9aab78c2d69cd29c31",
+        "ec-derived-3a0e048e727feb265f63",
+        "ec-derived-123ce2d05b19de1d3732",
+        "ec-derived-204101963f7dd84b1d98",
+        "ec-derived-62d672632e884275b5e5",
+        "ec-derived-fea5079f294ffc49cfed",
+        "ec-derived-8e10f940a8308cc33273",
+        "ec-derived-3147d3a48e6b81e06ae5",
+        "ec-derived-0063202028cf856c3780",
+        "ec-derived-566cfd5547106aff6b6a",
+        "ec-derived-b0752d0ab2ab7ecbb6bb",
+        "ec-derived-c369d2439136ed0a8527",
+        "ec-derived-db1658388f054ff424b4",
+        "ec-derived-93d60f637d8dbfb11a36",
+        "ec-derived-80ba1f221b3d0bf236f6",
+        "ec-derived-e294fb65d6747ca7c99e",
+        "ec-derived-13fac526d657a43b8b20",
+        "ec-derived-9379ec3a150ba63b5115",
+        "ec-derived-c84d85082cf53032192f",
+        "ec-derived-86e822cbe6019833b54f",
+        "ec-derived-eee26d178fd65cf5f907",
+        "ec-derived-c494e5b2a3d713bdfcbf",
+        "ec-derived-c1410d9128025c4e2d5d",
+        "ec-derived-907bbd9476ddb28d0864",
+        "ec-derived-2c44be81e485b64e863e",
+        "ec-derived-b138040bf3c48eaea760",
+        "ec-derived-36b33adb4e9e8016b014",
+        "ec-derived-cc22bcadaf43597284cf",
+        "ec-derived-918337baf48746d0b07a",
+        "ec-derived-12d7fad3897ee606bedb",
+        "ec-derived-cec10837f022869e026c",
+        "ec-derived-a2c807a275482de5bb13",
+        "ec-derived-df8d88ed3521d5ae2900",
+        "ec-derived-5401c33001304492a3af",
+        "ec-derived-db4058b64cb78738ef62",
+        "ec-derived-470b904d459a849fe5e4",
+        "ec-derived-61e471f0d197f9be7588",
+        "ec-derived-7603f74085663cf8cc87",
+        "ec-derived-dfdc473b9e92205c761e",
+        "ec-derived-72b80559d75ce7ab7371",
+        "ec-derived-851f31a19b140a6388fe"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000691"
+      ],
+      "figure_id": "country_NL",
+      "file": "data/processed/eu/comprehensive/figures/country_NL.png",
+      "png_sha256": "a95096b2b9b188b926ae535dcae4e624834f098756814c6f5202e31a110db9c0"
+    },
+    {
+      "issuer_country": "NO",
+      "geography_statistic_ids": [
+        "ec-derived-59ed51e17bdca8b3abab",
+        "ec-derived-f0d84ba5dea3c07fc9b8",
+        "ec-derived-d490d2f677e2de26d576",
+        "ec-derived-85df4ff54055fd3067e1",
+        "ec-derived-418a4644137a56b6037e",
+        "ec-derived-1f7b59765f382b7874ce",
+        "ec-derived-3ec0e0ad2b8299bdfdee",
+        "ec-derived-201b5ce1bdc3a98e398f",
+        "ec-derived-36eb5ed47ec8cc6fc7bc",
+        "ec-derived-7bdde3c9b28a0666303c",
+        "ec-derived-275659ac9b385d8f02f5",
+        "ec-derived-01e081d56eb61172b40a",
+        "ec-derived-8b49f8e4a7d8e6342cda",
+        "ec-derived-9f6bf917e3ea26eb51a5",
+        "ec-derived-ef519220154ff62ae29a",
+        "ec-derived-ca0e156497f5a1b1afb7",
+        "ec-derived-377418721f6d4e7267f7",
+        "ec-derived-dd3627a1307211938ac6",
+        "ec-derived-78a9e3aba51cb320fc5b",
+        "ec-derived-b4baf8f51733ed721067",
+        "ec-derived-3ee38f345a753e89fea6",
+        "ec-derived-f8dbbf49494bb166828a",
+        "ec-derived-adf468a18590121bde32",
+        "ec-derived-924f8f277e4e768532c9",
+        "ec-derived-416468da4da43756f96f",
+        "ec-derived-deb761d368d93680b8cd",
+        "ec-derived-a93c9e8d661cc1ab846d",
+        "ec-derived-0d06d29d220dcd593a88",
+        "ec-derived-92c66e912075a1367c65",
+        "ec-derived-e4bf1eacc25b71681394",
+        "ec-derived-d926b2ca20d50053faf6",
+        "ec-derived-4b01321c16949525fda1",
+        "ec-derived-33508f933c5d90771fe4",
+        "ec-derived-72f4bb2709dbb06ebbc6",
+        "ec-derived-605579eb1c3987699aef",
+        "ec-derived-f91a1dd15fb2b6c3d3c5",
+        "ec-derived-dd8fac3789a9705c07f2",
+        "ec-derived-02bfe847ce3bbb9d8b60",
+        "ec-derived-fe322b2ae6e45a62fd88",
+        "ec-derived-d50ec0d6a70b66bb50e3",
+        "ec-derived-e97e9935617dd092b282",
+        "ec-derived-869967b03b3e67854ef3",
+        "ec-derived-aecdf4292accde7a433a",
+        "ec-derived-baec2b57f1c3e5642908",
+        "ec-derived-8fbc4c6eb95380f9a341",
+        "ec-derived-85f59b6f5ceba8968b99",
+        "ec-derived-0c7ac293f4b697fe33ac",
+        "ec-derived-a1455dfaf00bb8751547",
+        "ec-derived-bce33e0499331884dd24"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000696",
+        "obs_000699",
+        "obs_000700",
+        "obs_000702",
+        "obs_000704",
+        "obs_000706"
+      ],
+      "figure_id": "country_NO",
+      "file": "data/processed/eu/comprehensive/figures/country_NO.png",
+      "png_sha256": "b269c421de8a3008dbedc3029847dba06b7647a79b0569d3800bfbfdbf605537"
+    },
+    {
+      "issuer_country": "PL",
+      "geography_statistic_ids": [
+        "ec-derived-7d2b916581fd651fcc87",
+        "ec-derived-9a0b744e822fc81ac559",
+        "ec-derived-54f5805f7934f002a8cc",
+        "ec-derived-990982d3d7fdaf4e5646",
+        "ec-derived-539e758894e26a709aea",
+        "ec-derived-e8114ef93eaed0fe278a",
+        "ec-derived-5d3e5ca80c9d50c5ece8",
+        "ec-derived-9cc979c974b77f63f224",
+        "ec-derived-2a54768169a9137e6139",
+        "ec-derived-dbff2d6e53a011314f7c",
+        "ec-derived-948ff8d74202b57c7027",
+        "ec-derived-ab728484c0a07f88254b",
+        "ec-derived-d49fe80a5a892ef029ea",
+        "ec-derived-91c2363e97a285787f57",
+        "ec-derived-d972a783706fac962e1c",
+        "ec-derived-d81ba62fcf8f2e4323b4",
+        "ec-derived-c627b45f02eb89eac6d5",
+        "ec-derived-fb7899e5746335dfc352",
+        "ec-derived-16df437ddaba5464a4d7",
+        "ec-derived-9a542ef72b8b79b5fb3f",
+        "ec-derived-605f4abb19f45065fa8f",
+        "ec-derived-2eecf713b298baa6222c",
+        "ec-derived-c0c787539683e5f9a68c",
+        "ec-derived-010f05068e329a5fbe44",
+        "ec-derived-4e4c3a1256aebce9711c",
+        "ec-derived-d58dea5a5b8823c13a51",
+        "ec-derived-2667066f4be721aec9cc",
+        "ec-derived-be63268e0f4a3e4e00f6",
+        "ec-derived-1d9ee3fcce08d88a8fbf",
+        "ec-derived-99bf80198708149a4483",
+        "ec-derived-aa27fc6879c30340d7ac",
+        "ec-derived-3d93295d9faa9d771dde",
+        "ec-derived-ba8870d0e6b3d41e28ac",
+        "ec-derived-d375844fdc0314437efd",
+        "ec-derived-c813a73772771e509a1b",
+        "ec-derived-e035afe8fe509a0931ce",
+        "ec-derived-e817f38b08d1f3ea3a33",
+        "ec-derived-32debfd9eff397bf5f02",
+        "ec-derived-8857b8f00d142c6e19a8",
+        "ec-derived-bfa5c4f89090d90b8ccb",
+        "ec-derived-3564995db42c570c500a",
+        "ec-derived-c6645a0cee834c5a3f22",
+        "ec-derived-23d4367b34a8aa484a8c",
+        "ec-derived-43835b4724507a359538",
+        "ec-derived-b0fa44d8319064ce3570",
+        "ec-derived-16561781e65bb9671ca7"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000720",
+        "obs_000723",
+        "obs_000721",
+        "obs_000722",
+        "obs_000724",
+        "obs_000725",
+        "obs_000726",
+        "obs_000727"
+      ],
+      "figure_id": "country_PL",
+      "file": "data/processed/eu/comprehensive/figures/country_PL.png",
+      "png_sha256": "a292f6f6af393acacac6f7255ebec2bedb014b6d297cd2377cbf23b4ced6942f"
+    },
+    {
+      "issuer_country": "PT",
+      "geography_statistic_ids": [
+        "ec-derived-dfe3d6dabd496eebff9e",
+        "ec-derived-48ac539d5f5a70d7ffaa",
+        "ec-derived-bb32754542ac267edf5b",
+        "ec-derived-8a569d6521692a290bf8",
+        "ec-derived-43378e53708b3e0bf600",
+        "ec-derived-1633dd6707920ca2332f",
+        "ec-derived-0330953d65eb2a5def24",
+        "ec-derived-cf0cbf401264f5bd209c",
+        "ec-derived-56a3f99ea1ca0127cc1b",
+        "ec-derived-d59c55d604ad6efa19ad",
+        "ec-derived-eb7e0324e93b2a67f091",
+        "ec-derived-1ecd52e573d283f0dc03",
+        "ec-derived-bd51d38f0285c196c69a",
+        "ec-derived-2237c0060cbc601ec584",
+        "ec-derived-8c769140043d50b6ac10",
+        "ec-derived-4fc4bd3f42c252d361a8",
+        "ec-derived-b643a5b54a2a4a86630f",
+        "ec-derived-a9d6807e9c26e72f1589",
+        "ec-derived-ac0d973485b6c6e6d50e",
+        "ec-derived-1d5ad1beab8ed913ed88",
+        "ec-derived-00f28f75c3631c9565cd",
+        "ec-derived-39cb0bbd2fbc864bdc29",
+        "ec-derived-8768498c59f64af4a5de",
+        "ec-derived-fa6c9aa31b47d6561071",
+        "ec-derived-2a084fcab27ea461e6c9",
+        "ec-derived-0b4318e576f42a644c10",
+        "ec-derived-5914503c9e9d05a1c404",
+        "ec-derived-1620d2b5ea06f9830ccd",
+        "ec-derived-993c9d1111fd854cab05",
+        "ec-derived-a9ff4cfb2a2931f3e5ea",
+        "ec-derived-df7189fc4ec2065ed659",
+        "ec-derived-c41f115de4bf41ca6e60",
+        "ec-derived-e709e2e24610b94c434b",
+        "ec-derived-f16c1727639d65b38f22",
+        "ec-derived-b24e4eee3007aa5f3245",
+        "ec-derived-15baaa1f7fa22ab5e34c",
+        "ec-derived-c3232eb54a13575e11e8",
+        "ec-derived-38130317640b42454c47",
+        "ec-derived-6a339f6345b92e5585b3",
+        "ec-derived-06bd32fe893898987894",
+        "ec-derived-290859794e19709a3305",
+        "ec-derived-f6bc8ae74162b65f1c0e",
+        "ec-derived-9bdf1a1216c840acfc67",
+        "ec-derived-6d466d2642719ca22a17",
+        "ec-derived-9c27222aab4dbfae4849",
+        "ec-derived-83b8cb756c67bc95b3ea",
+        "ec-derived-06a5d5e9054081ca46ee",
+        "ec-derived-57fc32356d8f1f030200",
+        "ec-derived-118f69942b4f5f5e56f5"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_PT",
+      "file": "data/processed/eu/comprehensive/figures/country_PT.png",
+      "png_sha256": "6469c399a088c3b399c0806814f37f43336e4e87ada7191c1c84e637e951b7c8"
+    },
+    {
+      "issuer_country": "RO",
+      "geography_statistic_ids": [
+        "ec-derived-a31de557d41db5746d96",
+        "ec-derived-23ba41648da50465dadc",
+        "ec-derived-488ef2a0ada8fdb8ccc9",
+        "ec-derived-74d51668cbc10886cbce",
+        "ec-derived-eb35e9a1d40d9d02e07f",
+        "ec-derived-80e8d7699a1b02736d9d"
+      ],
+      "citizenship_observation_ids": [
+        "expand_37064f246b04af0f6d7d",
+        "expand_589bcd3df5b1b1fd8b22",
+        "expand_14f1b2d1ebc3348afd52",
+        "expand_ca702d2ac373c9711107",
+        "expand_2d455e32592f8a6faba0",
+        "expand_8b911b0e9d0065a9e5c8"
+      ],
+      "figure_id": "country_RO",
+      "file": "data/processed/eu/comprehensive/figures/country_RO.png",
+      "png_sha256": "ee7df878fcf20aca937aa2a214c067ef7290d4cabda3a29c68c9293eaad0fc7b"
+    },
+    {
+      "issuer_country": "SK",
+      "geography_statistic_ids": [
+        "ec-derived-29519e778a0baaec12c0",
+        "ec-derived-3372a556fb48ca97de72",
+        "ec-derived-53077e356be41f4a25b2",
+        "ec-derived-0fd6bff78da04cd505d4",
+        "ec-derived-411db96fc66884b083f8",
+        "ec-derived-d39192b4437a1b206bb4",
+        "ec-derived-b9583cd5ccef102cbda2",
+        "ec-derived-b7a0dc1c063db287b779",
+        "ec-derived-c0940f209b2608d1a774",
+        "ec-derived-a44f711310e8011b5b18",
+        "ec-derived-c11984deb9d37214d831",
+        "ec-derived-3e92d0e767d74c86871c",
+        "ec-derived-39a67c6f6f865824bc79",
+        "ec-derived-2a385a2a1dbc0c1d0945",
+        "ec-derived-7b7c1feaeb3a64f18191",
+        "ec-derived-2f5f1046232f7a280931",
+        "ec-derived-27f373badef24ec18d62",
+        "ec-derived-8f4e5da4b12f1091b40f",
+        "ec-derived-7ad88b75229fef00ff64",
+        "ec-derived-aadc1bd633bbebfe7c89",
+        "ec-derived-5ec0865529a80a4a949f",
+        "ec-derived-9523eec3241d44cec838",
+        "ec-derived-e014303da3c3b58c879f",
+        "ec-derived-81ae9efb9971c208e222",
+        "ec-derived-a2ed9ee4dbd7b7126eea",
+        "ec-derived-76ce4e64c60def586e17",
+        "ec-derived-73ec3abf72594fbb7f95",
+        "ec-derived-b132b046fa0a32e34047",
+        "ec-derived-635e725f2af41be86ec7",
+        "ec-derived-7b2b7f1b55a2b87318aa",
+        "ec-derived-711615624716d2ecae72",
+        "ec-derived-7bb83ea6f925ea8bbef8",
+        "ec-derived-adbac7e302b5d71415ab",
+        "ec-derived-b9d0588f0fda583b0a02",
+        "ec-derived-6cb3dff648d559904431",
+        "ec-derived-39b5a786cb4c2088a1f8",
+        "ec-derived-e8800d061f2d09cc7359",
+        "ec-derived-1915e35d72128438401d",
+        "ec-derived-f7c9ce79b9d357492369",
+        "ec-derived-ebf33340335b4b21a9c9",
+        "ec-derived-aca3ab31188c61fb4668",
+        "ec-derived-993eed99de91b3636389",
+        "ec-derived-2b672e46fdc71329e1d6",
+        "ec-derived-9ad776d743c884686c76",
+        "ec-derived-8eeffb3d89d5c32f0ebf",
+        "ec-derived-fbeadde94f33ad0dc4f6",
+        "ec-derived-da87ae6bfe0fa7217c9f",
+        "ec-derived-49b202df19c147cd86bb",
+        "ec-derived-14814c0da0fc361eff04"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000728",
+        "obs_000730",
+        "obs_000732",
+        "obs_000734",
+        "obs_000740",
+        "obs_000742",
+        "obs_000746",
+        "obs_000750",
+        "obs_000729",
+        "obs_000731",
+        "obs_000733",
+        "obs_000736",
+        "obs_000741",
+        "obs_000744",
+        "obs_000748",
+        "obs_000751"
+      ],
+      "figure_id": "country_SK",
+      "file": "data/processed/eu/comprehensive/figures/country_SK.png",
+      "png_sha256": "602946cc9a4cc46230e35c7d2a6ba4d50f27ea230ed1dee748915b9cbd3363d1"
+    },
+    {
+      "issuer_country": "SI",
+      "geography_statistic_ids": [
+        "ec-derived-328f13b0b4f8b5020866",
+        "ec-derived-963fccf068b1431f3446",
+        "ec-derived-6c471a0e3930ccb5f3cd",
+        "ec-derived-77584a2f704b65465da4",
+        "ec-derived-bcbccd0aea539899394e",
+        "ec-derived-caf5939fa3f1597a21b3",
+        "ec-derived-ee3f3d0b746afadad77b",
+        "ec-derived-ba4c3f4dd9d4a1191fdd",
+        "ec-derived-01bd8c28ab66ab6664f1",
+        "ec-derived-11d2586a66a7e89bb378",
+        "ec-derived-b6d547c0bb9fbcf22fbc",
+        "ec-derived-5f9d7153c9fbc92dd2d7",
+        "ec-derived-d57635db1a411f809898",
+        "ec-derived-5f232582406e5b581991",
+        "ec-derived-fe6d1906ef37713b3730",
+        "ec-derived-a9e08a4ba8edf3b4c06c",
+        "ec-derived-12529952e145e0637b73",
+        "ec-derived-aa40b93ff3015452cb9f",
+        "ec-derived-3c6238be98b3b8572b2a",
+        "ec-derived-41159616dece05ff8d20",
+        "ec-derived-32bb51dbad9628d32660",
+        "ec-derived-db61671e6868eedcffab",
+        "ec-derived-2090285d31ce29e2d3d1",
+        "ec-derived-b1ccb5c56b859e75749a",
+        "ec-derived-2da9e65742a9b1103986",
+        "ec-derived-13bf5b6a8be1a7b49c03",
+        "ec-derived-21021501f4d66e2e25e6",
+        "ec-derived-e35970771ff9b02ceedd",
+        "ec-derived-5dd749132fd9ba14ec91",
+        "ec-derived-fa7f4e243b2f2d577912",
+        "ec-derived-3a721e417fb3c8bfc1c9",
+        "ec-derived-0c385dfa76a4e602ec5c",
+        "ec-derived-147ffb2bfd4411d2a3a8",
+        "ec-derived-0ea63358a2a20b203875",
+        "ec-derived-05ba7c544c80feb1c4a8",
+        "ec-derived-553065f15e3d3c63c605",
+        "ec-derived-3e8ee72ed8a99ddcb055",
+        "ec-derived-678daac529ea5b09ffb2",
+        "ec-derived-b364d772ee29aea33dc5",
+        "ec-derived-4f461ea07b8ced2e0d17",
+        "ec-derived-8e7a4d38dbea8d305843",
+        "ec-derived-4bbf92847a25edf18a3a",
+        "ec-derived-c7110159462bf6c87dd7",
+        "ec-derived-39f0e3837b2e75159aea",
+        "ec-derived-b93bb42af979dd7bc513",
+        "ec-derived-0540e339c79c8860fb3e",
+        "ec-derived-14312ab821f448b5f767",
+        "ec-derived-3ef98cfa9880a4278836",
+        "ec-derived-4e9619331156f8c063a5"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_SI",
+      "file": "data/processed/eu/comprehensive/figures/country_SI.png",
+      "png_sha256": "3e886a5305f2f048ff7d6e177f787139e05af755a6f7b051586ef16e4cab3080"
+    },
+    {
+      "issuer_country": "FI",
+      "geography_statistic_ids": [
+        "ec-derived-a8b0cec68765a24e6475",
+        "ec-derived-08d707c19c1efc93a470",
+        "ec-derived-695e182d7d65322afba6",
+        "ec-derived-446e984c1770ed354954",
+        "ec-derived-ecb528a829a3c2fd0a79",
+        "ec-derived-9227dc25212c4886db7e",
+        "ec-derived-53841f2030218798eee5",
+        "ec-derived-a345322b2a62b13f2c80",
+        "ec-derived-cf9e0ecedad290b142df",
+        "ec-derived-25e9449e4c81819f5758",
+        "ec-derived-6cd8e297b3052c541fb1",
+        "ec-derived-286cfc75ab4fd407611b",
+        "ec-derived-8520eff783f1da869410",
+        "ec-derived-44f7bb348a70da3641c0",
+        "ec-derived-ce9d7273b06d69914465",
+        "ec-derived-b58e73ac54b06eeba410",
+        "ec-derived-7d3dd6cfa466aac02412",
+        "ec-derived-a3cafcd326fc8e27b1f4",
+        "ec-derived-87606a6b39da54067a45",
+        "ec-derived-d30b10eeedf4a40200fd",
+        "ec-derived-df39e91d4ed95e845b50",
+        "ec-derived-619c1fd175d6e1a91aa3",
+        "ec-derived-d9165cd512cba6953ef4",
+        "ec-derived-5b32eca3ad579316af54",
+        "ec-derived-3b0a45d59abe885bcd4f",
+        "ec-derived-fe6e43ea44f3224c58aa",
+        "ec-derived-ccc4c6e370ebd44cb2f8",
+        "ec-derived-e723185124d7e6e1a573",
+        "ec-derived-0580d1e94c12db5081ca",
+        "ec-derived-751b48a7e19fefd648c6",
+        "ec-derived-bcfa474fd6be2a822815",
+        "ec-derived-0cc5dea9de4f3db60c70",
+        "ec-derived-e666c65ac7e7e9b5d154",
+        "ec-derived-5326052cc9d50fdc94ae",
+        "ec-derived-39b32240c5de143cea56",
+        "ec-derived-e462b3a75eee4985211d",
+        "ec-derived-ce793c73eca45c3bb7d0",
+        "ec-derived-93a3a960573bf8770798",
+        "ec-derived-45dc15958bc8f1c707f2",
+        "ec-derived-509222db1e06ef3b285e",
+        "ec-derived-db1b4618c50fabaeca83",
+        "ec-derived-70e854570c953f951c84",
+        "ec-derived-3c9123ea331e98c30193",
+        "ec-derived-e212600a1c1087caf769",
+        "ec-derived-412fee03f0dbb02d2e25",
+        "ec-derived-756183349626ed5b1c1d",
+        "ec-derived-072a4ef6c5e2cbb9f4ce",
+        "ec-derived-7ae9970a4d38571c4072"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000658"
+      ],
+      "figure_id": "country_FI",
+      "file": "data/processed/eu/comprehensive/figures/country_FI.png",
+      "png_sha256": "149ee622cb3bc9ea4c8ce46aac879f925f3687189b5e63dabe48560339a8fcb4"
+    },
+    {
+      "issuer_country": "FR",
+      "geography_statistic_ids": [
+        "ec-derived-9020676e582d05e297d8",
+        "ec-derived-f7b95ddd36be4e69f3ab",
+        "ec-derived-447564409835333c42f4",
+        "ec-derived-0c0955be6f5e273eb07f",
+        "ec-derived-20e9ab49399278d43b55",
+        "ec-derived-b388222ded35b50a3cb4",
+        "ec-derived-ccbe6372f19567185e6f",
+        "ec-derived-adb07db5956250c1430a",
+        "ec-derived-8170098de78055a90399",
+        "ec-derived-2a789c707c4ff0e32f7e",
+        "ec-derived-7fda0e12e6d352cc4145",
+        "ec-derived-3186829090073a949f2c",
+        "ec-derived-9578f9b2abdbc8ab0577",
+        "ec-derived-dea549d5ee2d236fb940",
+        "ec-derived-c5508dcf6fe65da03583",
+        "ec-derived-6d5ee90b9dc9acc8fb85",
+        "ec-derived-a651410cf856412c1d41",
+        "ec-derived-77dd417cf3f0bc67e1ce",
+        "ec-derived-ac7f501ac45b72e9b553",
+        "ec-derived-a38f1823357a2605bdad",
+        "ec-derived-318cb6fb881f56d64d98",
+        "ec-derived-48c1f929e4fd3df580ab",
+        "ec-derived-0d934f8f9b221d0d0888",
+        "ec-derived-6ad651028fa83c58c997",
+        "ec-derived-76943f00c4dc80cf6d54",
+        "ec-derived-126f56f670caf7d99c3f",
+        "ec-derived-253c3c1bb4528ac543af",
+        "ec-derived-75f6f531e4a90699c900",
+        "ec-derived-742d36357b2b1f40e2ed",
+        "ec-derived-27e716c03446911e1ea9",
+        "ec-derived-3298d7d2e80b9a122ed5",
+        "ec-derived-e5ec48fc1fc01017b548",
+        "ec-derived-6993f6e56beaadb4316e",
+        "ec-derived-9cf18e8c85d78fdfd61d",
+        "ec-derived-0acab343dcb3f2b322a5",
+        "ec-derived-93b706dd9051e23ed47d",
+        "ec-derived-fbe7d58fb79d674acea4",
+        "ec-derived-15bc7b034c3bce516bfd",
+        "ec-derived-5b2295899aa61abcf043",
+        "ec-derived-b4c8d56d6cd3b7d6f7de",
+        "ec-derived-6d933d5b096e6866cb09",
+        "ec-derived-fa804345521526a849c6",
+        "ec-derived-d499fe1ce6571568bef5",
+        "ec-derived-bbda32b29e790640617d",
+        "ec-derived-6145a4ad661c95bbd112",
+        "ec-derived-7acbdefa0167e96feb6a",
+        "ec-derived-e021d4aa011e67fd2209",
+        "ec-derived-bacf35d2cd9475796819",
+        "ec-derived-370cfd16aef37ce6c21a"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000683"
+      ],
+      "figure_id": "country_FR",
+      "file": "data/processed/eu/comprehensive/figures/country_FR.png",
+      "png_sha256": "b0e1e3eb11fca5c4589e6c11d43b6d121e1703a6353cd4201e83f21575fde0e2"
+    },
+    {
+      "issuer_country": "HR",
+      "geography_statistic_ids": [
+        "ec-derived-73738ce0f7f73fc962c6",
+        "ec-derived-6baae54d26590c6db68f",
+        "ec-derived-38c97cf5ca9b2dad6a57",
+        "ec-derived-4bf5fe0911449a69260f",
+        "ec-derived-300e4d6bfc46fe7d323e",
+        "ec-derived-14b0721d0172a5839c51",
+        "ec-derived-271ce7369c1f279faf98",
+        "ec-derived-39b3fb593d84b9ca2674",
+        "ec-derived-9cd8528323f0ce8a0bfe"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_HR",
+      "file": "data/processed/eu/comprehensive/figures/country_HR.png",
+      "png_sha256": "955b690df9493185e91a9f3a729a852f58483a71a6569a13d930e163ca99cc68"
+    },
+    {
+      "issuer_country": "CZ",
+      "geography_statistic_ids": [
+        "ec-derived-b3fe18fafe30fc1dfa1a",
+        "ec-derived-ec0f134c0a336b199891",
+        "ec-derived-e313c9be9f65132a0264",
+        "ec-derived-c142a4dd7747e01b90d2",
+        "ec-derived-b374fa2a4f40b25bd622",
+        "ec-derived-413d41a866bee89ce417",
+        "ec-derived-e06bd736f47bc08a41ab",
+        "ec-derived-3553df38f37eafae6983",
+        "ec-derived-0104c971d56f5b7852a8",
+        "ec-derived-4ab25154b3623c7846bd",
+        "ec-derived-b992c0eacd26ce74a8a4",
+        "ec-derived-c48a464567520151506b",
+        "ec-derived-4b8201112651935f10a1",
+        "ec-derived-0080505ef25a16047bec",
+        "ec-derived-c51575bb7c45d808a4d4",
+        "ec-derived-e8568a4214b1a4a54f99",
+        "ec-derived-bf22f1bd6a28114ce3fc",
+        "ec-derived-41eb6025835eb6a5d16b",
+        "ec-derived-820ff7a8c5f25152a054",
+        "ec-derived-a7ca019d266333854860",
+        "ec-derived-e5a3c77b5f243daf409d",
+        "ec-derived-777e766ec50a34b685fb",
+        "ec-derived-d7e0bbea4ce09bdf5697",
+        "ec-derived-03ba4407fff14b197a36",
+        "ec-derived-6bdad2057ce5ebf6dbe8",
+        "ec-derived-d12c1660d5ce487d092c",
+        "ec-derived-45ec40281f8146c911a8",
+        "ec-derived-02c710602d104e930786",
+        "ec-derived-a04865718176ceb33972",
+        "ec-derived-b59266eb7f2ee2439a5d",
+        "ec-derived-b8195ec7bfeecbb01326",
+        "ec-derived-a84166560729c158e7e5",
+        "ec-derived-7b06abdfbea8e723fae8",
+        "ec-derived-e07512ec1e71730f2c44",
+        "ec-derived-4e0c99ac5a449e40171a",
+        "ec-derived-17e6b6fd117eed9c5ed0",
+        "ec-derived-e40ca01c4ba0e054691c",
+        "ec-derived-2f55230f9e7d78eff4dd",
+        "ec-derived-8432a21bfd67f111a81e",
+        "ec-derived-ce68ae82cb92671f5f97",
+        "ec-derived-cee53e1482a8f4c9436d",
+        "ec-derived-0ae94d3c449b29a2f6f3",
+        "ec-derived-10932400d503b7b9671d",
+        "ec-derived-dd4dcc86aea9e363a938",
+        "ec-derived-9f23e04472c9b7748790",
+        "ec-derived-71c1fbdb5f51b7ea5597",
+        "ec-derived-1d76d4055653443a0a55",
+        "ec-derived-48237f283db4eaa6531b",
+        "ec-derived-2111567fc130b7d0ed8f"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000514",
+        "obs_000528",
+        "obs_000542",
+        "obs_000556",
+        "obs_000570"
+      ],
+      "figure_id": "country_CZ",
+      "file": "data/processed/eu/comprehensive/figures/country_CZ.png",
+      "png_sha256": "7cc0bc45fd48e5cd7c2e31036a77aa480d9b6612d824432b7e56e6bf5d49a1b2"
+    },
+    {
+      "issuer_country": "CH",
+      "geography_statistic_ids": [
+        "ec-derived-ef764e26c64d992f28d0",
+        "ec-derived-2871b60c174d02ac9f5c",
+        "ec-derived-499d806af1a8846a938c",
+        "ec-derived-b831652d6947619b2b33",
+        "ec-derived-c30f9d22c09175f255d9",
+        "ec-derived-611922174cb882bbd614",
+        "ec-derived-878d096d29e69fe82b79",
+        "ec-derived-a625e47e8a994f0d31d3",
+        "ec-derived-4f8f05ad0b029be6c75d",
+        "ec-derived-bd9011f9192813ad0e64",
+        "ec-derived-224ffe0bc46ac723d046",
+        "ec-derived-4f97dcb0d5473802ac5c",
+        "ec-derived-6dba3724d03b65ce0e03",
+        "ec-derived-fc0b15d2bdffe17fbfcc",
+        "ec-derived-6477ba3951b77188f9a8",
+        "ec-derived-e967e910c49c5c3bf50e",
+        "ec-derived-fd5aff9e7b58f2987d5e",
+        "ec-derived-d909652f8b231fb2b55b",
+        "ec-derived-1e02fcbf1f4a90a8b4a0",
+        "ec-derived-5c7b4a6de134546f92cf",
+        "ec-derived-b3dd92949731cccbb7dd",
+        "ec-derived-0faab1fea1088838fcb2",
+        "ec-derived-5f0f84250db20054df98",
+        "ec-derived-5867c9a41bc6c1c03f71",
+        "ec-derived-d8b6ab75d655bbdec7fb",
+        "ec-derived-45955e556fb3904c9cd7",
+        "ec-derived-722ee8c384b940a04c21",
+        "ec-derived-5bac2adf332eed3f85b7",
+        "ec-derived-f7632347814321934b7f",
+        "ec-derived-788683658610c1945b33",
+        "ec-derived-2f62fc531c983307cb3a",
+        "ec-derived-8cfa954e1a4248ed1c5d",
+        "ec-derived-ce307370fcd415a06623",
+        "ec-derived-7ef13a398390ffa6c47a",
+        "ec-derived-8444711a4a619c59a53b",
+        "ec-derived-5a7819c787a2fab75722",
+        "ec-derived-fdfbb3ac035ddea42478",
+        "ec-derived-bbe5c92cd06545fe3cf3",
+        "ec-derived-9562eb5786163902849b",
+        "ec-derived-a3fc0dba89345269aa4c",
+        "ec-derived-4f61664915f90d86b7a0",
+        "ec-derived-f381d19b5b96fee6cfc8",
+        "ec-derived-0a55cd5de30f96df08ab",
+        "ec-derived-57fc7990c29a3f42a785",
+        "ec-derived-b78a8189eae429bbb4aa",
+        "ec-derived-0d86e19e6267d1e4de78",
+        "ec-derived-02b40521b4506813530c",
+        "ec-derived-862aec33be879b98b504",
+        "ec-derived-cc5ba8ffaf08e0505b2c"
+      ],
+      "citizenship_observation_ids": [
+        "obs_000499",
+        "obs_000503",
+        "obs_000501",
+        "obs_000505",
+        "obs_000506"
+      ],
+      "figure_id": "country_CH",
+      "file": "data/processed/eu/comprehensive/figures/country_CH.png",
+      "png_sha256": "cb52c5396cb412bf051469b42329835f8aea0807697bebed2ac3f3101b0e3ed2"
+    },
+    {
+      "issuer_country": "SE",
+      "geography_statistic_ids": [
+        "ec-derived-365fce4f3e5236b2076a",
+        "ec-derived-1aea36d06dfa9202d328",
+        "ec-derived-510da22b9406ed4f1fb9",
+        "ec-derived-5ba1520990f9d4e65a33",
+        "ec-derived-2097941188c25fd8a9b8",
+        "ec-derived-5d5565f09eeddf343e91",
+        "ec-derived-376c9524dfcd60f95082",
+        "ec-derived-8ec256d13c788fcb4d96",
+        "ec-derived-ea4dd7a87491eeafe186",
+        "ec-derived-40f873454fc0790b00a0",
+        "ec-derived-a0503adc7c123ef980a4",
+        "ec-derived-637c5a6f69384eea7890",
+        "ec-derived-b66fe45aa43e7776b6b5",
+        "ec-derived-775589ca815a4cca4efd",
+        "ec-derived-2e66f90226443bad845a",
+        "ec-derived-736a35f75f02d7fbacc9",
+        "ec-derived-fa4442f55eb90dbb0b24",
+        "ec-derived-5d3ac9c80de41e9da6e2",
+        "ec-derived-446e636811524a62c5a2",
+        "ec-derived-7960d5050be303f2fca8",
+        "ec-derived-943b1cc3f8aecfd3ff77",
+        "ec-derived-f94dbebd4ab9a10ef3e8",
+        "ec-derived-b8583697c9854eee4b7f",
+        "ec-derived-91ee7be5fb59caf3efae",
+        "ec-derived-349103ea97b6da90bd9e",
+        "ec-derived-25f54bba8b116b4293df",
+        "ec-derived-708ea8c0ab7cbe371252",
+        "ec-derived-ab995908f8fa1c57b3af",
+        "ec-derived-b7897f5bc5fa62a622f8",
+        "ec-derived-4c9e7c92fd3514bc19d0",
+        "ec-derived-3e16d2137455c2615db2",
+        "ec-derived-88516cd674a9111e05b1",
+        "ec-derived-8d649fb4e9ff2e263ab7",
+        "ec-derived-a2a6de1b03f92f03f20d",
+        "ec-derived-40c862b27d822e130867",
+        "ec-derived-734919a452e6539dd69f",
+        "ec-derived-c5d9657c0b62eaed3b2c",
+        "ec-derived-3465e4453d343d1fe46e",
+        "ec-derived-829609c2983dc9796192",
+        "ec-derived-41f94a15319fb1901b77",
+        "ec-derived-0225111c00c7e523b5c7",
+        "ec-derived-375a5c04408bafad96e6",
+        "ec-derived-681b61c24343a42fa62f",
+        "ec-derived-f0ed55431fec4a1ce40d",
+        "ec-derived-7651b8624dd3d59a9ec5",
+        "ec-derived-d73350cde544bc638b93",
+        "ec-derived-5277a504447000d4b73f",
+        "ec-derived-c51c015d5b63ec90b7f9",
+        "ec-derived-53edd8398efa81ef05d6"
+      ],
+      "citizenship_observation_ids": [],
+      "figure_id": "country_SE",
+      "file": "data/processed/eu/comprehensive/figures/country_SE.png",
+      "png_sha256": "cd2c570b4ef6cd0ae07f489bf590d1066403ff5439e897a53ca71a893451993c"
+    },
+    {
+      "issuer_country": "EE",
+      "geography_statistic_ids": [
+        "ec-derived-c8462920b99940652bac",
+        "ec-derived-696a77fd4b505358cc8a",
+        "ec-derived-1bc7c402e26adffdeb12",
+        "ec-derived-6cdae383af7daf58e166",
+        "ec-derived-342c45ae8cd4f9704ca8",
+        "ec-derived-6a70938480895a774bb7",
+        "ec-derived-de4fafdfaadecb95f390",
+        "ec-derived-89b653eb03033b6186e4",
+        "ec-derived-ef719292d4fcc1dcf22b",
+        "ec-derived-66988e8839bb33c9cc99",
+        "ec-derived-37a46e9678d31f7247f8",
+        "ec-derived-e1c4c1a294fed30ac1ce",
+        "ec-derived-428279bfda5e0e1ef323",
+        "ec-derived-cd3c0811b4442ab85e2d",
+        "ec-derived-71d0c2cb475110175dbc",
+        "ec-derived-65713c7f49c982d69b5a",
+        "ec-derived-efff203539a9988d14fd",
+        "ec-derived-8bdc6847901d925c4c8c",
+        "ec-derived-217ba8730a15f1649462",
+        "ec-derived-6589a4ed3c1320b69bfe",
+        "ec-derived-0cd6b04e546d43ece217",
+        "ec-derived-0e4174f31330dc1489ff",
+        "ec-derived-ad13a6327371d9a6ae42",
+        "ec-derived-298db66c9947c0e77252",
+        "ec-derived-c4f4d1f657372a3932ce",
+        "ec-derived-692925b961dc7daedba0",
+        "ec-derived-75f52b7782cda4c9992c",
+        "ec-derived-169f19d072b3e0f42bd4",
+        "ec-derived-cddb3d7ae884d014f8b4",
+        "ec-derived-d959e4a359072fe36390",
+        "ec-derived-c6a2d084b86cd4a255db",
+        "ec-derived-9b4e2df1d8ff8a4cb657",
+        "ec-derived-320ef54c7c2a762e5bf9",
+        "ec-derived-97e2f5de9fac0dfb25a8",
+        "ec-derived-42d4e3640ba0913aad7b",
+        "ec-derived-4788064bf4c0ce9bab5d",
+        "ec-derived-40ae43fd38219d682315",
+        "ec-derived-ede2e497701478545bdb",
+        "ec-derived-7efcf6d9a29c99d0a1e6",
+        "ec-derived-440479ff2bd93cb77b3d",
+        "ec-derived-af30838004723fe2b075",
+        "ec-derived-e705da2a9b2c8bc1d2c0",
+        "ec-derived-c8b44c0029c7a61be6f2",
+        "ec-derived-1819c30806033aa05ef1",
+        "ec-derived-320d0880e4c03b1ba685",
+        "ec-derived-beb73c32fa56bf767290",
+        "ec-derived-8bb5c38ed7748135b321",
+        "ec-derived-3e799734ccfc847a4312",
+        "ec-derived-76ddfdf08d9c090fca00"
+      ],
+      "citizenship_observation_ids": [
+        "expand_b5f348cd2195b42608e8",
+        "expand_863fa89b62cb9531a836",
+        "expand_7c66541d66a7307ff4fe",
+        "expand_2bd8abe8f1699d71bef0",
+        "expand_bf64fc856243b1e6d000",
+        "expand_10056572549fd6e89295"
+      ],
+      "figure_id": "country_EE",
+      "file": "data/processed/eu/comprehensive/figures/country_EE.png",
+      "png_sha256": "acd3c49859e98f77417b816591e65cbb94b86042d10e3a97b342fbc7a88c76f2"
+    },
+    {
+      "statistic_ids": [
+        "ec-all-derived-2009-C_uniform-applications",
+        "ec-all-derived-2010-C_uniform-applications",
+        "ec-all-derived-2011-C_uniform-applications",
+        "ec-all-derived-2012-C_uniform-applications",
+        "ec-control-2013-B136",
+        "ec-control-2014-C3",
+        "ec-control-2015-C3",
+        "ec-control-2016-C3",
+        "ec-control-2017-C3",
+        "ec-control-2018-C3",
+        "ec-control-2019-C3",
+        "ec-control-2020-C3",
+        "ec-control-2021-C3",
+        "ec-control-2022-C4",
+        "ec-control-2023-C7",
+        "ec-control-2024-C7",
+        "ec-control-2025-C6",
+        "ec-all-derived-2009-C_uniform-visas_issued",
+        "ec-all-derived-2010-C_uniform-visas_issued",
+        "ec-all-derived-2011-C_uniform-visas_issued",
+        "ec-all-derived-2012-C_uniform-visas_issued",
+        "ec-control-2013-C136",
+        "ec-control-2014-D3",
+        "ec-control-2015-D3",
+        "ec-control-2016-D3",
+        "ec-control-2017-D3",
+        "ec-control-2018-D3",
+        "ec-control-2019-D3",
+        "ec-control-2020-D3",
+        "ec-control-2021-D3",
+        "ec-control-2022-D4",
+        "ec-control-2023-D7",
+        "ec-control-2024-D7",
+        "ec-control-2025-D6",
+        "ec-all-derived-2011-C_uniform-not_issued",
+        "ec-all-derived-2012-C_uniform-not_issued",
+        "ec-control-2013-E136",
+        "ec-control-2014-E3",
+        "ec-control-2015-G3",
+        "ec-control-2016-G3",
+        "ec-control-2017-G3",
+        "ec-control-2018-G3",
+        "ec-control-2019-G3",
+        "ec-control-2020-G3",
+        "ec-control-2021-G3",
+        "ec-control-2022-G4",
+        "ec-control-2023-G7",
+        "ec-control-2024-G7",
+        "ec-control-2025-G6"
+      ],
+      "figure_id": "overview",
+      "file": "data/processed/eu/comprehensive/figures/overview.png",
+      "png_sha256": "d54c10651e075fb27d2a2cb634e8a042e9c1eea7399e9ce1851d83f150449a78"
+    },
+    {
+      "cells": [
+        {
+          "issuer_country": "AT",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "AT",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BE",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2009,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2010,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2011,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2012,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2013,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2014,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2015,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2016,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2017,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2018,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2019,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2020,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2021,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2022,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2023,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "BG",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HU",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "DE",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "GR",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2023,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2024,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "DK",
+          "year": 2025,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2009,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2010,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2011,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2012,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2024,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IS",
+          "year": 2025,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "ES",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "IT",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LV",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "LT",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2009,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2010,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2011,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2012,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2013,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2014,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2015,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2016,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2017,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2018,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2019,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2020,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2021,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2022,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2023,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2024,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LI",
+          "year": 2025,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "LU",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "MT",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NL",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "NO",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "PL",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "PT",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2009,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2010,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2011,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2012,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2013,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2014,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2015,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2016,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2017,
+          "geography_available": false,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2018,
+          "geography_available": false,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2019,
+          "geography_available": false,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2020,
+          "geography_available": false,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2021,
+          "geography_available": false,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2022,
+          "geography_available": false,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2023,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "RO",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "SK",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SI",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FI",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "FR",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2009,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2010,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2011,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2012,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2013,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2014,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2015,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2016,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2017,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2018,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2019,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2020,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2021,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2022,
+          "geography_available": false,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "HR",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "CZ",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "CH",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "SE",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2009,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2010,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2011,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2012,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2013,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2014,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2015,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2016,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2017,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2018,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2019,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2020,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2021,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2022,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2023,
+          "geography_available": true,
+          "citizenship_available": true
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2024,
+          "geography_available": true,
+          "citizenship_available": false
+        },
+        {
+          "issuer_country": "EE",
+          "year": 2025,
+          "geography_available": true,
+          "citizenship_available": true
+        }
+      ],
+      "figure_id": "coverage",
+      "file": "data/processed/eu/comprehensive/figures/coverage.png",
+      "png_sha256": "2d7e496ae5cfb6674d1d23e1e0e94d073e45c66a4d3afa737f7e02de0be73cb8"
+    },
+    {
+      "statistic_ids": [
+        "ec_border_69e74d909cbe4e93f15f8383",
+        "ec_border_b959efdc8625342b04884327",
+        "ec_border_ac69dfb270b632ec51be8e53",
+        "ec_border_294a6e653981696fe93ba960",
+        "ec_border_fb63951a105cd5bf11906047",
+        "ec_border_bae4980069205029f21cac0d",
+        "ec_border_4596ab09e6b23705f9658c36",
+        "ec_border_d0e432e47a3fc1b26de707a7",
+        "ec_border_352932fe95facec8102e367c",
+        "ec_border_85214a96d1078e94d14801dd",
+        "ec_border_dd0cd627cd6e5f193d96154e",
+        "ec_border_8d802ad6df601b7181307b82",
+        "ec_border_23243bb15905c04449410203",
+        "ec_border_77e71051919aece96311dc00",
+        "ec_border_ba16ede8b066099544494120",
+        "ec_border_51c126b0d691fa46dfab586c",
+        "ec_border_5b34d6c1f11597bb20c27850",
+        "ec_border_99dac9f7b370a1168467cf47",
+        "ec_border_10f5c1180e7745c9d4f16a27",
+        "ec_border_cdc89f2f5680836110482b94",
+        "ec_border_be873aadcefbf7493eba5c75",
+        "ec_border_0f04bed457ecd5a376329414",
+        "ec_border_34b3147998c35f5fa23dd106",
+        "ec_border_6c8ced9a27de5ad6091e714b",
+        "ec_border_5a66ce77f638864d4336cf2f",
+        "ec_border_1cb1a6ab05034f6296ab6c9d",
+        "ec_border_98541e40657d3020671ddc0d",
+        "ec_border_818738528843851fa1073c67"
+      ],
+      "figure_id": "border_2025",
+      "file": "data/processed/eu/comprehensive/figures/border_2025.png",
+      "png_sha256": "190e6c840ad9fd67e0087b1c4dacd9e6f169eb203ab9456d507db01fb5c89329"
+    },
+    {
+      "statistic_ids": [
+        "obs_000660",
+        "obs_000662",
+        "obs_000664",
+        "obs_000666",
+        "obs_000668",
+        "obs_000670",
+        "obs_000672",
+        "obs_000674",
+        "obs_000676",
+        "obs_000678",
+        "obs_000680",
+        "obs_000681"
+      ],
+      "figure_id": "context_FR_all_types",
+      "file": "data/processed/eu/comprehensive/figures/context_FR_all_types.png",
+      "png_sha256": "ac90c2b30bf060cdb3f2dcbb43aa2f9db0a1fb05c54a6d27fa1f2757408cf509"
+    }
+  ],
+  "counts": {
+    "observations": 38626,
+    "statistics": 6652,
+    "sources": 273,
+    "by_layer": {
+      "citizenship_short_stay": 599,
+      "national_other": 988,
+      "consulates_in_russia": 16688,
+      "border_all_nationalities": 20351
+    },
+    "by_use_status": {
+      "preferred": 888,
+      "subset": 752,
+      "context": 230,
+      "superseded": 19,
+      "ambiguous": 3,
+      "detail": 36169,
+      "duplicate_publication": 306,
+      "control_total": 87,
+      "control_only": 172
+    }
+  },
+  "geographic_country_year_pairs": 423,
+  "overall_statistic_ids": {
+    "applications": [
+      "ec-all-derived-2009-C_uniform-applications",
+      "ec-all-derived-2010-C_uniform-applications",
+      "ec-all-derived-2011-C_uniform-applications",
+      "ec-all-derived-2012-C_uniform-applications",
+      "ec-control-2013-B136",
+      "ec-control-2014-C3",
+      "ec-control-2015-C3",
+      "ec-control-2016-C3",
+      "ec-control-2017-C3",
+      "ec-control-2018-C3",
+      "ec-control-2019-C3",
+      "ec-control-2020-C3",
+      "ec-control-2021-C3",
+      "ec-control-2022-C4",
+      "ec-control-2023-C7",
+      "ec-control-2024-C7",
+      "ec-control-2025-C6"
+    ],
+    "visas_issued": [
+      "ec-all-derived-2009-C_uniform-visas_issued",
+      "ec-all-derived-2010-C_uniform-visas_issued",
+      "ec-all-derived-2011-C_uniform-visas_issued",
+      "ec-all-derived-2012-C_uniform-visas_issued",
+      "ec-control-2013-C136",
+      "ec-control-2014-D3",
+      "ec-control-2015-D3",
+      "ec-control-2016-D3",
+      "ec-control-2017-D3",
+      "ec-control-2018-D3",
+      "ec-control-2019-D3",
+      "ec-control-2020-D3",
+      "ec-control-2021-D3",
+      "ec-control-2022-D4",
+      "ec-control-2023-D7",
+      "ec-control-2024-D7",
+      "ec-control-2025-D6"
+    ],
+    "not_issued": [
+      "ec-all-derived-2011-C_uniform-not_issued",
+      "ec-all-derived-2012-C_uniform-not_issued",
+      "ec-control-2013-E136",
+      "ec-control-2014-E3",
+      "ec-control-2015-G3",
+      "ec-control-2016-G3",
+      "ec-control-2017-G3",
+      "ec-control-2018-G3",
+      "ec-control-2019-G3",
+      "ec-control-2020-G3",
+      "ec-control-2021-G3",
+      "ec-control-2022-G4",
+      "ec-control-2023-G7",
+      "ec-control-2024-G7",
+      "ec-control-2025-G6"
+    ]
+  },
+  "display_policy": {
+    "missing_is_not_zero": true,
+    "not_issued_is_not_refusals": true,
+    "layers_not_additive": true,
+    "geographic_slice": "consulates located in Russia; all citizenships",
+    "full_world_tables_extracted": false
+  },
+  "collection_metadata_sha256": "ac48d54ad9d4b79cf56d43cb51a161adc9ecf967c041c7526a6dc2780571dc29",
+  "earlier_citizenship_charts": "data/processed/eu/trends_2009_2025/plot_manifest.json",
+  "country_changes": {
+    "AT": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-9d242190f9db641256fb",
+        "to_statistic_id": "ec-derived-8699ca38c4b41c70aa7c",
+        "from_value": 5498.0,
+        "to_value": 4959.0,
+        "percent_change": -9.803564932702802
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-dc47b7dcad4415da9c51",
+        "to_statistic_id": "ec-derived-e4fb5236f74b3cf020da",
+        "from_value": 3620.0,
+        "to_value": 4216.0,
+        "percent_change": 16.464088397790057
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-f5a47656c4553c571544",
+        "to_statistic_id": "ec-derived-ea80aa0391dd8c85ced1",
+        "from_value": 1253.0,
+        "to_value": 526.0,
+        "percent_change": -58.02075019952115
+      }
+    ],
+    "BE": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-5bed49b44a07ad42f536",
+        "to_statistic_id": "ec-derived-db1e9ce0fec45df9bd47",
+        "from_value": 1433.0,
+        "to_value": 1753.0,
+        "percent_change": 22.330774598743886
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-194d661cb51ec044f6e2",
+        "to_statistic_id": "ec-derived-e2fcb788cbc52ff36755",
+        "from_value": 1322.0,
+        "to_value": 1575.0,
+        "percent_change": 19.13767019667172
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-e6b2b796b8cdad02c842",
+        "to_statistic_id": "ec-derived-34f1e1d6308f62d7d0fc",
+        "from_value": 83.0,
+        "to_value": 100.0,
+        "percent_change": 20.481927710843383
+      }
+    ],
+    "BG": [],
+    "HU": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-2f2eb93cd8ebf38ebca9",
+        "to_statistic_id": "ec-derived-1032d0a76c82e1f9bf4d",
+        "from_value": 25651.0,
+        "to_value": 28540.0,
+        "percent_change": 11.262718802385873
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-319160cf6295e5dedd88",
+        "to_statistic_id": "ec-derived-11e3efa347e7313089b7",
+        "from_value": 23382.0,
+        "to_value": 26292.0,
+        "percent_change": 12.445470875032072
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-7468ad2327ac2a9ed3dd",
+        "to_statistic_id": "ec-derived-9de8d7e194f222806b35",
+        "from_value": 2269.0,
+        "to_value": 1972.0,
+        "percent_change": -13.089466725429698
+      }
+    ],
+    "DE": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-68585488df77978afc77",
+        "to_statistic_id": "ec-derived-f21e6a041ad3fbce5fbf",
+        "from_value": 21820.0,
+        "to_value": 24690.0,
+        "percent_change": 13.153070577451874
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-e2846a53f83749f9a73b",
+        "to_statistic_id": "ec-derived-036362391fa57cf2d440",
+        "from_value": 17202.0,
+        "to_value": 20036.0,
+        "percent_change": 16.47482850831299
+      }
+    ],
+    "GR": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-43f4b39dd6cd98716f59",
+        "to_statistic_id": "ec-derived-31b9ab69427f65fca292",
+        "from_value": 69690.0,
+        "to_value": 67579.0,
+        "percent_change": -3.029128999856512
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-df4116ed9aa3fc0fe3dd",
+        "to_statistic_id": "ec-derived-fd58ebfb191e3a88641a",
+        "from_value": 59703.0,
+        "to_value": 59020.0,
+        "percent_change": -1.1439961140981225
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-9b53d0f2dd683aaec5ad",
+        "to_statistic_id": "ec-derived-2a421712ec50b49a2ca2",
+        "from_value": 8688.0,
+        "to_value": 7480.0,
+        "percent_change": -13.90423572744015
+      }
+    ],
+    "DK": [],
+    "IS": [],
+    "ES": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-0a674a72f8619854623d",
+        "to_statistic_id": "ec-derived-1541b73922615ba5bf02",
+        "from_value": 125551.0,
+        "to_value": 139596.0,
+        "percent_change": 11.186689074559354
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-80c83a0a609205798557",
+        "to_statistic_id": "ec-derived-b72ebc9d1097b9667818",
+        "from_value": 111187.0,
+        "to_value": 123359.0,
+        "percent_change": 10.947322978405749
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-0339c6be0d7e7e6ebe83",
+        "to_statistic_id": "ec-derived-38c70837e336c4d05636",
+        "from_value": 9916.0,
+        "to_value": 12701.0,
+        "percent_change": 28.085921742638153
+      }
+    ],
+    "IT": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-c4b177102f2ab999f0b6",
+        "to_statistic_id": "ec-derived-e03789698c716452c4dc",
+        "from_value": 161401.0,
+        "to_value": 170511.0,
+        "percent_change": 5.644326862906679
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-f7565fd9a4c11c5123c8",
+        "to_statistic_id": "ec-derived-03d02ef1d4b1339e969b",
+        "from_value": 152254.0,
+        "to_value": 161121.0,
+        "percent_change": 5.823820720637873
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-a0e2dc6a225be57187ec",
+        "to_statistic_id": "ec-derived-829dfc84e13d2b15f025",
+        "from_value": 8411.0,
+        "to_value": 9390.0,
+        "percent_change": 11.639519676613963
+      }
+    ],
+    "LV": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-59838de08143167da4f5",
+        "to_statistic_id": "ec-derived-8bcf6cc4bce735e40c0f",
+        "from_value": 1328.0,
+        "to_value": 1126.0,
+        "percent_change": -15.210843373493976
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-2253908a964baae1ccc9",
+        "to_statistic_id": "ec-derived-8660b542422923eb6641",
+        "from_value": 997.0,
+        "to_value": 1062.0,
+        "percent_change": 6.519558676028092
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-b3c96511717d110630de",
+        "to_statistic_id": "ec-derived-e9cba8d378632bd78de5",
+        "from_value": 39.0,
+        "to_value": 62.0,
+        "percent_change": 58.974358974358964
+      }
+    ],
+    "LT": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-4abcef7a53906f26ea2f",
+        "to_statistic_id": "ec-derived-d23f8e8c1a1b41b0fbe9",
+        "from_value": 2071.0,
+        "to_value": 1796.0,
+        "percent_change": -13.27860936745534
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-f9a981135e011c4e4c45",
+        "to_statistic_id": "ec-derived-658adc92c5e334489ad5",
+        "from_value": 1581.0,
+        "to_value": 1467.0,
+        "percent_change": -7.210626185958258
+      }
+    ],
+    "LI": [],
+    "LU": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-26c16b5b79e84c904b9b",
+        "to_statistic_id": "ec-derived-bcb8687ec8c91444589d",
+        "from_value": 951.0,
+        "to_value": 1048.0,
+        "percent_change": 10.199789695057838
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-ed6544a710843fe45f9a",
+        "to_statistic_id": "ec-derived-6a14436a441e16c585c6",
+        "from_value": 793.0,
+        "to_value": 732.0,
+        "percent_change": -7.692307692307687
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-f89d2c615ccf565fb5bf",
+        "to_statistic_id": "ec-derived-f212d90c30992fbebd7c",
+        "from_value": 25.0,
+        "to_value": 27.0,
+        "percent_change": 8.000000000000007
+      }
+    ],
+    "MT": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-2b3146cc226e18bdc3f2",
+        "to_statistic_id": "ec-derived-4b9ca8809815dd89ca1e",
+        "from_value": 1092.0,
+        "to_value": 879.0,
+        "percent_change": -19.505494505494504
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-f4dab91e7f4b185a0eb4",
+        "to_statistic_id": "ec-derived-0cddafaf05b05f0f375a",
+        "from_value": 763.0,
+        "to_value": 702.0,
+        "percent_change": -7.994757536041941
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-a7c0dad9a4d6c8ea6c08",
+        "to_statistic_id": "ec-derived-43844e49ec504f2f9622",
+        "from_value": 292.0,
+        "to_value": 175.0,
+        "percent_change": -40.06849315068494
+      }
+    ],
+    "NL": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-3147d3a48e6b81e06ae5",
+        "to_statistic_id": "ec-derived-0063202028cf856c3780",
+        "from_value": 10958.0,
+        "to_value": 11959.0,
+        "percent_change": 9.134878627486763
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-2c44be81e485b64e863e",
+        "to_statistic_id": "ec-derived-b138040bf3c48eaea760",
+        "from_value": 9734.0,
+        "to_value": 11637.0,
+        "percent_change": 19.550030819806864
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-72b80559d75ce7ab7371",
+        "to_statistic_id": "ec-derived-851f31a19b140a6388fe",
+        "from_value": 60.0,
+        "to_value": 109.0,
+        "percent_change": 81.66666666666667
+      }
+    ],
+    "NO": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-ca0e156497f5a1b1afb7",
+        "to_statistic_id": "ec-derived-377418721f6d4e7267f7",
+        "from_value": 52.0,
+        "to_value": 81.0,
+        "percent_change": 55.769230769230774
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-33508f933c5d90771fe4",
+        "to_statistic_id": "ec-derived-72f4bb2709dbb06ebbc6",
+        "from_value": 49.0,
+        "to_value": 78.0,
+        "percent_change": 59.183673469387756
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-a1455dfaf00bb8751547",
+        "to_statistic_id": "ec-derived-bce33e0499331884dd24",
+        "from_value": 3.0,
+        "to_value": 3.0,
+        "percent_change": 0.0
+      }
+    ],
+    "PL": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-d81ba62fcf8f2e4323b4",
+        "to_statistic_id": "ec-derived-c627b45f02eb89eac6d5",
+        "from_value": 254.0,
+        "to_value": 103.0,
+        "percent_change": -59.4488188976378
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-ba8870d0e6b3d41e28ac",
+        "to_statistic_id": "ec-derived-d375844fdc0314437efd",
+        "from_value": 251.0,
+        "to_value": 103.0,
+        "percent_change": -58.96414342629481
+      }
+    ],
+    "PT": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-4fc4bd3f42c252d361a8",
+        "to_statistic_id": "ec-derived-b643a5b54a2a4a86630f",
+        "from_value": 5789.0,
+        "to_value": 6966.0,
+        "percent_change": 20.33166349974089
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-e709e2e24610b94c434b",
+        "to_statistic_id": "ec-derived-f16c1727639d65b38f22",
+        "from_value": 5384.0,
+        "to_value": 6289.0,
+        "percent_change": 16.80906389301635
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-57fc32356d8f1f030200",
+        "to_statistic_id": "ec-derived-118f69942b4f5f5e56f5",
+        "from_value": 275.0,
+        "to_value": 677.0,
+        "percent_change": 146.1818181818182
+      }
+    ],
+    "RO": [],
+    "SK": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-2f5f1046232f7a280931",
+        "to_statistic_id": "ec-derived-27f373badef24ec18d62",
+        "from_value": 366.0,
+        "to_value": 1203.0,
+        "percent_change": 228.68852459016392
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-adbac7e302b5d71415ab",
+        "to_statistic_id": "ec-derived-b9d0588f0fda583b0a02",
+        "from_value": 290.0,
+        "to_value": 1149.0,
+        "percent_change": 296.2068965517241
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-49b202df19c147cd86bb",
+        "to_statistic_id": "ec-derived-14814c0da0fc361eff04",
+        "from_value": 32.0,
+        "to_value": 49.0,
+        "percent_change": 53.125
+      }
+    ],
+    "SI": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-a9e08a4ba8edf3b4c06c",
+        "to_statistic_id": "ec-derived-12529952e145e0637b73",
+        "from_value": 1320.0,
+        "to_value": 1607.0,
+        "percent_change": 21.742424242424253
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-147ffb2bfd4411d2a3a8",
+        "to_statistic_id": "ec-derived-0ea63358a2a20b203875",
+        "from_value": 1238.0,
+        "to_value": 1254.0,
+        "percent_change": 1.292407108239102
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-3ef98cfa9880a4278836",
+        "to_statistic_id": "ec-derived-4e9619331156f8c063a5",
+        "from_value": 73.0,
+        "to_value": 71.0,
+        "percent_change": -2.73972602739726
+      }
+    ],
+    "FI": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-b58e73ac54b06eeba410",
+        "to_statistic_id": "ec-derived-7d3dd6cfa466aac02412",
+        "from_value": 4125.0,
+        "to_value": 4148.0,
+        "percent_change": 0.5575757575757567
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-e666c65ac7e7e9b5d154",
+        "to_statistic_id": "ec-derived-5326052cc9d50fdc94ae",
+        "from_value": 3211.0,
+        "to_value": 3369.0,
+        "percent_change": 4.920585487387097
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-072a4ef6c5e2cbb9f4ce",
+        "to_statistic_id": "ec-derived-7ae9970a4d38571c4072",
+        "from_value": 380.0,
+        "to_value": 288.0,
+        "percent_change": -24.210526315789473
+      }
+    ],
+    "FR": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-6d5ee90b9dc9acc8fb85",
+        "to_statistic_id": "ec-derived-a651410cf856412c1d41",
+        "from_value": 134885.0,
+        "to_value": 167549.0,
+        "percent_change": 24.216184156874366
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-6993f6e56beaadb4316e",
+        "to_statistic_id": "ec-derived-9cf18e8c85d78fdfd61d",
+        "from_value": 123890.0,
+        "to_value": 156547.0,
+        "percent_change": 26.35967390426992
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-bacf35d2cd9475796819",
+        "to_statistic_id": "ec-derived-370cfd16aef37ce6c21a",
+        "from_value": 9486.0,
+        "to_value": 5634.0,
+        "percent_change": -40.60721062618596
+      }
+    ],
+    "HR": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-6baae54d26590c6db68f",
+        "to_statistic_id": "ec-derived-38c97cf5ca9b2dad6a57",
+        "from_value": 1701.0,
+        "to_value": 1694.0,
+        "percent_change": -0.4115226337448541
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-300e4d6bfc46fe7d323e",
+        "to_statistic_id": "ec-derived-14b0721d0172a5839c51",
+        "from_value": 1581.0,
+        "to_value": 1376.0,
+        "percent_change": -12.966476913345982
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-39b3fb593d84b9ca2674",
+        "to_statistic_id": "ec-derived-9cd8528323f0ce8a0bfe",
+        "from_value": 94.0,
+        "to_value": 107.0,
+        "percent_change": 13.829787234042556
+      }
+    ],
+    "CZ": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-e8568a4214b1a4a54f99",
+        "to_statistic_id": "ec-derived-bf22f1bd6a28114ce3fc",
+        "from_value": 170.0,
+        "to_value": 175.0,
+        "percent_change": 2.941176470588225
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-7b06abdfbea8e723fae8",
+        "to_statistic_id": "ec-derived-e07512ec1e71730f2c44",
+        "from_value": 148.0,
+        "to_value": 155.0,
+        "percent_change": 4.729729729729737
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-48237f283db4eaa6531b",
+        "to_statistic_id": "ec-derived-2111567fc130b7d0ed8f",
+        "from_value": 21.0,
+        "to_value": 19.0,
+        "percent_change": -9.523809523809524
+      }
+    ],
+    "CH": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-e967e910c49c5c3bf50e",
+        "to_statistic_id": "ec-derived-fd5aff9e7b58f2987d5e",
+        "from_value": 10224.0,
+        "to_value": 11378.0,
+        "percent_change": 11.28716744913929
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-ce307370fcd415a06623",
+        "to_statistic_id": "ec-derived-7ef13a398390ffa6c47a",
+        "from_value": 8499.0,
+        "to_value": 9065.0,
+        "percent_change": 6.659607012589719
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-862aec33be879b98b504",
+        "to_statistic_id": "ec-derived-cc5ba8ffaf08e0505b2c",
+        "from_value": 477.0,
+        "to_value": 1033.0,
+        "percent_change": 116.56184486373165
+      }
+    ],
+    "SE": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-736a35f75f02d7fbacc9",
+        "to_statistic_id": "ec-derived-fa4442f55eb90dbb0b24",
+        "from_value": 2259.0,
+        "to_value": 91.0,
+        "percent_change": -95.97166888003541
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-8d649fb4e9ff2e263ab7",
+        "to_statistic_id": "ec-derived-a2a6de1b03f92f03f20d",
+        "from_value": 1568.0,
+        "to_value": 82.0,
+        "percent_change": -94.7704081632653
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-c51c015d5b63ec90b7f9",
+        "to_statistic_id": "ec-derived-53edd8398efa81ef05d6",
+        "from_value": 473.0,
+        "to_value": 4.0,
+        "percent_change": -99.15433403805497
+      }
+    ],
+    "EE": [
+      {
+        "metric": "applications",
+        "from_statistic_id": "ec-derived-65713c7f49c982d69b5a",
+        "to_statistic_id": "ec-derived-efff203539a9988d14fd",
+        "from_value": 2305.0,
+        "to_value": 2363.0,
+        "percent_change": 2.516268980477232
+      },
+      {
+        "metric": "visas_issued",
+        "from_statistic_id": "ec-derived-320ef54c7c2a762e5bf9",
+        "to_statistic_id": "ec-derived-97e2f5de9fac0dfb25a8",
+        "from_value": 1304.0,
+        "to_value": 1934.0,
+        "percent_change": 48.31288343558282
+      },
+      {
+        "metric": "not_issued",
+        "from_statistic_id": "ec-derived-3e799734ccfc847a4312",
+        "to_statistic_id": "ec-derived-76ddfdf08d9c090fca00",
+        "from_value": 522.0,
+        "to_value": 429.0,
+        "percent_change": -17.816091954022983
+      }
+    ]
+  }
+}

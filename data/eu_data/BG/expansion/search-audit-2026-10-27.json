@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-10-27",
+  "checked_searches": [
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.bg \"Русия\" \"визи\" \"2024\" \"издадени\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.bg \"руски граждани\" \"визи\" \"издадени\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parliament.bg \"руски граждани\" \"визи\" \"2024\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.bg \"граждани на Руската\" \"визи\" \"брой\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.egov.bg визи гражданство Русия"
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.bg \"издадени\" \"руски граждани\" \"визи\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:pitay.government.bg \"визи\" \"Руската\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:tourism.government.bg \"визи за руски граждани\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:pitay.government.bg \"визи\" \"руски граждани\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.bg \"издадени\" \"руски граждани\" \"2013\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.bg \"издадени\" \"руски граждани\" \"2014\""
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.bg/bg/news/2383 \"341 261\" \"307 791\""
+    }
+  ],
+  "download_failures": [
+    {
+      "url": "https://www.mfa.bg/bg/news/2383",
+      "status": "HTTP success but Radware challenge content",
+      "path": "data/eu_data/BG/expansion/BG-MFA-2012-08-09.blocked-radware.html",
+      "sha256": "03cba68b27017a87d221c6074118d68cd4ae1e3143265076aaab1b5b66dd995e",
+      "eligible_as_source": false
+    },
+    {
+      "url": "https://pitay.government.bg/application/10763/view",
+      "status": "HTTP 403; full official response captured as web_text_extract"
+    }
+  ]
+}

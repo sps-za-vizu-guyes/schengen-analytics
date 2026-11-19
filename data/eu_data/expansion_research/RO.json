@@ -1,0 +1,685 @@
+{
+  "country": "RO",
+  "checked_at": "2026-10-27",
+  "status": "partial_citizenship_national_C_data",
+  "sources": [
+    {
+      "source_id": "RO-EXP-cdep_answer_5981A_2022",
+      "url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "path": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "scope": "citizenship_national_short_stay_C_and_D",
+      "methodology": "MAEministeranswerNrM8-1/316 dated15Sept2022, inparliamentaryresponsepackage registered24Oct2022. p4explicitly citizensRUS, CversusD, annual2017–2021 and24Feb–13Sept2022. ScannedPDF; all4pages visually inspected; valuestranscribedfromp4. These arepreSchengennationalC, notuniformSchengen.",
+      "locator": "physicalp4 annualtable plus2datedbullets",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "source_id": "RO-EXP-cdep_question_5981A_2022",
+      "url": "https://www.cdep.ro/interpel/2022/i5981A.pdf",
+      "path": "data/eu_data/RO/expansion/cdep_question_5981A_2022.pdf",
+      "sha256": "dc251b8ade0bf396a1d789ed66314e7dadfded8264718341634881dd2fef26dd",
+      "scope": "question_defines_requested_population",
+      "methodology": "Question5981A/07Sept2022 pp1–2 explicitly asksC/D issuedtoRUS citizens2017–2021 andsince24Feb2022.",
+      "locator": null,
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "source_id": "RO-EXP-cdep_5981A_2022",
+      "url": "https://www.cdep.ro/ords/pls/parlam/interpelari.detalii?idi=68148&idl=1",
+      "path": "data/eu_data/RO/expansion/cdep_5981A_2022.html",
+      "sha256": "89db93e3ba9a81c70a9896afc0298c6c16c485a0cbdaa98c4640d7afacbb6943",
+      "scope": "parliamentary_catalog",
+      "methodology": "Questionpage linksquestionandresponsePDF; responseNr11298registered24Oct2022. Sourcepagefetchedwithcurl.",
+      "locator": null,
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "source_id": "RO-EXP-cdep_questions_2022",
+      "url": "https://www.cdep.ro/ords/pls/parlam/interpelari.lista?bon=0&dat=2022&idl=2&tip=A",
+      "path": "data/eu_data/RO/expansion/cdep_questions_2022.html",
+      "sha256": "06350c2a42e9b3ae3f4823e0c08ef6af39e4a4b931440d8283cc97a47347c28d",
+      "scope": "parliamentary_year_index",
+      "methodology": "2022questionindex contains5981A. Visa C/Dcitizenshipissue found byofficialparliamentarysearch.",
+      "locator": null,
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "source_id": "RO-EXP-mae_schengen_qa",
+      "url": "https://eviza.mae.ro/ro_QASchengen",
+      "path": "data/eu_data/RO/expansion/mae_schengen_qa.html",
+      "sha256": "623d36fa3ae8f6bfd3d7a642d8925b41038d6e6620a78fc91a249f0543c807bf",
+      "scope": "scope_transition",
+      "methodology": "OfficialMAEQ&ASchengen question4statesuniformSchengenvisas start31March2024; earlierRomanianvisasnational.",
+      "locator": "question4",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "source_id": "RO-01",
+      "url": "https://hub.mai.gov.ro/workinro/default/statistici-si-transparenta?lang=ro",
+      "path": "data/eu_data/RO/RO-01.html",
+      "sha256": "a8cf344c4219b8453cb985ab3b29f504f6b236dc475c33bbac406c2dc16e921a",
+      "scope": "previously_audited_context",
+      "methodology": "workinrostatistics describeemployment/residencepermits and long-stay D/AM, notC.",
+      "retrieved_at": "existing_archive"
+    },
+    {
+      "source_id": "RO-EXP-mae-stat-access",
+      "url": "https://www.mae.ro/node/31120",
+      "path": null,
+      "sha256": null,
+      "scope": "unavailable_consular_statistics_page",
+      "access_status": "HTTP403",
+      "methodology": "MAEconsularstatisticslink discoveredfromexternalreference; officialpagewebtimeout/directcurl403. Itsnumericcontentsnotinspected.",
+      "header_path": "data/eu_data/RO/expansion/mae_statistics_access_headers.txt"
+    }
+  ],
+  "observations": [
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2017,
+      "period": "2017-01-01/2017-12-31",
+      "period_start": "2017-01-01",
+      "period_end": "2017-12-31",
+      "full_year": true,
+      "visa_scope": "national_short_stay_C_pre_Schengen",
+      "metric": "visas_issued",
+      "value": 4620,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2017, Vize de scurtă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Russian citizenship and typeCexplicit. Nationalshortstay beforeSchengen; uniform/LTVsplit notstated. No applications or refusalsreported. No post/geographyrestriction specified; national completeness not independently established."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2018,
+      "period": "2018-01-01/2018-12-31",
+      "period_start": "2018-01-01",
+      "period_end": "2018-12-31",
+      "full_year": true,
+      "visa_scope": "national_short_stay_C_pre_Schengen",
+      "metric": "visas_issued",
+      "value": 4438,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2018, Vize de scurtă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Russian citizenship and typeCexplicit. Nationalshortstay beforeSchengen; uniform/LTVsplit notstated. No applications or refusalsreported. No post/geographyrestriction specified; national completeness not independently established."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2019,
+      "period": "2019-01-01/2019-12-31",
+      "period_start": "2019-01-01",
+      "period_end": "2019-12-31",
+      "full_year": true,
+      "visa_scope": "national_short_stay_C_pre_Schengen",
+      "metric": "visas_issued",
+      "value": 4724,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2019, Vize de scurtă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Russian citizenship and typeCexplicit. Nationalshortstay beforeSchengen; uniform/LTVsplit notstated. No applications or refusalsreported. No post/geographyrestriction specified; national completeness not independently established."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2020,
+      "period": "2020-01-01/2020-12-31",
+      "period_start": "2020-01-01",
+      "period_end": "2020-12-31",
+      "full_year": true,
+      "visa_scope": "national_short_stay_C_pre_Schengen",
+      "metric": "visas_issued",
+      "value": 799,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2020, Vize de scurtă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Russian citizenship and typeCexplicit. Nationalshortstay beforeSchengen; uniform/LTVsplit notstated. No applications or refusalsreported. No post/geographyrestriction specified; national completeness not independently established."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2021,
+      "period": "2021-01-01/2021-12-31",
+      "period_start": "2021-01-01",
+      "period_end": "2021-12-31",
+      "full_year": true,
+      "visa_scope": "national_short_stay_C_pre_Schengen",
+      "metric": "visas_issued",
+      "value": 1992,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2021, Vize de scurtă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Russian citizenship and typeCexplicit. Nationalshortstay beforeSchengen; uniform/LTVsplit notstated. No applications or refusalsreported. No post/geographyrestriction specified; national completeness not independently established."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2022,
+      "period": "2022-02-24/2022-09-13",
+      "period_start": "2022-02-24",
+      "period_end": "2022-09-13",
+      "full_year": false,
+      "visa_scope": "national_short_stay_C_pre_Schengen",
+      "metric": "visas_issued",
+      "value": 692,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; firstbullet24.02.-13.09.2022:692vizetipC",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": true,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Russian citizenship and typeCexplicit. Nationalshortstay beforeSchengen; uniform/LTVsplit notstated. No applications or refusalsreported. No post/geographyrestriction specified; national completeness not independently established."
+    }
+  ],
+  "contextual_observations": [
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2017,
+      "period": "2017-01-01/2017-12-31",
+      "period_start": "2017-01-01",
+      "period_end": "2017-12-31",
+      "full_year": true,
+      "visa_scope": "national_long_stay_D",
+      "metric": "visas_issued",
+      "value": 8,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2017, Vize de lungă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Separate nationalDcontext; excludedfromshortstaycounts."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2018,
+      "period": "2018-01-01/2018-12-31",
+      "period_start": "2018-01-01",
+      "period_end": "2018-12-31",
+      "full_year": true,
+      "visa_scope": "national_long_stay_D",
+      "metric": "visas_issued",
+      "value": 177,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2018, Vize de lungă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Separate nationalDcontext; excludedfromshortstaycounts."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2019,
+      "period": "2019-01-01/2019-12-31",
+      "period_start": "2019-01-01",
+      "period_end": "2019-12-31",
+      "full_year": true,
+      "visa_scope": "national_long_stay_D",
+      "metric": "visas_issued",
+      "value": 52,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2019, Vize de lungă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Separate nationalDcontext; excludedfromshortstaycounts."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2020,
+      "period": "2020-01-01/2020-12-31",
+      "period_start": "2020-01-01",
+      "period_end": "2020-12-31",
+      "full_year": true,
+      "visa_scope": "national_long_stay_D",
+      "metric": "visas_issued",
+      "value": 4,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2020, Vize de lungă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Separate nationalDcontext; excludedfromshortstaycounts."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2021,
+      "period": "2021-01-01/2021-12-31",
+      "period_start": "2021-01-01",
+      "period_end": "2021-12-31",
+      "full_year": true,
+      "visa_scope": "national_long_stay_D",
+      "metric": "visas_issued",
+      "value": 72,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; table Anul=2021, Vize de lungă ședere",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": false,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Separate nationalDcontext; excludedfromshortstaycounts."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2022,
+      "period": "2022-02-24/2022-09-13",
+      "period_start": "2022-02-24",
+      "period_end": "2022-09-13",
+      "full_year": false,
+      "visa_scope": "national_long_stay_D",
+      "metric": "visas_issued",
+      "value": 79,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "scope_regime": "Romanian_national_C_before_2024-03-31",
+      "source_url": "https://www.cdep.ro/interpel/2022/r5981A.pdf",
+      "source_file": "data/eu_data/RO/expansion/cdep_answer_5981A_2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 4,
+      "source_locator": "MAE15.09.2022 NrM8-1/316; secondbullet24.02.-13.09.2022:79vizetipD",
+      "source_sha256": "cd70d2c863648d4dd42092638325a85df631f5f9191652329f3297cda7107173",
+      "source_publication_date": "2022-09-15",
+      "is_partial_period": true,
+      "has_limited_coverage": false,
+      "is_subcategory": false,
+      "notes": "Separate nationalDcontext; excludedfromshortstaycounts."
+    }
+  ],
+  "gaps_2009_2025": [
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "refusals"
+      ],
+      "status": "issuance_only",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "refusals"
+      ],
+      "status": "issuance_only",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "refusals"
+      ],
+      "status": "issuance_only",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "refusals"
+      ],
+      "status": "issuance_only",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "refusals"
+      ],
+      "status": "issuance_only",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "partial_period_issuance_only",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "pre_Schengen_national_C",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "transition_2024-03-31",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "RO",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "\"vize\" \"cetățenie\" \"rusă\" statistici site:mae.ro",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "\"vize\" \"statistic\" \"cetățenia\" România MAE",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "site:mae.ro \"Statistici\" \"vize\"; \"vize\" \"raport\" \"2025\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "site:data.gov.ro \"vize\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "\"MAE\" \"Statistici consulare\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "\"vize\" \"cetăţenilor ruşi\" site:cdep.ro",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "\"5981A\" \"2022\"; \"Situația vizelor oferite de către România cetățenilor Federației Ruse\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "Romania Schengen31March2024visasevisamae.ro",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    }
+  ],
+  "next_action": "Продолжить официальный парламентский и MAE/Centrul Național de Vize поиск остальных лет, заявлений и отказов. Национальные C до 31.03.2024 отделять от uniform Schengen после этой даты. Период 24.02–13.09.2022 не достраивать до года. Страница MAE node/31120 вернула 403.",
+  "research_note": "docs/research/eu_expansion_romania.md",
+  "verification": {
+    "raw_sha256_verified": true,
+    "eligible_count": 6,
+    "refusals_inferred_by_subtraction": false,
+    "shared_manifests_edited": false,
+    "citizenship_never_inferred_from_consulate_country": true
+  }
+}

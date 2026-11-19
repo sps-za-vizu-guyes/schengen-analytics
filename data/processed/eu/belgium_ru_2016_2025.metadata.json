@@ -1,0 +1,143 @@
+{
+  "created_at": "2026-10-27T10:29:04+00:00",
+  "issuer_country": "BE",
+  "citizenship": "RUS",
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "full_calendar_years_only": true,
+  "observations": 30,
+  "row_grain": "issuer_country x citizenship x calendar_year x metric",
+  "metrics": {
+    "applications": {
+      "unit": "applications",
+      "time_basis": "application_submission_year"
+    },
+    "positive_decisions": {
+      "unit": "decisions",
+      "time_basis": "decision_year"
+    },
+    "negative_decisions": {
+      "unit": "decisions",
+      "time_basis": "decision_year"
+    }
+  },
+  "sources": [
+    {
+      "source_id": "BE-02",
+      "source_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20demandes-aanvragen_2016-202609_aangepaste%20versie_1.xlsx",
+      "source_file": "data/eu_data/BE/BE-02.xlsx",
+      "source_sheet": "C_Nat_2016-2026",
+      "russian_row": 131,
+      "year_header_range": "D7:M7",
+      "value_range": "D131:M131",
+      "sha256": "9f72c24239f62899b62804ddb644decedefef54e99f663234dd34e4ce9754a14",
+      "retrieved_at": "2026-10-27T08:19:38+00:00"
+    },
+    {
+      "source_id": "BE-03",
+      "source_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20d%C3%A9cisions%20POS%20beslissingen_2016-202609_aangepaste%20versie_0.xlsx",
+      "source_file": "data/eu_data/BE/BE-03.xlsx",
+      "source_sheet": "C_Nat_2016-2026",
+      "russian_row": 127,
+      "year_header_range": "D7:M7",
+      "value_range": "D127:M127",
+      "sha256": "284c05548e6d77d6c1e4994ef690b56d3b0515f262c144a2d99b6dccf259dd3c",
+      "retrieved_at": "2026-10-27T08:19:38+00:00"
+    },
+    {
+      "source_id": "BE-04",
+      "source_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20d%C3%A9cisions%20NEG%20beslissingen_2016-202609_aangepaste%20versie_0.xlsx",
+      "source_file": "data/eu_data/BE/BE-04.xlsx",
+      "source_sheet": "C_Nat_2016-2026",
+      "russian_row": 102,
+      "year_header_range": "D7:M7",
+      "value_range": "D102:M102",
+      "sha256": "0ef02017e23d74b623f3832a0a4301a67cc765c7111f2a09676157a129c0fbc1",
+      "retrieved_at": "2026-10-27T08:19:39+00:00"
+    }
+  ],
+  "methodology_source": {
+    "source_id": "BE-05",
+    "source_url": "https://dofi.ibz.be/sites/default/files/2026-09/STAT_VISAS_FR_2025-12V2consolid%C3%A9e.pdf",
+    "source_file": "data/eu_data/BE/BE-05.pdf",
+    "sha256": "51564e11807d0aa3ef3beaa0bc8397bb70b5a51047a797012f94861c14d87c76",
+    "locator": "PDF pages 49-53, printed pages 48-52"
+  },
+  "notes_ru": [
+    "Гражданство определяется на момент подачи; RU/Russie/Rusland приведено к RUS.",
+    "Все бельгийские зарубежные посольства и консульства и внешние пограничные посты Бельгии; представительство в обе стороны и поездки в Люксембург исключены.",
+    "C включает uniform Schengen и LTV, ограниченные Бельгией; в национальной строке они не разделены.",
+    "Заявления считаются по периоду подачи, решения — по периоду принятия; годовое равенство не требуется.",
+    "Положительное решение учитывается независимо от последующей фактической выдачи визы.",
+    "Из разности заявлений и решений не рассчитывались pending, отказы или административные закрытия.",
+    "С 2024 категории брака/законного сожительства перенесены из C в D; возможны переходные дела ранее поданных C.",
+    "Исторические данные с 2016 пересчитаны по методологии 2023; использована одна версия приложений.",
+    "Извлечены именно строки RU; неопределённое и бывшее советское гражданство не добавлялись к РФ."
+  ],
+  "validation": {
+    "row_count": 30,
+    "unique_year_metric_keys": 30,
+    "years_complete": true,
+    "no_2026_rows": true,
+    "all_values_nonnegative_integers": true,
+    "all_source_cells_numeric_without_formulas": true,
+    "source_sha256_matches_download_registry": true,
+    "independent_OOXML_verification": "All 30 values and locators match independent zip/XML extraction"
+  },
+  "csv_file": "data/processed/eu/belgium_ru_2016_2025.csv",
+  "csv_encoding": "UTF-8 with BOM",
+  "csv_delimiter": ",",
+  "timestamp_format": "ISO 8601 UTC with milliseconds and Z; same instants as source download registry",
+  "csv_sha256": "f19179fd0965c261d03c665d2db5e0264e3a0d65bf187510eaf4334914b231f8",
+  "fields": [
+    "issuer_country",
+    "citizenship",
+    "citizenship_original",
+    "year",
+    "period_start",
+    "period_end",
+    "visa_category_original",
+    "visa_scope",
+    "metric",
+    "metric_original",
+    "value",
+    "unit",
+    "time_basis",
+    "coverage",
+    "quality_flags",
+    "source_id",
+    "source_url",
+    "source_file",
+    "source_sheet",
+    "source_cell",
+    "source_year_cell",
+    "source_citizenship_cell",
+    "source_sha256",
+    "source_retrieved_at",
+    "methodology_version",
+    "methodology_source_url",
+    "methodology_source_locator",
+    "extracted_at"
+  ],
+  "source_file_paths_relative_to": "repository root",
+  "decision_authority_codes_original": {
+    "positive_decisions": [
+      "AE",
+      "OE"
+    ],
+    "negative_decisions": [
+      "OE"
+    ]
+  },
+  "source_vintage": "Annexes covering 2016–2026 January–September, downloaded 2026-10-27; only full 2016–2025 columns extracted"
+}

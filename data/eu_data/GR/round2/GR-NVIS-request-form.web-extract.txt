@@ -1,0 +1,103 @@
+Representation: exact web.run textual result excerpt, not original HTML/PDF bytes.
+Retrieved 2026-10-27.
+
+VIS ΑΙΤΗΣΗ ΠΡΟΣΒΑΣΗΣ 2021 (https://www.mfa.gr/images/docs/schengen/VIS_aitisi_prosvasis_request_for_info.pdf)
+citeturn164view3 [wordlim: 200] Crawled: 6 days ago; Content type: application/pdf; Number of pages: 3; Source: open({"ref_id":"https://www.mfa.gr/images/docs/schengen/VIS_aitisi_prosvasis_request_for_info.pdf","lineno":null}); Total lines: 97
+L0@P0: 
+L1@P0: ΑΙΤΗΣΗ ΠΡΟΣΒΑΣΗΣ ΣΤΑ ΔΕΔΟΜΕΝΑ
+L2@P0: ΠΟΥ ΤΗΡΟΥΝΤΑΙ ΣΤΟ ΕΘΝΙΚΟ
+L3@P0: ΣΥΣΤΗΜΑ ΠΛΗΡΟΦΟΡΙΩΝ ΓΙΑ ΤΙΣ
+L4@P0: ΘΕΩΡΗΣΕΙΣ ΣΤΗΝ ΕΛΛΑΔΑ (N.VIS) /
+L5@P0: REQUEST FOR INFORMATION ON DATA
+L6@P0: IN THE NATIONAL VISA INFORMATION
+L7@P0: SYSTEM IN GREECE (N.VIS)
+L8@P0: Όνομα/
+L9@P0: First Name: _________________________
+L10@P0: Επώνυμο/
+L11@P0: Last Name: _________________________
+L12@P0: Πατρώνυμο/
+L13@P0: Father's name: _______________________
+L14@P0: Ημερομηνία Γέννησης/
+L15@P0: Date of Birth: _______________________
+L16@P0: Τόπος Γέννησης/
+L17@P0: Place of Birth: ________________________
+L18@P0: Υπηκοότητα/
+L19@P0: Nationality:_________________________
+L20@P0: Διεύθυνση/
+L21@P0: Address:___________________________
+L22@P0: ΠΡΟΣ ΤΟ ΥΠΟΥΡΓΕΙΟ ΕΞΩΤΕΡΙΚΩΝ,
+L23@P0: Γ4 ΔΙΕΥΘΥΝΣΗ / MINISTRY OF
+L24@P0: FOREIGN AFFAIRS, C4 DIRECTORATE
+L25@P0: Με την παρούσα ζητώ να με πληροφορήσετε
+L26@P0: σχετικά με τα προσωπικού χαρακτήρα
+L27@P0: δεδομένα μου που τυγχάνουν επεξεργασίας στο
+L28@P0: Εθνικό Σύστημα Πληροφοριών για τις
+L29@P0: Θεωρήσεις στην Ελλάδα (N.VIS) σύμφωνα με
+L30@P0: τα άρθρα 38 του Κανονισμού (EΚ) 767/2008
+L31@P0: του Ευρωπαϊκού Κοινοβουλίου και του
+L32@P0: Συμβουλίου για το Σύστημα Πληροφοριών για
+L33@P0: τις Θεωρήσεις (VIS) και την ανταλλαγή
+L34@P0: δεδομένων μεταξύ κρατών μελών για τις
+L35@P0: θεωρήσεις μικρής διάρκειας, καθώς και τα
+L36@P0: άρθρα 15 του Γενικού Κανονισμού Προστασίας
+L37@P0: Δεδομένων και 33 του Ν.4624/2019. /
+L38@P0: I hereby request information about any personal
+L39@P0: data relating to me being processed in the
+L40@P0: National Visa Information System in Greece
+L41@P0: (N.VIS) according to articles 38 of Regulation
+L42@P0: (EC) 767/2008 of the European Parliament and
+L43@P0: of the Council on the Visa Information System
+L44@P0: (VIS) and the exchange of data between
+L45@P0: Member States on short-stay visas, as well as
+L46@P0: articles 15 of the General Data Protection
+L47@P0-1: Regulation and 33 of the Greek Law 4624/2019.
+L48@P1: Πληροφορίες: Συμπληρώστε την αίτηση με ευανάγνωστους κεφαλαίους χαρακτήρες και αποφύγετε
+L49@P1: οποιαδήποτε λάθη. Στη συνέχεια στείλτε την αίτηση στην παρακάτω διεύθυνση. /
+L50@P1: Fill out the form with legible capital letters and avoid any mistakes. Send the request to the following
+L51@P1: address:
+L52@P1: ΥΠΟΥΡΓΕΙΟ ΕΞΩΤΕΡΙΚΩΝ
+L53@P1: Γ4 Διεύθυνση
+L54@P1: Λεωφ. Βασ. Σοφίας 1
+L55@P1: Τ.Κ. 10671, Αθήνα /
+L56@P1: MINISTRY OF FOREIGN AFFAIRS
+L57@P1: C4 Directorate
+L58@P1: 1 Vas. Sofias Ave.
+L59@P1: PC 10671, Athens
+L60@P1: Για την απόδειξη της ταυτότητάς μου επισυνάπτω τα ακόλουθα /
+L61@P1: To prove my identity I attach the following:
+L62@P1: Αντίγραφο διαβατηρίου με αριθμ. / Copy of passport Νο________________________________ που
+L63@P1: εκδόθηκε την / issued the_____________από/by ________________________ (αρχή/authority) ή
+L64@P1: αντίγραφο άλλου επίσημου εγγράφου (όπως δελτίο ταυτότητας, άδεια οδήγησης) με αριθμ. / or copy of
+L65@P1: another official ID document (such as ID card, driver' s licence) No__________________ που εκδόθηκε
+L66@P1: την / issued the_____________από/by ______________________(αρχή/authority).
+L67@P1: Σε περίπτωση που σας έχει / είχε χορηγηθεί άδεια παραμονής στην Ελλάδα παρακαλούμε να
+L68@P1: επισυνάψετε και αντίγραφο αυτής /
+L69@P1: In case that a residence permit was issued please attach a copy of the permit:
+L70@P1: Αντίγραφο άδειας παραμονής με αριθμ. / Copy of the residence permit No ____________________ που
+L71@P1: εκδόθηκε την / issued the____________από/by _______________________ (αρχή/authority).
+L72@P1: Επιπλέον πληροφορίες που είναι σχετικές με το αίτημα (παρακαλείσθε να επιλέξετε το κατάλληλο)/
+L73@P1: Further information relating to this request (please tick as appropriate):
+L74@P1: Οι παρακάτω πληροφορίες είναι προαιρετικές και συμβάλουν στην επιτάχυνση της διαδικασίας. /
+L75@P1-2: The following information is optional and helps to speed up the process.
+L76@P2: [ ] Άρνηση χορήγησης ελληνικής θεώρησης από (αρχή) /
+L77@P2: I was refused a Hellenic Visa by (authority) _________________________________________
+L78@P2: [ ] Άρνηση χορήγησης / ανανέωσης άδειας παραμονής στην Ελλάδα από (αρχή) /
+L79@P2: Refusal to grant or renew a residence permit by (authority) ______________________________
+L80@P2: [ ] Άρνηση εισόδου στην Ελλάδα στο παρακάτω συνοριακό σημείο διέλευσης /
+L81@P2: I was refused entry to Greece at the following border control station _______________________
+L82@P2: [ ] Άλλος / Other
+L83@P2: ______________________________________________________________________
+L84@P2: Τόπος και ημερομηνία: / Υπογραφή: /
+L85@P2: Place and Date: Signature:
+L86@P2: Ενημέρωση:
+L87@P2: Θα πρέπει να λάβετε απάντηση εντός ενός μηνός από την υποβολή της αιτήσεώς σας, εκτός εάν κριθεί
+L88@P2: λόγω της πολυπλοκότητας ή του αριθμού των αιτημάτων ότι για την ικανοποίησή της απαιτείται
+L89@P2: παράταση κατά δύο ακόμη μήνες, κατόπιν σχετικής ενημέρωσής σας κατά τον πρώτο μήνα. Εάν η
+L90@P2: υπηρεσία δεν ενεργήσει προσηκόντως για την ικανοποίηση της αιτήσεώς σας, έχετε δυνατότητα
+L91@P2: υποβολής καταγγελίας στην Αρχή Προστασίας Δεδομένων, www.dpa.gr.
+L92@P2: Please note:
+L93@P2: You should receive a reply within one month of submitting your application, unless an extension of two
+L94@P2: further months is required due to the complexity or the numbers of the requests, upon your notification
+L95@P2: within the first month. If the Ministry does not take proper action on your request, you can lodge a
+L96@P2: complaint with the Hellenic Data Protection Authority, www.dpa.gr
+

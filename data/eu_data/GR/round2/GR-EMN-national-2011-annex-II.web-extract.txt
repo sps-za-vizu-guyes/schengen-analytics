@@ -1,0 +1,619 @@
+Representation: exact web.run textual excerpt of complete indexed official 353-page report; not original PDF bytes.
+Retrieved 2026-10-27. Source: https://home-affairs.ec.europa.eu/system/files/2020-09/gr_20120319_visapolicy_en_version_en.pdf
+
+ΠΟΛΙΤΙΚΗ ΘΕΩΡΗΣΕΩΝ ΩΣ ΔΙΑΥΛΟΣ ΜΕΤΑΝΑΣΤΕΥΣΗΣ ΣΤΗΝ ΕΛΛΑΔΑ (https://home-affairs.ec.europa.eu/system/files/2020-09/gr_20120319_visapolicy_en_version_en.pdf)
+citeturn275view0 [wordlim: 200] Crawled: 1.2 years ago; Content type: application/pdf; Number of pages: 353; Source: open({"ref_id":"turn272view0","lineno":1340}); Total lines: 13098
+L1189@P42: re-union» GG Issue /Α’/4.11.2008.
+L1190@P42: Foreign Minister Decision Ref. No. 3497.3/550/ΑΣ 4000 dd 30.12.2005 Official
+L1191@P42: Gazette Second Issue No 1912/30.12.2005
+L1192@P42: Joint Ministerial Decision No oik. 12311/08/3.6.2008 (GG 1063/Β΄) «Determination
+L1193@P42: of the criteria to be taken into account and the procedure of elaboration of the report
+L1194@P42: of paragraph 3 of article 15 Law 3386/2005, as well as the specific conditions on
+L1195@P42: invitation for work under dependent employment relation of third country
+L1196@P42: nationals, as supplemented by No oik. 27846/2008 (GG 2608/Β’) and modified by
+L1197@P42: No oik. 12514/11 (GG 826/Β’) Joint Ministerial Decisions.
+L1198@P42: Joint Ministerial Decision No oik. 23443 (1)/7.9.2011 «Determination of the type of
+L1199@P42: residence permit to be issued to third country nationals, partners of an EU/Greek
+L1200@P42: citizen, with whom they have a stable relationship duly attested (GG 2225/Β’).
+L1201@P42: 
+L1202@P42: 72 GG Issue No 7/Α/26.1.2011/p. 19.
+L1203@P42-43: 73 GG Issue Νο 215/Α/30.9.2011/ p. 635344
+L1204@P43: EMN Studies
+L1205@P43: Temporary and circular migration: Empirical evidence, current policy practice and
+L1206@P43: future options in Greece, October 2010
+L1207@P43: Family Reunification in Greece, August 2007
+L1208@P43: Conditions of entry and residence of Third Country Highly Skilled Workers in
+L1209@P43: Greece, September 2006
+L1210@P43: Other Studies
+L1211@P43: Comparative Study of the Laws in the 27 EU Member States for Legal Immigration
+L1212@P43: Including an Assessment of the Conditions and Formalities Imposed by Each
+L1213@P43: Member State For Newcomers, International Organization for Migration 2009.
+L1214@P43: Tatiani Papadopoulou, The framework of issuance of Visas for the entry in Greece,
+L1215@P43-44: Sakkoulas Publications, Athens-Thessaloniki 2008, p. XII+205 (April 2008), in Greek. 45
+L1216@P44: 8.2 Annex IΙ
+L1217@P44: Statistics Russia
+L1218@P44: VISAS ISSUED 2002-2010
+L1219@P44: 2002
+L1220@P44: VTA VTB VTC VTL
+L1221@P44: Total
+L1222@P44: A+B+C
+L1223@P44: Not
+L1224@P44: Issued
+L1225@P44: Applicant
+L1226@P44: A+B+C
+L1227@P44: Rejection
+L1228@P44: Rate (%) VTD
+L1229@P44: MOSCOW 0 441 98.845 0 99.286 1.419 100.705 1,41 528
+L1230@P44: NOVOROSSIYSK 0 135 7.403 0 7.538 379 7.917 4,79 199
+L1231@P44: St
+L1232@P44: PETERSBURG 0 224 10.526 0 10.750 62 10.812 0,57 4
+L1233@P44: 2003
+L1234@P44: Visas
+L1235@P44: A
+L1236@P44: Visas
+L1237@P44: B
+L1238@P44: Visas
+L1239@P44: C
+L1240@P44: Visas
+L1241@P44: VTL B
+L1242@P44: VTL C
+L1243@P44: Total
+L1244@P44: Visas
+L1245@P44: A+B+C
+L1246@P44: Visas
+L1247@P44: D
+L1248@P44: Visas
+L1249@P44: D+C
+L1250@P44: Total
+L1251@P44: Visas
+L1252@P44: A+B+C+D
+L1253@P44: Visas
+L1254@P44: Not
+L1255@P44: Issued
+L1256@P44: Applicant
+L1257@P44: A+B+C+D
+L1258@P44: Rejection
+L1259@P44: Rate (%)
+L1260@P44: MOSCOW 0 193 81.425 188 81.806 439 0 82.245 1.019 83.264 1,22
+L1261@P44: NOVOROSSIYSK 0 72 7.585 168 7.825 218 0 8.043 235 8.278 2,84
+L1262@P44: St
+L1263@P44-45: PETERSBURG 0 111 10.800 6 10.917 46 0 10.963 116 11.079 1,0546
+L1264@P45: 2004
+L1265@P45: 2005
+L1266@P45: COUNTRY -
+L1267@P45: CITY
+L1268@P45: VISAS
+L1269@P45: A
+L1270@P45: VISAS
+L1271@P45: B
+L1272@P45: VISAS
+L1273@P45: C
+L1274@P45: VISAS
+L1275@P45: D
+L1276@P45: VISAS
+L1277@P45: D+C
+L1278@P45: VISAS
+L1279@P45: A+B+C
+L1280@P45: VISAS
+L1281@P45: VTL
+L1282@P45: VISAS
+L1283@P45: A+B+C+D
+L1284@P45: Moscow 0 179 120137 546 0 120316 324 120862
+L1285@P45: Novorossisk 0 129 7803 280 0 7932 16 8212
+L1286@P45: St.Petersburg 0 70 16234 62 0 16304 6 16366
+L1287@P45: Visas
+L1288@P45: A
+L1289@P45: Visas
+L1290@P45: B Visas C
+L1291@P45: Visas
+L1292@P45: VTL B
+L1293@P45: VTL C
+L1294@P45: Total
+L1295@P45: Visas
+L1296@P45: A+B+C Visas D
+L1297@P45: Visas
+L1298@P45: D+C
+L1299@P45: Total
+L1300@P45: Visas
+L1301@P45: A+B+C+D
+L1302@P45: Visas
+L1303@P45: Not
+L1304@P45: Issued
+L1305@P45: Applicant
+L1306@P45: A+B+C+D
+L1307@P45: Rejection
+L1308@P45: Rate (%)
+L1309@P45: MOSCOW 0 242 100.792 0 101.034 370 0 101.404 1.302 102.706 1,27
+L1310@P45: NOVOROSSIYSK 0 57 7.438 16 7.511 212 0 7.723 299 8.022 3,73
+L1311@P45: St
+L1312@P45-46: PETERSBURG 0 208 10.673 0 10.881 13 0 10.894 28 10.922 0,2647
+L1313@P46: 2006
+L1314@P46: 2007
+L1315@P46: GR
+L1316@P46: A visas issued B visas
+L1317@P46: issued
+L1318@P46: C visas
+L1319@P46: issued
+L1320@P46: (ADS
+L1321@P46: included)
+L1322@P46: Total
+L1323@P46: LTV
+L1324@P46: visas
+L1325@P46: issued
+L1326@P46: Total A, B,
+L1327@P46: C, LTV
+L1328@P46: visas issued
+L1329@P46: 2007
+L1330@P46: Total A, B, C,
+L1331@P46: VTL issued
+L1332@P46: 2006
+L1333@P46: Rate of
+L1334@P46: growth or
+L1335@P46: reduction
+L1336@P46: V 1.3
+L1337@P46: ST.
+L1338@P46: PETERSBURG 67 30.524 130.322 24803 22,25
+L1339@P46: MOSCOW 1 108 195.079 195.188 169749 14,99
+L1340@P46: NOVOROSSIISK 111 6.018 6.129 6757 -9,29
+L1341@P46: GR
+L1342@P46: A visas issuedB visas issued
+L1343@P46: C visas issued
+L1344@P46: (ADS included)
+L1345@P46: C visas applied for
+L1346@P46: ADS visas issued
+L1347@P46: Total A,B,C visas
+L1348@P46: issued
+L1349@P46: Total A,B,C visas
+L1350@P46: applied for
+L1351@P46: Total A,B,C visas not
+L1352@P46: issued
+L1353@P46: Not issued rate for
+L1354@P46: A,B,C visas
+L1355@P46: Total LTV visas
+L1356@P46: issued
+L1357@P46: D visas issued
+L1358@P46: "D+C" visas issued
+L1359@P46: Total A,B,C,LTV,
+L1360@P46: ,D,"D+C" visas
+L1361@P46: issued
+L1362@P46: Rate LTV visas
+L1363@P46: issued / B + C visas
+L1364@P46: issued
+L1365@P46: V 1.2
+L1366@P46: ST.
+L1367@P46: PETERSBURG 122 24.680 24.720 24.802 24.842 40 0,16% 1 104 24.907 0,00%
+L1368@P46: MOSCOW 272 169.473 174.263 169.745 174.535 4.790 2,74% 4 431 170.180 0,00%
+L1369@P46-47: NOVOROSSIISK 82 6.675 6.824 6.757 6.906 149 2,16% 23 6.780 0,00%48
+L1370@P47: 2008
+L1371@P47: A
+L1372@P47: VTL
+L1373@P47: A B
+L1374@P47: VTL
+L1375@P47: B C
+L1376@P47: VTL
+L1377@P47: C C1 D1 D+C
+L1378@P47: CITY
+L1379@P47: 1
+L1380@P47: entry
+L1381@P47: 2
+L1382@P47: entries
+L1383@P47: Mult.
+L1384@P47: entries 1 entry
+L1385@P47: 2
+L1386@P47: entries Mult.entries 1
+L1387@P47: 1
+L1388@P47: entry
+L1389@P47: 1
+L1390@P47: entry
+L1391@P47: 2
+L1392@P47: entries
+L1393@P47: Mult.
+L1394@P47: Entries
+L1395@P47: Mult.
+L1396@P47: Entries
+L1397@P47: Moscow 0 59 0 1 257028 2709 5858 0 656 0 0 0
+L1398@P47: Novorossisk 0 84 0 1 6144 296 214 20 1 34 0 0 0
+L1399@P47-48: St.Petersburg 0 58 0 0 36381 119 746 1 0 226 0 0 049
+L1400@P48: 2009
+L1401@P48: GREECE
+L1402@P48: V 1.3
+L1403@P48: A visas issued
+L1404@P48: B visas issuedC visas issued
+L1405@P48: (ADS included)
+L1406@P48: C visas applied for
+L1407@P48: ADS visas issued
+L1408@P48: Total A,B,C visas issued
+L1409@P48: Total A,B,C visas applied
+L1410@P48: for
+L1411@P48: Total A,B,C visas not
+L1412@P48: issued
+L1413@P48: Not issued rate for A,B,C
+L1414@P48: visas
+L1415@P48: Total LTV visas issued
+L1416@P48: D visas issued
+L1417@P48: "D+C" visas issued
+L1418@P48: Total A,B,C,LTV,
+L1419@P48: ,D,"D+C" visas issued
+L1420@P48: Rate LTV visas issued / B
+L1421@P48: + C visas issued
+L1422@P48: total ABC applied for <A,
+L1423@P48: B, C issued
+L1424@P48: total ABC Not issued >A,
+L1425@P48: B, C applied for (total A, B, C applied for)
+L1426@P48: - (total ABC Not issued) - (total A,B,C visas
+L1427@P48: issued)<>0
+L1428@P48: C visas issued (including
+L1429@P48: ADS) > C visas applied
+L1430@P48: for
+L1431@P48: ST.
+L1432@P48: PETERSBUR
+L1433@P48: G
+L1434@P48: 63 27.302 27.408 27.3
+L1435@P48: 65 27.471 106 0,39% 2 186 1
+L1436@P48: 27.5
+L1437@P48: 54
+L1438@P48: 0,0
+L1439@P48: 1% -106 27365 0 106
+L1440@P48: MOSCOW 102 215.87
+L1441@P48: 5
+L1442@P48: 217.65
+L1443@P48: 1
+L1444@P48: 215.
+L1445@P48: 977
+L1446@P48: 217.75
+L1447@P48: 3
+L1448@P48: 1.77
+L1449@P48: 6
+L1450@P48: 0,82% 757 216.
+L1451@P48: 734
+L1452@P48: 0,0
+L1453@P48: 0% -1776 215977 0 1776
+L1454@P48: NOVO
+L1455@P48: ROSSI
+L1456@P48: ISK
+L1457@P48: 58 8.161 8.204 8.21
+L1458@P48: 9
+L1459@P48: 7.316 97 1,33% 46 8.26
+L1460@P48: 5
+L1461@P48: 0,0
+L1462@P48-49: 0% 903 7219 -1000 4350
+L1463@P49: 2010
+L1464@P49: AT
+L1465@P49: A visas
+L1466@P49: issued
+L1467@P49: (including
+L1468@P49: multiple)
+L1469@P49: Multiple
+L1470@P49: A visas
+L1471@P49: issued
+L1472@P49: B
+L1473@P49: visas
+L1474@P49: issued
+L1475@P49: C visas
+L1476@P49: issued
+L1477@P49: (including
+L1478@P49: MEV)
+L1479@P49: Multipleentry C
+L1480@P49: visas
+L1481@P49: issued
+L1482@P49: C visas
+L1483@P49: applied
+L1484@P49: for
+L1485@P49: Total
+L1486@P49: A,B,C
+L1487@P49: visas
+L1488@P49: issued
+L1489@P49: (including
+L1490@P49: multiple
+L1491@P49: A visas
+L1492@P49: and
+L1493@P49: multipleentry C
+L1494@P49: visas)
+L1495@P49: Total
+L1496@P49: A,B,C
+L1497@P49: visas
+L1498@P49: applied
+L1499@P49: for.
+L1500@P49: Total
+L1501@P49: A,B,C
+L1502@P49: visas
+L1503@P49: not
+L1504@P49: issued
+L1505@P49: Not
+L1506@P49: issued
+L1507@P49: rate for
+L1508@P49: A,B,C
+L1509@P49: visas
+L1510@P49: Total
+L1511@P49: LTV
+L1512@P49: visas
+L1513@P49: issued
+L1514@P49: D
+L1515@P49: visas
+L1516@P49: issued
+L1517@P49: "D+C"
+L1518@P49: visas
+L1519@P49: issued
+L1520@P49: Total
+L1521@P49: A,B,C,LTV,
+L1522@P49: ,D,"D+C"
+L1523@P49: visas
+L1524@P49: issued
+L1525@P49: Rate
+L1526@P49: LTV
+L1527@P49: visas
+L1528@P49: issued /
+L1529@P49: B + C
+L1530@P49: visas
+L1531@P49: issued
+L1532@P49: V 1.6
+L1533@P49: ST.
+L1534@P49: PETERSBURG 13 35.041 908 35.211 35.054 35.224 170 0,48% 194 35.248 0,00%
+L1535@P49: MOSCOW 7 0 30 327.811 18.972 329.421 327.848 329.458 1.610 0,49% 0 849 0 328.697 0,00%
+L1536@P49-50: NOVOROSSIISK 3 11.706 531 11.825 11.709 11.828 119 1,01% 11 11.720 0,00%51
+L1537@P50: Illegal Migration
+L1538@P50: Year Arrests of Russian citizens entering or staying illegally in Greece
+L1539@P50: 2002 311
+L1540@P50: 2003 371
+L1541@P50: 2004 293
+L1542@P50: 2005 254
+L1543@P50: 2006 384
+L1544@P50: 2007 199
+L1545@P50: 2008 286
+L1546@P50: 2009 233
+L1547@P50: 2010 158
+L1548@P50: Legal migration
+L1549@P50: Year Reason
+L1550@P50: Number of Russian
+L1551@P50: citizens legally
+L1552@P50: residing
+L1553@P50: 2001 Remunerated activities 136
+L1554@P50: 2001 Other reasons 1346
+L1555@P50: 2001 Education and study 4
+L1556@P50: 2001 Family formation and reunification 76
+L1557@P50: 2002 Education and study 32
+L1558@P50: 2002 - 12
+L1559@P50: 2002 Other reasons 18
+L1560@P50-51: 2002 Family formation and reunification 58252
+L1561@P51: 2002 Remunerated activities 1205
+L1562@P51: 2003 Remunerated activities 3585
+L1563@P51: 2003-5
+L1564@P51: 2003 Other reasons 79
+L1565@P51: 2003 Education and study 106
+L1566@P51: 2003 Family formation and reunification 2117
+L1567@P51: 2004 Other reasons 148
+L1568@P51: 2004 Family formation and reunification 3864
+L1569@P51: 2004 Remunerated activities 3840
+L1570@P51: 2004 Education and study 132
+L1571@P51: 2004-2
+L1572@P51: 2005-2
+L1573@P51: 2005 Remunerated activities 4124
+L1574@P51: 2005Other reasons 2031
+L1575@P51: 2005 Family formation and reunification 5111
+L1576@P51: 2005 Education and study 153
+L1577@P51: 2006 Other1
+L1578@P51: 2006 Other reasons 863
+L1579@P51: 2006 Remunerated activities 5200
+L1580@P51: 2006 Family formation and reunification 6563
+L1581@P51: 2006 Education and study 216
+L1582@P51: 2006-2
+L1583@P51: 2007 Other1
+L1584@P51: 2007 Family formation and reunification 7647
+L1585@P51: 2007-2
+L1586@P51: 2007 Remunerated activities 5406
+L1587@P51: 2007 Other reasons 377
+L1588@P51: 2007 Education and study 239
+L1589@P51: 2008 Other1
+L1590@P51: 2008 Other reasons 454
+L1591@P51: 2008 Remunerated activities 4589
+L1592@P51: 2008 Family formation and reunification 8347
+L1593@P51: 2008 Education and study 271
+L1594@P51-52: 2009 Education and study 26453
+L1595@P52: 2009 Other 1
+L1596@P52: 2009 Family formation and reunification 8811
+L1597@P52: 2009 Remunerated activities 4244
+L1598@P52: 2009 Other reasons 562
+L1599@P52: 2010 Family formation and reunification 9066
+L1600@P52: 2010 Other reasons 698
+L1601@P52: 2010 Education and study 273
+L1602@P52: 2010 Other 1
+L1603@P52: 2010 Remunerated activities 3362
+L1604@P52: Statistics Pakistan
+L1605@P52: VISA statistics
+L1606@P52: 2002
+L1607@P52: VTA VTB VTC VTL
+L1608@P52: Total
+L1609@P52: A+B+C
+L1610@P52: Not
+L1611@P52: Issued
+L1612@P52: Applicant
+L1613@P52: A+B+C
+L1614@P52: Rejection
+L1615@P52: Rate (%) VTD
+L1616@P52: 0 7 248 22 277 603 880 68,52 0
+L1617@P52: 2003
+L1618@P52: Visas
+L1619@P52: A
+L1620@P52: Visas
+L1621@P52: B
+L1622@P52: Visas
+L1623@P52: C
+L1624@P52: Visas
+L1625@P52: VTL B
+L1626@P52: VTL C
+L1627@P52: Total
+L1628@P52: Visas
+L1629@P52: A+B+C
+L1630@P52: Visas
+L1631@P52: D
+L1632@P52: Visas
+L1633@P52: D+C
+L1634@P52: Total
+L1635@P52: Visas
+L1636@P52: A+B+C+D
+L1637@P52: Visas
+L1638@P52: Not
+L1639@P52: Issued
+L1640@P52: Applicant
+L1641@P52: A+B+C+D
+L1642@P52: Rejection
+L1643@P52: Rate (%)
+L1644@P52-53: 0 52 713 0 765 95 0 860 0 860 0,0054
+L1645@P53: 2004
+L1646@P53: 2005
+L1647@P53: VISAS
+L1648@P53: A
+L1649@P53: VISAS
+L1650@P53: B
+L1651@P53: VISAS
+L1652@P53: C
+L1653@P53: VISAS
+L1654@P53: D
+L1655@P53: VISAS
+L1656@P53: D+C
+L1657@P53: VISAS
+L1658@P53: A+B+C
+L1659@P53: VISAS
+L1660@P53: VTL
+L1661@P53: VISAS
+L1662@P53: A+B+C+D
+L1663@P53: 0 151 627 218 0 778 12 996
+L1664@P53: 2006
+L1665@P53: Visas
+L1666@P53: A
+L1667@P53: Visas
+L1668@P53: B Visas C
+L1669@P53: Visas
+L1670@P53: VTL B
+L1671@P53: VTL C
+L1672@P53: Total
+L1673@P53: Visas
+L1674@P53: A+B+C Visas D
+L1675@P53: Visas
+L1676@P53: D+C
+L1677@P53: Total
+L1678@P53: Visas
+L1679@P53: A+B+C+D
+L1680@P53: Visas
+L1681@P53: Not
+L1682@P53: Issued
+L1683@P53: Applicant
+L1684@P53: A+B+C+D
+L1685@P53: Rejection
+L1686@P53: Rate (%)
+L1687@P53: 3 50 699 79 831 26 0 857 885 1.742 50,80
+L1688@P53: A
+L1689@P53: visas
+L1690@P53: issued
+L1691@P53: B
+L1692@P53: visas
+L1693@P53: issued
+L1694@P53: C visas
+L1695@P53: issued
+L1696@P53: (ADS
+L1697@P53: included)
+L1698@P53: C visas
+L1699@P53: applied
+L1700@P53: for
+L1701@P53: ADS
+L1702@P53: visas
+L1703@P53: issued
+L1704@P53: Total
+L1705@P53: A,B,C
+L1706@P53: visas
+L1707@P53: issued
+L1708@P53: Total
+L1709@P53: A,B,C
+L1710@P53: visas
+L1711@P53: applied
+L1712@P53: for
+L1713@P53: Total
+L1714@P53: A,B,C
+L1715@P53: visas
+L1716@P53: not
+L1717@P53: issued
+L1718@P53: Not
+L1719@P53: issued
+L1720@P53: rate for
+L1721@P53: A,B,C
+L1722@P53: visas
+L1723@P53: Total
+L1724@P53: LTV
+L1725@P53: visas
+L1726@P53: issued
+L1727@P53: D
+L1728@P53: visas
+L1729@P53: issued
+L1730@P53: "D+C"
+L1731@P53: visas
+L1732@P53: issued
+L1733@P53: Total
+L1734@P53: A,B,C,LTV,
+L1735@P53: ,D,"D+C"
+L1736@P53: visas
+L1737@P53: issued
+L1738@P53: Rate LTV
+L1739@P53: visas issued
+L1740@P53: / B + C visas
+L1741@P53: issued
+L1742@P53-54: 67 629 1.062 696 1.071 375 35,01% 72 252 1.020 10,34%55
+L1743@P54: 2007
+L1744@P54: A visas
+L1745@P54: issued
+L1746@P54: B visas
+L1747@P54: issued
+L1748@P54: C visas
+L1749@P54: issued
+L1750@P54: (ADS
+L1751@P54: included)
+L1752@P54: Total
+L1753@P54: LTV
+L1754@P54: visas
+L1755@P54: issued
+L1756@P54: Total A, B,
+L1757@P54: C, LTV
+L1758@P54: visas issued
+L1759@P54: 2006
+L1760@P54: Total A, B, C,
+L1761@P54: VTL issued
+L1762@P54: 2007
+L1763@P54: Rate of
+L1764@P54: growth or
+L1765@P54: reduction
+L1766@P54: 128 802 9 939 768 22,27
+L1767@P54: 2008
+L1768@P54: A
+L1769@P54: VTL
+L1770@P54: A B VTL B C VTL C D1 D+C
+L1771@P54: CITY 1 entry
+L1772@P54: 2
+L1773@P54: entries Mult.entries
+L1774@P54: 1
+L1775@P54: entry
+L1776@P54: 2
+L1777@P54: entries
+L1778@P54: Mult.
+L1779@P54: Entries
+L1780@P54: Mult.
+L1781@P54: Entries
+L1782@P54-55: Islamabad 0 67 358 14 43 46 349 0 0 056
+L1783@P55: 2009
+L1784@P55: A
+L1785@P55: visas
+L1786@P55: issue
+L1787@P55: d
+L1788@P55: B
+L1789@P55: visas
+L1790@P55: issue
+L1791@P55: d
+L1792@P55: C visas
+L1793@P55: issued
+L1794@P55: (ADS
+L1795@P55: include
+L1796@P55: d)
+L1797@P55: C visas
+L1798@P55: applie
+L1799@P55: d for
+L1800@P55: ADS
+L1801@P55: visas
+

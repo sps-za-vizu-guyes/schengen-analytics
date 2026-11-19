@@ -1,0 +1,28 @@
+{
+  "validated_at": "2026-11-19T06:38:47.700628+00:00",
+  "status": "pass",
+  "visual_review": "pending",
+  "scope": "published_snapshot",
+  "counts": {
+    "checks": 44572,
+    "passed": 44572,
+    "evidence_rows": 38626,
+    "numeric_rows": 34410,
+    "explicit_missing_rows": 4216,
+    "country_statistic_rows": 6652,
+    "derived_checked": 5756,
+    "source_files_checked": 35,
+    "source_files_unavailable": 224,
+    "PDF_pages": 38,
+    "figures": 33
+  },
+  "artifacts": {
+    "output/pdf/eu_visa_trends_2009_2025_report.pdf": "06554c64ecbee0d1023389813098d62b25c393deef518b55747af856a3812bb6",
+    "data/processed/eu/comprehensive/plot_manifest.json": "026245f25eb3a20b031cda694e7286ad99ff76abaaa2a5dea3fd042a35b015e0",
+    "data/processed/eu/comprehensive/collection.metadata.json": "ac48d54ad9d4b79cf56d43cb51a161adc9ecf967c041c7526a6dc2780571dc29"
+  },
+  "limits": [
+    "Absent original source documents were not revalidated; restore them for the full local audit.",
+    "The private authoring payload is not required for published snapshot verification."
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "country": "IT",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "status": "No new admissible short-stay observations established in the scoped second-round search.",
+  "sources": [
+    {
+      "url": "https://www.esteri.it/wp-content/uploads/2026/02/Registro-FOIA-2025-Annuale.pdf",
+      "path": "data/eu_data/IT/round2/IT-register-foia-2025.pdf",
+      "sha256": "f1dd2271755de6370468644d6bc7012d2e8c01f64c64d4b9ab917caaf0c955ed",
+      "title": "MAECI Registro FOIA2025 annuale",
+      "scope": "Access request register, not the released statistical attachments; relevant row20 accepted31.03.2025.",
+      "methodology": "Access request register, not the released statistical attachments; relevant row20 accepted31.03.2025.",
+      "locator": "PDF p2, request20; also p5 request63",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "downloaded_primary_pdf"
+    },
+    {
+      "url": "https://www.file.asgi.it/1_2012_emn.pdf",
+      "path": "data/eu_data/IT/round2/IT-emn-visa-policy-2012.pdf",
+      "sha256": "89e9a841d762f4855ddf04ecb019f595f45eeef1f75943f3bcfcd00083773d7a",
+      "title": "EMN/Ministero Interno, Canali migratori: Visti e flussi irregolari, IV Rapporto2012",
+      "scope": "Authored EMN national report, preserved on ASGI mirror. Chapters focus on Albania/Moldova/Senegal, no RUS x C count established.",
+      "methodology": "Authored EMN national report, preserved on ASGI mirror. Chapters focus on Albania/Moldova/Senegal, no RUS x C count established.",
+      "locator": "PDF pp86–89statistics; p92explicit nationality=consular sums, citizenship unavailable; p94border refusals not visa refusals",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "downloaded_primary_pdf"
+    },
+    {
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-04/emn_vi_rapp_studenti_pdf_it_def.pdf",
+      "path": "data/eu_data/IT/round2/IT-emn-students-2013.pdf",
+      "sha256": "f6fa87999ddba342f7aeddd5695c34544789fb811392062e9250183f8b9479df",
+      "title": "EMN/Ministero Interno, VI Rapporto: Gli studenti internazionali nelle università italiane",
+      "scope": "National study visa table labelled nazionalità, but citizenship not independently established. IV EMN report explicitly defines nationality geographically. Values retained only as rejected candidates.",
+      "methodology": "National study visa table labelled nazionalità, but citizenship not independently established. IV EMN report explicitly defines nationality geographically. Values retained only as rejected candidates.",
+      "locator": "PDF p40; Visti Nazionali rilasciati per motivi di studio: prime10nazionalità",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "downloaded_primary_pdf"
+    },
+    {
+      "url": "https://aic.camera.it/aic/scheda.html?core=aic&leg=19&numero=4%2F03323&ramo=SENATO",
+      "path": "data/eu_data/IT/round2/IT-parliament-web-audit.json",
+      "sha256": "36175d3b666eb7c772165fe1ecd5b8e1b3a7bc0321da4020b0966210a742efcc",
+      "title": "Senato4-03323 question and written government answer",
+      "scope": "Question figures are not government-origin numeric evidence; government response gives no count.",
+      "methodology": "Question figures are not government-origin numeric evidence; government response gives no count.",
+      "locator": "Question versus Risposta;16.09.2026",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "official_indexed_web_evidence_not_original_html"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/system/files/2020-09/it_20120113_visa_policy_as_migration_channel_en_version_final_en.pdf",
+      "path": "data/eu_data/IT/round2/IT-official-EMN-web-audit.json",
+      "sha256": "d4ac09f52c287e0cabd613da3eeb620d7ada31d02f58bde8152d63dc4fba4256",
+      "title": "Official EC-hosted EN national EMN Italy2012report, web audit",
+      "scope": "Official EN national report104pages checked with webfind for Russia, nationalities and statisticalannex. Citizenship unavailable; nationality defined as consular office sums. RUS numbers later in report are border refusals, not visa refusals. Original curl download403after escalation.",
+      "methodology": "Official EN national report104pages checked with webfind for Russia, nationalities and statisticalannex. Citizenship unavailable; nationality defined as consular office sums. RUS numbers later in report are border refusals, not visa refusals. Original curl download403after escalation.",
+      "locator": "PhysicalPDFp73, lines3068–3071in web parser; empirical data chapter; annex beginsphysicalp79",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "official_indexed_web_evidence_not_original_pdf"
+    },
+    {
+      "url": "https://ec.europa.eu/dgs/home-affairs/what-we-do/networks/european_migration_network/reports/studies/results/visa-policy/2011/index_en.htm",
+      "path": "data/eu_data/HU/round2/HU-round2-emn-visa-catalog-2014.html",
+      "sha256": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+      "title": "Archived EC EMN visa-policy national-report catalog2014, shared downloaded artifact",
+      "scope": "Exact national-report filenames. ItalyEN/ITandLUEN/FRpresent; noMTlinkin preservedcatalog. Lackoflinknotproof ofglobalabsence. Existingrawfile referencedwithoutduplication.",
+      "methodology": "Shared original catalog preserved by HUresearchagent, read locally for targeted IT/MT follow-up.",
+      "locator": "HTML lines350–378 Italy/LU; LUfolloweddirectlybyNL; noMTpdfentry",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "existing_shared_official_catalog_html"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "rejected_candidates": [
+    {
+      "url": "https://aic.camera.it/aic/scheda.html?core=aic&leg=19&numero=4%2F03323&ramo=SENATO",
+      "candidate": "2024/2025 annual application and issue figures in parliamentary question4-03323",
+      "reason": "Question cites press and consular geography; government response does not confirm figures or nationality cross-tab. Not primary numeric evidence from issuing authority."
+    },
+    {
+      "url": "https://www.esteri.it/wp-content/uploads/2026/02/Registro-FOIA-2025-Annuale.pdf",
+      "candidate": "FOIA request20: Statistiche visti rete MAECI2024",
+      "reason": "Register confirms request accepted31.03.2025, but contains no attachment or RUS x C numbers. Cannot use register as statistical release."
+    },
+    {
+      "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/interviste/2013/11/20131125_intbonrianov/",
+      "candidate": "660000visas first10months2013, official minister interview",
+      "reason": "Visa classes and exact citizenship population not jointly established; tourism discussion alone does not classify all quoted visas as C."
+    },
+    {
+      "url": "https://www.ccir.it/ccir/wp-content/uploads/2018/03/BRIEFING-defin.pdf",
+      "candidate": "ENIT briefing, tourist visas by Moscow/StPetersburg",
+      "reason": "Tabulation by issuing consulate; no numerical citizenship cross-tab. Do not equate location with nationality."
+    },
+    {
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-04/emn_vi_rapp_studenti_pdf_it_def.pdf",
+      "candidate": "VN study Russia2009=757",
+      "source_file": "data/eu_data/IT/round2/IT-emn-students-2013.pdf",
+      "source_sha256": "f6fa87999ddba342f7aeddd5695c34544789fb811392062e9250183f8b9479df",
+      "source_page": 40,
+      "source_locator": "Visti Nazionali rilasciati per motivi di studio: prime10nazionalità; year2009; Russia; rank10; Totale",
+      "reason": "VI report table labels nazionalità but does not independently define population as citizenship. IV2012report uses consular-country sums and says citizenship unavailable (physicalp92; official ENphysicalp73). This related-source disclaimer is a methodological caution, not proof that the specific VI2013study table is geographical. Hold until direct population definition is found.",
+      "country": "IT",
+      "year": 2009,
+      "period": "2009-01-01/2009-12-31",
+      "full_year": true,
+      "metric": "visas_issued",
+      "value": 757,
+      "unit": "count",
+      "precision": "published_integer",
+      "visa_scope": "national_study_visas_VN_not_short_stay",
+      "citizenship": null,
+      "source_label": "RUS",
+      "status": "population_ambiguity",
+      "source_url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-04/emn_vi_rapp_studenti_pdf_it_def.pdf",
+      "source_sheet": null,
+      "source_cell": null
+    },
+    {
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-04/emn_vi_rapp_studenti_pdf_it_def.pdf",
+      "candidate": "VN study Russia2010=873",
+      "source_file": "data/eu_data/IT/round2/IT-emn-students-2013.pdf",
+      "source_sha256": "f6fa87999ddba342f7aeddd5695c34544789fb811392062e9250183f8b9479df",
+      "source_page": 40,
+      "source_locator": "Visti Nazionali rilasciati per motivi di studio: prime10nazionalità; year2010; Russia; rank7; Totale",
+      "reason": "VI report table labels nazionalità but does not independently define population as citizenship. IV2012report uses consular-country sums and says citizenship unavailable (physicalp92; official ENphysicalp73). This related-source disclaimer is a methodological caution, not proof that the specific VI2013study table is geographical. Hold until direct population definition is found.",
+      "country": "IT",
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "metric": "visas_issued",
+      "value": 873,
+      "unit": "count",
+      "precision": "published_integer",
+      "visa_scope": "national_study_visas_VN_not_short_stay",
+      "citizenship": null,
+      "source_label": "RUS",
+      "status": "population_ambiguity",
+      "source_url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-04/emn_vi_rapp_studenti_pdf_it_def.pdf",
+      "source_sheet": null,
+      "source_cell": null
+    },
+    {
+      "url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-04/emn_vi_rapp_studenti_pdf_it_def.pdf",
+      "candidate": "VN study Russia2011=1069",
+      "source_file": "data/eu_data/IT/round2/IT-emn-students-2013.pdf",
+      "source_sha256": "f6fa87999ddba342f7aeddd5695c34544789fb811392062e9250183f8b9479df",
+      "source_page": 40,
+      "source_locator": "Visti Nazionali rilasciati per motivi di studio: prime10nazionalità; year2011; Russia; rank6; Totale",
+      "reason": "VI report table labels nazionalità but does not independently define population as citizenship. IV2012report uses consular-country sums and says citizenship unavailable (physicalp92; official ENphysicalp73). This related-source disclaimer is a methodological caution, not proof that the specific VI2013study table is geographical. Hold until direct population definition is found.",
+      "country": "IT",
+      "year": 2011,
+      "period": "2011-01-01/2011-12-31",
+      "full_year": true,
+      "metric": "visas_issued",
+      "value": 1069,
+      "unit": "count",
+      "precision": "published_integer",
+      "visa_scope": "national_study_visas_VN_not_short_stay",
+      "citizenship": null,
+      "source_label": "RUS",
+      "status": "population_ambiguity",
+      "source_url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2025-04/emn_vi_rapp_studenti_pdf_it_def.pdf",
+      "source_sheet": null,
+      "source_cell": null
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "site.camera.it visti \"cittadini russi\" rilasciati",
+      "checked_at": "2026-10-27",
+      "outcome": "Located2026question4-03323 and ministerial response; figures only in question. No admissible annual count."
+    },
+    {
+      "query": "site.senato.it visti russi \"turistici\" numero",
+      "checked_at": "2026-10-27",
+      "outcome": "Located2026question4-03323 and ministerial response; figures only in question. No admissible annual count."
+    },
+    {
+      "query": "site.senato.it \"4-03323\" \"Risposta\" Tripodi",
+      "checked_at": "2026-10-27",
+      "outcome": "Located2026question4-03323 and ministerial response; figures only in question. No admissible annual count."
+    },
+    {
+      "query": "site.camera.it \"5-05720\" \"RISPOSTA\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Located2026question4-03323 and ministerial response; figures only in question. No admissible annual count."
+    },
+    {
+      "query": "site.esteri.it \"visti\" \"Scalfarotto\" \"2026\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Located2026question4-03323 and ministerial response; figures only in question. No admissible annual count."
+    },
+    {
+      "query": "\"visti\" \"cittadini russi\" \"accesso\" \"civico\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New path: downloaded annual FOIA register, full6pages searched; request20is accepted but attachment not published in register. No visa-count table."
+    },
+    {
+      "query": "\"visti\" \"nazionalità\" \"foia\" Italia",
+      "checked_at": "2026-10-27",
+      "outcome": "New path: downloaded annual FOIA register, full6pages searched; request20is accepted but attachment not published in register. No visa-count table."
+    },
+    {
+      "query": "site.esteri.it \"visti\" \"accesso civico\" \"statistiche\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New path: downloaded annual FOIA register, full6pages searched; request20is accepted but attachment not published in register. No visa-count table."
+    },
+    {
+      "query": "site.esteri.it \"Registro\" \"FOIA\" \"visti\" \"Russia\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New path: downloaded annual FOIA register, full6pages searched; request20is accepted but attachment not published in register. No visa-count table."
+    },
+    {
+      "query": "site.esteri.it \"Registro\" \"FOIA\" \"visti\" \"nazionalità\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New path: downloaded annual FOIA register, full6pages searched; request20is accepted but attachment not published in register. No visa-count table."
+    },
+    {
+      "query": "\"Statistiche visti rete MAECI 2024\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New path: downloaded annual FOIA register, full6pages searched; request20is accepted but attachment not published in register. No visa-count table."
+    },
+    {
+      "query": "site.enit.it \"visti\" \"russi\" \"2014\"",
+      "checked_at": "2026-10-27",
+      "outcome": "ENIT/consular tourism releases and secondary quotes located. Geography, visa-type ambiguity or unavailable primary numeric origin prevent admission."
+    },
+    {
+      "query": "site.esteri.it \"visti turistici\" \"russi\" \"2018\"",
+      "checked_at": "2026-10-27",
+      "outcome": "ENIT/consular tourism releases and secondary quotes located. Geography, visa-type ambiguity or unavailable primary numeric origin prevent admission."
+    },
+    {
+      "query": "site.esteri.it \"visti turistici\" \"russi\" \"2019\"",
+      "checked_at": "2026-10-27",
+      "outcome": "ENIT/consular tourism releases and secondary quotes located. Geography, visa-type ambiguity or unavailable primary numeric origin prevent admission."
+    },
+    {
+      "query": "site.esteri.it \"гражданам\" \"виз\" \"2013\"",
+      "checked_at": "2026-10-27",
+      "outcome": "ENIT/consular tourism releases and secondary quotes located. Geography, visa-type ambiguity or unavailable primary numeric origin prevent admission."
+    },
+    {
+      "query": "site.esteri.it \"россиянам\" \"виз\"",
+      "checked_at": "2026-10-27",
+      "outcome": "ENIT/consular tourism releases and secondary quotes located. Geography, visa-type ambiguity or unavailable primary numeric origin prevent admission."
+    },
+    {
+      "query": "Italy \"Visa policy as migration channel\" \"Russian\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New EMN national-report route: IV report has no eligible RUS C table; VI ministry-hosted report contains3national-study Russia-labelled counts rejected pending a verified citizenship definition."
+    },
+    {
+      "query": "\"italy\" \"national_report\" \"visa_policy\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New EMN national-report route: IV report has no eligible RUS C table; VI ministry-hosted report contains3national-study Russia-labelled counts rejected pending a verified citizenship definition."
+    },
+    {
+      "query": "\"politica dei visti\" \"2011\" \"EMN\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New EMN national-report route: IV report has no eligible RUS C table; VI ministry-hosted report contains3national-study Russia-labelled counts rejected pending a verified citizenship definition."
+    },
+    {
+      "query": "\"Le politiche dei visti\" \"Russia\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New EMN national-report route: IV report has no eligible RUS C table; VI ministry-hosted report contains3national-study Russia-labelled counts rejected pending a verified citizenship definition."
+    },
+    {
+      "query": "\"iv_rapporto\" \"emn\" site:interno.gov.it",
+      "checked_at": "2026-10-27",
+      "outcome": "New EMN national-report route: IV report has no eligible RUS C table; VI ministry-hosted report contains3national-study Russia-labelled counts rejected pending a verified citizenship definition."
+    },
+    {
+      "query": "Exact official EC filename from archived EMN2011catalog: it_20120113_visa_policy_as_migration_channel_en_version_final_en.pdf",
+      "checked_at": "2026-10-27",
+      "outcome": "Web original accessible104pages, curl403after escalation. Checked Russia/nationalities/statisticalannex. Explicit geography definitionphysicalp73supports rejecting mislabeled nationality tables; equivalentpassage in saved ItalianIVreportphysicalp92."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    }
+  ],
+  "research_note": "docs/research/eu_round2_italy.md",
+  "verification": {
+    "eligible_count": 0,
+    "shared_manifests_edited": false,
+    "refusals_inferred_by_subtraction": false,
+    "raw_existing_files_modified": false,
+    "new_paths_only_under_country_round2": true,
+    "contextual_count": 0,
+    "all_saved_source_hashes_verified": true
+  }
+}

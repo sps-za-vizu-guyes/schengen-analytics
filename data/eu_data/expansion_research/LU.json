@@ -1,0 +1,364 @@
+{
+  "country": "LU",
+  "checked_at": "2026-10-27",
+  "status": "no_new_eligible_citizenship_short_stay_counts",
+  "sources": [
+    {
+      "source_id": "LU-EXP-report-2019",
+      "url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/Rapport-annuel-2019.pdf",
+      "path": "data/eu_data/LU/expansion/LU-report-2019.pdf",
+      "sha256": "eedb10cd536d9032651e1e8e011a86346208e5c2e4f99c4b7aaabfea3c048c6e",
+      "scope": "visa_category_cross_tab_not_established",
+      "methodology": "p18 splits C and D by mission; Moscow3201C and219D are post geography. p19 explicitly citizenship of visa applicants: russe3372, but does not split C/D; purpose chart includes long stay. Do not combine independent marginals to derive RUS short-stay counts.",
+      "source_pages_checked": [
+        17,
+        18,
+        19
+      ],
+      "retrieved_at": "2026-10-27",
+      "year": 2019
+    },
+    {
+      "source_id": "LU-EXP-report-2023",
+      "url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/rapport-annuel-2023.pdf",
+      "path": "data/eu_data/LU/expansion/LU-report-2023.pdf",
+      "sha256": "42e05f511c582426fcc735fd3ed8ba7b9fe55ca994d854df3b54242bff1b32f0",
+      "scope": "visa_category_cross_tab_not_established",
+      "methodology": "Visa section pp20–24: 26029 aggregate applications; mission-based graph and representation explanation, including Belgium issuing D. No eligible RUS citizenship x C count established. Appeal counts are not refused-visa counts.",
+      "source_pages_checked": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "retrieved_at": "2026-10-27",
+      "year": 2023
+    },
+    {
+      "source_id": "LU-EXP-report-2024",
+      "url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/rapport-annuel-2024.pdf",
+      "path": "data/eu_data/LU/expansion/LU-report-2024.pdf",
+      "sha256": "0fab8b95a4b61fae2274214263405d8a4885667f7995d01893d95de3e21f06e3",
+      "scope": "visa_category_cross_tab_not_established",
+      "methodology": "Visa section pp21–25; p24 all-visa purpose chart includes LONG SEJOUR4624, p25 nationalities chart russe1378 without C/D split. p25 Moscow1156 is mission geography. No RUS x short-stay count established.",
+      "source_pages_checked": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "retrieved_at": "2026-10-27",
+      "year": 2024
+    },
+    {
+      "source_id": "LU-01",
+      "url": "https://mae.gouvernement.lu/fr/le-ministere/rapports-annuels.html",
+      "path": "data/eu_data/LU/LU-01.html",
+      "sha256": "e324d4ddf020d28af4d986761e93b27a3849086127ed1e2fc554b926b0531bd9",
+      "scope": "annual_report_catalog",
+      "methodology": "Official annual-report catalog already archived; new2019/2023/2024 reports reviewed as targeted archive checks, not every target year.",
+      "retrieved_at": "existing_archive"
+    },
+    {
+      "source_id": "LU-02",
+      "url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/rapport-annuel-2025.pdf",
+      "path": "data/eu_data/LU/LU-02.pdf",
+      "sha256": "21cb37f40f720399fa94aa52a006a12477ec6b9fe5f8f8edd1a1040db18ea9a4",
+      "scope": "citizenship_visa_type_unconfirmed",
+      "methodology": "2025 p28 Visas par nationalité gives russe1517; alongside it, territorial BPVL short/long splits concern a different cross-tab. No evidence that nationality count excludes D. Existing observation remains context, no new canonicalC observation.",
+      "retrieved_at": "existing_archive"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2019,
+      "period": "2019-01-01/2019-12-31",
+      "full_year": true,
+      "visa_scope": "visa_types_unsplit_short_stay_not_established",
+      "metric": "visa_applicants_all_types",
+      "value": 3372,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "citizenship_with_unconfirmed_visa_category",
+      "source_url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/Rapport-annuel-2019.pdf",
+      "source_file": "data/eu_data/LU/expansion/LU-report-2019.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 19,
+      "source_locator": "Proportions par nationalité des demandeurs de visa2019; russe",
+      "source_sha256": "eedb10cd536d9032651e1e8e011a86346208e5c2e4f99c4b7aaabfea3c048c6e",
+      "notes": "Context only. No C/D cross-tab by RUS; not admitted as short-stay count.2025 repeats pre-existing audited contextual value, not a new canonical observation."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2024,
+      "period": "2024-01-01/2024-12-31",
+      "full_year": true,
+      "visa_scope": "visa_types_unsplit_short_stay_not_established",
+      "metric": "published_visa_count_metric_type_unconfirmed",
+      "value": 1378,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "citizenship_with_unconfirmed_visa_category",
+      "source_url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/rapport-annuel-2024.pdf",
+      "source_file": "data/eu_data/LU/expansion/LU-report-2024.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 25,
+      "source_locator": "Visas par nationalités; russe",
+      "source_sha256": "0fab8b95a4b61fae2274214263405d8a4885667f7995d01893d95de3e21f06e3",
+      "notes": "Context only. No C/D cross-tab by RUS; not admitted as short-stay count.2025 repeats pre-existing audited contextual value, not a new canonical observation."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2025,
+      "period": "2025-01-01/2025-12-31",
+      "full_year": true,
+      "visa_scope": "visa_types_unsplit_short_stay_not_established",
+      "metric": "published_visa_count_metric_type_unconfirmed",
+      "value": 1517,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "citizenship_with_unconfirmed_visa_category",
+      "source_url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/rapport-annuel-2025.pdf",
+      "source_file": "data/eu_data/LU/LU-02.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 28,
+      "source_locator": "Visas par nationalités; russe",
+      "source_sha256": "21cb37f40f720399fa94aa52a006a12477ec6b9fe5f8f8edd1a1040db18ea9a4",
+      "notes": "Context only. No C/D cross-tab by RUS; not admitted as short-stay count.2025 repeats pre-existing audited contextual value, not a new canonical observation."
+    }
+  ],
+  "gaps_2009_2025": [
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    },
+    {
+      "country": "LU",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "Citizenship and short-stay category not jointly established; all-types nationality and mission marginals are not interchangeable."
+    }
+  ],
+  "checked_searches": [
+    {
+      "kind": "inherited_parent_research_summary",
+      "query": null,
+      "checked_at": "2026-10-27",
+      "outcome": "Parent researcher searched official annual-report archive and downloaded2019/2023/2024. Follow-up checked visa-bearing pages and image charts; no C-by-RUS cross-tab established."
+    }
+  ],
+  "next_action": "BPVL/AE.VIS: RUS citizenship x C/D/LTV x calendar year x applications/issued/refused, including representation coverage. Do not combine nationality totals with mission-level C/D marginals.",
+  "research_note": "docs/research/eu_expansion_luxembourg.md",
+  "verification": {
+    "eligible_count": 0,
+    "all_saved_source_hashes_verified": true,
+    "missing_not_zero": true,
+    "shared_manifests_edited": false,
+    "raw_files_modified": false,
+    "refusals_inferred_by_subtraction": false
+  }
+}

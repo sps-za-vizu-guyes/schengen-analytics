@@ -1,0 +1,639 @@
+{
+  "country": "EE",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "status": "Six exact full-year C issued observations; no exact C applications/refusals. Overall visa types kept strictly separate.",
+  "sources": [
+    {
+      "url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "path": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "title": "Eesti viisapoliitika rändekanalina (Sisekaitseakadeemia / EMN), Tallinn 2011",
+      "scope": "Table 1 expressly concerns Russian citizens. Issued C has exact values, but C applications/refusals are marked puudub (missing). Overall visa totals contain different visa types and are retained only in context_observations.",
+      "methodology": "Table 1 expressly concerns Russian citizens. Issued C has exact values, but C applications/refusals are marked puudub (missing). Overall visa totals contain different visa types and are retained only in context_observations.",
+      "locator": "PDF pages 33–34; Table 1, citizenship header p33, year2009/2010 rows p34",
+      "admitted": true
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2017/01/emn-raport-1.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2016.pdf",
+      "sha256": "0dc20a12300efb8250f496728b29cfd4307a7b87d902f48659f67a4c6d2f6682",
+      "title": "Migration and asylum report 2016",
+      "scope": "Checked older annual report: migration policy/residence statistics; no exact RUS C application/grant/refusal table found.",
+      "methodology": "Checked older annual report: migration policy/residence statistics; no exact RUS C application/grant/refusal table found.",
+      "locator": null,
+      "admitted": false
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2019/05/rande-ja-kodakondsuspoliitika-aastaraport-2018.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2018.pdf",
+      "sha256": "d7c96cab592c8a46461dcec4f782b93947f2dc899af22d1c93669eb9a8256353",
+      "title": "Rände- ja kodakondsuspoliitika aastaraport 2018",
+      "scope": "Checked older annual report (113 PDF pages): no exact RUS C table found; descriptions and categories do not yield admissible C counts.",
+      "methodology": "Checked older annual report (113 PDF pages): no exact RUS C table found; descriptions and categories do not yield admissible C counts.",
+      "locator": null,
+      "admitted": false
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2020/05/rande-ja-kodakondsuspoliitika-aastaraport-2019.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2019.pdf",
+      "sha256": "cc76753a12d1562f9cfde504df4135f0cbb6701c3fc37975d769f51fda5e72fd",
+      "title": "Rände- ja kodakondsuspoliitika aastaraport 2019",
+      "scope": "Checked older annual report (102 PDF pages); PDF p21 is national D-visa comparison and p87 visa-policy narrative, no RUS C table.",
+      "methodology": "Checked older annual report (102 PDF pages); PDF p21 is national D-visa comparison and p87 visa-policy narrative, no RUS C table.",
+      "locator": "PDF pp21,87",
+      "admitted": false
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2020/10/rande-ja-kodakondsuspoliitika-aastaraport-2020.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2020.pdf",
+      "sha256": "3c3bba489cd820d661338e9a647aec6fbcc9b76e8f549b7de39728fbce067984",
+      "title": "Rände- ja kodakondsuspoliitika aastaraport 2020",
+      "scope": "PDF p20 is a two-page spread printed pp38–39. C/D counts are all citizenships; Table4 only lists top nationalities for2019 without counts. Chart legend/colour orientation should not override explicit prose or justify RUS numbers.",
+      "methodology": "PDF p20 is a two-page spread printed pp38–39. C/D counts are all citizenships; Table4 only lists top nationalities for2019 without counts. Chart legend/colour orientation should not override explicit prose or justify RUS numbers.",
+      "locator": "PDF p20 (printed pp38–39), Figure18, Table4",
+      "admitted": false
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2021/11/rande-ja-kodakondsuspoliitika-aastaraport-2021.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2021.pdf",
+      "sha256": "eb5a07305302f901421ae142d27c4ae7bdc88133e5d1e42a1854b8418b788fb9",
+      "title": "Rände- ja kodakondsuspoliitika aastaraport 2021",
+      "scope": "2020 C/D totals all citizenships. Figure10 ranks nationalities, without Russian numerical count.",
+      "methodology": "2020 C/D totals all citizenships. Figure10 ranks nationalities, without Russian numerical count.",
+      "locator": "PDF p33, Figures8–10",
+      "admitted": false
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2022/11/rande-raport-2022-veeb-1.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2022.pdf",
+      "sha256": "8292b92fcd77afeefcff1a46fc566548f2d8990e20149208e20e62bfc1536df9",
+      "title": "Rände- ja kodakondsuspoliitika aastaraport 2022",
+      "scope": "PPA Table6 identifies Russian citizenship and exact issued C count for2021. In this version the all-nationalities C total is38819; later reports use39383. No later exact RUS revision found, so retain source-specific scope/version caveat.",
+      "methodology": "PPA Table6 identifies Russian citizenship and exact issued C count for2021. In this version the all-nationalities C total is38819; later reports use39383. No later exact RUS revision found, so retain source-specific scope/version caveat.",
+      "locator": "PDF pp33–34, Table6",
+      "admitted": true
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2023/09/rande-raport-2023-veeb.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2023.pdf",
+      "sha256": "b84f76f7d7a64043df724f7631dd469bcdc1ef22249cab960ca6e58aa4e49874",
+      "title": "Rändepoliitika aastaraport 2023",
+      "scope": "PPA Table9 identifies Russian citizenship and exact C issued for2022. Surrounding paragraph says issued at Estonian foreign missions. Table8 all-nationality total19048.",
+      "methodology": "PPA Table9 identifies Russian citizenship and exact C issued for2022. Surrounding paragraph says issued at Estonian foreign missions. Table8 all-nationality total19048.",
+      "locator": "PDF p62, Table9",
+      "admitted": true
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2024/10/rande-raport-2024.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2024.pdf",
+      "sha256": "3530d1024be80c619e2f5893cae81c91bffe481a004141a1843bb6396280c071",
+      "title": "Rändepoliitika aastaraport 2024",
+      "scope": "PPA Table11 identifies exact Russian C issued for2023; Table10 all-nationality totals for2021–2023 includes revised/expanded2021 total39383.",
+      "methodology": "PPA Table11 identifies exact Russian C issued for2023; Table10 all-nationality totals for2021–2023 includes revised/expanded2021 total39383.",
+      "locator": "PDF p31, Table11",
+      "admitted": true
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2025/11/rande-raport-2025-webfinal.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2025.pdf",
+      "sha256": "d02ab3a2066ddbc14bf78e05ab35fb4eb1228215f27f2646d6e061c958d89111",
+      "title": "Rändepoliitika aastaraport 2025",
+      "scope": "2024 all-nationalities C issued8883 and named nationality ranking (India, Russia, Turkey, Belarus, China); no number for Russia. Rank not converted into value.",
+      "methodology": "2024 all-nationalities C issued8883 and named nationality ranking (India, Russia, Turkey, Belarus, China); no number for Russia. Rank not converted into value.",
+      "locator": "PDF p34, section Viisastatistika",
+      "admitted": false
+    },
+    {
+      "url": "https://www.emn.ee/wp-content/uploads/2026/09/EMN_Randeraport-2026_A4_web_final.pdf",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2026.pdf",
+      "sha256": "2b401b88edba589775742525e93ffa79a074cee43a868c64789e0bc2022a4179",
+      "title": "Rändepoliitika aastaraport 2026",
+      "scope": "Latest full2025 PPA C nationality chart: Figure2 gives exact Russian issued count1811. Table9 all-nationality C total8911. Visual labels checked, not inferred from bar length.",
+      "methodology": "Latest full2025 PPA C nationality chart: Figure2 gives exact Russian issued count1811. Table9 all-nationality C total8911. Visual labels checked, not inferred from bar length.",
+      "locator": "PDF p31, Figure2",
+      "admitted": true
+    },
+    {
+      "url": "https://www.emn.ee/valjaannete-kataloog/aastaraportid/",
+      "path": "data/eu_data/EE/expansion/EE-annual-reports-index.html",
+      "sha256": "c65374ae10bd69a28b504d8d82452328eb87135c2d3d2f78f76d34dfdc3e3e2a",
+      "title": "EMN annual-report catalogue",
+      "scope": "Official archive used to locate2018,2019 and newer reports; visible catalogue begins2016. No claim that older2011–2014 administrative sources do not exist.",
+      "methodology": "Official archive used to locate2018,2019 and newer reports; visible catalogue begins2016. No claim that older2011–2014 administrative sources do not exist.",
+      "locator": null,
+      "admitted": false
+    },
+    {
+      "url": "https://www.emn.ee/publication/rande-ja-kodakondsuspoliitika-aastaraport-2018-3/",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2018-index.html",
+      "sha256": "b1a1aa550d1b6db70db29401804b46fc975df42ddd8ecdcff4f95603a9f6287c",
+      "title": "Official report2018 landing page",
+      "scope": "Links original annual report PDF.",
+      "methodology": "Links original annual report PDF.",
+      "locator": null,
+      "admitted": false
+    },
+    {
+      "url": "https://www.emn.ee/publication/rande-ja-kodakondsuspoliitika-aastaraport-2019/",
+      "path": "data/eu_data/EE/expansion/EE-migration-report-2019-index.html",
+      "sha256": "44112065c6bf5fa6d0e603407d44c370f99a10d109d50f9bd2a87e9416970955",
+      "title": "Official report2019 landing page",
+      "scope": "Links original annual report PDF.",
+      "methodology": "Links original annual report PDF.",
+      "locator": null,
+      "admitted": false
+    }
+  ],
+  "observations": [
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2009,
+      "period": "2009-01-01/2009-12-31",
+      "full_year": true,
+      "visa_scope": "Schengen C (short-stay)",
+      "metric": "issued",
+      "value": 74635,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "national_administrative_by_citizenship",
+      "source_url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table1; year2009; row Välja antud; column Kokku C; citizenship title/header p33",
+      "source_sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "caveat": null
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "Schengen C (short-stay)",
+      "metric": "issued",
+      "value": 90488,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "national_administrative_by_citizenship",
+      "source_url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table1; year2010; row Välja antud; column Kokku C; citizenship title/header p33",
+      "source_sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "caveat": null
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2021,
+      "period": "2021-01-01/2021-12-31",
+      "full_year": true,
+      "visa_scope": "Schengen C (short-stay)",
+      "metric": "issued",
+      "value": 31645,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "foreign_missions_PPA_by_citizenship",
+      "source_url": "https://www.emn.ee/wp-content/uploads/2022/11/rande-raport-2022-veeb-1.pdf",
+      "source_file": "data/eu_data/EE/expansion/EE-migration-report-2022.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table6; C-viisa top5 kodakondsused; Venemaa; Kokku",
+      "source_sha256": "8292b92fcd77afeefcff1a46fc566548f2d8990e20149208e20e62bfc1536df9",
+      "caveat": "Source2022 reports all-nationality C total38819; reports2023/2024 use39383. Difference in version/coverage unresolved; no automatic adjustment to Russian count31645."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2022,
+      "period": "2022-01-01/2022-12-31",
+      "full_year": true,
+      "visa_scope": "Schengen C (short-stay)",
+      "metric": "issued",
+      "value": 11623,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "foreign_missions_PPA_by_citizenship",
+      "source_url": "https://www.emn.ee/wp-content/uploads/2023/09/rande-raport-2023-veeb.pdf",
+      "source_file": "data/eu_data/EE/expansion/EE-migration-report-2023.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 62,
+      "source_locator": "Table9; TOP5 kodakondsust lühiajaliste (C-viisade); Venemaa; Kokku",
+      "source_sha256": "b84f76f7d7a64043df724f7631dd469bcdc1ef22249cab960ca6e58aa4e49874",
+      "caveat": null
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2023,
+      "period": "2023-01-01/2023-12-31",
+      "full_year": true,
+      "visa_scope": "Schengen C (short-stay)",
+      "metric": "issued",
+      "value": 1899,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "national_PPA_by_citizenship",
+      "source_url": "https://www.emn.ee/wp-content/uploads/2024/10/rande-raport-2024.pdf",
+      "source_file": "data/eu_data/EE/expansion/EE-migration-report-2024.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 31,
+      "source_locator": "Table11; TOP5 kodakondsust lühiajaliste (C-viisade); Venemaa; Kokku",
+      "source_sha256": "3530d1024be80c619e2f5893cae81c91bffe481a004141a1843bb6396280c071",
+      "caveat": null
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2025,
+      "period": "2025-01-01/2025-12-31",
+      "full_year": true,
+      "visa_scope": "Schengen C (short-stay)",
+      "metric": "issued",
+      "value": 1811,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "national_PPA_by_citizenship",
+      "source_url": "https://www.emn.ee/wp-content/uploads/2026/09/EMN_Randeraport-2026_A4_web_final.pdf",
+      "source_file": "data/eu_data/EE/expansion/EE-migration-report-2026.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 31,
+      "source_locator": "Figure2;2025 TOP5 kodakondsust lühiajaliste (C-viisade); Venemaa; bar numeric label",
+      "source_sha256": "2b401b88edba589775742525e93ffa79a074cee43a868c64789e0bc2022a4179",
+      "caveat": null
+    }
+  ],
+  "context_observations": [
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2009,
+      "period": "2009-01-01/2009-12-31",
+      "full_year": true,
+      "visa_scope": "all visa types (KOKKU), C not separable",
+      "metric": "issued",
+      "value": 74882,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "national_administrative_by_citizenship",
+      "source_url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table1; year2009; overall KOKKU column; metric issued",
+      "source_sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "caveat": "All visa types as published; C applications/refusals explicitly puudub. Excluded from strict C series."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2009,
+      "period": "2009-01-01/2009-12-31",
+      "full_year": true,
+      "visa_scope": "all visa types (KOKKU), C not separable",
+      "metric": "applications",
+      "value": 75612,
+      "unit": "applications",
+      "precision": "exact_integer",
+      "coverage_type": "national_administrative_by_citizenship",
+      "source_url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table1; year2009; overall KOKKU column; metric applications",
+      "source_sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "caveat": "All visa types as published; C applications/refusals explicitly puudub. Excluded from strict C series."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2009,
+      "period": "2009-01-01/2009-12-31",
+      "full_year": true,
+      "visa_scope": "all visa types (KOKKU), C not separable",
+      "metric": "refused",
+      "value": 717,
+      "unit": "applications",
+      "precision": "exact_integer",
+      "coverage_type": "national_administrative_by_citizenship",
+      "source_url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table1; year2009; overall KOKKU column; metric refused",
+      "source_sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "caveat": "All visa types as published; C applications/refusals explicitly puudub. Excluded from strict C series."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "all visa types (KOKKU), C not separable",
+      "metric": "issued",
+      "value": 90588,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "national_administrative_by_citizenship",
+      "source_url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table1; year2010; overall KOKKU column; metric issued",
+      "source_sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "caveat": "All visa types as published; C applications/refusals explicitly puudub. Excluded from strict C series."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "all visa types (KOKKU), C not separable",
+      "metric": "applications",
+      "value": 91634,
+      "unit": "applications",
+      "precision": "exact_integer",
+      "coverage_type": "national_administrative_by_citizenship",
+      "source_url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table1; year2010; overall KOKKU column; metric applications",
+      "source_sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "caveat": "All visa types as published; C applications/refusals explicitly puudub. Excluded from strict C series."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "all visa types (KOKKU), C not separable",
+      "metric": "refused",
+      "value": 1009,
+      "unit": "applications",
+      "precision": "exact_integer",
+      "coverage_type": "national_administrative_by_citizenship",
+      "source_url": "https://www.digar.ee/arhiiv/et/download/119326",
+      "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 34,
+      "source_locator": "Table1; year2010; overall KOKKU column; metric refused",
+      "source_sha256": "cf04d229c9460d2e725753ff7babae77d623e1f9fd5df958ecfa0acbc6aa5f15",
+      "caveat": "All visa types as published; C applications/refusals explicitly puudub. Excluded from strict C series."
+    }
+  ],
+  "gaps": [
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics": [
+        "applications",
+        "refused"
+      ],
+      "reason": "C applications/refusals explicitly marked puudub in Table1; all-type totals retained separately."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics": [
+        "applications",
+        "refused"
+      ],
+      "reason": "C applications/refusals explicitly marked puudub in Table1; all-type totals retained separately."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "Reports2020/2021 give overall C totals and top nationality ranks without individual counts."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "Reports2020/2021 give overall C totals and top nationality ranks without individual counts."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics": [
+        "applications",
+        "refused"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics": [
+        "applications",
+        "refused"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics": [
+        "applications",
+        "refused"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics": [
+        "applications",
+        "refused",
+        "issued"
+      ],
+      "reason": "Report2025 gives overall C total and nationality ranks only; no Russia count, no value inferred from rank."
+    },
+    {
+      "country": "EE",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics": [
+        "applications",
+        "refused"
+      ],
+      "reason": "No exact RUS C observation for these metrics in checked official material."
+    }
+  ],
+  "version_scope_caveats": [
+    {
+      "year": 2021,
+      "older_source": "EE-migration-report-2022.pdf,pp33–34",
+      "older_all_nationalities_C_total": 38819,
+      "later_source": "EE-migration-report-2023.pdf,p62;EE-migration-report-2024.pdf,p31",
+      "later_all_nationalities_C_total": 39383,
+      "handling": "Keep original RUS31645 from old Table6. Do not rescale or silently merge all-nationality versions; possible scope/revision difference unresolved."
+    }
+  ],
+  "checked_searches": [
+    {
+      "direction": "Sequential official annual reports",
+      "queries": [
+        "site:emn.ee Rändepoliitika2023",
+        "site:emn.ee Rändepoliitika2025"
+      ],
+      "outcome": "Official catalogue and original PDFs2023,2025,2026 located. Exact RUS C issued for2022 and2025 found;2024 only rank."
+    },
+    {
+      "direction": "Official older annual-report archive",
+      "queries": [
+        "site:emn.ee aastaraport2019"
+      ],
+      "outcome": "Original2018 and2019 PDFs checked, together with already downloaded2016/2020/2021; no extra numerical RUS C cells. Visible annual catalogue starts2016; years2011–2014 not exhaustively searched in this bounded follow-up."
+    },
+    {
+      "direction": "Original table and graphics validation",
+      "outcome": "Policy2011 pp33–34, report2022 p34, report2023 p62, report2024 p31 and report2026 p31 visually checked against extracted text. C type, Russian citizenship, year and value verified."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "file": "EE-migration-report-2025.pdf",
+      "locator": "PDF p34",
+      "reason": "Russia named as second in2024 C ranking, no numerical value."
+    },
+    {
+      "file": "EE-migration-report-2020.pdf",
+      "locator": "PDF p20/printedpp38–39",
+      "reason": "2019 nationality flags/rank only, totalC not Russian citizenship."
+    },
+    {
+      "file": "EE-migration-report-2021.pdf",
+      "locator": "PDF p33,Figure10",
+      "reason": "2020 nationality flags/rank only, totalC not Russian citizenship."
+    },
+    {
+      "file": "EE-04.pdf/EE-01.html",
+      "reason": "Existing brochure/page only ranks Russia; no individual citizenship number. Previously audited by parent, no new extraction."
+    }
+  ]
+}

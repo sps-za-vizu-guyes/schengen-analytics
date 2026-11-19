@@ -1,0 +1,165 @@
+{
+  "review_type": "independent_read_only_integration_review",
+  "checks": [
+    {
+      "check": "csv_counts_match_metadata",
+      "passed": true,
+      "details": {
+        "observations": 38626,
+        "statistics": 6652,
+        "sources": 273
+      }
+    },
+    {
+      "check": "record_ids_unique_in_both_tables",
+      "passed": true,
+      "details": {
+        "observations": 38626,
+        "statistics": 6652
+      }
+    },
+    {
+      "check": "every_extractor_observation_and_missing_cell_survives",
+      "passed": true,
+      "details": {
+        "consulates_numeric": 12385,
+        "consulates_missing": 4216,
+        "border_numeric": 20179,
+        "national_context": 813
+      }
+    },
+    {
+      "check": "earlier_599_selection_unchanged_and_retained",
+      "passed": true,
+      "details": {
+        "rows": 599,
+        "sha256": "9568c0433cb9d8ac25355ed74270217f4362470329f56a80347bdb91eada0792"
+      }
+    },
+    {
+      "check": "all_751_original_rows_preserved_verbatim_in_evidence",
+      "passed": true,
+      "details": 751
+    },
+    {
+      "check": "ec_location_population_not_relabelled_citizenship",
+      "passed": true,
+      "details": 16688
+    },
+    {
+      "check": "ec_border_population_not_relabelled_citizenship_or_application_geography",
+      "passed": true,
+      "details": 20351
+    },
+    {
+      "check": "not_issued_semantics_preserved",
+      "passed": true,
+      "details": {
+        "checked_records": 5024
+      }
+    },
+    {
+      "check": "missing_consulate_inputs_not_changed_to_zero",
+      "passed": true,
+      "details": {
+        "missing_observations": 4216
+      }
+    },
+    {
+      "check": "all_derived_statistics_preserve_inputs_scope_and_missingness",
+      "passed": true,
+      "details": {
+        "derived_rows": 5756,
+        "missing_statistic_values": 1631,
+        "failures": []
+      }
+    },
+    {
+      "check": "no_duplicate_preferred_country_series_points",
+      "passed": true,
+      "details": {
+        "duplicates": []
+      }
+    },
+    {
+      "check": "no_detail_or_superseded_rows_selected_as_country_statistic",
+      "passed": true,
+      "details": 6652
+    },
+    {
+      "check": "all_32_spanish_components_linked_and_excluded_from_parent_statistics",
+      "passed": true,
+      "details": 32
+    },
+    {
+      "check": "french_latest_edition_selected_without_older_versions",
+      "passed": true,
+      "details": {
+        "latest_context": 12,
+        "superseded": 11,
+        "corrected_2024": [
+          [
+            "141458",
+            "superseded"
+          ],
+          [
+            "141448",
+            "context"
+          ]
+        ]
+      }
+    },
+    {
+      "check": "source_inventory_covers_observation_keys_and_hashes_match",
+      "passed": true,
+      "details": {
+        "inventory_rows": 273,
+        "unique_local_files_hashed": 259,
+        "hash_failures": [],
+        "count_failures": []
+      }
+    },
+    {
+      "check": "all_plot_files_hashes_and_provenance_ids_match",
+      "passed": true,
+      "details": {
+        "figures": 33,
+        "country_year_pairs": 423,
+        "failures": []
+      }
+    },
+    {
+      "check": "overall_plot_excludes_reconciliation_alternatives_and_mixed_population",
+      "passed": true,
+      "details": 49
+    },
+    {
+      "check": "final_pdf_present_and_scope_caveats_in_text",
+      "passed": true,
+      "details": {
+        "path": "output/pdf/eu_visa_trends_2009_2025_report.pdf",
+        "pages": 38,
+        "sha256": "ba93f05feceb0b0de37372864b615c6668adc689b5dbcd39e4a11a76ab959c76"
+      }
+    }
+  ],
+  "issues": [],
+  "reviewed_output_sha256": {
+    "data/processed/eu/comprehensive/comprehensive_observations.csv": "955d5ca42ce9f009a78faf0e6c1cd7cf2028573e4d24bfe20a40183658d697ef",
+    "data/processed/eu/comprehensive/comprehensive_country_statistics.csv": "6a333a53d155718caa0ea6838c21c7d30ce32af0bcbbd1ef1c6f7350b1aa409b",
+    "data/processed/eu/comprehensive/comprehensive_sources.csv": "ae558a3ac6715fda0c57873026c097281c741f689e2707485cb697b8b1dacdef",
+    "data/processed/eu/comprehensive/collection.metadata.json": "281323071f429963708a8b5683b04b593690e1617fa400a7be1630a4bce50c91",
+    "data/processed/eu/comprehensive/plot_manifest.json": "7913b78a4214bf2b7372306f3e4914554dc1ca73ec71a0ec1eb096515764eecb"
+  },
+  "limitations_ru": [
+    "Визуальная вёрстка PDF не проверялась; проверены наличие, текстовые оговорки, данные графиков, IDs и SHA PNG.",
+    "Страновой CSV намеренно содержит control_only/control_total и reconciliation_alternative: это не дополнительные слагаемые preferred.",
+    "Набор 599 сохранён с первоначальным неоднородным охватом; наличие слоя не означает мировое покрытие всех граждан РФ."
+  ],
+  "summary": {
+    "checks": 18,
+    "passed": 18,
+    "failed": 0,
+    "critical_issues": 0
+  }
+}

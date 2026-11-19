@@ -1,0 +1,4 @@
+﻿source_id,title,source_url,status,http_status,error,local_path,retrieved_at
+FR-02,МВД Франции DGEF. Раздел статистики выдачи виз за предыдущие годы,https://www.immigration.interieur.gouv.fr/publications/les-chiffres-de-l-immigration-en-France/les-visas,http_error,403,HTTP 403,_responses/FR-02.html,2026-10-27T08:19:47+00:00
+LT-01,Департамент миграции Литвы. Архив Migration Yearbooks,https://migracija.lrv.lt/en/statistics/migration-yearbooks/,http_error,403,HTTP 403,_responses/LT-01.html,2026-10-27T08:19:49+00:00
+LI-01,Миграционное ведомство Лихтенштейна. Визовые вопросы и представляющие государства,https://www.llv.li/en/national-administration/migration-and-passport-office/visa,http_error,403,HTTP 403,_responses/LI-01.html,2026-10-27T08:20:15+00:00

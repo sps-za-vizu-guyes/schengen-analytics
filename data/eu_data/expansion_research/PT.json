@@ -1,0 +1,361 @@
+{
+  "country": "PT",
+  "checked_at": "2026-10-27",
+  "status": "no_new_eligible_citizenship_short_stay_counts",
+  "sources": [
+    {
+      "source_id": "PT-EXP-ine_demographic_statistics_2016",
+      "url": "https://catesoc.gep.mtsss.gov.pt/uploads/fbfe51126c064934ad4401ec05bc16e6.pdf",
+      "path": "data/eu_data/PT/expansion/ine_demographic_statistics_2016.pdf",
+      "sha256": "49d8555821bea4b25babcd933136b6e208e71842ff62e512f527da533cd89262",
+      "scope": "national_long_stay_visa_citizenship",
+      "methodology": "INE2016 publication on official Labour Ministry library mirror. Figure5.3.4.3p136 explicitly nationality; Russian row237total,164estada temporária,73residência. These are long-stay/national categories, not short-stay Schengen; p158 footnotef specifies column scope from2008.",
+      "locator": "pp136,158",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "source_id": "PT-01",
+      "url": "https://portaldascomunidades.mne.gov.pt/files/Gestor%20Postos/Relat%C3%B3rio_atividades_2023_DGACCP_12_04_2024.pdf",
+      "path": "data/eu_data/Relatório_atividades_2023_DGACCP_12_04_2024.pdf",
+      "sha256": "cc6816d29cc24fae2d79085ad1e85ab1089cd74e286ff0af5c9ab5fd7c5e6f7d",
+      "scope": "previously_audited_context",
+      "methodology": "DGACCP2023 report pp71–75: aggregate Schengen177424 and long-stay102337, noRUS citizenship cross-tab; report says annual visa statistics compiled.",
+      "retrieved_at": "existing_archive"
+    },
+    {
+      "source_id": "PT-EXP-portal-access",
+      "url": "https://portaldascomunidades.mne.gov.pt/pt/",
+      "path": null,
+      "sha256": null,
+      "scope": "unavailable",
+      "methodology": "Portal access returned403 in web and curl; no statistical content inferred.",
+      "access_status": "HTTP403",
+      "header_path": "data/eu_data/PT/expansion/portal_access_headers.txt"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2016,
+      "period": "2016-01-01/2016-12-31",
+      "full_year": true,
+      "visa_scope": "national_long_stay_estada_temporaria_and_residencia",
+      "metric": "visas_issued",
+      "value": 237,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "source_url": "https://catesoc.gep.mtsss.gov.pt/uploads/fbfe51126c064934ad4401ec05bc16e6.pdf",
+      "source_file": "data/eu_data/PT/expansion/ine_demographic_statistics_2016.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 136,
+      "source_locator": "Figura5.3.4.3;Nacionalidade=FederaçãoRussa;HMcolumn:national_long_stay_estada_temporaria_and_residencia",
+      "source_sha256": "49d8555821bea4b25babcd933136b6e208e71842ff62e512f527da533cd89262",
+      "notes": "Только контекст долгосрочных виз. Общий итог перекрывает две подкатегории; не суммировать и не включать в краткосрочный набор."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2016,
+      "period": "2016-01-01/2016-12-31",
+      "full_year": true,
+      "visa_scope": "national_long_stay_estada_temporaria",
+      "metric": "visas_issued",
+      "value": 164,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "source_url": "https://catesoc.gep.mtsss.gov.pt/uploads/fbfe51126c064934ad4401ec05bc16e6.pdf",
+      "source_file": "data/eu_data/PT/expansion/ine_demographic_statistics_2016.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 136,
+      "source_locator": "Figura5.3.4.3;Nacionalidade=FederaçãoRussa;HMcolumn:national_long_stay_estada_temporaria",
+      "source_sha256": "49d8555821bea4b25babcd933136b6e208e71842ff62e512f527da533cd89262",
+      "notes": "Только контекст долгосрочных виз. Общий итог перекрывает две подкатегории; не суммировать и не включать в краткосрочный набор."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2016,
+      "period": "2016-01-01/2016-12-31",
+      "full_year": true,
+      "visa_scope": "national_long_stay_residencia",
+      "metric": "visas_issued",
+      "value": 73,
+      "unit": "count",
+      "precision": "exact_integer",
+      "coverage_type": "nationally_reported_citizenship",
+      "source_url": "https://catesoc.gep.mtsss.gov.pt/uploads/fbfe51126c064934ad4401ec05bc16e6.pdf",
+      "source_file": "data/eu_data/PT/expansion/ine_demographic_statistics_2016.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 136,
+      "source_locator": "Figura5.3.4.3;Nacionalidade=FederaçãoRussa;HMcolumn:national_long_stay_residencia",
+      "source_sha256": "49d8555821bea4b25babcd933136b6e208e71842ff62e512f527da533cd89262",
+      "notes": "Только контекст долгосрочных виз. Общий итог перекрывает две подкатегории; не суммировать и не включать в краткосрочный набор."
+    }
+  ],
+  "gaps_2009_2025": [
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "PT",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "\"vistos\" \"nacionalidade russa\" estatísticas site:mne.gov.pt/site:portaldascomunidades.mne.gov.pt",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "\"vistos\" \"nacionalidade\" estatísticas Portugal DGACCP",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "site:portaldascomunidades.mne.gov.pt \"estatísticas\" \"vistos\"; DGACCP relatório atividades arquivo",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "site:ine.pt \"Vistos concedidos\" \"Nacionalidade\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "\"vistos\" \"russa\" site:parlamento.pt",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    }
+  ],
+  "next_action": "Нужен составляемый DGACCP/DSVCP годовой статистический отчёт по визам: гражданство РФ × short-stay C / LTV × год × заявления, выдачи, отказы. Таблицы INE о долгосрочных визах этот пробел не заполняют. Портал вернул 403; письма не отправлялись.",
+  "research_note": "docs/research/eu_expansion_portugal.md",
+  "verification": {
+    "raw_sha256_verified": true,
+    "eligible_count": 0,
+    "refusals_inferred_by_subtraction": false,
+    "shared_manifests_edited": false,
+    "citizenship_never_inferred_from_consulate_country": true
+  }
+}

@@ -1,0 +1,1248 @@
+{
+    "help": "https://podatki.gov.si/api/3/action/help_show?name=package_search",
+    "success": true,
+    "result": {
+        "count": 2,
+        "sort": "score desc, popularity desc, name asc",
+        "facets": {},
+        "results": [
+            {
+                "vrsta_pravne_podlage": "Uredba Sveta (ES) 539/2001/ES z dne 15. marca 2001 o seznamu tretjih dr\u017eav, katerih dr\u017eavljani morajo pri prehodu zunanjih meja imeti vizume, in dr\u017eav, katerih dr\u017eavljani so opro\u0161\u010deni te zahteve (UL L \u0161t. 81, 21. 3. 2001, str. 1);  Uredba (ES) \u0161t. 810/2009 Evropskega parlamenta in Sveta z dne 13. julija 2009 o vizumskem zakoniku Skupnosti (Vizumski zakonik) (UL L \u0161t. 243, 15.9.2009);  Uredba (EU) \u0161t. 265/2010 Evropskega parlamenta in Sveta z dne 25. marca 2010 o spremembi Konvencije o izvajanju Schengenskega sporazuma in Uredbe (ES) \u0161t. 562/2006 v zvezi z gibanjem oseb z vizumom za dolgoro\u010dno prebivanje (UL L \u0161t. 85, 31. 3. 2010, str. 1); Uredba (ES) \u0161t. 767/2008 Evropskega parlamenta in Sveta z dne 9. julija 2008 o vizumskem informacijskem sistemu (VIS) in izmenjavi podatkov med dr\u017eavami \u010dlanicami o vizumih za kratkoro\u010dno prebivanje (Uredba VIS) (UL L \u0161t. 218/60,13. 8. 2008)",
+                "license_title": "",
+                "maintainer": null,
+                "licence": "/",
+                "temporal_coverage-from": "",
+                "relationships_as_object": [],
+                "tag_string": "nezakonito priseljevanje, tuji dr\u017eavljan, vizum",
+                "publisher": "MINISTRSTVO ZA ZUNANJE IN EVROPSKE ZADEVE",
+                "private": false,
+                "revision_timestamp": "2019-11-21T13:06:05.520920",
+                "notification_recipient": "objavitelj",
+                "foi-email": "andrej.ster@gov.si",
+                "dostopnost_zbirke": "Podatki v celoti oz. v prete\u017eni meri niso javno dostopni",
+                "id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                "metadata_created": "2016-12-23T09:14:04.565073",
+                "municipal": false,
+                "pogoji_licence": "/",
+                "metadata_modified": "2017-12-01T14:13:49.730594",
+                "author": null,
+                "author_email": null,
+                "geographic_coverage": "Slovenija ter ostale dr\u017eave \u010dlanice schengenskega obmo\u010dja",
+                "state": "active",
+                "version": null,
+                "archiver": {
+                    "status": "Archived successfully",
+                    "is_broken": false,
+                    "reason": "",
+                    "status_id": 0
+                },
+                "opsi_tip": "1",
+                "license_id": "",
+                "type": "dataset",
+                "unpublished": "false",
+                "resources": [
+                    {
+                        "hash": "",
+                        "description": "MZZ",
+                        "created": "2017-12-01T15:13:49.755374",
+                        "url": "http://www.mzz.gov.si/",
+                        "format": "HTML",
+                        "qa": "{'updated': '2024-11-09T03:54:15.926833', 'openness_score': 0, 'archival_timestamp': '2024-11-09T03:28:55.534574', 'format': u'HTML', 'created': '2017-12-01T15:13:50.157067', 'resource_timestamp': None, 'openness_score_reason': u'Licenca ni odprta'}",
+                        "tracking_summary": {
+                            "total": 155,
+                            "recent": 5
+                        },
+                        "archiver": "{'is_broken_printable': 'Downloaded OK', 'updated': '2024-11-09T03:28:55.534574', 'cache_filepath': u'/var/ckan/resource_cache/b9/b9afcfdb-c703-49b7-9348-4737255267d8/resource', 'last_success': '2024-11-09T03:28:55.534574', 'size': u'50412', 'is_broken': False, 'failure_count': 0, 'etag': u'\"8b8b324c9e2b25cb50b7f55278a04662\"', 'status': 'Archived successfully', 'url_redirected_to': u'https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-zunanje-in-evropske-zadeve/', 'hash': u'5f5747552aa5de5ea3d35b05ebbb7ed1d320666d', 'status_id': 0, 'reason': u'', 'last_modified': None, 'resource_timestamp': '2017-12-01T14:13:49.729433', 'mimetype': u'text/html', 'cache_url': u'http://localhost:5000/data/resource_cache/b9/b9afcfdb-c703-49b7-9348-4737255267d8/resource', 'created': '2017-12-01T15:13:50.482494', 'first_failure': None}",
+                        "position": 0,
+                        "revision_id": "f75d6093-f0e9-4ed1-bba7-fcdae33c89fe",
+                        "datastore_active": false,
+                        "id": "b9afcfdb-c703-49b7-9348-4737255267d8",
+                        "resource_type": "documentation"
+                    }
+                ],
+                "num_resources": 1,
+                "pogoji_licence_cena": "/",
+                "contact-email": "gp.mzz@gov.si",
+                "tags": [
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "nezakonito priseljevanje",
+                        "name": "nezakonito priseljevanje",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "id": "52708c3b-a6f7-40cb-8440-ba71f9dea852"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "tuji dr\u017eavljan",
+                        "name": "tuji dr\u017eavljan",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "id": "1273f4ee-9ed2-4000-80a2-79408d967376"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "vizum",
+                        "name": "vizum",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "id": "07fb8e50-6931-46f1-ae0b-68a487f5da17"
+                    }
+                ],
+                "title": "Evidenca o vizumih",
+                "foi-name": "Andrej \u0160ter",
+                "temporal_coverage-to": "",
+                "povezanost_desc": "Metapodatki za zbirko po ZVOP-1 (povezava na IP: https://goo.gl/gCnfcK)",
+                "accessRights": "public",
+                "tracking_summary": {
+                    "total": 135,
+                    "recent": 4
+                },
+                "organization": {
+                    "description": "",
+                    "created": "2016-11-09T19:18:48.026948",
+                    "title": "MINISTRSTVO ZA ZUNANJE IN EVROPSKE ZADEVE",
+                    "name": "ministrstvo_za_zunanje_in_evropske_zadeve",
+                    "revision_timestamp": "2023-02-15T09:17:22.749370",
+                    "is_organization": true,
+                    "state": "active",
+                    "image_url": "",
+                    "revision_id": "2d0b9a11-877a-4a0b-98ff-d3ea741884e9",
+                    "type": "organization",
+                    "id": "5186722000",
+                    "approval_status": "approved"
+                },
+                "sop_stevilka": "2011-01-2360",
+                "groups": [],
+                "creator_user_id": "316",
+                "podrocje": "Mednarodne zadeve",
+                "additional_resources": [
+                    {
+                        "hash": "",
+                        "description": "MZZ",
+                        "created": "2017-12-01T15:13:49.755374",
+                        "url": "http://www.mzz.gov.si/",
+                        "format": "HTML",
+                        "qa": "{'updated': '2024-11-09T03:54:15.926833', 'openness_score': 0, 'archival_timestamp': '2024-11-09T03:28:55.534574', 'format': u'HTML', 'created': '2017-12-01T15:13:50.157067', 'resource_timestamp': None, 'openness_score_reason': u'Licenca ni odprta'}",
+                        "tracking_summary": {
+                            "total": 155,
+                            "recent": 5
+                        },
+                        "archiver": "{'is_broken_printable': 'Downloaded OK', 'updated': '2024-11-09T03:28:55.534574', 'cache_filepath': u'/var/ckan/resource_cache/b9/b9afcfdb-c703-49b7-9348-4737255267d8/resource', 'last_success': '2024-11-09T03:28:55.534574', 'size': u'50412', 'is_broken': False, 'failure_count': 0, 'etag': u'\"8b8b324c9e2b25cb50b7f55278a04662\"', 'status': 'Archived successfully', 'url_redirected_to': u'https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-zunanje-in-evropske-zadeve/', 'hash': u'5f5747552aa5de5ea3d35b05ebbb7ed1d320666d', 'status_id': 0, 'reason': u'', 'last_modified': None, 'resource_timestamp': '2017-12-01T14:13:49.729433', 'mimetype': u'text/html', 'cache_url': u'http://localhost:5000/data/resource_cache/b9/b9afcfdb-c703-49b7-9348-4737255267d8/resource', 'created': '2017-12-01T15:13:50.482494', 'first_failure': None}",
+                        "position": 0,
+                        "revision_id": "f75d6093-f0e9-4ed1-bba7-fcdae33c89fe",
+                        "datastore_active": false,
+                        "id": "b9afcfdb-c703-49b7-9348-4737255267d8",
+                        "resource_type": "documentation"
+                    }
+                ],
+                "relationships_as_subject": [],
+                "num_tags": 3,
+                "naziv_zakona": "<span class=\"form-control field_req\" readonly=\"\" rows=\"1\" cols=\"60\"><a href=\"http://www.pisrs.si/Pis.web/pregledPredpisa?sop=2011-01-2360\" target=\"_blank\">Zakon o tujcih (ZTuj-2)</a></span>",
+                "contact-name": "MINISTRSTVO ZA ZUNANJE ZADEVE",
+                "name": "evidenca-o-vizumih",
+                "isopen": false,
+                "rights": "/",
+                "url": null,
+                "foi-web": "mzz.gov.si",
+                "bulk_download": false,
+                "owner_org": "5186722000",
+                "contact-phone": "01 478 2000",
+                "high_value_data": false,
+                "qa": {
+                    "openness_score_reason": "Licenca ni odprta",
+                    "updated": "2024-11-09T03:54:15.926833",
+                    "openness_score": 0
+                },
+                "naziv_zakona_lep_izpis": "Zakon o tujcih (ZTuj-2)",
+                "jezik_zbirke": "Sloven\u0161\u010dina",
+                "opsi_tip_naziv": "Dr\u017eavni organi",
+                "restricted_data": false,
+                "pogostost_osvezevanja": "",
+                "revision_id": "be2649c4-530d-4e6b-9cbb-080e8b4666af",
+                "foi-phone": " ",
+                "notes": "Zaradi izvajanja pravnega reda EU oziroma dolo\u010db, ki se nana\u0161ajo na vstop in bivanje tujcev v Sloveniji ter vstop dr\u017eavljanov tretjih dr\u017eav na obmo\u010dje dr\u017eav \u010dlanic schengenskega obmo\u010dja ter zagotovitve podatkov o stanju, gibanju tujcev in odlo\u010danju o pravicah in dol\u017enostih tujcev po Zakonu o tujcih, Ministrstvo za zunanje zadeve oziroma diplomatska predstavni\u0161tva in konzulati RS v tujini vodijo evidenco o vizumih, ki vsebuje veliko \u0161tevilo podatkov, razvr\u0161\u010denih po posameznih skupinah: predhodno izdan schengenski vizum, podatki o prosilcu, potni list, garant, podatki o potovanju,  postopek izdaje vizuma, postopek podalj\u0161anja vizuma, status pro\u0161nje, zaznamek, preveritve in vis.",
+                "extras": [
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "gp.mzz@gov.si",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "contact-email",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "55b98908-245e-49cc-b1cc-2f1f91d4944b"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "MINISTRSTVO ZA ZUNANJE ZADEVE",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "contact-name",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "184d08d3-38ea-4c20-b6ff-5d7d4a5cb47c"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "01 478 2000",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "contact-phone",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "2ad89098-9f1f-4da9-b35e-2ce6bc9f1ebc"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Podatki v celoti oz. v prete\u017eni meri niso javno dostopni",
+                        "revision_timestamp": "2016-12-23T09:18:22.984702",
+                        "state": "active",
+                        "key": "dostopnost_zbirke",
+                        "revision_id": "0218955c-5f4d-4f72-a370-985fa56171db",
+                        "id": "559f0518-ee53-4220-a97f-431ec75b19a1"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "andrej.ster@gov.si",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "foi-email",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "c7263e47-8c7a-4ef2-8077-61f91e851e48"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Andrej \u0160ter",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "foi-name",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "5521b6bb-158e-408c-ad8f-f12fb065a68c"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": " ",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "foi-phone",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "09fe3228-d696-488c-93d9-96cafab31d55"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Slovenija ter ostale dr\u017eave \u010dlanice schengenskega obmo\u010dja",
+                        "revision_timestamp": "2016-12-23T09:18:22.984702",
+                        "state": "active",
+                        "key": "geographic_coverage",
+                        "revision_id": "0218955c-5f4d-4f72-a370-985fa56171db",
+                        "id": "4b91feae-642e-42ef-adaf-ae06cd4ec7a2"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Sloven\u0161\u010dina",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "jezik_zbirke",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "b8628039-f70f-448d-a49e-2c4c4eb774d7"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "/",
+                        "revision_timestamp": "2016-12-23T09:18:22.984702",
+                        "state": "active",
+                        "key": "licence",
+                        "revision_id": "0218955c-5f4d-4f72-a370-985fa56171db",
+                        "id": "ec15c07f-e246-4788-8125-70906ae2442d"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "<span class=\"form-control field_req\" readonly=\"\" rows=\"1\" cols=\"60\"><a href=\"http://www.pisrs.si/Pis.web/pregledPredpisa?sop=2011-01-2360\" target=\"_blank\">Zakon o tujcih (ZTuj-2)</a></span>",
+                        "revision_timestamp": "2016-12-23T09:20:46.131576",
+                        "state": "active",
+                        "key": "naziv_zakona",
+                        "revision_id": "f928433d-c3b5-43ee-855a-a2847f1a98c4",
+                        "id": "5f43a944-a41e-44d3-9ca8-ef55551f4d8a"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Zakon o tujcih (ZTuj-2)",
+                        "revision_timestamp": "2016-12-23T09:20:46.131576",
+                        "state": "active",
+                        "key": "naziv_zakona_lep_izpis",
+                        "revision_id": "f928433d-c3b5-43ee-855a-a2847f1a98c4",
+                        "id": "37526341-3c8f-4b4a-b6e2-5dfc93dac4ee"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "objavitelj",
+                        "revision_timestamp": "2017-12-01T14:13:49.729433",
+                        "state": "active",
+                        "key": "notification_recipient",
+                        "revision_id": "f75d6093-f0e9-4ed1-bba7-fcdae33c89fe",
+                        "id": "267f6137-3055-4c20-aede-92a81ebf6965"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "1",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "opsi_tip",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "610a471f-134f-4696-9aa5-c26dfbc4d272"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Dr\u017eavni organi",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "opsi_tip_naziv",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "1d0014a8-cf02-47e5-949c-06ca7d4f41d8"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Mednarodne zadeve",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "podrocje",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "dc6b3e56-44ba-4d76-804f-a2c22e1b794d"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "/",
+                        "revision_timestamp": "2017-12-01T14:13:49.729433",
+                        "state": "active",
+                        "key": "pogoji_licence",
+                        "revision_id": "f75d6093-f0e9-4ed1-bba7-fcdae33c89fe",
+                        "id": "b41c4f0d-d4d1-4f36-a9c2-92c94281bb47"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "/",
+                        "revision_timestamp": "2017-12-01T14:13:49.729433",
+                        "state": "active",
+                        "key": "pogoji_licence_cena",
+                        "revision_id": "f75d6093-f0e9-4ed1-bba7-fcdae33c89fe",
+                        "id": "7503654d-23cf-495f-9eaf-05ccbc3cb234"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "pogostost_osvezevanja",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "357686fe-4cb2-4d55-8b44-8cff45388735"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Metapodatki za zbirko po ZVOP-1 (povezava na IP: https://goo.gl/gCnfcK)",
+                        "revision_timestamp": "2016-12-23T09:20:46.131576",
+                        "state": "active",
+                        "key": "povezanost_desc",
+                        "revision_id": "f928433d-c3b5-43ee-855a-a2847f1a98c4",
+                        "id": "1dc58ac5-0c5e-483e-b0fa-85c5cd2c9cea"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "2011-01-2360",
+                        "revision_timestamp": "2016-12-23T09:18:22.984702",
+                        "state": "active",
+                        "key": "sop_stevilka",
+                        "revision_id": "0218955c-5f4d-4f72-a370-985fa56171db",
+                        "id": "c34be89d-c8fc-4424-921a-7fcfdcafcde6"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "temporal_coverage-from",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "acecb2d7-e08b-4566-ab4e-28d35fbae364"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "",
+                        "revision_timestamp": "2016-12-23T09:14:04.565073",
+                        "state": "active",
+                        "key": "temporal_coverage-to",
+                        "revision_id": "96c16e20-fc8e-41c5-b63f-f4d0bd6b4695",
+                        "id": "7ab4ef50-d615-4842-abda-a1c7d1dfb65d"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "false",
+                        "revision_timestamp": "2016-12-27T09:40:54.057977",
+                        "state": "active",
+                        "key": "unpublished",
+                        "revision_id": "011914c0-d6b5-4745-9cb2-69e593db6ed9",
+                        "id": "a10bfa10-9767-45d0-8fbf-049621fd1570"
+                    },
+                    {
+                        "package_id": "e073288c-948f-4ce0-b8c6-abfab89499fd",
+                        "value": "Uredba Sveta (ES) 539/2001/ES z dne 15. marca 2001 o seznamu tretjih dr\u017eav, katerih dr\u017eavljani morajo pri prehodu zunanjih meja imeti vizume, in dr\u017eav, katerih dr\u017eavljani so opro\u0161\u010deni te zahteve (UL L \u0161t. 81, 21. 3. 2001, str. 1);  Uredba (ES) \u0161t. 810/2009 Evropskega parlamenta in Sveta z dne 13. julija 2009 o vizumskem zakoniku Skupnosti (Vizumski zakonik) (UL L \u0161t. 243, 15.9.2009);  Uredba (EU) \u0161t. 265/2010 Evropskega parlamenta in Sveta z dne 25. marca 2010 o spremembi Konvencije o izvajanju Schengenskega sporazuma in Uredbe (ES) \u0161t. 562/2006 v zvezi z gibanjem oseb z vizumom za dolgoro\u010dno prebivanje (UL L \u0161t. 85, 31. 3. 2010, str. 1); Uredba (ES) \u0161t. 767/2008 Evropskega parlamenta in Sveta z dne 9. julija 2008 o vizumskem informacijskem sistemu (VIS) in izmenjavi podatkov med dr\u017eavami \u010dlanicami o vizumih za kratkoro\u010dno prebivanje (Uredba VIS) (UL L \u0161t. 218/60,13. 8. 2008)",
+                        "revision_timestamp": "2016-12-23T09:20:46.131576",
+                        "state": "active",
+                        "key": "vrsta_pravne_podlage",
+                        "revision_id": "f928433d-c3b5-43ee-855a-a2847f1a98c4",
+                        "id": "0b2aad82-a183-4b69-b656-40da33ece3fb"
+                    }
+                ]
+            },
+            {
+                "license_title": null,
+                "maintainer": null,
+                "licence": "Posebni pogoji ponovne uporabe",
+                "temporal_coverage-from": "1/1/2000",
+                "relationships_as_object": [],
+                "tag_string": "DEMOKRACIJA, Elan, Evropska unija, NATO, PID, POLITIKA, POLITI\u010cNI KAZALCI, STRANKARSKA PRIPADNOST, TET3, VOLILNI SISTEM, VOLITVE , ZADOVOLJSTVO, Zadovoljstvo z demokracijo, afera Holmec, alkoholizem, begunci, branje \u010dasopisov in revij, brezposelnost, socialna varnost, certifikati, civilno slu\u017eenje vojske, davek na dodano vrednost, devet letna \u0161ola, dostop tujcev do nepremi\u010dnin, dr\u017eava-cerkev, eurofon, gledanost televizije, humanitarne akcije, izgradnja avtocest, kajenje, kapitalski sklad, kulturni spomeniki, napad na Jugoslavijo, obisk Clintona, ocena dela kriminalistov, ocena dela policije, ocena javnih zavodov in uslu\u017enostnih dejavnosti, ocena politi\u010dnih in upravnih elit, ocena slovenskega gospodarstva, ocene delovanja politi\u010dnih institucij, odnosi med Slovenijo in Hrva\u0161ko, otro\u0161ki dodatek, pla\u010de v javnem sektorju (\u0161olstvo, zdravstvo), pokojninski boni, pokojninski zakon, politi\u010dne orientacije, pomembnost obiska pape\u017ea, poslu\u0161anost radijskih postaj, poznavanje reklamnega slogana: Natakar taxi prosim., prometni zakon, prosti \u010das (dopust, \u0161port), raz\u0161irjenost informativnih programov mno\u017ei\u010dnih medijev, raz\u0161irjenost korupcije, ra\u010dunalnik, internet, slovenski znanstveniki, sporazum z Vatikanom, varovanje dr\u017eavnih skrivnosti, verouk v \u0161olah, vizum, volilni sistem (ve\u010dinski ali proporcionalni), vrnitev premo\u017eenja, zadovoljstvo z materialnimi razmerami v dru\u017eini, zakon o oro\u017eju, \u0161panski kompromis",
+                "publisher": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRU\u017dBENE VEDE",
+                "private": false,
+                "maintainer_email": "arhiv.podatkov@fdv.uni-lj.si",
+                "revision_timestamp": "2022-12-13T11:50:16.036224",
+                "foi-email": "arhiv.podatkov@fdv.uni-lj.si",
+                "dostopnost_zbirke": "Na voljo je spletni vpogled v podatke",
+                "id": "adp-pbsi_99",
+                "metadata_created": "2022-12-13T11:50:16.036224",
+                "municipal": false,
+                "pogoji_licence": "\n Podatki se izro\u010dajo izklju\u010dno za izobra\u017eevalne in raziskovalne namene. Za navedene namene se lahko uporablja podatke s \u0161etstmese\u010dnim zamikom od izvedbe raziskave. Avtorske pravice pridr\u017eane. Arhiv izro\u010da podatke uporabnikom samo za namen, ki ga posebej opredelijo, ob zagotovitvi spo\u0161tovanja profesionalnih eti\u010dnih kodeksov. Uporabnik se posebej zave\u017ee, da bo skrbel za tajnost podatkov in opravljal analize brez poskusov identifikacije posameznika. \n Pri objavah, ki bi sledile na podlagi podatkov, je potrebno polno citirati avtorja in Arhiv. \n Vsak uporabnik je dol\u017ean opozoriti na morebitne pomanjkljivosti gradiva in poslati Arhivu 2 kopiji nastalih besedil. \n Uporabnik naj pred uporabo pozorno prebere spremljajo\u010do dokumentacijo in se v primeru nejasnosti obrne na avtorje raziskave ali Arhiv. \n",
+                "metadata_modified": "2025-02-17T00:53:13.630109",
+                "author": null,
+                "author_email": null,
+                "geographic_coverage": "ozemlje Republike Slovenije",
+                "state": "active",
+                "version": "2000",
+                "archiver": {
+                    "status": "Download error",
+                    "is_broken": true,
+                    "reason": "Server reported status error: 404 Not Found",
+                    "status_id": 12
+                },
+                "opsi_tip": "3",
+                "license_id": null,
+                "type": "dataset",
+                "unpublished": "false",
+                "resources": [
+                    {
+                        "hash": "",
+                        "description": "PBSI_99 - Kumulativna datoteka podatkov 99 [datoteka podatkov], 2000",
+                        "created": "2025-02-17T01:53:14.181812",
+                        "url": "http://www.adp.fdv.uni-lj.si/podatki/pb/pbsi_99.por",
+                        "format": "por",
+                        "qa": "{'updated': '2026-09-20T02:18:12.810678', 'openness_score': 0, 'archival_timestamp': '2026-07-13T02:22:30.164002', 'format': u'TXT', 'created': '2025-02-17T01:53:20.705464', 'resource_timestamp': None, 'openness_score_reason': u\"Lokalna kopija ne obstaja, uporabljena prej\\u0161nja ocena: Datoteke ni bilo mogo\\u010de prenesti. Vzrok: Download error. Opis napake: Connection error: HTTPSConnectionPool(host='old.adp.fdv.uni-lj.si', port=443): Max retries exceeded with url: /podatki/pb/pbsi_99.por (Caused by ProxyError('Cannot connect to proxy.', error(104, 'Connection reset by peer'))). Preverjeno na 08/07/2026. Ta naslov je bil nazadnje dostopen 08/03/2026.\"}",
+                        "tracking_summary": {
+                            "total": 0,
+                            "recent": 0
+                        },
+                        "archiver": "{'is_broken_printable': 'Downloaded OK', 'updated': '2026-07-13T02:22:30.164002', 'cache_filepath': u'/var/ckan/resource_cache/a8/a8888b2d-3eb2-4c99-bcb4-827aa5ecf4e1/pbsi_99.por', 'last_success': '2026-07-13T02:22:30.164002', 'size': u'65228212', 'is_broken': False, 'failure_count': 0, 'etag': u'\"1a38f9-3e34db4-5d3456df03c86\"', 'status': 'Archived successfully', 'url_redirected_to': None, 'hash': u'6d0503f0131d6e587e8eed5a83729307e1667099', 'status_id': 0, 'reason': u'', 'last_modified': u'Thu, 16 Dec 2021 15:53:54 GMT', 'resource_timestamp': '2025-02-17T00:53:13.530976', 'mimetype': u'text/plain', 'cache_url': u'http://localhost:5000/data/resource_cache/a8/a8888b2d-3eb2-4c99-bcb4-827aa5ecf4e1/pbsi_99.por', 'created': '2025-02-27T01:51:34.709690', 'first_failure': None}",
+                        "position": 0,
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "datastore_active": false,
+                        "id": "a8888b2d-3eb2-4c99-bcb4-827aa5ecf4e1",
+                        "resource_type": "file"
+                    },
+                    {
+                        "hash": "",
+                        "description": "Kako do podatkov ADP",
+                        "created": "2025-02-17T01:53:14.181832",
+                        "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako",
+                        "format": "HTML",
+                        "qa": "{'updated': '2026-09-20T02:18:12.896305', 'openness_score': 0, 'archival_timestamp': '2026-09-20T02:04:08.685950', 'format': u'HTML', 'created': '2025-02-17T01:53:20.726128', 'resource_timestamp': None, 'openness_score_reason': u'Licenca ni odprta'}",
+                        "tracking_summary": {
+                            "total": 0,
+                            "recent": 0
+                        },
+                        "archiver": "{'is_broken_printable': 'Downloaded OK', 'updated': '2026-09-20T02:04:08.685950', 'cache_filepath': u'/var/ckan/resource_cache/8a/8ab4c5a2-111b-4c37-8552-df34ac97d82d/kako', 'last_success': '2026-09-20T02:04:08.685950', 'size': u'129958', 'is_broken': False, 'failure_count': 0, 'etag': None, 'status': 'Archived successfully', 'url_redirected_to': u'https://www.adp.fdv.uni-lj.si/pogoji-uporabe/', 'hash': u'b06981c84bd55d88b601a318df04bf749f8972d6', 'status_id': 0, 'reason': u'', 'last_modified': None, 'resource_timestamp': '2025-02-17T00:53:13.530976', 'mimetype': u'text/html', 'cache_url': u'http://localhost:5000/data/resource_cache/8a/8ab4c5a2-111b-4c37-8552-df34ac97d82d/kako', 'created': '2025-02-27T01:51:35.139477', 'first_failure': None}",
+                        "position": 1,
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "datastore_active": false,
+                        "id": "8ab4c5a2-111b-4c37-8552-df34ac97d82d",
+                        "resource_type": "documentation",
+                        "name": ""
+                    },
+                    {
+                        "hash": "",
+                        "description": "Izvorni metapodatki",
+                        "created": "2025-02-17T01:53:14.181838",
+                        "url": "https://www.adp.fdv.uni-lj.si/opisi/pbsi_99",
+                        "format": "HTML",
+                        "qa": "{'updated': '2026-09-20T02:18:12.913537', 'openness_score': 0, 'archival_timestamp': '2026-09-20T02:04:09.970493', 'format': u'HTML', 'created': '2025-02-17T01:53:20.778483', 'resource_timestamp': None, 'openness_score_reason': u'Datoteke ni bilo mogo\\u010de prenesti. Vzrok: Download error. Opis napake: Server reported status error: 404 Not Found. Preverjeno na 20/09/2026. 67 poskusov od 25/04/2025. Ta naslov je bil nazadnje dostopen 03/04/2025.'}",
+                        "tracking_summary": {
+                            "total": 0,
+                            "recent": 0
+                        },
+                        "archiver": "{'is_broken_printable': 'Broken', 'updated': '2026-09-20T02:04:09.970493', 'cache_filepath': u'/var/ckan/resource_cache/7c/7c7d2ce0-a643-4a6d-b0fc-daef301c8933/pbsi_99', 'last_success': '2025-04-03T01:47:37.087823', 'size': u'4559584', 'is_broken': True, 'failure_count': 67, 'etag': None, 'status': 'Download error', 'url_redirected_to': None, 'hash': u'ba76128bfe0a843a20c2a10b227ff6fb64c466bc', 'status_id': 12, 'reason': u'Server reported status error: 404 Not Found', 'last_modified': None, 'resource_timestamp': '2025-02-17T00:53:13.530976', 'mimetype': u'text/html', 'cache_url': u'http://localhost:5000/data/resource_cache/7c/7c7d2ce0-a643-4a6d-b0fc-daef301c8933/pbsi_99', 'created': '2025-02-27T01:51:37.346519', 'first_failure': '2025-04-25T02:39:44.225655'}",
+                        "position": 2,
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "datastore_active": false,
+                        "id": "7c7d2ce0-a643-4a6d-b0fc-daef301c8933",
+                        "resource_type": "documentation",
+                        "name": ""
+                    }
+                ],
+                "num_resources": 3,
+                "pogoji_licence_cena": "",
+                "contact-email": "fdv.faculty@fdv.uni-lj.si",
+                "tags": [
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "DEMOKRACIJA",
+                        "name": "DEMOKRACIJA",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "c8e5c6b9-c504-4741-ae1b-53276ad90a86"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "Elan",
+                        "name": "Elan",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "84da7e6c-2c42-4424-a708-a3bc369df207"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "Evropska unija",
+                        "name": "Evropska unija",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "9a8d2000-fbdc-4f25-91c1-5f9c1a7862d7"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "NATO",
+                        "name": "NATO",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "02399e0c-b4da-4592-adad-e70548481b30"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "PID",
+                        "name": "PID",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "e8be01f4-f395-4fcf-90c9-e23d7a0894d4"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "POLITIKA",
+                        "name": "POLITIKA",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "cadd7a94-ec27-4c16-9cbc-11282340f557"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "POLITI\u010cNI KAZALCI",
+                        "name": "POLITI\u010cNI KAZALCI",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "c69be104-a72b-486f-bfcd-6779275d0211"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "STRANKARSKA PRIPADNOST",
+                        "name": "STRANKARSKA PRIPADNOST",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "41f95f01-a35e-4f22-9001-fdd9024ba6fb"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "TET3",
+                        "name": "TET3",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "a451e8f0-ad1a-4dff-88d2-468586e17495"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "VOLILNI SISTEM",
+                        "name": "VOLILNI SISTEM",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "dd28640c-9470-4884-b3d3-d54bfd3f9ee1"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "VOLITVE ",
+                        "name": "VOLITVE ",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "63599204-335a-40da-9670-e6c411cb9c76"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "ZADOVOLJSTVO",
+                        "name": "ZADOVOLJSTVO",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "1fe8da85-5557-47b0-b2a4-c547f43ac3cd"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "Zadovoljstvo z demokracijo",
+                        "name": "Zadovoljstvo z demokracijo",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "1779ea13-cb94-4d0c-9fcd-8f6264b4c491"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "afera Holmec",
+                        "name": "afera Holmec",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "e7d430d1-3dd6-4578-bc14-24a6c9f8aa47"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "alkoholizem",
+                        "name": "alkoholizem",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "67355057-7a3e-4930-8531-d74c8303d415"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "begunci",
+                        "name": "begunci",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "cdf11c41-c3b1-4a74-9920-163342bfc24d"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "branje \u010dasopisov in revij",
+                        "name": "branje \u010dasopisov in revij",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "baab05e2-d293-41bc-a7a9-a777dbe9f502"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "brezposelnost, socialna varnost",
+                        "name": "brezposelnost, socialna varnost",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "c3a2bde0-12e2-4ae6-b2f9-318b69284f8d"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "certifikati",
+                        "name": "certifikati",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "2210d311-e446-4e78-800e-09460d23dd62"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "civilno slu\u017eenje vojske",
+                        "name": "civilno slu\u017eenje vojske",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "8ad1200f-3cdb-43fd-b652-610b94424974"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "davek na dodano vrednost",
+                        "name": "davek na dodano vrednost",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "e58326b5-f2ca-4e8d-8d1f-917f569ef82b"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "devet letna \u0161ola",
+                        "name": "devet letna \u0161ola",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "5e01aafa-6b45-4e3c-9747-7e531aa6f868"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "dostop tujcev do nepremi\u010dnin",
+                        "name": "dostop tujcev do nepremi\u010dnin",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "e5bf8078-3b43-43fc-81db-ca7de889caa3"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "dr\u017eava-cerkev",
+                        "name": "dr\u017eava-cerkev",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "63f686d0-651a-4350-8634-c0872606f9e4"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "eurofon",
+                        "name": "eurofon",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "26209d81-2bd9-457b-963c-0897498ef3aa"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "gledanost televizije",
+                        "name": "gledanost televizije",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "5bd38926-d9ae-4cc2-ab0b-157741b0b5ca"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "humanitarne akcije",
+                        "name": "humanitarne akcije",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "536a6961-4c40-429a-bb05-5e3ec630fabc"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "izgradnja avtocest",
+                        "name": "izgradnja avtocest",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "bb9b5efc-45a1-4203-915d-4c5df33f1efc"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "kajenje",
+                        "name": "kajenje",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "d81e2dfb-95b3-4f3c-8c02-51a833dd2c85"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "kapitalski sklad",
+                        "name": "kapitalski sklad",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "34ed3dcb-6b33-4cf8-bee0-51df80442953"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "kulturni spomeniki",
+                        "name": "kulturni spomeniki",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "7d29107e-4d72-43de-9bf0-87b71469516f"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "napad na Jugoslavijo",
+                        "name": "napad na Jugoslavijo",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "04020409-cd27-4183-8860-46dec6894cf8"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "obisk Clintona",
+                        "name": "obisk Clintona",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "ba9e1020-f943-4f14-85d3-7ebf6cd34874"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "ocena dela kriminalistov",
+                        "name": "ocena dela kriminalistov",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "6d5f5ec5-2fe1-4cc4-803c-1a288bdef3ca"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "ocena dela policije",
+                        "name": "ocena dela policije",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "ca919dc9-4ca0-44d6-9c00-7eed2a6254ae"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "ocena javnih zavodov in uslu\u017enostnih dejavnosti",
+                        "name": "ocena javnih zavodov in uslu\u017enostnih dejavnosti",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "fdd99c33-84fe-4e93-8e6f-3c60d094131e"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "ocena politi\u010dnih in upravnih elit",
+                        "name": "ocena politi\u010dnih in upravnih elit",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "1a9e8fd6-7bdd-411c-8270-8c703cd920c0"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "ocena slovenskega gospodarstva",
+                        "name": "ocena slovenskega gospodarstva",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "b006d5ee-42d0-459e-ac59-d467ece08a67"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "ocene delovanja politi\u010dnih institucij",
+                        "name": "ocene delovanja politi\u010dnih institucij",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "6f850f22-5281-41d7-8836-9b1e2a2cfdba"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "odnosi med Slovenijo in Hrva\u0161ko",
+                        "name": "odnosi med Slovenijo in Hrva\u0161ko",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "2f60dfc3-419d-4904-a849-d520ed204b75"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "otro\u0161ki dodatek",
+                        "name": "otro\u0161ki dodatek",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "6997a966-b31a-4cb5-a779-5a1e6acc56d5"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "pla\u010de v javnem sektorju (\u0161olstvo, zdravstvo)",
+                        "name": "pla\u010de v javnem sektorju (\u0161olstvo, zdravstvo)",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "b6a87955-a323-4cd7-b6b1-9f758be09457"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "pokojninski boni",
+                        "name": "pokojninski boni",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "b9bf1abe-9865-4c9f-bade-049c44cda140"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "pokojninski zakon",
+                        "name": "pokojninski zakon",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "315b96c7-7a3a-4d6c-a036-144c82fdc550"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "politi\u010dne orientacije",
+                        "name": "politi\u010dne orientacije",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "87c80a0f-8d0a-4e33-a0cb-eb1fe274a084"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "pomembnost obiska pape\u017ea",
+                        "name": "pomembnost obiska pape\u017ea",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "310391c9-5825-4d4a-a2af-23e308450087"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "poslu\u0161anost radijskih postaj",
+                        "name": "poslu\u0161anost radijskih postaj",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "0c8ec16f-b183-444e-b263-892323b6c5f9"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "poznavanje reklamnega slogana: Natakar taxi prosim.",
+                        "name": "poznavanje reklamnega slogana: Natakar taxi prosim.",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "22f84cc2-6fed-4b23-9050-14d9d264b52a"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "prometni zakon",
+                        "name": "prometni zakon",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "5b0d6398-be0d-445f-8d47-d4a96c3c9134"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "prosti \u010das (dopust, \u0161port)",
+                        "name": "prosti \u010das (dopust, \u0161port)",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "7109c511-bcb8-4722-8fdc-49a2b1dc87c5"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "raz\u0161irjenost informativnih programov mno\u017ei\u010dnih medijev",
+                        "name": "raz\u0161irjenost informativnih programov mno\u017ei\u010dnih medijev",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "397f9af5-9380-4ef1-936d-d617d5a9c85b"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "raz\u0161irjenost korupcije",
+                        "name": "raz\u0161irjenost korupcije",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "f26fac71-dd78-4212-a76a-69c2c11ecddd"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "ra\u010dunalnik, internet",
+                        "name": "ra\u010dunalnik, internet",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "71b34379-3acb-4f39-8b5f-536d8863b52f"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "slovenski znanstveniki",
+                        "name": "slovenski znanstveniki",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "f62f474b-217d-4ffa-b486-fd550d3cf697"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "sporazum z Vatikanom",
+                        "name": "sporazum z Vatikanom",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "43617333-d249-4089-82d2-86d04226ed69"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "varovanje dr\u017eavnih skrivnosti",
+                        "name": "varovanje dr\u017eavnih skrivnosti",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "bafff174-4095-465f-a22c-1fa845f6ecfe"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "verouk v \u0161olah",
+                        "name": "verouk v \u0161olah",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "853e06e2-7ab8-4672-8f61-9f7d3f77f931"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "vizum",
+                        "name": "vizum",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "07fb8e50-6931-46f1-ae0b-68a487f5da17"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "volilni sistem (ve\u010dinski ali proporcionalni)",
+                        "name": "volilni sistem (ve\u010dinski ali proporcionalni)",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "de77ced1-62f7-49c0-99ea-dd16ce2d1226"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "vrnitev premo\u017eenja",
+                        "name": "vrnitev premo\u017eenja",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "9d0a9bed-0b10-4115-8c73-072786be1ab5"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "zadovoljstvo z materialnimi razmerami v dru\u017eini",
+                        "name": "zadovoljstvo z materialnimi razmerami v dru\u017eini",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "5258714e-aa55-4a93-b586-048f927a4346"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "zakon o oro\u017eju",
+                        "name": "zakon o oro\u017eju",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "e2736653-7df0-4029-b336-724c809667de"
+                    },
+                    {
+                        "vocabulary_id": null,
+                        "display_name": "\u0161panski kompromis",
+                        "name": "\u0161panski kompromis",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "id": "0cf55329-a769-4ace-88ab-a208043f9416"
+                    }
+                ],
+                "foi-name": "Arhiv dru\u017eboslovnih podatkov",
+                "temporal_coverage-to": "31/12/2000",
+                "accessRights": "public",
+                "tracking_summary": {
+                    "total": 0,
+                    "recent": 0
+                },
+                "groups": [],
+                "creator_user_id": "0af4535b-16ab-45e7-842c-cf9661c33bac",
+                "podrocje": "Prebivalstvo in dru\u017eba",
+                "additional_resources": [
+                    {
+                        "hash": "",
+                        "description": "Kako do podatkov ADP",
+                        "created": "2025-02-17T01:53:14.181832",
+                        "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako",
+                        "format": "HTML",
+                        "qa": "{'updated': '2026-09-20T02:18:12.896305', 'openness_score': 0, 'archival_timestamp': '2026-09-20T02:04:08.685950', 'format': u'HTML', 'created': '2025-02-17T01:53:20.726128', 'resource_timestamp': None, 'openness_score_reason': u'Licenca ni odprta'}",
+                        "tracking_summary": {
+                            "total": 0,
+                            "recent": 0
+                        },
+                        "archiver": "{'is_broken_printable': 'Downloaded OK', 'updated': '2026-09-20T02:04:08.685950', 'cache_filepath': u'/var/ckan/resource_cache/8a/8ab4c5a2-111b-4c37-8552-df34ac97d82d/kako', 'last_success': '2026-09-20T02:04:08.685950', 'size': u'129958', 'is_broken': False, 'failure_count': 0, 'etag': None, 'status': 'Archived successfully', 'url_redirected_to': u'https://www.adp.fdv.uni-lj.si/pogoji-uporabe/', 'hash': u'b06981c84bd55d88b601a318df04bf749f8972d6', 'status_id': 0, 'reason': u'', 'last_modified': None, 'resource_timestamp': '2025-02-17T00:53:13.530976', 'mimetype': u'text/html', 'cache_url': u'http://localhost:5000/data/resource_cache/8a/8ab4c5a2-111b-4c37-8552-df34ac97d82d/kako', 'created': '2025-02-27T01:51:35.139477', 'first_failure': None}",
+                        "position": 1,
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "datastore_active": false,
+                        "id": "8ab4c5a2-111b-4c37-8552-df34ac97d82d",
+                        "resource_type": "documentation",
+                        "name": ""
+                    },
+                    {
+                        "hash": "",
+                        "description": "Izvorni metapodatki",
+                        "created": "2025-02-17T01:53:14.181838",
+                        "url": "https://www.adp.fdv.uni-lj.si/opisi/pbsi_99",
+                        "format": "HTML",
+                        "qa": "{'updated': '2026-09-20T02:18:12.913537', 'openness_score': 0, 'archival_timestamp': '2026-09-20T02:04:09.970493', 'format': u'HTML', 'created': '2025-02-17T01:53:20.778483', 'resource_timestamp': None, 'openness_score_reason': u'Datoteke ni bilo mogo\\u010de prenesti. Vzrok: Download error. Opis napake: Server reported status error: 404 Not Found. Preverjeno na 20/09/2026. 67 poskusov od 25/04/2025. Ta naslov je bil nazadnje dostopen 03/04/2025.'}",
+                        "tracking_summary": {
+                            "total": 0,
+                            "recent": 0
+                        },
+                        "archiver": "{'is_broken_printable': 'Broken', 'updated': '2026-09-20T02:04:09.970493', 'cache_filepath': u'/var/ckan/resource_cache/7c/7c7d2ce0-a643-4a6d-b0fc-daef301c8933/pbsi_99', 'last_success': '2025-04-03T01:47:37.087823', 'size': u'4559584', 'is_broken': True, 'failure_count': 67, 'etag': None, 'status': 'Download error', 'url_redirected_to': None, 'hash': u'ba76128bfe0a843a20c2a10b227ff6fb64c466bc', 'status_id': 12, 'reason': u'Server reported status error: 404 Not Found', 'last_modified': None, 'resource_timestamp': '2025-02-17T00:53:13.530976', 'mimetype': u'text/html', 'cache_url': u'http://localhost:5000/data/resource_cache/7c/7c7d2ce0-a643-4a6d-b0fc-daef301c8933/pbsi_99', 'created': '2025-02-27T01:51:37.346519', 'first_failure': '2025-04-25T02:39:44.225655'}",
+                        "position": 2,
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "datastore_active": false,
+                        "id": "7c7d2ce0-a643-4a6d-b0fc-daef301c8933",
+                        "resource_type": "documentation",
+                        "name": ""
+                    }
+                ],
+                "relationships_as_subject": [],
+                "num_tags": 63,
+                "organization": {
+                    "description": "",
+                    "created": "2016-11-09T19:14:51.270614",
+                    "title": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRU\u017dBENE VEDE",
+                    "name": "univerza_v_ljubljani_fakulteta_za_druzbene_vede",
+                    "revision_timestamp": "2016-11-09T18:14:18.421616",
+                    "is_organization": true,
+                    "state": "active",
+                    "image_url": "",
+                    "revision_id": "361ed549-3111-4dac-bce8-50740eb5cd9b",
+                    "type": "organization",
+                    "id": "1626957000",
+                    "approval_status": "approved"
+                },
+                "contact-name": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRU\u017dBENE VEDE",
+                "name": "adp-pbsi_99",
+                "isopen": false,
+                "rights": "Posebni pogoji ponovne uporabe",
+                "url": null,
+                "restricted_data": false,
+                "bulk_download": false,
+                "owner_org": "1626957000",
+                "high_value_data": false,
+                "qa": {
+                    "openness_score_reason": "Lokalna kopija ne obstaja, uporabljena prej\u0161nja ocena: Datoteke ni bilo mogo\u010de prenesti. Vzrok: Download error. Opis napake: Connection error: HTTPSConnectionPool(host='old.adp.fdv.uni-lj.si', port=443): Max retries exceeded with url: /podatki/pb/pbsi_99.por (Caused by ProxyError('Cannot connect to proxy.', error(104, 'Connection reset by peer'))). Preverjeno na 08/07/2026. Ta naslov je bil nazadnje dostopen 08/03/2026.",
+                    "updated": "2026-09-20T02:18:12.913537",
+                    "openness_score": 0
+                },
+                "jezik_zbirke": "Sloven\u0161\u010dina",
+                "opsi_tip_naziv": "Univerza",
+                "individual_resources": [
+                    {
+                        "hash": "",
+                        "description": "PBSI_99 - Kumulativna datoteka podatkov 99 [datoteka podatkov], 2000",
+                        "created": "2025-02-17T01:53:14.181812",
+                        "url": "http://www.adp.fdv.uni-lj.si/podatki/pb/pbsi_99.por",
+                        "format": "por",
+                        "qa": "{'updated': '2026-09-20T02:18:12.810678', 'openness_score': 0, 'archival_timestamp': '2026-07-13T02:22:30.164002', 'format': u'TXT', 'created': '2025-02-17T01:53:20.705464', 'resource_timestamp': None, 'openness_score_reason': u\"Lokalna kopija ne obstaja, uporabljena prej\\u0161nja ocena: Datoteke ni bilo mogo\\u010de prenesti. Vzrok: Download error. Opis napake: Connection error: HTTPSConnectionPool(host='old.adp.fdv.uni-lj.si', port=443): Max retries exceeded with url: /podatki/pb/pbsi_99.por (Caused by ProxyError('Cannot connect to proxy.', error(104, 'Connection reset by peer'))). Preverjeno na 08/07/2026. Ta naslov je bil nazadnje dostopen 08/03/2026.\"}",
+                        "tracking_summary": {
+                            "total": 0,
+                            "recent": 0
+                        },
+                        "archiver": "{'is_broken_printable': 'Downloaded OK', 'updated': '2026-07-13T02:22:30.164002', 'cache_filepath': u'/var/ckan/resource_cache/a8/a8888b2d-3eb2-4c99-bcb4-827aa5ecf4e1/pbsi_99.por', 'last_success': '2026-07-13T02:22:30.164002', 'size': u'65228212', 'is_broken': False, 'failure_count': 0, 'etag': u'\"1a38f9-3e34db4-5d3456df03c86\"', 'status': 'Archived successfully', 'url_redirected_to': None, 'hash': u'6d0503f0131d6e587e8eed5a83729307e1667099', 'status_id': 0, 'reason': u'', 'last_modified': u'Thu, 16 Dec 2021 15:53:54 GMT', 'resource_timestamp': '2025-02-17T00:53:13.530976', 'mimetype': u'text/plain', 'cache_url': u'http://localhost:5000/data/resource_cache/a8/a8888b2d-3eb2-4c99-bcb4-827aa5ecf4e1/pbsi_99.por', 'created': '2025-02-27T01:51:34.709690', 'first_failure': None}",
+                        "position": 0,
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "datastore_active": false,
+                        "id": "a8888b2d-3eb2-4c99-bcb4-827aa5ecf4e1",
+                        "resource_type": "file"
+                    }
+                ],
+                "title": "Politbarometer, 1996 - julij 2000",
+                "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                "notes": "Raziskava sodi v sklop rednih mese\u010dnih telefonskih anket, namenjenih spremljanju zadovoljstva z delom vlade in ocenjevanja razmer v dr\u017eavi.",
+                "extras": [
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "Na voljo je spletni vpogled v podatke",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "dostopnost_zbirke",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "8a9d04b9-3706-4515-bad5-1bc831c89ad4"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "arhiv.podatkov@fdv.uni-lj.si",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "foi-email",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "ec58bc0c-40ca-4682-9d96-4bf212db3a84"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "Arhiv dru\u017eboslovnih podatkov",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "foi-name",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "0934a50d-dd2b-4b90-ac53-051eefc08bed"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "ozemlje Republike Slovenije",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "geographic_coverage",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "f3d2eb64-ad3d-4e3d-b31a-de6246fcb7fc"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "pbsi_99",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "guid",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "42207169-68f4-46c8-9d20-02b9670784c3"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "24cc1901-4075-4b67-b6df-1e6c844eb227",
+                        "revision_timestamp": "2025-02-17T00:53:13.530976",
+                        "state": "active",
+                        "key": "harvest_object_id",
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "id": "69cba5bf-a7a0-42d3-91d2-6027b13be460"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "harvest",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "import_source",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "4d1bc7e6-01f7-4c68-9cce-d560f2460c6a"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "Sloven\u0161\u010dina",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "jezik_zbirke",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "bd4bf933-8a10-408c-bf81-696fd99ff078"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "Posebni pogoji ponovne uporabe",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "licence",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "0cd80b92-2b78-4539-8bfb-322b605d6141"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "Prebivalstvo in dru\u017eba",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "podrocje",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "61b358c4-690a-4900-9399-3d62a1d2e511"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "\n Podatki se izro\u010dajo izklju\u010dno za izobra\u017eevalne in raziskovalne namene. Za navedene namene se lahko uporablja podatke s \u0161etstmese\u010dnim zamikom od izvedbe raziskave. Avtorske pravice pridr\u017eane. Arhiv izro\u010da podatke uporabnikom samo za namen, ki ga posebej opredelijo, ob zagotovitvi spo\u0161tovanja profesionalnih eti\u010dnih kodeksov. Uporabnik se posebej zave\u017ee, da bo skrbel za tajnost podatkov in opravljal analize brez poskusov identifikacije posameznika. \n Pri objavah, ki bi sledile na podlagi podatkov, je potrebno polno citirati avtorja in Arhiv. \n Vsak uporabnik je dol\u017ean opozoriti na morebitne pomanjkljivosti gradiva in poslati Arhivu 2 kopiji nastalih besedil. \n Uporabnik naj pred uporabo pozorno prebere spremljajo\u010do dokumentacijo in se v primeru nejasnosti obrne na avtorje raziskave ali Arhiv. \n",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "pogoji_licence",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "8d70d738-1a58-4bff-914c-f3d83d7793fc"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "pogoji_licence_cena",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "8f6e97f2-023e-4af8-a431-9b4da229329b"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "2000-01-01",
+                        "revision_timestamp": "2025-02-17T00:53:13.530976",
+                        "state": "active",
+                        "key": "temporal_coverage-from",
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "id": "416d8964-bf7d-4b2e-83b7-00859b4c3c0d"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "2000-12-31",
+                        "revision_timestamp": "2025-02-17T00:53:13.530976",
+                        "state": "active",
+                        "key": "temporal_coverage-to",
+                        "revision_id": "6638c0ba-7af8-4133-8cc6-02fb0312a142",
+                        "id": "80fe6033-5269-4128-8649-907f83349abf"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "false",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "unpublished",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "393de54a-5c5b-463b-8579-9058ae8eeda7"
+                    },
+                    {
+                        "package_id": "adp-pbsi_99",
+                        "value": "https://www.adp.fdv.uni-lj.si/media/raziskave/opisi/pbsi_99",
+                        "revision_timestamp": "2022-12-13T11:50:16.036224",
+                        "state": "active",
+                        "key": "url",
+                        "revision_id": "b609b3b2-0d19-40d1-b971-ca1bbc5e0d1c",
+                        "id": "634d813b-8af8-4922-99d9-0ff23d5d33ec"
+                    }
+                ]
+            }
+        ],
+        "search_facets": {}
+    }
+}

@@ -1,0 +1,56 @@
+Representation: exact web.run textual result excerpt, not original HTML/PDF bytes.
+Retrieved 2026-10-27.
+
+ (https://www.althingi.is/altext/erindi/156/156-1432.pdf)
+citeturn164view2 [wordlim: 200] Crawled: 6 months ago; Content type: application/pdf; Number of pages: 1; Source: open({"ref_id":"https://www.althingi.is/altext/erindi/156/156-1432.pdf","lineno":null}); Total lines: 51
+L0@P0: Spurningar og svör varðandi frumvarp um vegabréfsáritanir
+L1@P0: 1. Hver er megintilgangur frumvarpsins?
+L2@P0: Markmiðið er að tryggja skilvirka og samhæfða framkvæmd við útgáfu vegabréfsáritana í samræmi við
+L3@P0: Schengen-regluverkið. Einnig er löggjöfinni ætlað að laða erlenda ferðamenn til landsins samhliða tryggri
+L4@P0: landamærastjórn og skilvirkri framkvæmd landamæravörslu.
+L5@P0: 2. Hvað kallar á breytingar?
+L6@P0: Það er einkum tvennt. Vöxtur í umsóknum um vegabréfsáritanir annars vegar og tvíverknaður og flöskuhálsar
+L7@P0: í núverandi stjómsýslukerfi hins vegar. wVöxtur í umsóknum um vegabréfsáritanir hefur skilað fleiri
+L8@P0: ferðamönnumtil Islands og aukið ríkistekjur verulega. Árið 2024 bárust um 35 þúsund umsóknir (60% aukning
+L9@P0: fra fyrra ári). Áætlaður fjöldi umsókna 2025 er um 60.000. Beinar ríkistekjur afumsóknargjöldum það sem af
+L10@P0: er ári nema um 385m. kr. Áætlaðartekjur 2025 er um 650-770 m. kr. Núverandi Stjórnsýslukerfi, með aðkomu
+L11@P0: Útlendingastofnunar og kærunefndar útlendingamála (KNÚ) er óskilvirkt og sprungið. Það annar ekki því álagi
+L12@P0: sem skapast hefar vegna mikils fjölda umsókna um áritanir.
+L13@P0: 3. Hvert er megininntak breytinganna samkvæmt frumvarpinu?
+L14@P0: Meginbreytingarnar eru einkum þríþættar: 1) Gildandi ákvæði um vegabréfsáritanir eru flutt (að mestu óbreytt)
+L15@P0: úr útlendingalögpnum í sérlög. 2) Yfirstjórn og framkvæmd málaflokksins færist frá dómsmálaráðuneyti og
+L16@P0: Útlendingastofnun til utanríkisþjónustunnar. 3) Vald til að synja umsóknum færist til utanríkisþjónustunnar.
+L17@P0: Synjanir verða ekki lengur kæranlegar kærune&dar útlendingamála. I staðinn má, að finnskri fyrirmynd, óska
+L18@P0: eftir endurpptöku synjunar hjá utanríkisráðuneytinu. (Ekki er gert ráð fyrir að þessu mál verði ýkja mörg.)
+L19@P0: 4. Hvernig stuðlar frumvarpið að skilvirkni og hagkvæmni í ríkisrekstri?
+L20@P0: Núverandi stjórnsýslufyrirkomulag er ófullnægjandi. Meginforsenda þess að anna eftirspurn og efla útgáfu
+L21@P0: vegabréfsáritana er að auka skilvirkni og afkastagetu utanríkisþjónustunnar sem leiðir til aukinna ríkistekna.
+L22@P0: Aukin skilvirkni og hraði næst ekki nema með því að breyta núverandi stjórnsýslufyrirkomulagi.
+L23@P0: 5. Hvers vegna fór frumvarpið ekki í samráð í samráðsgátt?
+L24@P0: Frumvarpið var lagt fram með afbrigðum til að mæta þeirri miklu og öru þróun sem orðið hefur í áritanamálum
+L25@P0: á síðustu mánuðum. Haft var samráð við dómsmálaráðuneytið en gafst ekki tækifæri til að kynna frumvarpið
+L26@P0: í samráðsgátt stjórnvalda og fyrir hagaðilum. Þó skal undirstrikað að hagaðilarí ferðaþjónustu hafa undanfarin
+L27@P0: misseri ítrekað óskað eftir að bætt verði úr stöðu áritanamála og afkastageta aukin - líkt og hér er lagt upp með.
+L28@P0: 6. Er verið að slaka á landamæravörslu með frumvarpinu?
+L29@P0: Nei. Lagafrumvarpið lýtur fyrst og fremst að flutningi Schengen-lagaákvæða án breytinga á milli lagabálka.
+L30@P0: Skilvirkni landamæravörslu er hins vegar aukin með sérheimildum til áhættugreininga (e. profiling) og miðlun
+L31@P0: slíkra greininga til annarra Schengen-ríkja, stjórnvalda útlendingamála og lögregluyfirvalda.
+L32@P0: 7. Mun stjórnsýslan anna þessum verkefnum?
+L33@P0: Já. Utanríkisráðuneytið er nægilega vel mannað til að anna eftirspurn eftir vegabréfsáritunum.
+L34@P0: 8. Ætti þetta frumvarp ekki að snúast um vitvél (ETIAS ferðaheimildakerfi ESB)?
+L35@P0: Frumvarpið snýst um framkvæmd vegabréfsáritana. Því má ekki rugla saman við fyrirætlanir um ETIAS
+L36@P0: ferðaheimildakerfið sem nær eingöngu til ríkisborgara sem ekki þurfa vegabréfsáritanir.
+L37@P0: 9. Hefur frumvarpið neikvæð áhrif á norrænt samstarfí vegabréfsáritanamálum?
+L38@P0: Nei. Gott og virkt staðbundið Norrænt samstarf er á öllum þeim stöðum sem Islandstekur á móti umsóknum.
+L39@P0: Norðurlöndin eiga líka samstarfum eftirlit með umsóknarstöðum utanaðkomandi þjónustuaðila.
+L40@P0: 10. Hver verður helsti ávinningurinn af samþykkt frumvarpsins?
+L41@P0: Stutta svarið: Skilvirkni og auknar ríkistekjur. Tvíverknaður og flöskuhálsar hverfa. Ábyrgð, rekstur og
+L42@P0: framkvæmd verða á einni hendi. Álag á Útlendingastofnun léttist verulega. Kærumál hjá KNÚ vegna
+L43@P0: áritanamála (30% mála) útrýmt. Megináhrifin verða stóraukin skilvirkni í áritanamálum, auknar ríkistekjur og
+L44@P0: tækifæri til hagræðingar í ríkisrekstri. Utanríkisþjónustan mun líklega, einungis vegna afgreiðslu umsókna um
+L45@P0: vegabréfsáritanir, skapa ríkistekjur sem nema um 650-770 m.kr. í ár og 1.200 m. kr. árið 2029.
+L46@P0: 11. Af hverju er hugtakið ferðamaður ekki eins í 3. og 4. gr. frumvarpsins?
+L47@P0: Notað er hugtakið ferðamaður í stað útlendingur til að skerpa á þeirri áherslu að lögunum er ætlað að lúta að
+L48@P0: ferðaþjónustutengdri stjórnsýslu. Lagfæra þarfstyttra orðalag í 4. gr. frumvarpsins.
+L49@P0: 12. Stendur til að hætta gerð fyrirsvarssamninga við önnur Schengen ríki?
+L50@P0: Nei. Slík heldur áfram. Vegna stærðar utanríkisþjónustunnar getum við ekki afgreitt umsóknir alls staðar sjálf.

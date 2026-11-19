@@ -1,0 +1,26 @@
+{
+  "result": "pass",
+  "verified_at": "2026-10-27T12:12:28.207554+00:00",
+  "calculations_recomputed_with_exact_fractions": 61,
+  "provenance_rows_exactly_matched": 136,
+  "countries": 14,
+  "countries_without_retained_data": 15,
+  "all_local_links_valid": true,
+  "input_csvs_unchanged": true,
+  "independent_review": "pass",
+  "independent_review_scope": "136 CSV provenance;61 calculations;76 XLSX numeric cells. PDF/HTML locators matched to previously verified CSV; not re-extracted in this turn.",
+  "outputs": [
+    {
+      "path": "docs/research/eu_country_analysis_2009_2025.md",
+      "sha256": "a25bcf619e443d9cd8aff92e08f0eb8daf9309ae07bb1a9531cfac74c83a5c73"
+    },
+    {
+      "path": "data/processed/eu/country_analytics.json",
+      "sha256": "1ce2d8becd86b70c5cacd9eb3ee3de0b6e9399e690b5cb761d9ddd2b6d90fd87"
+    },
+    {
+      "path": "data/processed/eu/figures/country_trends_2025.png",
+      "sha256": "f877cc0a7f09f47ae87aaa7d30d8fad517c8fee6dfa6b480f6121bdbb3d4cae2"
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "scope": "15 user-supplied files; 2 exact duplicates of existing EC tables; originals retained unchanged",
+  "imported_at": "2026-10-27T09:54:28+00:00",
+  "sources": [
+    {
+      "source_id": "MANUAL-EU-border-2025",
+      "title": "2025-border crossing points-schengen-visa-statistics.xlsx",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/bf4ae08e-4a30-4ce2-a9a0-e07f15d072b8_en",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "EU-01"
+      ],
+      "covers_source_ids": [],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "2025-border crossing points-schengen-visa-statistics.xlsx",
+      "local_path": "2025-border crossing points-schengen-visa-statistics.xlsx",
+      "format": "xlsx",
+      "bytes": 66911,
+      "sha256": "d2ec3f629e8fecbe207868b5eac1a6f615cf5df9bf995ed7ce2e88a836e28883",
+      "duplicates_source_ids": [
+        "EU-border-2025"
+      ],
+      "data_validation_status": "duplicate_verified_by_sha256",
+      "download_origin_urls": [
+        "https://home-affairs.ec.europa.eu/document/download/bf4ae08e-4a30-4ce2-a9a0-e07f15d072b8_en",
+        "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/short-stay-visas-issued-schengen-countries_en"
+      ],
+      "technical_validation": {
+        "sha256": "d2ec3f629e8fecbe207868b5eac1a6f615cf5df9bf995ed7ce2e88a836e28883",
+        "bytes": 66911,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Ressources"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-EU-consulates-2025",
+      "title": "2025-consulates-schengen-visa-statistics.xlsx",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/56816949-e59f-442b-9091-5d03360bf860_en",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "EU-02"
+      ],
+      "covers_source_ids": [],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "2025-consulates-schengen-visa-statistics.xlsx",
+      "local_path": "2025-consulates-schengen-visa-statistics.xlsx",
+      "format": "xlsx",
+      "bytes": 512813,
+      "sha256": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+      "duplicates_source_ids": [
+        "EU-02",
+        "EU-consulates-2025"
+      ],
+      "data_validation_status": "duplicate_verified_by_sha256",
+      "download_origin_urls": [
+        "https://home-affairs.ec.europa.eu/document/download/56816949-e59f-442b-9091-5d03360bf860_en",
+        "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/short-stay-visas-issued-schengen-countries_en"
+      ],
+      "technical_validation": {
+        "sha256": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+        "bytes": 512813,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas issued consulates + BCP",
+          "Totals - third country",
+          "ATVs totals",
+          "Cyprus"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-FR-2024-report",
+      "title": "20250204-chiffres-la-delivrance-de-visas-aux-etrangers.pdf",
+      "source_url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/2025-04/20250204-chiffres-la-delivrance-de-visas-aux-etrangers.pdf",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "FR-02"
+      ],
+      "covers_source_ids": [],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "20250204-chiffres-la-delivrance-de-visas-aux-etrangers.pdf",
+      "local_path": "20250204-chiffres-la-delivrance-de-visas-aux-etrangers.pdf",
+      "format": "pdf",
+      "bytes": 2552019,
+      "sha256": "86d524364cd7df80d69b332bca74bb1a1da5668aad9bdc725afbca5f58f327b5",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://www.immigration.interieur.gouv.fr/sites/dgef/files/2025-04/20250204-chiffres-la-delivrance-de-visas-aux-etrangers.pdf",
+        "https://www.immigration.interieur.gouv.fr/publications/les-chiffres-de-l-immigration-en-France/les-visas"
+      ],
+      "technical_validation": {
+        "sha256": "86d524364cd7df80d69b332bca74bb1a1da5668aad9bdc725afbca5f58f327b5",
+        "bytes": 2552019,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 6
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "wrong_metric_scope",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-FR-2024-tables",
+      "title": "20250204-chiffres-la-delivrance-de-visas-aux-étrangers-donnees.xlsx",
+      "source_url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/2025-04/20250204-chiffres-la-delivrance-de-visas-aux-%C3%A9trangers-donnees.xlsx",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "FR-02"
+      ],
+      "covers_source_ids": [],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "20250204-chiffres-la-delivrance-de-visas-aux-étrangers-donnees.xlsx",
+      "local_path": "20250204-chiffres-la-delivrance-de-visas-aux-étrangers-donnees.xlsx",
+      "format": "xlsx",
+      "bytes": 35987,
+      "sha256": "9eb3074e0bb7abdee9b3d34219f5b5ae18b41de62ff4a737b7b9e75e424421e6",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://www.immigration.interieur.gouv.fr/sites/dgef/files/2025-04/20250204-chiffres-la-delivrance-de-visas-aux-%C3%A9trangers-donnees.xlsx",
+        "https://www.immigration.interieur.gouv.fr/publications/les-chiffres-de-l-immigration-en-France/les-visas"
+      ],
+      "technical_validation": {
+        "sha256": "9eb3074e0bb7abdee9b3d34219f5b5ae18b41de62ff4a737b7b9e75e424421e6",
+        "bytes": 35987,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Général",
+          "CS",
+          "LS",
+          "Nationalités"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "wrong_metric_scope",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 11,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-FR-2025-report",
+      "title": "EM 2026 -145 La délivrance de visas aux étrangers en 2025.pdf",
+      "source_url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-06/EM%202026%20-145%20La%20d%C3%A9livrance%20de%20visas%20aux%20%C3%A9trangers%20en%202025.pdf",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "FR-01"
+      ],
+      "covers_source_ids": [
+        "FR-01"
+      ],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "EM 2026 -145 La délivrance de visas aux étrangers en 2025.pdf",
+      "local_path": "EM 2026 -145 La délivrance de visas aux étrangers en 2025.pdf",
+      "format": "pdf",
+      "bytes": 2999378,
+      "sha256": "6589bd1fb55677587c1f3a8dae49d785743c9613f198d8b1da0afdb9a6467479",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-06/EM%202026%20-145%20La%20d%C3%A9livrance%20de%20visas%20aux%20%C3%A9trangers%20en%202025.pdf",
+        "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/delivrance-de-visas-aux-etrangers-en-2025-dynamique-touristique-et-etudiante.html"
+      ],
+      "technical_validation": {
+        "sha256": "6589bd1fb55677587c1f3a8dae49d785743c9613f198d8b1da0afdb9a6467479",
+        "bytes": 2999378,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 10
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-FR-2025-tables",
+      "title": "La délivrance de visas aux étrangers au 30 juin 2026.xlsx",
+      "source_url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-06/La%20d%C3%A9livrance%20de%20visas%20aux%20%C3%A9trangers%20au%2030%20juin%202026.xlsx",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "FR-01"
+      ],
+      "covers_source_ids": [],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "La délivrance de visas aux étrangers au 30 juin 2026.xlsx",
+      "local_path": "La délivrance de visas aux étrangers au 30 juin 2026.xlsx",
+      "format": "xlsx",
+      "bytes": 37605,
+      "sha256": "64e26a1cb58465a8a27d8a45fdccd0060813085d49e950f054e91b6c345e9ef9",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-06/La%20d%C3%A9livrance%20de%20visas%20aux%20%C3%A9trangers%20au%2030%20juin%202026.xlsx",
+        "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/delivrance-de-visas-aux-etrangers-en-2025-dynamique-touristique-et-etudiante.html"
+      ],
+      "technical_validation": {
+        "sha256": "64e26a1cb58465a8a27d8a45fdccd0060813085d49e950f054e91b6c345e9ef9",
+        "bytes": 37605,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Général",
+          "CS",
+          "LS",
+          "Nationalités"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "wrong_metric_scope",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 12,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-LT-yearbook-2024",
+      "title": "MM 2024 EN.pdf",
+      "source_url": "https://migracija.lrv.lt/public/canonical/1750415285/1331/MM%202024%20EN.pdf",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "LT-01"
+      ],
+      "covers_source_ids": [],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "MM 2024 EN.pdf",
+      "local_path": "MM 2024 EN.pdf",
+      "format": "pdf",
+      "bytes": 2229461,
+      "sha256": "a51ec2123ec7777e6fae641d29d9cccbcf453a6f46bab5d9d7ef95a844f780ec",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://migracija.lrv.lt/public/canonical/1750415285/1331/MM%202024%20EN.pdf"
+      ],
+      "technical_validation": {
+        "sha256": "a51ec2123ec7777e6fae641d29d9cccbcf453a6f46bab5d9d7ef95a844f780ec",
+        "bytes": 2229461,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 112
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 1,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-PT-report-2023",
+      "title": "Relatório_atividades_2023_DGACCP_12_04_2024.pdf",
+      "source_url": "https://portaldascomunidades.mne.gov.pt/files/Gestor%20Postos/Relat%C3%B3rio_atividades_2023_DGACCP_12_04_2024.pdf",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "PT-01"
+      ],
+      "covers_source_ids": [
+        "PT-01"
+      ],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "Relatório_atividades_2023_DGACCP_12_04_2024.pdf",
+      "local_path": "Relatório_atividades_2023_DGACCP_12_04_2024.pdf",
+      "format": "pdf",
+      "bytes": 2332148,
+      "sha256": "cc6816d29cc24fae2d79085ad1e85ab1089cd74e286ff0af5c9ab5fd7c5e6f7d",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://portaldascomunidades.mne.gov.pt/files/Gestor%20Postos/Relat%C3%B3rio_atividades_2023_DGACCP_12_04_2024.pdf"
+      ],
+      "technical_validation": {
+        "sha256": "cc6816d29cc24fae2d79085ad1e85ab1089cd74e286ff0af5c9ab5fd7c5e6f7d",
+        "bytes": 2332148,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 99
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-EU-03-print",
+      "title": "The Schengen area explained - Consilium.pdf",
+      "source_url": "https://www.consilium.europa.eu/en/policies/schengen-area/",
+      "source_url_evidence": "registry page title matched to supplied printout; original URL absent from download metadata",
+      "related_source_ids": [
+        "EU-03"
+      ],
+      "covers_source_ids": [
+        "EU-03"
+      ],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "The Schengen area explained - Consilium.pdf",
+      "local_path": "The Schengen area explained - Consilium.pdf",
+      "format": "pdf",
+      "bytes": 420243,
+      "sha256": "f597ecaa3020453d3ae48f6a8ec16198514f1cfd08a785a537c5ce64776a923f",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "technical_validation": {
+        "sha256": "f597ecaa3020453d3ae48f6a8ec16198514f1cfd08a785a537c5ce64776a923f",
+        "bytes": 420243,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 9
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-EU-04-print",
+      "title": "The Schengen visa - Consilium.pdf",
+      "source_url": "https://www.consilium.europa.eu/en/infographics/schengen-visa/",
+      "source_url_evidence": "registry page title matched to supplied printout; original URL absent from download metadata",
+      "related_source_ids": [
+        "EU-04"
+      ],
+      "covers_source_ids": [
+        "EU-04"
+      ],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "The Schengen visa - Consilium.pdf",
+      "local_path": "The Schengen visa - Consilium.pdf",
+      "format": "pdf",
+      "bytes": 164346,
+      "sha256": "e02df1922d9863da55cdd004f1886fdda06f4c53fe833c310db75cdaccfc7c48",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "technical_validation": {
+        "sha256": "e02df1922d9863da55cdd004f1886fdda06f4c53fe833c310db75cdaccfc7c48",
+        "bytes": 164346,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 3
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-LT-yearbook-2015",
+      "title": "yearbook2015.pdf",
+      "source_url": "https://migracija.lrv.lt/public/canonical/1726047556/876/yearbook2015.pdf",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "LT-01"
+      ],
+      "covers_source_ids": [],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "yearbook2015.pdf",
+      "local_path": "yearbook2015.pdf",
+      "format": "pdf",
+      "bytes": 3501499,
+      "sha256": "36ef459b187fe38404d5336fd260f263ab944850f70b8e605441246f658ec1aa",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://migracija.lrv.lt/public/canonical/1726047556/876/yearbook2015.pdf"
+      ],
+      "technical_validation": {
+        "sha256": "36ef459b187fe38404d5336fd260f263ab944850f70b8e605441246f658ec1aa",
+        "bytes": 3501499,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 122
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-LT-yearbook-2023",
+      "title": "yearbook2023.pdf",
+      "source_url": "https://migracija.lrv.lt/public/canonical/1724756643/856/yearbook2023.pdf",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "LT-01"
+      ],
+      "covers_source_ids": [],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "yearbook2023.pdf",
+      "local_path": "yearbook2023.pdf",
+      "format": "pdf",
+      "bytes": 3935185,
+      "sha256": "76b75ccb12ae914c33d14e0c472115972f7aabd56c87612c492956fba68e680f",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://migracija.lrv.lt/public/canonical/1724756643/856/yearbook2023.pdf"
+      ],
+      "technical_validation": {
+        "sha256": "76b75ccb12ae914c33d14e0c472115972f7aabd56c87612c492956fba68e680f",
+        "bytes": 3935185,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 101
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 1,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-LT-yearbook-2025",
+      "title": "yearbook2025.pdf",
+      "source_url": "https://migracija.lrv.lt/public/canonical/1775713190/1573/yearbook2025.pdf",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "LT-02"
+      ],
+      "covers_source_ids": [
+        "LT-02"
+      ],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "retrieved_at": null,
+      "original_filename": "yearbook2025.pdf",
+      "local_path": "yearbook2025.pdf",
+      "format": "pdf",
+      "bytes": 2723638,
+      "sha256": "8adc8b491377f6e42f57efcee2b12c6e38edfa293d48a9e17234f598209f597d",
+      "duplicates_source_ids": [],
+      "data_validation_status": "limited_content_review",
+      "download_origin_urls": [
+        "https://migracija.lrv.lt/public/canonical/1775713190/1573/yearbook2025.pdf"
+      ],
+      "technical_validation": {
+        "sha256": "8adc8b491377f6e42f57efcee2b12c6e38edfa293d48a9e17234f598209f597d",
+        "bytes": 2723638,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 95
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-ES-detail-2009",
+      "title": "Visados_RD_2009.xls",
+      "source_url": "https://www.inclusion.gob.es/documents/3976286/3988609/Visados_RD_2009.xls",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "ES-detail-2009"
+      ],
+      "covers_source_ids": [
+        "ES-detail-2009"
+      ],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T10:11:27+00:00",
+      "retrieved_at": null,
+      "original_filename": "Visados_RD_2009.xls",
+      "local_path": "Visados_RD_2009.xls",
+      "format": "xls",
+      "bytes": 795648,
+      "sha256": "a0a59d5a910ca433472cae5ca15064047e2165ab6ddab55cc51ce0dc2854ee76",
+      "duplicates_source_ids": [],
+      "data_validation_status": "RUS_2009_reviewed_uniform_LTV_split_unavailable",
+      "technical_validation": {
+        "validation": "xlrd2.0.2 parsed all9worksheets; Estancia aggregate corroborated on sheets2,3,6",
+        "sheet_names": [
+          "Portada",
+          "Índice",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "sha256": "a0a59d5a910ca433472cae5ca15064047e2165ab6ddab55cc51ce0dc2854ee76",
+        "format": "xls",
+        "bytes": 795648
+      },
+      "technical_validation_at": "2026-10-27T10:44:36+00:00",
+      "extracted_observations": 0,
+      "extraction_outputs": [
+        "data/processed/eu/spain_ru_uniform_ltv_2009_2025.csv"
+      ],
+      "extraction_verified_at": "2026-10-27T10:44:36+00:00",
+      "data_validation_notes": "All9sheets parsed: citizenship Rusia has Estancia aggregate284448; no uniform/LTV split. The derived CSV has two missing values, not zeros or aggregate substitutions.",
+      "missing_categories": [
+        "uniform_C",
+        "LTV"
+      ],
+      "analysis_status": "scope_unconfirmed",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MANUAL-ES-methodology",
+      "title": "visados_metodologia.pdf",
+      "source_url": "https://www.inclusion.gob.es/documents/3976286/3994811/visados_metodologia.pdf/4c9cbc78-9618-87a0-6fd6-9b6782c5625a?t=1779953302179",
+      "source_url_evidence": "macOS download-origin metadata",
+      "related_source_ids": [
+        "ES-05"
+      ],
+      "covers_source_ids": [
+        "ES-05"
+      ],
+      "status": "available_manual",
+      "acquisition_method": "user_supplied",
+      "imported_at": "2026-10-27T10:11:27+00:00",
+      "retrieved_at": null,
+      "original_filename": "visados_metodologia.pdf",
+      "local_path": "visados_metodologia.pdf",
+      "format": "pdf",
+      "bytes": 231099,
+      "sha256": "2e93c18674dfd7348f391301e26b9f4567284f555cccfd977f5b5154c6014b87",
+      "duplicates_source_ids": [],
+      "data_validation_status": "methodology_reviewed",
+      "technical_validation": {
+        "sha256": "2e93c18674dfd7348f391301e26b9f4567284f555cccfd977f5b5154c6014b87",
+        "bytes": 231099,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 11
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    }
+  ],
+  "updated_at": "2026-10-27T11:26:01+00:00",
+  "integrity_verified_at": "2026-10-27T10:12:27+00:00"
+}

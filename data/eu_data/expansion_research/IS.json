@@ -1,0 +1,315 @@
+{
+  "country": "IS",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "status": "No new admissible Russian-citizenship C observations found. Selected official annual reports supply issuing-post charts.",
+  "sources": [
+    {
+      "url": "https://island.is/en/o/directorate-of-immigration/statistics",
+      "path": "data/eu_data/IS/IS-01.html",
+      "sha256": "277f94decb605aa4beaee05fb370900407f1811e498f9f0e7f4b58030423ccf7",
+      "title": "Directorate of Immigration statistics catalogue",
+      "scope": "Current statistical catalogue supplies international protection, not visa counts by citizenship.",
+      "methodology": "Current statistical catalogue supplies international protection, not visa counts by citizenship.",
+      "locator": null,
+      "admitted": false
+    },
+    {
+      "url": "https://island.is/s/utlendingastofnun/arsskyrslur",
+      "path": "data/eu_data/IS/expansion/IS-exp-annual-reports-index.html",
+      "sha256": "196d2ab71e454ab732ae9231f639c207c1463dd12a91653ff6e45c32808a62cb",
+      "title": "Annual-report archive",
+      "scope": "Official archive links2009–2014,2017–2025; inspected selected endpoint and intermediate reports. Public PDFs hosted on official linked Contentful asset CDN.",
+      "methodology": "Official archive links2009–2014,2017–2025; inspected selected endpoint and intermediate reports. Public PDFs hosted on official linked Contentful asset CDN.",
+      "locator": null,
+      "admitted": false
+    },
+    {
+      "url": "https://assets.ctfassets.net/8k0h54kbe6bj/bvzMDY9lJtO23ga5pVAwc/10a82782529b371fac6804b2350128a2/arsskyrsla2009.pdf",
+      "path": "data/eu_data/IS/expansion/IS-exp-annual-report-2009.pdf",
+      "sha256": "4081ecb719170012d445c9732870075b10fe18f99eeb5da2dadaf6699c3371b5",
+      "title": "Directorate annual report 2009",
+      "scope": "Scanned annual report. Visa section visually reviewed on PDF pages17–19; distinguishes B/C/C+D but totals are issuing authority/post, not citizenship. No RUS extraction.",
+      "methodology": "Scanned annual report. Visa section visually reviewed on PDF pages17–19; distinguishes B/C/C+D but totals are issuing authority/post, not citizenship. No RUS extraction.",
+      "locator": "PDF pp17–19, section4; figures19–22",
+      "admitted": false
+    },
+    {
+      "url": "https://assets.ctfassets.net/8k0h54kbe6bj/6cC1bc13FM9n0gg4wxdLFG/e7b94002812de4a49cda6d815fd13708/rsskrsla_2014.pdf",
+      "path": "data/eu_data/IS/expansion/IS-exp-annual-report-2014.pdf",
+      "sha256": "c034335066c2d896018606852eae3fdffc80d35a8a97ac316aee044432689e55",
+      "title": "Directorate annual report 2014",
+      "scope": "Visa section explicitly distinguishes C and A. Applications/grants by Directorate, Moscow, Beijing; refusals all citizenships combined. No citizenship dimension.",
+      "methodology": "Visa section explicitly distinguishes C and A. Applications/grants by Directorate, Moscow, Beijing; refusals all citizenships combined. No citizenship dimension.",
+      "locator": "PDF pp18–20; figures14–16",
+      "admitted": false
+    },
+    {
+      "url": "https://assets.ctfassets.net/8k0h54kbe6bj/WhpjX2ipJprTd9cpHUowC/fb104d76d3cf1594352d057a9e5110e9/arsskyrsla_2019.pdf",
+      "path": "data/eu_data/IS/expansion/IS-exp-annual-report-2019.pdf",
+      "sha256": "053e21c763c0cc18788d2020541511f11efb30d429950907102da392d53792d1",
+      "title": "Directorate annual report 2019",
+      "scope": "Issued visa chart compares2018–2019 by Beijing/Moscow/New Delhi/Iceland posts, not citizenship.",
+      "methodology": "Issued visa chart compares2018–2019 by Beijing/Moscow/New Delhi/Iceland posts, not citizenship.",
+      "locator": "PDF page17, Útgefnar áritanir",
+      "admitted": false
+    },
+    {
+      "url": "https://assets.ctfassets.net/8k0h54kbe6bj/5CyHqZqLPw2h8sV5NJl9yB/57f6bb7126f1b191ecb57d596f328572/%C3%83_rssk%C3%83_rsla_2024.pdf",
+      "path": "data/eu_data/IS/expansion/IS-exp-annual-report-2024.pdf",
+      "sha256": "d6525e34a706d8768c4f318d2c4e8dff47059055d830bcbc9f1918b9dd7791ba",
+      "title": "Directorate annual report 2024",
+      "scope": "Issued visa chart compares2023–2024 by Beijing/Washington/London/New Delhi/Iceland/Moscow posts, not citizenship. No inference of Russian citizenship from Moscow.",
+      "methodology": "Issued visa chart compares2023–2024 by Beijing/Washington/London/New Delhi/Iceland/Moscow posts, not citizenship. No inference of Russian citizenship from Moscow.",
+      "locator": "PDF page14 (printed13), Útgefnar áritanir2023–2024",
+      "admitted": false
+    },
+    {
+      "url": "https://assets.ctfassets.net/8k0h54kbe6bj/1CzbrAHdBrIuLtAuFU5hNc/523fcbe5671aef010a4c97f3e8c01f17/%C3%83_rssk%C3%83_rsla_2025.pdf",
+      "path": "data/eu_data/IS/expansion/IS-exp-annual-report-2025.pdf",
+      "sha256": "90d94e5ef006cb13ee6346249622aa5a620bba973dddb98c67b41311c81e78ec",
+      "title": "Directorate annual report 2025",
+      "scope": "Latest full2025 annual report: issued visa chart2024–2025 by Beijing/New Delhi/London/Washington/Iceland, not citizenship. Absence of Moscow is not zero Russian citizens.",
+      "methodology": "Latest full2025 annual report: issued visa chart2024–2025 by Beijing/New Delhi/London/Washington/Iceland, not citizenship. Absence of Moscow is not zero Russian citizens.",
+      "locator": "PDF page14 (printed13), Útgefnar áritanir2024–2025",
+      "admitted": false
+    }
+  ],
+  "observations": [],
+  "gaps": [
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    }
+  ],
+  "checked_searches": [
+    {
+      "direction": "Directorate statistics and national catalogue",
+      "queries": [
+        "Iceland visas statistics nationality Russian Directorate Immigration",
+        "áritanir tölfræði ríkisfang Rússland",
+        "site:island.is útlendingastofnun vegabréfsáritanir tölfræði"
+      ],
+      "outcome": "Published statistics page concentrates on international protection; no suitable nationality C dataset found."
+    },
+    {
+      "direction": "Official annual-report archive",
+      "queries": [
+        "Útlendingastofnun ársskýrsla vegabréfsáritanir 2024 2023"
+      ],
+      "outcome": "Official index saved;2009 visually reviewed visa section;2014/2019/2024/2025 visa sections checked. All published visa charts in these sections by issuing authority/post, not citizenship."
+    },
+    {
+      "direction": "MFA/parliament, representation and ownership",
+      "queries": [
+        "vegabréfsáritanir Rússland tölfræði",
+        "Iceland visas Russian statistics site:government.is"
+      ],
+      "outcome": "Official bill157/79 discusses growth, issuing locations and representatives; no RUS statistics.2026 law moves visa responsibility to MFA; not an annual nationality dataset."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://www.althingi.is/altext/157/s/0079.html",
+      "scope": "Official visa bill; section2.2 describes application locations in eight countries and nine representing states in about95countries.",
+      "reason": "Origin/issuing geography and all-nationality totals, no RUS citizenship C counts; curl403, web indexed text checked."
+    },
+    {
+      "url": "https://island.is/stjornartidindi/nr/cdee4975-ec24-4072-988d-253c79dd5572",
+      "scope": "Visa law2026, including representation and MFA administration.",
+      "reason": "Legal/administrative source, not statistical counts."
+    },
+    {
+      "url": "https://www.thevisaexperts.com/europe/iceland/visa-statistics",
+      "reason": "Non-primary derived EC consulate-country rows are labelled nationality; not accepted."
+    }
+  ],
+  "next_action": {
+    "authority": "Ministry for Foreign Affairs of Iceland (Utanríkisráðuneytið), coordinating Directorate of Immigration historical visa register and representing states",
+    "request_scope": "If separately authorised later, request calendar-year2009–2025 C applications/grants/refusals explicitly for nationality=Russian Federation, separating Icelandic posts/Directorate, visas processed by representing states, LTV, airport transit, national D and appeals. Need completeness across representations; postMoscow is not citizenship.",
+    "sent": false
+  }
+}
