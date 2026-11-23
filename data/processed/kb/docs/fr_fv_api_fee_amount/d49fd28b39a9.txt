@@ -1,0 +1,7 @@
+[
+  {
+    "code": "CSPL",
+    "defaultLabel": "Short Stay Schengen and VTA - Full Fee",
+    "referenceRate": 90.0
+  }
+]

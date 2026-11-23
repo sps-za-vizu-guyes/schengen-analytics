@@ -1,0 +1,335 @@
+[
+  {
+    "codeLanguage": "EN",
+    "codePurposeCategory": "TRAV",
+    "dateValidity": null,
+    "labelPurposeCategory": "Business",
+    "purposeCategoryId": 9,
+    "purposes": [
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "7",
+        "codePurposeCategory": "TRAV",
+        "dateValidity": null,
+        "labelPurpose": "Business trip",
+        "labelPurposeCategory": "Business",
+        "purposeId": 178
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "8",
+        "codePurposeCategory": "TRAV",
+        "dateValidity": null,
+        "labelPurpose": "Cultural, artistic, scientific and sports events, including one-off assignments",
+        "labelPurposeCategory": "Business",
+        "purposeId": 8
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "10",
+        "codePurposeCategory": "TRAV",
+        "dateValidity": null,
+        "labelPurpose": "Employed in the service of a foreign or French national",
+        "labelPurposeCategory": "Business",
+        "purposeId": 10
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "9",
+        "codePurposeCategory": "TRAV",
+        "dateValidity": null,
+        "labelPurpose": "Model",
+        "labelPurposeCategory": "Business",
+        "purposeId": 9
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "16",
+        "codePurposeCategory": "TRAV",
+        "dateValidity": null,
+        "labelPurpose": "Professional work placement",
+        "labelPurposeCategory": "Business",
+        "purposeId": 16
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "11",
+        "codePurposeCategory": "TRAV",
+        "dateValidity": null,
+        "labelPurpose": "Recruitement or posting workers",
+        "labelPurposeCategory": "Business",
+        "purposeId": 158
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "73",
+        "codePurposeCategory": "TRAV",
+        "dateValidity": null,
+        "labelPurpose": "Scientist / researcher",
+        "labelPurposeCategory": "Business",
+        "purposeId": 73
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "12",
+        "codePurposeCategory": "TRAV",
+        "dateValidity": null,
+        "labelPurpose": "Seaman",
+        "labelPurposeCategory": "Business",
+        "purposeId": 157
+      }
+    ]
+  },
+  {
+    "codeLanguage": "EN",
+    "codePurposeCategory": "ETAR",
+    "dateValidity": null,
+    "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+    "purposeCategoryId": 21,
+    "purposes": [
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "115",
+        "codePurposeCategory": "ETAR",
+        "dateValidity": null,
+        "labelPurpose": "Ascendant / Descendant directly dependent",
+        "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+        "purposeId": 105
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "116",
+        "codePurposeCategory": "ETAR",
+        "dateValidity": null,
+        "labelPurpose": "Ascendant / Descendant directly dependent on the spouse",
+        "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+        "purposeId": 106
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "122",
+        "codePurposeCategory": "ETAR",
+        "dateValidity": null,
+        "labelPurpose": "Dependent family member - Medical reason",
+        "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+        "purposeId": 112
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "118",
+        "codePurposeCategory": "ETAR",
+        "dateValidity": null,
+        "labelPurpose": "Direct descendant under 21 years old",
+        "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+        "purposeId": 108
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "121",
+        "codePurposeCategory": "ETAR",
+        "dateValidity": null,
+        "labelPurpose": "Household member",
+        "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+        "purposeId": 111
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "117",
+        "codePurposeCategory": "ETAR",
+        "dateValidity": null,
+        "labelPurpose": "Married spouse",
+        "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+        "purposeId": 107
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "120",
+        "codePurposeCategory": "ETAR",
+        "dateValidity": null,
+        "labelPurpose": "Other dependent family member",
+        "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+        "purposeId": 110
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "119",
+        "codePurposeCategory": "ETAR",
+        "dateValidity": null,
+        "labelPurpose": "Partner or unmarried spouse",
+        "labelPurposeCategory": "Entry visa for beneficiary of the withdrawal agreement",
+        "purposeId": 109
+      }
+    ]
+  },
+  {
+    "codeLanguage": "EN",
+    "codePurposeCategory": "ETAC",
+    "dateValidity": null,
+    "labelPurposeCategory": "Familial or private establishment",
+    "purposeCategoryId": 15,
+    "purposes": [
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "106",
+        "codePurposeCategory": "ETAC",
+        "dateValidity": null,
+        "labelPurpose": "Pension (accident at work or occupational disease)",
+        "labelPurposeCategory": "Familial or private establishment",
+        "purposeId": 162
+      }
+    ]
+  },
+  {
+    "codeLanguage": "EN",
+    "codePurposeCategory": "VISF",
+    "dateValidity": null,
+    "labelPurposeCategory": "Family or private visit",
+    "purposeCategoryId": 19,
+    "purposes": [
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "2",
+        "codePurposeCategory": "VISF",
+        "dateValidity": null,
+        "labelPurpose": "Family visit",
+        "labelPurposeCategory": "Family or private visit",
+        "purposeId": 88
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "5",
+        "codePurposeCategory": "VISF",
+        "dateValidity": null,
+        "labelPurpose": "Family visit / child or foreign parent of French national or his spouse",
+        "labelPurposeCategory": "Family or private visit",
+        "purposeId": 5
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "6",
+        "codePurposeCategory": "VISF",
+        "dateValidity": null,
+        "labelPurpose": "For purpose of marriage with a French national",
+        "labelPurposeCategory": "Family or private visit",
+        "purposeId": 6
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "15",
+        "codePurposeCategory": "VISF",
+        "dateValidity": null,
+        "labelPurpose": "Members of a Catholic or Protestant congregation covered by the \"Formulaire Unique\" (invitation form)",
+        "labelPurposeCategory": "Family or private visit",
+        "purposeId": 185
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "4",
+        "codePurposeCategory": "VISF",
+        "dateValidity": null,
+        "labelPurpose": "Private visit / familly of EU/EEA/Swiss national",
+        "labelPurposeCategory": "Family or private visit",
+        "purposeId": 4
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "3",
+        "codePurposeCategory": "VISF",
+        "dateValidity": null,
+        "labelPurpose": "Private visit / spouse of French national",
+        "labelPurposeCategory": "Family or private visit",
+        "purposeId": 3
+      }
+    ]
+  },
+  {
+    "codeLanguage": "EN",
+    "codePurposeCategory": "MEDI",
+    "dateValidity": null,
+    "labelPurposeCategory": "Medical reasons",
+    "purposeCategoryId": 6,
+    "purposes": [
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "19",
+        "codePurposeCategory": "MEDI",
+        "dateValidity": null,
+        "labelPurpose": "Medical care",
+        "labelPurposeCategory": "Medical reasons",
+        "purposeId": 19
+      }
+    ]
+  },
+  {
+    "codeLanguage": "EN",
+    "codePurposeCategory": "VOFF",
+    "dateValidity": null,
+    "labelPurposeCategory": "Official visit",
+    "purposeCategoryId": 11,
+    "purposes": [
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "14",
+        "codePurposeCategory": "VOFF",
+        "dateValidity": null,
+        "labelPurpose": "Official diplomatic mission and member of an international organisation for ordinary passport",
+        "labelPurposeCategory": "Official visit",
+        "purposeId": 179
+      }
+    ]
+  },
+  {
+    "codeLanguage": "EN",
+    "codePurposeCategory": "ETUD",
+    "dateValidity": null,
+    "labelPurposeCategory": "Study",
+    "purposeCategoryId": 5,
+    "purposes": [
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "17",
+        "codePurposeCategory": "ETUD",
+        "dateValidity": null,
+        "labelPurpose": "Student / Examination Entry",
+        "labelPurposeCategory": "Study",
+        "purposeId": 186
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "18",
+        "codePurposeCategory": "ETUD",
+        "dateValidity": null,
+        "labelPurpose": "Student work placement",
+        "labelPurposeCategory": "Study",
+        "purposeId": 159
+      }
+    ]
+  },
+  {
+    "codeLanguage": "EN",
+    "codePurposeCategory": "TOUR",
+    "dateValidity": null,
+    "labelPurposeCategory": "Tourism",
+    "purposeCategoryId": 8,
+    "purposes": [
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "134",
+        "codePurposeCategory": "TOUR",
+        "dateValidity": null,
+        "labelPurpose": "Tourism / familly of EU/EEA/Swiss national",
+        "labelPurposeCategory": "Tourism",
+        "purposeId": 196
+      },
+      {
+        "codeLanguage": "EN",
+        "codePurpose": "1",
+        "codePurposeCategory": "TOUR",
+        "dateValidity": null,
+        "labelPurpose": "Tourism / Private visit",
+        "labelPurposeCategory": "Tourism",
+        "purposeId": 1
+      }
+    ]
+  }
+]

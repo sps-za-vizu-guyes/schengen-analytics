@@ -1,0 +1,9 @@
+{
+  "codeMontant": "CSPL",
+  "codeMotifTariffaire": "PLEINTAR",
+  "codeTypeDroit": "PLDR",
+  "messageList": [
+    216
+  ],
+  "messagesList": null
+}
