@@ -1,1 +1,14 @@
 !CLAUDE.md
+
+# Секреты
+.env
+
+# Сырые и промежуточные данные (тексты постов не коммитим)
+data/raw/
+data/interim/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
