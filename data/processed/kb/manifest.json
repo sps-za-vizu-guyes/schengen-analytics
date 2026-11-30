@@ -62,14 +62,14 @@
       "versions": [
         {
           "sha256": "5cc08d0ecd4153b2fe2f6a8460fce4eb3bb3454df4dc78d67224905aa4481034",
-          "text_sha256": "49c2a1f37f0baeb6e57d83131ee9c1f85d83a101e7d5a3bd7724e058451b2587",
+          "text_sha256": "57f27123d68aaa72e8f5094ca87a1e469c785075f7b5a7056006e03bc13d2c36",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 151988,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/be_embassy_visa/49c2a1f37f0b.txt",
-          "text_chars": 2079
+          "text_path": "data/processed/kb/docs/be_embassy_visa/57f27123d68a.txt",
+          "text_chars": 2099
         }
       ]
     },
@@ -158,14 +158,14 @@
       "versions": [
         {
           "sha256": "96043816c75b06f16cf5fadaa8956ec6d6e7045dae03a031c659236c520717ed",
-          "text_sha256": "512034e4b7d06273c75464103361cdcf0a8ab70fe2a0a0c91d3eabf7d98763c3",
+          "text_sha256": "00b102d851fefd2a23b0dd33da51be8e25ab8608aa6f3ec0227420b9c3cf502b",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 62006,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/de_ae_tourism/512034e4b7d0.txt",
-          "text_chars": 6613
+          "text_path": "data/processed/kb/docs/de_ae_tourism/00b102d851fe.txt",
+          "text_chars": 6660
         }
       ]
     },
@@ -182,14 +182,14 @@
       "versions": [
         {
           "sha256": "f47ad1a385867e4d97149d9f5654a28826920479c526cfc5fa27c3e3235c160a",
-          "text_sha256": "143b867971cdb3d748aa2373950b611a5c1e133b8bedb92ce45778be0a171166",
+          "text_sha256": "f96b182d5977c059745a77abb165158fa04e3dcdf628402a1479160d187f533d",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 91080,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/de_embassy_short_stay/143b867971cd.txt",
-          "text_chars": 9492
+          "text_path": "data/processed/kb/docs/de_embassy_short_stay/f96b182d5977.txt",
+          "text_chars": 9690
         }
       ]
     },
@@ -206,14 +206,14 @@
       "versions": [
         {
           "sha256": "0924e6385a1e9bd5caa551933d88e4c467407567ec19470209f76e5ec9bb404e",
-          "text_sha256": "052b74316929843ee89c1634abfc106e3c83363555d92d65cd261bc377f9f748",
+          "text_sha256": "8b14c946a4e087129464de53230f0bfcdfdedf7a04d5eec663487781e089653b",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 60960,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/de_th_schengen/052b74316929.txt",
-          "text_chars": 2024
+          "text_path": "data/processed/kb/docs/de_th_schengen/8b14c946a4e0.txt",
+          "text_chars": 2129
         }
       ]
     },
@@ -566,14 +566,14 @@
       "versions": [
         {
           "sha256": "5461b9bbdad715724e4bb1fab844986951192caafde8082e1f62a67ea42ce440",
-          "text_sha256": "540d0f40701a0c5ec8e77a885348e77cc3f1411c9980acb583f912992b0a52a1",
+          "text_sha256": "65abfffeb0d7e8ed8855784866e6f7834de1c762f0b76ac57ce1db4f0e268846",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 6673,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/es_bls_districts/540d0f40701a.txt",
-          "text_chars": 1008
+          "text_path": "data/processed/kb/docs/es_bls_districts/65abfffeb0d7.txt",
+          "text_chars": 1055
         }
       ]
     },
@@ -838,6 +838,17 @@
           "fetch": "http",
           "text_path": "data/processed/kb/docs/es_bls_short_term_moscow/a0df117372f2.txt",
           "text_chars": 9415
+        },
+        {
+          "sha256": "9f7bbe0c8b86c3e1dc6017ec5ab7de4375281867935795b3a7ec4248cbfcc04c",
+          "text_sha256": "5cc2a0fb867d11508c8ef943303a715877229fd424c57f13fe9713f0d985b2cf",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 77390,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_short_term_moscow/5cc2a0fb867d.txt",
+          "text_chars": 10719
         }
       ]
     },
@@ -862,6 +873,17 @@
           "fetch": "http",
           "text_path": "data/processed/kb/docs/es_bls_short_term_petersburg/3d5f0f00fcb6.txt",
           "text_chars": 14374
+        },
+        {
+          "sha256": "e6ded6d11c17f65eda01a2468c98510eb4c4c1f8fc89562a07f32229d0f0377b",
+          "text_sha256": "1840743ec46dc22d75eb7196d4eb5e0b1beffa98253349a269c005f4a6330da2",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 82183,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_short_term_petersburg/1840743ec46d.txt",
+          "text_chars": 14652
         }
       ]
     },
@@ -1510,6 +1532,17 @@
           "fetch": "http",
           "text_path": "data/processed/kb/docs/gr_gvcw_by_visa_info/8920ca0ad3a8.txt",
           "text_chars": 35422
+        },
+        {
+          "sha256": "d07f637650160d68da1be839f80294021fd1b8f571e2362cefb06a0854bf2e8c",
+          "text_sha256": "86f7226425069f247b56ff76a6c29c7eea77c18072e9087521ebcb85ba19a5f8",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 137463,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_by_visa_info/86f722642506.txt",
+          "text_chars": 35422
         }
       ]
     },
@@ -1606,6 +1639,17 @@
           "fetch": "http",
           "text_path": "data/processed/kb/docs/gr_gvcw_cn_visa_info/d113a93c2fee.txt",
           "text_chars": 29320
+        },
+        {
+          "sha256": "00d02c12ba81d6c434413c7e9652ea0a80e10f6718df9e77bf2817eb5d4077e7",
+          "text_sha256": "8b9cb431fcd91a9f559397c3f8383c8a1d883aa4c38a05f09a0adb43aa86b63b",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 91766,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_cn_visa_info/8b9cb431fcd9.txt",
+          "text_chars": 29320
         }
       ]
     },
@@ -1678,6 +1722,17 @@
           "fetch": "http",
           "text_path": "data/processed/kb/docs/gr_gvcw_in_visa_info/a94a07a264cc.txt",
           "text_chars": 33052
+        },
+        {
+          "sha256": "1755f21a38071f0e1a60671bebcdcb21345dc63634b35f18138851a9dfae8fa9",
+          "text_sha256": "eca2cf9a587ba80438a43cb981c0f0c43287d8d5812bee7dd6f961611bfd37a5",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 102477,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_in_visa_info/eca2cf9a587b.txt",
+          "text_chars": 33052
         }
       ]
     },
@@ -1701,6 +1756,17 @@
           "pages": null,
           "fetch": "http",
           "text_path": "data/processed/kb/docs/gr_gvcw_kz_visa_info/1f8e8d08c6a0.txt",
+          "text_chars": 28481
+        },
+        {
+          "sha256": "6c9de0f9185d0cfe373689706c015d2a66c26adef0aba8de55049b39169dfd5d",
+          "text_sha256": "a279e902bb41b74a79ac8a68db061c35967c4fd1a20c5e489c41f0b6be64c4c7",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 122300,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_kz_visa_info/a279e902bb41.txt",
           "text_chars": 28481
         }
       ]
@@ -1798,6 +1864,17 @@
           "fetch": "http",
           "text_path": "data/processed/kb/docs/gr_gvcw_visa_info/4fc2efe2f253.txt",
           "text_chars": 37394
+        },
+        {
+          "sha256": "1d1cc4c7a2f7fec6a1a2318d452997c75b5c40ed82867b916b657f97f7ccefae",
+          "text_sha256": "243ee8175daa5228d562c5853dc94b2c7dffb0870721370ee351672e026a0abf",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 139542,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_visa_info/243ee8175daa.txt",
+          "text_chars": 37394
         }
       ]
     },
@@ -1822,6 +1899,17 @@
           "fetch": "http",
           "text_path": "data/processed/kb/docs/gr_gvcw_vn_visa_info/af0cbb6400da.txt",
           "text_chars": 28534
+        },
+        {
+          "sha256": "d69a74b1336cd008c597eb0bd1d2ddf87589e2b4b6d77e735f860f6549f3f473",
+          "text_sha256": "e9ed2f624bc2d039c9d9165d4577fa5fcc387da25634fec8e891d4b2b90b965a",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 96001,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_vn_visa_info/e9ed2f624bc2.txt",
+          "text_chars": 28536
         }
       ]
     },
@@ -1934,14 +2022,14 @@
       "versions": [
         {
           "sha256": "29b64bbfb09e7831ffad35323ace403e27b40ab56f1a456fefe9d107e5fc0b9f",
-          "text_sha256": "c215c582f024f99490772f34d30ec316a451263573482a1fc970c42d22537ece",
+          "text_sha256": "6aa35a0a624f08e6be64584908ad62d58ae95b20b1dcfccfebf2b0b69aa0af26",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 65082,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/it_belgrade_visti/c215c582f024.txt",
-          "text_chars": 5310
+          "text_path": "data/processed/kb/docs/it_belgrade_visti/6aa35a0a624f.txt",
+          "text_chars": 5336
         }
       ]
     },
@@ -1958,14 +2046,14 @@
       "versions": [
         {
           "sha256": "dcfabf21ccef3e639707a1931b614b8d744fdf3df7b26d33baab56ff15a07799",
-          "text_sha256": "b007859a636c82ca11c04388b2043d005d535e5a4b7d07d18f15fc75fdfeb60e",
+          "text_sha256": "57767c0bf3668e89fe33a786b5856a0a1c0f526de995c60818371e2a2ee3fe64",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 95019,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/it_competence/b007859a636c.txt",
-          "text_chars": 2146
+          "text_path": "data/processed/kb/docs/it_competence/57767c0bf366.txt",
+          "text_chars": 2181
         }
       ]
     },
@@ -2006,14 +2094,14 @@
       "versions": [
         {
           "sha256": "24c832c03dfefaac2e1ee79cb7639149d4a01cb526ec12256b0b5460795a039f",
-          "text_sha256": "7025d4233e867e41fbcba2f1e70b5e9e4dc16479a1cf96b5839b73e5e7086555",
+          "text_sha256": "6c7d7191c0153cfb1efbe1bbeeef0ffac5f05e45345b79a1ca8b55b528487994",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 62071,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/it_doha_visti/7025d4233e86.txt",
-          "text_chars": 8987
+          "text_path": "data/processed/kb/docs/it_doha_visti/6c7d7191c015.txt",
+          "text_chars": 8995
         }
       ]
     },
@@ -2270,14 +2358,14 @@
       "versions": [
         {
           "sha256": "7755cd77c4ed85d2ac1facecfd48ac2e6c5074ab4067e57586fd090005532709",
-          "text_sha256": "8f99d9d4be907e2d1bcf7829b4433dc4ba0dc9ff6a8e5334fb62cba18e69973c",
+          "text_sha256": "973f4bae39fbb93d6ce2d85b69913e4fcc918bc6c46e381c90b906494d61e8bb",
           "fetched_at": "2026-11-23T21:37:50Z",
           "bytes": 100717,
           "format": "html",
           "pages": null,
           "fetch": "http",
-          "text_path": "data/processed/kb/docs/lu_embassy_short_stay/8f99d9d4be90.txt",
-          "text_chars": 8805
+          "text_path": "data/processed/kb/docs/lu_embassy_short_stay/973f4bae39fb.txt",
+          "text_chars": 8852
         }
       ]
     },
@@ -2350,6 +2438,17 @@
           "fetch": "http",
           "text_path": "data/processed/kb/docs/nl_apply_in_russia/78ef445c0da0.txt",
           "text_chars": 6175
+        },
+        {
+          "sha256": "6d18035bf05d5ee3f3ebc8b53bb8de596cec8520c5b2b4b8c64b394fd44a0747",
+          "text_sha256": "d0e21b73992fc4f3c485fc0eb0acee27631292975ab376e8ad2cc09d7c7f2aac",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 102826,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/nl_apply_in_russia/d0e21b73992f.txt",
+          "text_chars": 8488
         }
       ]
     },
