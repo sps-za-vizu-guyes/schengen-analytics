@@ -29,12 +29,17 @@ class Extracted:
     pages: int | None  # только для PDF
 
 
-# Не содержимое документа: разметка, навигация, формы. Иначе каждая страница базы
-# будет начинаться с меню сайта.
-_NOISE = (
-    "script", "style", "noscript", "svg", "template", "nav", "header", "footer", "aside", "form", "iframe",
-)
+# Разметка и навигация сайта. Иначе каждая страница базы будет начинаться с меню.
+# form, header и footer сюда не входят: они бывают обёрткой содержимого — ASP.NET оборачивает
+# страницу в form, а заголовок страницы часто лежит в header. Кнопки и блоки с атрибутом hidden
+# тоже остаются: вопросы FAQ и заголовки секций верстаются кнопками, ответы лежат скрытыми
+_NOISE = ("script", "style", "noscript", "svg", "template", "nav", "aside", "iframe")
 _HEADINGS = ("title", "h1", "h2", "h3", "h4", "h5", "h6")
+# Форма остаётся, только если держит в себе такую долю содержимого: это обёртка страницы.
+# Форма поиска, опроса или подписки — небольшой виджет внутри текста
+_WRAPPER_SHARE = 0.5
+# Шапка или подвал с таким числом ссылок и больше — навигация сайта, даже если внутри есть заголовки
+_CHROME_LINKS = 5
 # Границы блоков: до и после них перевод строки, текст внутри блока склеивается
 _BLOCKS = _HEADINGS + (
     "address", "article", "blockquote", "br", "caption", "center", "dd", "div", "dl", "dt",
@@ -121,13 +126,14 @@ def _runs(paragraph: ElementTree.Element) -> str:
 
 def html_text(data: bytes, selector: str | None = None, base_url: str = "") -> str:
     soup = BeautifulSoup(data, "html.parser")
-    for tag in soup(_NOISE):
-        tag.decompose()
     # Без селектора содержимое берём из main: в самой разметке это главный блок страницы,
     # меню и подвал остаются за его пределами
     root = soup.select_one(selector) if selector else (soup.find("main") or soup)
     if root is None:
         raise ExtractError(f"селектор {selector!r} ничего не нашёл на странице")
+    # Шум убирается после выбора корня, и только внутри него: тег-обёртка не должен
+    # уносить содержимое с собой
+    _drop_noise(root)
     # Комментарии и объявления для bs4 тоже строки, причём многострочные: подписи CMS и условные
     # комментарии IE попали бы в текст при схлопывании пробелов
     for node in root.find_all(string=_is_comment):
@@ -144,17 +150,39 @@ def html_text(data: bytes, selector: str | None = None, base_url: str = "") -> s
     return "\n".join(_lines(root.get_text()))
 
 
+def _drop_noise(root: Tag) -> None:
+    """Убирает из содержимого разметку и навигацию сайта."""
+    for tag in root.find_all(_NOISE):
+        tag.decompose()
+    size = max(1, len(root.get_text(strip=True)))
+    for tag in root.find_all("form"):
+        # Обёртка страницы держит в себе почти весь текст. Форма опроса со своими заголовками
+        # и абзацами выглядит похоже, но составляет малую долю содержимого
+        if len(tag.get_text(strip=True)) < size * _WRAPPER_SHARE:
+            tag.decompose()
+    for tag in root.find_all(("header", "footer")):
+        if _is_site_chrome(tag):
+            tag.decompose()
+
+
+def _is_site_chrome(tag: Tag) -> bool:
+    """Шапка или подвал сайта, а не заголовок раздела: в них нет заголовка или почти одни ссылки."""
+    return tag.find(_HEADINGS) is None or len(tag.find_all("a")) > _CHROME_LINKS
+
+
 def _mark_rows(root: Tag) -> None:
     """Простую строку таблицы склеивает в одну линию через « | », чтобы таблица сборов осталась таблицей.
 
-    Если внутри ячеек есть абзацы или списки, склейка даёт кашу. Такая строка идёт по ячейкам,
-    каждая с новой строки: например, адреса визовых центров, свёрстанные в две колонки.
+    Если внутри ячеек есть абзацы, списки или вложенная таблица, склейка даёт кашу. Такая строка
+    идёт по ячейкам, каждая с новой строки: например, адреса визовых центров, свёрстанные в две колонки.
     """
     for row in root.find_all("tr"):
         cells = row.find_all(("td", "th"), recursive=False)
         if not cells:
             continue
-        simple = all(cell.find(_CELL_BLOCKS) is None for cell in cells)
+        simple = all(
+            cell.find(_CELL_BLOCKS) is None and cell.find("table") is None for cell in cells
+        )
         for cell in cells[1:]:
             cell.insert_before(NavigableString(" | " if simple else "\n"))
         if simple:

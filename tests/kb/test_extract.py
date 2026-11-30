@@ -72,6 +72,90 @@ def test_html_text_defaults_to_main_content():
     assert extract.html_text(page.encode()) == "Документы"
 
 
+def test_html_text_keeps_main_wrapped_in_form():
+    # ASP.NET оборачивает страницу в form: содержимое внутри формы не должно пропадать
+    page = "<form id='aspnetForm'><main><h1>Docs</h1><p>Passport and photo</p></main></form>"
+
+    assert extract.html_text(page.encode()) == "# Docs\nPassport and photo"
+
+
+def test_html_text_keeps_heading_of_section_header():
+    page = "<article><header><h1>Visa fee</h1></header><p>90 EUR</p></article>"
+
+    assert extract.html_text(page.encode()) == "# Visa fee\n90 EUR"
+
+
+def test_html_text_keeps_title_inside_selected_container():
+    page = (
+        "<body><div id='menu'>Меню сайта</div><div id='content'>"
+        "<header><h1>Виза</h1><p>Паспорт</p></header><p>Анкета</p></div></body>"
+    )
+
+    assert extract.html_text(page.encode(), selector="#content") == "# Виза\nПаспорт\nАнкета"
+
+
+def test_html_text_keeps_form_wrapping_content_inside_container():
+    page = (
+        "<body><div id='content'>"
+        "<form id='aspnetForm'><h1>Docs</h1><p>Passport and photo</p></form></div></body>"
+    )
+
+    assert extract.html_text(page.encode(), selector="#content") == "# Docs\nPassport and photo"
+
+
+def test_html_text_drops_feedback_form_inside_content():
+    # У формы опроса есть и заголовки, и абзацы; от обёртки страницы её отличает доля в тексте
+    content = "".join(
+        f"<p>Пункт {n}: паспорт, фото, анкета, страховой полис, подтверждение проживания.</p>"
+        for n in range(1, 9)
+    )
+    page = (
+        f"<main><h1>Виза</h1>{content}<form action='#'>"
+        "<h3>Была ли страница полезна?</h3><p>Оцените страницу</p>"
+        "<input name='mail'><button type='submit'>Отправить</button></form></main>"
+    )
+
+    expected = "# Виза\n" + "\n".join(
+        f"Пункт {n}: паспорт, фото, анкета, страховой полис, подтверждение проживания." for n in range(1, 9)
+    )
+    assert extract.html_text(page.encode()) == expected
+
+
+def test_html_text_drops_form_that_has_only_fields():
+    page = (
+        "<main><h1>Документы</h1><form action='/search'><label>Поиск</label><input name='q'>"
+        "<button>Найти</button></form><p>Паспорт</p></main>"
+    )
+
+    assert extract.html_text(page.encode()) == "# Документы\nПаспорт"
+
+
+def test_html_text_drops_site_footer_full_of_links():
+    links = "".join(f"<a href='/page{n}'>Ссылка {n}</a>" for n in range(6))
+    page = f"<html><body><p>Документы</p><footer><h4>Полезные ссылки</h4>{links}</footer></body></html>"
+
+    assert extract.html_text(page.encode()) == "Документы"
+
+
+def test_html_text_keeps_small_footer_with_contacts():
+    page = (
+        "<html><body><p>Документы</p><footer><h2>Контакты</h2>"
+        "<address>Москва, Большая Никитская</address></footer></body></html>"
+    )
+
+    assert extract.html_text(page.encode()) == "Документы\n## Контакты\nМосква, Большая Никитская"
+
+
+def test_html_text_keeps_row_with_nested_table_by_cells():
+    page = (
+        "<main><table><tr><td>Город</td><td>Адрес</td></tr>"
+        "<tr><td>Москва</td><td><table><tr><td>улица Лесная, 1</td><td>пн–пт</td></tr></table></td></tr>"
+        "</table></main>"
+    )
+
+    assert extract.html_text(page.encode()) == "Город | Адрес\nМосква\nулица Лесная, 1 | пн–пт"
+
+
 _WORD_NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 _PARAGRAPH = "<w:p><w:r><w:t>{}</w:t></w:r></w:p>"
 

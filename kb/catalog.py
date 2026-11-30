@@ -120,6 +120,10 @@ def load(path: Path = CATALOG_FILE) -> Catalog:
         problems = _field_errors(record, fields, _DOCUMENT_REQUIRED, set(_CHECKS))
         if not problems and fields.get("fetch") == "browser" and "file" not in fields:
             problems = [f'{record}: при fetch = "browser" нужно поле file, имя файла в data/raw/kb/inbox']
+        if not problems and fields.get("fetch", "http") != "browser" and "file" in fields:
+            # Источник перевели с браузерного режима и забыли убрать file: без этой проверки
+            # сборщик падал бы на нём в конце каждого прогона
+            problems = [f'{record}: поле file нужно только при fetch = "browser"']
         if problems:
             errors += problems
         else:

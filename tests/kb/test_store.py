@@ -41,11 +41,25 @@ def test_changed_document_adds_version_and_keeps_old_text(tmp_path):
     second = st.add_version(DOC, b"version 2", "html", _extracted("Второй текст"), NOW)
     st.save([DOC], [])
 
-    assert st.has_version("es_pdf", store.text_digest("Первый текст"))
-    assert st.has_version("es_pdf", second.text_sha256)
+    assert not st.is_current("es_pdf", store.text_digest("Первый текст"))
+    assert st.is_current("es_pdf", second.text_sha256)
     assert (tmp_path / first.text_path).read_text(encoding="utf-8") == "Первый текст\n"
     assert (tmp_path / second.text_path).read_text(encoding="utf-8") == "Второй текст\n"
     assert len(_manifest(st)["documents"][0]["versions"]) == 2
+
+
+def test_return_to_earlier_text_makes_it_current_again(tmp_path):
+    # Страница на время отдавала другой текст, а потом вернулась к прежнему: прежний текст
+    # снова последняя версия, а не «уже виденная»
+    st = store.Store.load(tmp_path)
+    st.add_version(DOC, b"v1", "html", _extracted("Чек-лист"), NOW)
+    st.add_version(DOC, b"v2", "html", _extracted("Технические работы"), NOW)
+
+    returned = st.add_version(DOC, b"v3", "html", _extracted("Чек-лист"), NOW)
+
+    assert st.entries["es_pdf"].versions[-1] is returned
+    assert st.is_current("es_pdf", store.text_digest("Чек-лист"))
+    assert not st.is_current("es_pdf", store.text_digest("Технические работы"))
 
 
 def test_load_reads_manifest_back(tmp_path):
@@ -55,8 +69,8 @@ def test_load_reads_manifest_back(tmp_path):
 
     restored = store.Store.load(tmp_path)
 
-    assert restored.has_version("es_pdf", store.text_digest("Текст"))
-    assert not restored.has_version("es_pdf", "0" * 64)
+    assert restored.is_current("es_pdf", store.text_digest("Текст"))
+    assert not restored.is_current("es_pdf", "0" * 64)
     assert restored.entries["es_pdf"].title == "Перечень документов"
 
 
@@ -70,9 +84,22 @@ def test_same_text_in_varying_markup_is_one_version(tmp_path):
 
     assert version.sha256 == store.digest(first)
     assert version.text_sha256 == store.text_digest("Документы")
-    assert st.has_version("es_pdf", store.text_digest("Документы"))
+    assert st.is_current("es_pdf", store.text_digest("Документы"))
     assert Path(version.text_path).name == store.text_digest("Документы")[:12] + ".txt"
     assert extract.extract(second, "html").text == "Документы"
+
+
+def test_keep_latest_holds_last_download_per_document(tmp_path):
+    st = store.Store.load(tmp_path)
+    st.keep_latest("es_pdf", "html", b"first")
+    st.keep_latest("es_pdf", "html", b"second")
+
+    assert st.latest_path("es_pdf", "html").read_bytes() == b"second"
+
+    st.keep_latest("es_pdf", "json", b"third")
+
+    assert st.latest_path("es_pdf", "json").read_bytes() == b"third"
+    assert not st.latest_path("es_pdf", "html").exists()  # формат сменился, прежняя загрузка убрана
 
 
 def test_load_reports_unreadable_manifest(tmp_path):

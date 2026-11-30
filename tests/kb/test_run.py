@@ -1,5 +1,6 @@
 import json
 import logging
+import shutil
 import urllib.error
 from dataclasses import replace
 from datetime import datetime, timezone
@@ -84,6 +85,14 @@ def _setup(tmp_path):
 
 def _doc_ids(st):
     return [d["doc_id"] for d in json.loads(st.manifest_path.read_text(encoding="utf-8"))["documents"]]
+
+
+def _page(text):
+    return f"<html><body><main><p>{text}</p></main></body></html>".encode()
+
+
+def _texts(st, doc_id, tmp_path):
+    return [(tmp_path / v.text_path).read_text(encoding="utf-8") for v in st.entries[doc_id].versions]
 
 
 def test_run_collects_documents_and_reports_pending_browser_page(tmp_path):
@@ -212,17 +221,127 @@ def test_reextract_rebuilds_text_from_cache_without_network(tmp_path):
     assert version.text_chars == 9
 
 
-def test_reextract_reports_missing_original(tmp_path):
+def test_reextract_reports_missing_original(tmp_path, caplog):
     cat, st, fx, _ = _setup(tmp_path)
     run.run(cat, st, fx, now=NOW)
-    for original in (tmp_path / "data/raw/kb").iterdir():
-        original.unlink()
+    shutil.rmtree(tmp_path / "data/raw")
 
     code = run.run(cat, st, Offline(), reextract=True)
 
     assert code == 1
+    assert "оригинала нет в кэше, скачайте обычным запуском" in caplog.text
+
+
+def test_reextract_tells_how_to_restore_browser_page(tmp_path, caplog):
+    cat, st, fx, _ = _setup(tmp_path)
+    run.run(cat, st, fx, now=NOW)
+    st.inbox_dir.mkdir(parents=True)
+    (st.inbox_dir / "france-visas.html").write_bytes(DOCS)
+    run.run(cat, st, fx, now=NOW)
+    shutil.rmtree(tmp_path / "data/raw")
+
+    assert run.run(cat, st, Offline(), reextract=True) == 1
+
+    assert "положите снимок страницы в data/raw/kb/inbox/france-visas.html" in caplog.text
+
+
+def test_normal_run_keeps_originals_for_reextract_on_fresh_clone(tmp_path):
+    # В свежем клоне есть манифест и тексты, но нет кэша. Обычный прогон ничего не меняет,
+    # но должен оставить загруженные оригиналы — иначе тексты после правки экстрактора не пересобрать
+    page_with_menu = "<html><body><p>Меню сайта</p><article><p>Документы</p></article></body></html>"
+    cat, st, fx, site = _setup(tmp_path)
+    site.pages[ADDRESS] = page_with_menu.encode()
+    run.run(cat, st, fx, now=NOW)
+    shutil.rmtree(tmp_path / "data/raw")
+
+    assert run.run(cat, st, fx, now=NOW) == 0
+    narrowed = [replace(d, selector="article") if d.doc_id == "it_docs" else d for d in cat.documents]
+
+    code = run.run(replace(cat, documents=narrowed), st, Offline(), reextract=True)
+
+    assert code == 0
+    version = st.entries["it_docs"].versions[-1]
+    assert (tmp_path / version.text_path).read_text(encoding="utf-8") == "Документы\n"
+
+
+def test_return_to_earlier_text_makes_it_latest_version(tmp_path):
+    # «чек-лист → другой текст → чек-лист»: последний ответ снова чек-лист, и он же последняя версия
+    cat, st, fx, site = _setup(tmp_path)
+    site.pages[ADDRESS] = _page("Полный перечень документов на заявку")
+
+    run.run(cat, st, fx, now=NOW)
+    site.pages[ADDRESS] = _page("Страница временно недоступна, зайдите позже")
+    run.run(cat, st, fx, now=NOW)
+    site.pages[ADDRESS] = _page("Полный перечень документов на заявку")
+
+    assert run.run(cat, st, fx, now=NOW) == 0
+
+    assert _texts(st, "it_docs", tmp_path) == [
+        "Полный перечень документов на заявку\n",
+        "Страница временно недоступна, зайдите позже\n",
+        "Полный перечень документов на заявку\n",
+    ]
+
+
+ADDRESS = "https://italyvms.com/docs/"
+
+
+def _collect_long_checklist(tmp_path):
+    """База с длинным чек-листом; страницу в возвращённом сайте можно подменить."""
+    cat, st, fx, site = _setup(tmp_path)
+    site.pages[ADDRESS] = _page("Перечень документов. " * 200)
+
+    run.run(cat, st, fx, now=NOW)
+
+    return cat, st, fx, site
+
+
+def test_antibot_stub_is_not_saved_as_version(tmp_path, caplog):
+    cat, st, fx, site = _collect_long_checklist(tmp_path)
+    site.pages[ADDRESS] = b"<html><body><p>Just a moment...</p></body></html>"
+
+    assert run.run(cat, st, fx, now=NOW) == 1
+
+    assert len(st.entries["it_docs"].versions) == 1
+    assert "похоже на заглушку" in caplog.text and "--accept it_docs" in caplog.text
+
+
+def test_stub_is_refused_even_for_first_download(tmp_path):
+    cat, st, fx, site = _setup(tmp_path)
+    site.pages[ADDRESS] = b"<html><body><p>Access denied</p></body></html>"
+
+    assert run.run(cat, st, fx, now=NOW) == 1
+
+    assert "it_docs" not in st.entries
+
+
+def test_drastically_shorter_text_is_not_saved_without_accept(tmp_path, caplog):
+    cat, st, fx, site = _collect_long_checklist(tmp_path)
+    site.pages[ADDRESS] = _page("Недоступно")
+
+    assert run.run(cat, st, fx, now=NOW) == 1
+
+    assert "сократился" in caplog.text
+    assert len(st.entries["it_docs"].versions) == 1
+
+
+def test_format_change_needs_accept(tmp_path, caplog):
+    # Удалённый документ иногда отдаёт редирект на страницу сайта: смена формата — не новая версия
+    cat, st, fx, site = _setup(tmp_path)
+    site.pages[ADDRESS] = b'{"visa": true}'
+    run.run(cat, st, fx, now=NOW)
+    site.pages[ADDRESS] = _page("Главная страница сайта")
+
+    assert run.run(cat, st, fx, now=NOW) == 1
+    assert "формат сменился с json на html" in caplog.text
+
+    assert run.run(cat, st, fx, accepted=frozenset({"it_docs"}), now=NOW) == 0
+
+    assert [v.format for v in st.entries["it_docs"].versions] == ["json", "html"]
 
 
 def test_main_rejects_unknown_ids():
     with pytest.raises(SystemExit, match="Нет в каталоге: nope"):
         run.main(["--only", "nope"])
+    with pytest.raises(SystemExit, match="Нет в каталоге: nope"):
+        run.main(["--accept", "nope"])

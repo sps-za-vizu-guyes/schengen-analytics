@@ -20,6 +20,7 @@
 #   applied_in страна подачи, код ISO 3166-1 alpha-2, по умолчанию RU; ALL — для правил, действующих везде
 #   fetch      "http" (по умолчанию) — качает сам сборщик; "browser" — сайт закрыт антиботом, страницу
 #              снимают в настоящем браузере и кладут в data/raw/kb/inbox/ под именем из поля file
+#   file       имя снимка в inbox; нужен только вместе с fetch = "browser"
 #
 # Читаются PDF, DOCX, HTML и ответы API в JSON. Версии документов: data/processed/kb/manifest.json.
 # Города подачи: data/processed/kb/centers.json.

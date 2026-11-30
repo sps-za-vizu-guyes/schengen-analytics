@@ -1,8 +1,9 @@
 """Версии документов: оригиналы в data/raw/kb по sha256, манифест и текст в data/processed/kb.
 
 Оригиналы в git не входят и лежат локальным кэшем, адресованным по sha256: тот же файл
-всегда попадает в то же место. В git идут манифест и извлечённый текст, чтобы команда
-и индекс RAG работали с готовым корпусом без повторной загрузки.
+всегда попадает в то же место. Рядом, в latest/, лежит последняя загрузка каждого документа:
+по ней тексты пересобираются даже там, где кэш пуст (свежий клон). В git идут манифест и
+извлечённый текст, чтобы команда и индекс RAG работали с готовым корпусом без повторной загрузки.
 
 Версию определяет извлечённый текст, а не байты оригинала: в HTML-страницах при каждом
 запросе меняются служебные токены и случайные идентификаторы, и по байтам оригинала
@@ -94,12 +95,35 @@ class Store:
                 raise SystemExit(f"{path}: не читается как манифест версии {MANIFEST_VERSION}: {e}") from e
         return store
 
-    def has_version(self, doc_id: str, text_sha256: str) -> bool:
+    def is_current(self, doc_id: str, text_sha256: str) -> bool:
+        """Текст совпадает с последней версией: документ на сайте не менялся.
+
+        Сравнивается только с последней версией, а не с любой из прежних. Иначе страница,
+        которая на время отдавала другой текст, а потом вернулась к старому, осталась бы
+        с временным текстом в роли последней версии.
+        """
         entry = self.entries.get(doc_id)
-        return entry is not None and any(v.text_sha256 == text_sha256 for v in entry.versions)
+        return entry is not None and bool(entry.versions) and entry.versions[-1].text_sha256 == text_sha256
 
     def raw_path(self, sha256: str, fmt: str) -> Path:
         return self.root / _RAW / f"{sha256}.{fmt}"
+
+    def latest_path(self, doc_id: str, fmt: str) -> Path:
+        return self.root / _RAW / "latest" / f"{doc_id}.{fmt}"
+
+    def keep_latest(self, doc_id: str, fmt: str, data: bytes) -> None:
+        """Сохраняет последнюю принятую загрузку документа под его именем.
+
+        Оригинал по sha256 кладётся только с новой версией, а текст чаще всего не меняется.
+        Без этой копии на свежем клоне нечего пересобирать после правки экстрактора.
+        """
+        for stale in self.latest_path(doc_id, "*").parent.glob(f"{doc_id}.*"):
+            if stale != self.latest_path(doc_id, fmt):
+                stale.unlink()  # формат документа сменился: прежняя загрузка больше ни к чему
+        path = self.latest_path(doc_id, fmt)
+        if not path.exists() or path.read_bytes() != data:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
 
     def keep_raw(self, sha256: str, fmt: str, data: bytes) -> None:
         path = self.raw_path(sha256, fmt)

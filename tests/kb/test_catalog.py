@@ -76,6 +76,12 @@ def test_browser_document_requires_file(tmp_path):
         _load(tmp_path, _document(**BASE, fetch="browser"))
 
 
+def test_file_is_only_for_browser_documents(tmp_path):
+    # Источник перевели с браузерного режима и забыли убрать file
+    with pytest.raises(SystemExit, match="file нужно только при fetch"):
+        _load(tmp_path, _document(**BASE, file="saved.html"))
+
+
 def test_document_can_describe_application_outside_russia(tmp_path):
     doc = _load(tmp_path, _document(**(BASE | {"applied_in": "KZ", "kind": "procedure"}))).documents[0]
 

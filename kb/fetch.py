@@ -4,7 +4,6 @@
 и с заголовками браузера.
 """
 
-import gzip
 import http.client
 import io
 import logging
@@ -15,6 +14,8 @@ import zipfile
 import zlib
 from collections.abc import Callable
 from dataclasses import dataclass
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 log = logging.getLogger("kb.fetch")
@@ -38,6 +39,9 @@ HEADERS = {
 # Повторяем только там, где повтор может помочь: сбой или перегрузка на стороне сайта.
 # 403 и 404 не повторяем: это ответ сайту, а не сбой.
 _RETRY_STATUS = frozenset({429, 500, 502, 503, 504})
+# Сколько ждать перед повтором, сайт говорит в Retry-After. Дольше пяти минут он не просит
+# подождать вежливо — это отказ, и повторять нечего
+_MAX_RETRY_AFTER = 300
 _PDF_SIGNATURE = b"%PDF-"
 
 
@@ -54,12 +58,13 @@ class Fetcher:
     # Заменяются в тестах, чтобы не ждать и не ходить в сеть
     sleep: Callable[[float], None] = time.sleep
     clock: Callable[[], float] = time.monotonic
+    now: Callable[[], float] = time.time
     opener: Callable[..., object] = urllib.request.urlopen
     _last: float | None = None
 
     def get(self, url: str) -> tuple[bytes, str]:
         """Возвращает тело документа и Content-Type. Между запросами держит паузу не меньше delay."""
-        reason = ""
+        reason, after = "", None
         for attempt in range(self.retries + 1):
             self._pace()
             try:
@@ -70,10 +75,16 @@ class Fetcher:
                 reason = f"HTTP {e.code}"
                 if e.code not in _RETRY_STATUS:
                     raise FetchError(reason) from e
+                after = _retry_after(e.headers, self.now())
+                if after is not None and after > _MAX_RETRY_AFTER:
+                    raise FetchError(
+                        f"{reason}: сайт просит подождать {after:.0f} с, это дольше {_MAX_RETRY_AFTER} с"
+                    ) from e
             except (urllib.error.URLError, TimeoutError, http.client.HTTPException) as e:
                 reason = f"сетевая ошибка: {getattr(e, 'reason', None) or e}"
             if attempt < self.retries:
-                pause = self.delay * (attempt + 1)
+                # Наша пауза — нижняя граница; больше сайт ждёт сам, если сказал в Retry-After
+                pause = max(self.delay * (attempt + 1), after or 0)
                 log.warning("%s: %s, повтор через %.0f с", url, reason, pause)
                 self.sleep(pause)
         raise FetchError(reason)
@@ -85,7 +96,7 @@ class Fetcher:
             if len(data) > self.max_bytes:
                 raise FetchError(f"документ больше {self.max_bytes / 1024 / 1024:g} МБ")
             encoding = response.headers.get("Content-Encoding", "").strip().lower()
-            return _decode(data, encoding), response.headers.get("Content-Type", "")
+            return _decode(data, encoding, self.max_bytes), response.headers.get("Content-Type", "")
 
     def _pace(self) -> None:
         if self._last is not None:
@@ -95,20 +106,59 @@ class Fetcher:
         self._last = self.clock()
 
 
-def _decode(data: bytes, content_encoding: str) -> bytes:
-    """Раскодирует gzip и deflate: браузерный Accept-Encoding обязывает уметь их читать."""
+def _retry_after(headers, now: float) -> float | None:
+    """Сколько секунд ждать до повтора: в Retry-After число секунд или дата. None — сайт не сказал."""
+    if headers is None:
+        return None
+    value = headers.get("Retry-After", "").strip()
+    if value.isdigit():
+        return float(value)
+    try:
+        when = parsedate_to_datetime(value) if value else None
+    except (TypeError, ValueError):
+        return None
+    if when is None:
+        return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=timezone.utc)
+    return max(0.0, (when - datetime.fromtimestamp(now, timezone.utc)).total_seconds())
+
+
+def _decode(data: bytes, content_encoding: str, max_bytes: int) -> bytes:
+    """Раскодирует gzip и deflate: браузерный Accept-Encoding обязывает уметь их читать.
+
+    Лимит действует и на результат: сжатый ответ проходит проверку размера до распаковки,
+    и без второй проверки 50 КБ gzip разворачиваются в гигабайты.
+    """
     try:
         if content_encoding == "gzip":
-            return gzip.decompress(data)
+            return _inflate(data, 16 + zlib.MAX_WBITS, max_bytes)
         if content_encoding == "deflate":
             try:
-                return zlib.decompress(data)
+                return _inflate(data, zlib.MAX_WBITS, max_bytes)
             except zlib.error:
                 # Редкие серверы шлют deflate без заголовка zlib
-                return zlib.decompress(data, -zlib.MAX_WBITS)
+                return _inflate(data, -zlib.MAX_WBITS, max_bytes)
     except (OSError, zlib.error) as e:
         raise FetchError(f"ответ не раскодировался ({content_encoding})") from e
     return data
+
+
+def _inflate(data: bytes, wbits: int, limit: int) -> bytes:
+    """Раскодирует поток zlib (wbits задаёт обёртку), останавливаясь на limit байтов."""
+    out = bytearray()
+    while data:
+        engine = zlib.decompressobj(wbits)
+        chunk = data
+        while chunk:
+            out += engine.decompress(chunk, limit + 1 - len(out))
+            if len(out) > limit:
+                raise FetchError(f"документ после распаковки больше {limit / 1024 / 1024:g} МБ")
+            chunk = engine.unconsumed_tail
+        if not engine.eof:
+            raise FetchError("ответ оборван: сжатый поток не дошёл до конца")
+        data = engine.unused_data  # ответ может состоять из нескольких потоков подряд
+    return bytes(out)
 
 
 def detect_format(data: bytes, content_type: str = "") -> str:

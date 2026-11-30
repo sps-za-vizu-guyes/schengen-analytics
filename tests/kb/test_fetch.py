@@ -2,6 +2,9 @@ import gzip
 import io
 import urllib.error
 import zipfile
+import zlib
+from email.message import Message
+from email.utils import formatdate
 
 import pytest
 
@@ -138,6 +141,77 @@ def test_get_rejects_oversized_document():
 
     with pytest.raises(fetch.FetchError, match="больше"):
         fx.get("https://example.com/docs")
+
+
+def test_get_rejects_oversized_decompressed_document():
+    # Лимит должен действовать на результат: сжатый ответ проходит проверку размера до распаковки
+    packed = gzip.compress(b"x" * 5000)
+    fx, _ = _fetcher(Opener(Response(packed, {"Content-Encoding": "gzip"})), max_bytes=1000)
+
+    with pytest.raises(fetch.FetchError, match="после распаковки"):
+        fx.get("https://example.com/docs")
+
+
+def test_get_decompresses_deflate_answer():
+    for headers in (zlib.MAX_WBITS, -zlib.MAX_WBITS):  # с заголовком zlib и без него
+        engine = zlib.compressobj(wbits=headers)
+
+        fx, _ = _fetcher(Opener(Response(
+            engine.compress(HTML) + engine.flush(), {"Content-Encoding": "deflate"},
+        )))
+
+        assert fx.get("https://example.com/docs")[0] == HTML
+
+
+def test_decode_reads_gzip_of_several_streams_and_rejects_truncated_answer():
+    assert fetch._decode(gzip.compress(b"doc ") + gzip.compress(b"ument"), "gzip", 10_000) == b"doc ument"
+
+    with pytest.raises(fetch.FetchError, match="оборван"):
+        fetch._decode(gzip.compress(HTML)[:-4], "gzip", 10_000)
+
+
+def _refusal(code, retry_after=None):
+    headers = Message()
+    if retry_after is not None:
+        headers["Retry-After"] = retry_after
+    return urllib.error.HTTPError("https://example.com/docs", code, "Error", headers, None)
+
+
+def test_get_waits_as_long_as_retry_after_says():
+    fx, clock = _fetcher(Opener(_refusal(429, "120"), Response(HTML)))
+
+    assert fx.get("https://example.com/docs")[0] == HTML
+    assert clock.sleeps == [120.0]
+
+
+def test_get_reads_http_date_in_retry_after():
+    fx, clock = _fetcher(
+        Opener(
+            _refusal(503, formatdate(1_800_000_090, usegmt=True)), Response(HTML)
+        ),
+        now=lambda: 1_800_000_000.0,
+    )
+
+    assert fx.get("https://example.com/docs")[0] == HTML
+    assert clock.sleeps == [90.0]
+
+
+def test_get_keeps_own_pause_when_retry_after_is_shorter():
+    fx, clock = _fetcher(Opener(_refusal(429, "1"), Response(HTML)), delay=3.0)
+
+    fx.get("https://example.com/docs")
+
+    assert clock.sleeps == [3.0]
+
+
+def test_get_does_not_wait_longer_than_five_minutes():
+    opener = Opener(_refusal(429, "3600"), Response(HTML))
+    fx, clock = _fetcher(opener)
+
+    with pytest.raises(fetch.FetchError, match="просит подождать 3600 с"):
+        fx.get("https://example.com/docs")
+    assert len(opener.requests) == 1
+    assert clock.sleeps == []
 
 
 @pytest.mark.parametrize(
