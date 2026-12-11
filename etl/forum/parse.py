@@ -1,4 +1,4 @@
-"""Разбор HTML-страниц forum.awd.ru (phpBB 3): главная со списком форумов и списки тем раздела."""
+"""Разбор HTML-страниц forum.awd.ru (phpBB 3): главная, списки тем раздела и страницы тем."""
 
 from __future__ import annotations
 
@@ -163,3 +163,64 @@ def parse_forum_page(html: str, fetched_at: datetime) -> ForumPage:
     page, n_pages = _page_info(soup)
     m = _N_TOPICS.search(soup.get_text(" ", strip=True))
     return ForumPage(page=page, n_pages=n_pages, n_topics=int(m.group(1)) if m else None, topics=topics)
+
+
+@dataclass
+class Post:
+    post_id: int
+    author_id: int | None  # номер профиля на форуме; в базу идёт только псевдоним
+    posted_at: datetime | None
+    text: str  # без цитат
+    reply_to: int | None  # сообщение, процитированное первым
+    has_media: bool
+
+
+@dataclass
+class TopicPage:
+    page: int
+    n_pages: int
+    posts: list[Post]
+
+
+def _plain_text(content: Tag) -> str:
+    for br in content.find_all("br"):
+        br.replace_with("\n")
+    text = re.sub(r"[ \t\xa0]+", " ", content.get_text(""))
+    text = re.sub(r" *\n *", "\n", text)
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
+
+def parse_topic_page(html: str, fetched_at: datetime) -> TopicPage:
+    """Сообщения одной страницы темы.
+
+    Первое сообщение темы форум повторяет вверху каждой страницы, поэтому
+    при сборке темы сообщения нужно собирать по post_id.
+    """
+    soup = BeautifulSoup(html, "lxml")
+    posts = []
+    for div in soup.select("div.post[id^=p]"):
+        content = div.select_one("div.content")
+        if content is None:
+            continue
+        author = div.select_one("p.author")
+        profile = author.select_one("a[href*='memberlist.php']") if author else None
+        has_media = div.select_one("dl.attachbox, div.inline-attachment, div.content img:not(.smilies)") is not None
+        # Цитаты в текст не идут: это копии чужих сообщений вместе с ником автора.
+        reply_to = None
+        while (quote := content.find("blockquote")) is not None:
+            link = quote.select_one("cite a[href*='p=']")
+            if reply_to is None and link is not None:
+                reply_to = _query_int(link["href"], "p")
+            quote.decompose()
+        posts.append(
+            Post(
+                post_id=int(div["id"][1:]),
+                author_id=_query_int(profile["href"], "u") if profile else None,
+                posted_at=parse_forum_date(author.get_text(" ", strip=True), fetched_at) if author else None,
+                text=_plain_text(content),
+                reply_to=reply_to,
+                has_media=has_media,
+            )
+        )
+    page, n_pages = _page_info(soup)
+    return TopicPage(page=page, n_pages=n_pages, posts=posts)
