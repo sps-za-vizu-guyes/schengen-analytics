@@ -1,0 +1,3 @@
+{
+  "response": "Please note: If you are in one of the following cases - The amount to be paid is 80 €:\n- Members of official Russian delegations who, upon invitation, participate in meetings, consultations, negotiations or exchange programmes, or in events organised by intergovernmental organisations in the territory of a Member State,\n- Members of national and regional governments and parliaments and members of the Russian Constitutional and Supreme Courts,\n- Russian businessmen and women and representatives of Russian companies."
+}

@@ -1,0 +1,1144 @@
+# Каталог источников базы требований: официальные документы консульств и визовых центров.
+#
+# Новый источник — новая секция [document.<id>]. python -m kb.run скачает его, посчитает
+# sha256 и извлечёт текст. Поля:
+#   country    страна Шенгена, код из перечисления country в data/schemas/case.schema.json;
+#              EU — для документов Еврокомиссии
+#   operator   кто издал документ: консульство или оператор визового центра, как vac_operator в той же схеме
+#   kind       checklist (что подавать), requirements (фото, фингарантия), fees, centers, forms,
+#              notice (объявления о сроках и правилах), procedure (кто и где может подать)
+#   title      название для людей, попадает в манифест
+#   url        адрес документа; {today} сборщик заменяет на текущую дату (нужно справочникам API)
+#   relevance  насколько документ применим к гражданину РФ с паспортом РФ:
+#              applicants_rf — прямо для граждан РФ и заявителей в России;
+#              residence_abroad — только с видом на жительство в стране подачи;
+#              limited — узкие категории (например, семьи граждан ЕС) или верно лишь частично;
+#              general — общие сведения без привязки к гражданству
+#   lang       язык документа (необязательно)
+#   selector   CSS-селектор контейнера содержимого. Без него берётся <main>, а если его нет —
+#              вся страница (необязательно); после правки селектора тексты пересобирают с --reextract
+#   applied_in страна подачи, код ISO 3166-1 alpha-2, по умолчанию RU; ALL — для правил, действующих везде
+#   fetch      "http" (по умолчанию) — качает сам сборщик; "browser" — сайт закрыт антиботом, страницу
+#              снимают в настоящем браузере и кладут в data/raw/kb/inbox/ под именем из поля file
+#   file       имя снимка в inbox; нужен только вместе с fetch = "browser"
+#
+# Читаются PDF, DOCX, HTML и ответы API в JSON. Версии документов: data/processed/kb/manifest.json.
+# Города подачи: data/processed/kb/centers.json.
+
+# --- Правила подачи, действующие везде ---
+
+[document.ec_applying]
+country = "EU"
+operator = "other"
+kind = "procedure"
+title = "Еврокомиссия: подача на шенгенскую визу"
+url = "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
+lang = "en"
+applied_in = "ALL"
+relevance = "general"
+
+[document.it_competence]
+country = "IT"
+operator = "consulate"
+kind = "procedure"
+title = "МИД Италии: компетенция по выдаче виз"
+url = "https://www.esteri.it/it/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/competenza_rilascio_visto/"
+lang = "it"
+applied_in = "ALL"
+relevance = "general"
+
+[document.hu_short_term]
+country = "HU"
+operator = "consulate"
+kind = "procedure"
+title = "Венгрия: краткосрочное пребывание, кто и где может подать"
+url = "https://konzinfo.mfa.gov.hu/en/short-term-stay"
+lang = "en"
+applied_in = "ALL"
+relevance = "general"
+
+[document.nl_where_to_apply]
+country = "NL"
+operator = "consulate"
+kind = "procedure"
+title = "Нидерланды: где можно подать заявление"
+url = "https://www.netherlandsworldwide.nl/visa-the-netherlands/where-to-apply"
+lang = "en"
+applied_in = "ALL"
+relevance = "general"
+selector = 'main [class*="informationArea"]'
+
+[document.nl_checklist_tourism]
+country = "NL"
+operator = "consulate"
+kind = "checklist"
+title = "Нидерланды: чек-лист для туристической визы"
+url = "https://www.netherlandsworldwide.nl/visa-the-netherlands/checklist-schengen-visa-tourism"
+lang = "en"
+applied_in = "ALL"
+relevance = "residence_abroad"
+selector = 'main [class*="informationArea"]'
+
+# --- Италия, подача в России ---
+
+[document.it_consulate_tourism]
+country = "IT"
+operator = "consulate"
+kind = "checklist"
+title = "Консульство Италии: документы на туристическую визу"
+url = "https://consmosca.esteri.it/wp-content/uploads/2026/07/tourism.pdf"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.it_vms_required_docs]
+country = "IT"
+operator = "vms"
+kind = "checklist"
+title = "VMS: типы виз, описания и консульские сборы"
+url = "https://italyvms.com/neobxodimye-dokumenty/"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "#main"
+
+[document.it_vms_minors]
+country = "IT"
+operator = "vms"
+kind = "checklist"
+title = "VMS: несовершеннолетние граждане"
+url = "https://italyvms.com/nesovershennoletnie-grazhdane/"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "#main"
+
+[document.it_vms_photo]
+country = "IT"
+operator = "vms"
+kind = "requirements"
+title = "VMS: требования к фотографии"
+url = "https://italyvms.com/trebovaniya-k-fotografii/"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "#main"
+
+[document.it_vms_financial_guarantee]
+country = "IT"
+operator = "vms"
+kind = "requirements"
+title = "VMS: финансовая гарантия"
+url = "https://italyvms.com/finansovaya-garantiya-2/"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "#main"
+
+[document.it_vms_consular_fee]
+country = "IT"
+operator = "vms"
+kind = "fees"
+title = "VMS: консульский сбор"
+url = "https://italyvms.com/konsulskij-sbor/"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "#main"
+
+[document.it_vms_fee_table]
+country = "IT"
+operator = "vms"
+kind = "fees"
+title = "VMS: таблица консульских сборов"
+url = "https://italyvms.com/files/Tabella-da-11-giugno-2024REV.pdf"
+relevance = "applicants_rf"
+
+[document.it_vms_contacts]
+country = "IT"
+operator = "vms"
+kind = "centers"
+title = "VMS: контакты визовых центров"
+url = "https://italyvms.com/kontakty/"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "#main"
+
+# --- Испания, подача в России ---
+
+[document.es_consulate_schengen]
+country = "ES"
+operator = "consulate"
+kind = "checklist"
+title = "Консульство Испании: перечень документов для краткосрочной визы"
+url = "https://www.exteriores.gob.es/Consulados/moscu/ru/ServiciosConsulares/Documents/Visados/DOC_SCHENGEN_RU.pdf"
+lang = "en, ru"
+relevance = "applicants_rf"
+
+[document.es_bls_short_term_moscow]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS: краткосрочная виза, консульский округ Москвы"
+url = "https://blsspainrussia.ru/moscow/short_term_visa.php"
+lang = "ru"
+relevance = "applicants_rf"
+selector = ".content-side"
+
+[document.es_bls_short_term_petersburg]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS: краткосрочная виза, консульский округ Санкт-Петербурга"
+url = "https://blsspainrussia.ru/peters/short_term_visa.php"
+lang = "ru"
+relevance = "applicants_rf"
+selector = ".content-side"
+
+[document.es_bls_districts]
+country = "ES"
+operator = "bls"
+kind = "centers"
+title = "BLS: консульские округа и города подачи"
+url = "https://blsspainrussia.ru/"
+lang = "ru"
+relevance = "applicants_rf"
+
+# --- Греция, подача в России ---
+
+# Одна общая страница для всех целей поездки: по адресам категорий (туризм, бизнес, семья) сайт отдаёт её же
+[document.gr_gvcw_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW: информация о визах: обзор, общий список документов, сборы"
+url = "https://ru-gr.gvcworld.eu/ru/informaciya-o-vizakh-turizm-0"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "main .l-content"
+
+[document.gr_gvcw_processing_time]
+country = "GR"
+operator = "gvcw"
+kind = "notice"
+title = "GVCW: срок рассмотрения заявления от 30 до 45 дней"
+url = "https://ru-gr.gvcworld.eu/ru/news/srok-rassmotreniya-zayavleniya-na-vizu-sostavlyaet-ot-30-do-45-dney"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "main .l-content"
+
+[document.gr_gvcw_centers_moscow]
+country = "GR"
+operator = "gvcw"
+kind = "centers"
+title = "GVCW: визовые центры, юрисдикция Москвы"
+url = "https://ru-gr.gvcworld.eu/ru/vyberite-vashe-mestonakhozhdenie-vizovye-centry-konsulskoy-yurisdikcii-g-moskvy"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "main .l-content"
+
+[document.gr_gvcw_centers_petersburg]
+country = "GR"
+operator = "gvcw"
+kind = "centers"
+title = "GVCW: визовые центры, юрисдикция Санкт-Петербурга"
+url = "https://ru-gr.gvcworld.eu/ru/vyberite-vashe-mestonakhozhdenie-vizovye-centry-konsulskoy-yurisdikcii-g-sankt-peterburga"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "main .l-content"
+
+[document.gr_gvcw_centers_novorossiysk]
+country = "GR"
+operator = "gvcw"
+kind = "centers"
+title = "GVCW: визовые центры, юрисдикция Новороссийска"
+url = "https://ru-gr.gvcworld.eu/ru/vyberite-vashe-mestonakhozhdenie-vizovye-centry-konsulskoy-yurisdikcii-g-novorossiyska"
+lang = "ru"
+relevance = "applicants_rf"
+selector = "main .l-content"
+
+# --- Франция. France-Visas и visa.vfsglobal.com закрыты антиботом для скриптов: их страницы снимают
+# в настоящем браузере (агент ZCode во встроенном браузере) и кладут в data/raw/kb/inbox/.
+# Готового перечня документов у Франции нет: он выдаётся в личном кабинете France-Visas после
+# заполнения визовой анкеты. ---
+
+[document.fr_fv_russie]
+country = "FR"
+operator = "consulate"
+kind = "procedure"
+title = "France-Visas: подача на визу во Францию из России"
+url = "https://france-visas.gouv.fr/ru/russie"
+fetch = "browser"
+file = "france-visas-russie.html"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.fr_fv_faq]
+country = "FR"
+operator = "consulate"
+kind = "requirements"
+title = "France-Visas: часто задаваемые вопросы"
+url = "https://france-visas.gouv.fr/ru/faq"
+fetch = "browser"
+file = "france-visas-faq.html"
+lang = "ru"
+applied_in = "ALL"
+relevance = "general"
+
+[document.fr_vfs_apply]
+country = "FR"
+operator = "vfs_global"
+kind = "procedure"
+title = "VFS Global: как подать заявление на визу, по шагам"
+url = "https://visa.vfsglobal.com/rus/ru/fra/apply-visa"
+fetch = "browser"
+file = "vfs-france-apply-visa.html"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.fr_vfs_fees]
+country = "FR"
+operator = "vfs_global"
+kind = "fees"
+title = "VFS Global: сборы"
+url = "https://visa.vfsglobal.com/rus/ru/fra/fees"
+fetch = "browser"
+file = "vfs-france-fees.html"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.fr_vfs_news]
+country = "FR"
+operator = "vfs_global"
+kind = "notice"
+title = "VFS Global: новости визовых центров Франции в России"
+url = "https://visa.vfsglobal.com/rus/ru/fra/"
+fetch = "browser"
+file = "vfs-france-news.html"
+lang = "ru"
+relevance = "applicants_rf"
+
+# Лежит на CDN и обычным запросом отдаётся, поэтому качает сам сборщик
+[document.fr_vfs_biometrics]
+country = "FR"
+operator = "vfs_global"
+kind = "requirements"
+title = "VFS Global: освобождение от повторной сдачи биометрии"
+url = "https://assets.ctfassets.net/xxg4p8gt3sg6/79p0fYZmJNDpevGboF7bJV/a877131e8a0d8776a408528465e366f1/note-biometrics-RU-SO.pdf"
+lang = "ru"
+relevance = "applicants_rf"
+
+# --- Франция: движок правил и справочники France-Visas. Открытый API на api.france-visas.gouv.fr отвечает
+# обычным запросом (антибот стоит только на страницах); его же использует визовый помощник на сайте.
+# Профиль: гражданин РФ, обычный паспорт, проживание в России, цель «туризм / частный визит», возраст 35 лет,
+# без семьи граждан ЕС. Справочникам нужна дата действия: {today} сборщик заменяет на текущую.
+# Справочники отдают только английский язык. ---
+
+[document.fr_fv_api_visa_needed]
+country = "FR"
+operator = "consulate"
+kind = "procedure"
+title = "France-Visas: нужна ли виза гражданину РФ с обычным паспортом (Франция, до 90 дней)"
+url = "https://api.france-visas.gouv.fr/fv-fo-mdr-rest/doINeedAShortStayVisas/?stayDuration=C&nationalite=RUS&destinationCode=MET&destinationTypeCode=T&centralAuthorityCode=RUS&travelDocumentCode=10&travelDocumentCategoryCode=PO"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.fr_fv_api_visa_fee]
+country = "FR"
+operator = "consulate"
+kind = "fees"
+title = "France-Visas: код тарифа для туризма (гражданин РФ, до 90 дней)"
+url = "https://api.france-visas.gouv.fr/fv-fo-mdr-rest/getVisaPrice/?stayDuration=C&destination=MET&typeOfDestination=T&documentOfTravel=10&documentOfTravelCategory=PO&applicantAge=35&familyIndicatorUE=false&conjointIndicator=false&nationality=RUS&purposeCategory=TOUR&purpose=1"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.fr_fv_api_fee_amount]
+country = "FR"
+operator = "consulate"
+kind = "fees"
+title = "France-Visas: сумма полного тарифа за краткосрочную визу"
+url = "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getMontantsReference/?codeMontantReference=CSPL&codeMotifTarifaire=PLEINTAR&languageCode=EN&validityDate={today}&visaType=C"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.fr_fv_api_fee_note_rf]
+country = "FR"
+operator = "consulate"
+kind = "fees"
+title = "France-Visas: кому из граждан РФ виза стоит 80 евро вместо 90"
+url = "https://api.france-visas.gouv.fr/fv-fo-ref-bre-rest/getMessagesByCodeAndLanguage/?language=EN&code=216"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.fr_fv_api_currency_rate]
+country = "FR"
+operator = "consulate"
+kind = "fees"
+title = "France-Visas: курс рубля консульства для визового сбора"
+url = "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getCurrencyByReferenceRate/?countryCode=RUS&languageCode=EN&referenceRate=CSPL&validityDate={today}"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.fr_fv_api_centers]
+country = "FR"
+operator = "consulate"
+kind = "centers"
+title = "France-Visas: города подачи в России"
+url = "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getTownsAndDepositServices/?depositCountryCode=RUS&languageCode=EN&validityDate={today}"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.fr_fv_api_represented]
+country = "FR"
+operator = "consulate"
+kind = "procedure"
+title = "France-Visas: какие страны Франция представляет в России"
+url = "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getRepresentedCountry/?depositCountryCode=RUS&languageCode=EN&visaType=C&validityDate={today}"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.fr_fv_api_travel_docs]
+country = "FR"
+operator = "consulate"
+kind = "requirements"
+title = "France-Visas: документы РФ, признаваемые для поездки во Францию"
+url = "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getRecognizedDocumentType/?languageCode=EN&validityDate={today}&authCentCode=FRA&emitterAuthCentCode=RUS&codeModule=3"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.fr_fv_api_purposes]
+country = "FR"
+operator = "consulate"
+kind = "procedure"
+title = "France-Visas: категории целей поездки для гражданина РФ"
+url = "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getPurposeCategoryAndPurpose/?codeModule=3&authCentCode=RUS&validityDate={today}&depositCountryCode=RUS&visaTypeCode=C&languageCode=EN&travelDocCategoryCode=PO&destinationIsFranceOrOneOfItsTerritories=true&applicantNationalityCode=RUS&applicantHasNationalFamily=false&destinationPrincipale=MET"
+lang = "en"
+relevance = "applicants_rf"
+
+# Национальная справка правительства Франции: кому нужна виза C, порядок подачи, перечень документов,
+# стоимость и сроки. Общая для всех иностранцев, на французском.
+[document.fr_sp_short_stay]
+country = "FR"
+operator = "consulate"
+kind = "checklist"
+title = "Service-Public (правительство Франции): виза для краткосрочного пребывания, условия, порядок и документы"
+url = "https://www.service-public.gouv.fr/particuliers/vosdroits/F16146"
+lang = "fr"
+selector = "article.article"
+applied_in = "ALL"
+relevance = "general"
+
+# --- Германия, подача в России ---
+
+[document.de_embassy_short_stay]
+country = "DE"
+operator = "consulate"
+kind = "requirements"
+title = "Посольство Германии: краткосрочное пребывание"
+url = "https://germania.diplo.de/ru-ru/service/05-visaeinreise/kurzfristigeraufenthalt/1224358-1224358"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.de_visametric_docs]
+country = "DE"
+operator = "visametric"
+kind = "checklist"
+title = "VisaMetric: список документов и необходимая информация"
+url = "https://www.visametric.com/Russia/Germany/ru/p/neobkhodimye-dokumenty"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.de_visametric_tourist]
+country = "DE"
+operator = "visametric"
+kind = "checklist"
+title = "VisaMetric: перечень документов, туризм (по состоянию на 02.2023)"
+url = "https://www.visametric.com/storage/images/pages/files2/646e255b5ef10-4-TOURIST--RUS.pdf"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.de_visametric_business]
+country = "DE"
+operator = "visametric"
+kind = "checklist"
+title = "VisaMetric: перечень документов, деловая поездка (по состоянию на 02.2023)"
+url = "https://www.visametric.com/storage/images/pages/files2/646e2573e0ab1-7-BUS-business-RUS.pdf"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.de_visametric_friends]
+country = "DE"
+operator = "visametric"
+kind = "checklist"
+title = "VisaMetric: перечень документов, посещение друзей (по состоянию на 06.2024)"
+url = "https://www.visametric.com/storage/images/pages/files2/6670725367a12-1-VISIT-vising-friends-RUS.pdf"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.de_visametric_relatives]
+country = "DE"
+operator = "visametric"
+kind = "checklist"
+title = "VisaMetric: перечень документов, посещение близких родственников (по состоянию на 06.2024)"
+url = "https://www.visametric.com/storage/images/pages/files2/667073311f666-2-VISIT-visiting-close-relatives-RUS.pdf"
+lang = "ru"
+relevance = "applicants_rf"
+
+# --- Австрия, подача в России ---
+
+[document.at_embassy_how_to_apply]
+country = "AT"
+operator = "consulate"
+kind = "procedure"
+title = "Посольство Австрии: как подать заявление"
+url = "https://www.bmeia.gv.at/ru/oeb-moskau/reisen-nach-oesterreich/einreise-und-aufenthalt/wie-stelle-ich-einen-antrag"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.at_embassy_merkblatt_2025]
+country = "AT"
+operator = "consulate"
+kind = "checklist"
+title = "Посольство Австрии: памятка о визах, редакция 09.2025"
+url = "https://www.bmeia.gv.at/fileadmin/user_upload/Vertretungen/Moskau/Dokumente/Merkblatt_Visa_DE_RU_202509.docx"
+lang = "de, ru"
+relevance = "applicants_rf"
+
+# --- Люксембург, подача в России ---
+
+[document.lu_embassy_short_stay]
+country = "LU"
+operator = "consulate"
+kind = "requirements"
+title = "Посольство Люксембурга: краткосрочная виза C"
+url = "https://moscou.mae.lu/ru/service_citoyens/short-stay-visa-schengen-visa-c-visa.html"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.lu_embassy_checklist_rf]
+country = "LU"
+operator = "consulate"
+kind = "checklist"
+title = "Посольство Люксембурга: перечень документов для граждан РФ, 2026"
+url = "https://moscou.mae.lu/dam-assets/services-consulaires/2026/short-stay-visa-c/ru-short-stay-c/ru-checklist-for-schengen-visa-c-application.pdf"
+lang = "ru"
+relevance = "applicants_rf"
+
+# --- Норвегия, подача в России ---
+
+[document.no_udi_rf_info]
+country = "NO"
+operator = "consulate"
+kind = "notice"
+title = "УДИ Норвегии: информация для граждан России"
+url = "https://www.udi.no/ru/important-messages/information-to-russian-citizens/"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.no_embassy_visitor_visa]
+country = "NO"
+operator = "consulate"
+kind = "checklist"
+title = "Посольство Норвегии: гостевая виза, необходимые документы"
+url = "https://www.norway.no/ru/russia/service-info/visitors-visa-res-permit/visitors-visa/"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.no_embassy_checklist_rf]
+country = "NO"
+operator = "consulate"
+kind = "checklist"
+title = "Посольство Норвегии: перечень документов для граждан РФ, 2025"
+url = "https://www.norway.no/contentassets/c622df2fc35c401e97b7483612d4dc53/new-folder/document-checklist-rf---2025-.pdf"
+lang = "en"
+relevance = "applicants_rf"
+
+# --- Нидерланды, подача в России ---
+
+[document.nl_apply_in_russia]
+country = "NL"
+operator = "consulate"
+kind = "procedure"
+title = "Нидерланды: подача заявления в России"
+url = "https://www.nederlandwereldwijd.nl/visum-nederland/schengenvisum/aanvragen-rusland"
+lang = "nl"
+relevance = "applicants_rf"
+selector = 'main [class*="informationArea"]'
+
+# --- Эстония, подача в России ---
+
+[document.ee_embassy_restrictions]
+country = "EE"
+operator = "consulate"
+kind = "notice"
+title = "Посольство Эстонии: ограничения для граждан России и Беларуси"
+url = "https://moscow.mfa.ee/ru/vizy/ogranichenija-na-poluchenije-viz-dla-grazhdan-rossii-i-belarusi/"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.ee_embassy_docs_c]
+country = "EE"
+operator = "consulate"
+kind = "checklist"
+title = "Посольство Эстонии: документы для визы C"
+url = "https://moscow.mfa.ee/ru/vizy/predstavlajemyje-pri-khodatajstve-o-vize-dokumenty/"
+lang = "ru"
+relevance = "limited"
+
+# --- Чехия, подача в России ---
+
+[document.cz_embassy_restrictions]
+country = "CZ"
+operator = "consulate"
+kind = "notice"
+title = "Посольство Чехии: ограничения визовой деятельности"
+url = "https://mzv.gov.cz/moscow/ru/vizy_i_konsulskaja/x2023_07_17/index.html"
+lang = "ru"
+relevance = "applicants_rf"
+selector = ".article_body"
+
+[document.cz_embassy_visa_c]
+country = "CZ"
+operator = "consulate"
+kind = "requirements"
+title = "Посольство Чехии: виза C, общая информация"
+url = "https://mzv.gov.cz/moscow/ru/vizy_i_konsulskaja/vizovaja/schengenskaja/x2022_05_26.html"
+lang = "ru"
+relevance = "limited"
+selector = ".article_body"
+
+# --- Латвия, Финляндия, Исландия, Швейцария, Бельгия, Мальта: подача в России ---
+
+[document.lv_mfa_rf_applications]
+country = "LV"
+operator = "consulate"
+kind = "notice"
+title = "МИД Латвии: приём заявлений граждан России"
+url = "https://www.mfa.gov.lv/lv/krievijas-federacijas-pilsonu-vizu-pieteikumu-pienemsana"
+lang = "lv"
+relevance = "applicants_rf"
+
+[document.fi_embassy_how_to_apply]
+country = "FI"
+operator = "consulate"
+kind = "procedure"
+title = "Финляндия: где и как подать заявление"
+url = "https://finlandabroad.fi/web/rus/gde-i-kak-podat-zaavlenie-na-vizu-"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.is_where_to_apply]
+country = "IS"
+operator = "consulate"
+kind = "procedure"
+title = "Исландия: где подавать заявление"
+url = "https://island.is/en/get-a-visa/where-to-apply-schengen"
+lang = "en"
+relevance = "applicants_rf"
+
+[document.is_supporting_docs]
+country = "IS"
+operator = "consulate"
+kind = "checklist"
+title = "Исландия: базовый перечень документов"
+url = "https://island.is/en/get-a-visa/supporting-documents"
+lang = "en"
+relevance = "general"
+
+[document.ch_sem_faq_entry]
+country = "CH"
+operator = "consulate"
+kind = "requirements"
+title = "Швейцария (SEM): въезд и виза, вопросы и ответы"
+url = "https://www.sem.admin.ch/en/faq-entry"
+lang = "en"
+relevance = "general"
+
+[document.be_embassy_visa]
+country = "BE"
+operator = "consulate"
+kind = "requirements"
+title = "Посольство Бельгии: виза в Бельгию"
+url = "https://russia.diplomatie.belgium.be/ru/poezdka-v-belgiyu/viza-v-belgiyu"
+lang = "ru"
+relevance = "applicants_rf"
+
+[document.mt_representation]
+country = "MT"
+operator = "consulate"
+kind = "procedure"
+title = "Мальта (Identità): страны, представляющие Мальту по визовым вопросам"
+url = "https://identita.gov.mt/wp-content/uploads/2025/09/VISA-Representation-Agreements.pdf"
+lang = "en"
+relevance = "general"
+
+# --- Испания за рубежом (BLS). Официально принимают только проживающих в стране подачи ---
+
+[document.es_bls_kz_tourist_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Казахстан: чек-лист, туризм (страница центра обслуживает только граждан Казахстана, Кыргызстана и Таджикистана)"
+url = "https://kz.blsspainvisa.com/assets/images/pdf/List%20of%20documents%20-%20Schengen%20Spain%20-%20Tourism_Eng.pdf"
+lang = "en"
+applied_in = "KZ"
+relevance = "residence_abroad"
+
+[document.es_bls_am_short_term_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Армения: краткосрочная виза"
+url = "https://armenia.blsspainvisa.com/short-term-visa.php"
+lang = "en"
+applied_in = "AM"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_am_tourist_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Армения: чек-лист, туризм"
+url = "https://armenia.blsspainvisa.com/assets/pdf/Tourism_English.pdf"
+lang = "en"
+applied_in = "AM"
+relevance = "residence_abroad"
+
+[document.es_bls_uz_short_term_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Узбекистан: краткосрочная виза"
+url = "https://uzbek.blsspainvisa.com/short_term_visa.php"
+lang = "en"
+applied_in = "UZ"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_uz_tourist_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Узбекистан: чек-лист, туризм (чек-лист не требует от граждан РФ подтверждения проживания, а страница центра требует)"
+url = "https://uzbek.blsspainvisa.com/assets/pdf/Tourism_English.pdf"
+lang = "en"
+applied_in = "UZ"
+relevance = "residence_abroad"
+
+[document.es_bls_by_short_term_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Беларусь: краткосрочная виза"
+url = "https://blsspainbelarus.by/short_term_visa.php"
+lang = "en"
+applied_in = "BY"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_by_tourist_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Беларусь: чек-лист, туризм"
+url = "https://blsspainbelarus.by/assets/pdf/Tourism_English.pdf"
+lang = "en"
+applied_in = "BY"
+relevance = "residence_abroad"
+
+[document.es_bls_tr_ankara_tourist_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Турция (Анкара): перечень документов, туризм"
+url = "https://turkey.blsspainvisa.com/ankara/assets/pdf/english/Tourist-checklist-Eng.pdf"
+lang = "en"
+applied_in = "TR"
+relevance = "residence_abroad"
+
+[document.es_bls_ae_tourism_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, ОАЭ: туристическая виза"
+url = "https://uae.blsspainvisa.com/short_term_visa_tourism.php"
+lang = "en"
+applied_in = "AE"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_ae_tourism_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, ОАЭ: чек-лист, туризм"
+url = "https://uae.blsspainvisa.com/assets/pdf/checklist-TOURISM.pdf"
+lang = "en"
+applied_in = "AE"
+relevance = "residence_abroad"
+
+[document.es_bls_th_tourist_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Таиланд: туристическая виза"
+url = "https://thailand.blsspainvisa.com/short_term_visa_tourist.php"
+lang = "en"
+applied_in = "TH"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_id_tourist_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Индонезия: туристическая виза"
+url = "https://idn.blsspainvisa.com/short_term_visa_tourist.php"
+lang = "en"
+applied_in = "ID"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_in_short_term_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Индия: краткосрочная виза"
+url = "https://india.blsspainvisa.com/short_term_visa.php"
+lang = "en"
+applied_in = "IN"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_in_tourist_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Индия: туристическая виза"
+url = "https://india.blsspainvisa.com/assets/pdf/english/Tourist-Visa.pdf"
+lang = "en"
+applied_in = "IN"
+relevance = "residence_abroad"
+
+[document.es_bls_qa_short_term_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Катар: краткосрочная виза"
+url = "https://qatar.blsspainvisa.com/short-term-visa.php"
+lang = "en"
+applied_in = "QA"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_qa_non_qatari_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Катар: чек-лист для граждан других стран"
+url = "https://qatar.blsspainvisa.com/assets/pdf/Schengen-visa-checklist-Non-Qatari-Citizens.pdf"
+lang = "en"
+applied_in = "QA"
+relevance = "residence_abroad"
+
+[document.es_bls_sg_tourist_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Сингапур: туристическая виза"
+url = "https://singapore.blsspainvisa.com/short_term_visa_tourist.php"
+lang = "en"
+applied_in = "SG"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_eg_tourist_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Египет: туристическая виза"
+url = "https://egypt.blsspainvisa.com/tourist-visit.php"
+lang = "en"
+applied_in = "EG"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_za_tourist_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, ЮАР: туристическая виза"
+url = "https://sa.blsspainvisa.com/short_term_tourist.php"
+lang = "en"
+applied_in = "ZA"
+relevance = "residence_abroad"
+selector = ".sidebar-page-container"
+
+[document.es_bls_za_checklist_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, ЮАР: чек-лист"
+url = "https://sa.blsspainvisa.com/assets/pdf/checklist.pdf"
+lang = "en"
+applied_in = "ZA"
+relevance = "residence_abroad"
+
+[document.es_bls_ie_tourist_page]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Ирландия: туристическая виза"
+url = "https://ireland.blsspainvisa.com/short-term-tourist.php"
+lang = "en"
+applied_in = "IE"
+relevance = "residence_abroad"
+selector = ".content-style-two"
+
+[document.es_bls_ie_checklist_pdf]
+country = "ES"
+operator = "bls"
+kind = "checklist"
+title = "BLS Испания, Ирландия: чек-лист, туризм"
+url = "https://ireland.blsspainvisa.com/assets/pdf/checklist-tourist.pdf"
+lang = "en"
+applied_in = "IE"
+relevance = "residence_abroad"
+
+[document.es_bls_vn_tourist_pdf]
+country = "ES"
+operator = "consulate"
+kind = "checklist"
+title = "Посольство Испании во Вьетнаме: туризм, перечень документов"
+url = "https://www.exteriores.gob.es/DocumentosAuxiliaresSC/Vietnam/HANOI%20%28E%29/02c%20Turismo%20%28EN%29.pdf"
+lang = "en"
+applied_in = "VN"
+relevance = "residence_abroad"
+
+# --- Греция за рубежом (GVCW). Без паспорта страны подачи нужно разрешение на проживание ---
+
+[document.gr_gvcw_kz_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Казахстан: информация о визах, туризм"
+url = "https://kz-gr.gvcworld.eu/ru/informaciya-o-vizah-turizm"
+lang = "ru"
+selector = "main .l-content"
+applied_in = "KZ"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_am_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Армения: информация о визах, туризм"
+url = "https://am-gr.gvcworld.eu/en/visa-info-tourism"
+lang = "en"
+selector = "main .l-content"
+applied_in = "AM"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_uz_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Узбекистан: информация о визах, туризм"
+url = "https://uz-gr.gvcworld.eu/ru/informaciya-o-vizah-turizm"
+lang = "ru"
+selector = "main .l-content"
+applied_in = "UZ"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_by_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Беларусь: информация о визах, туризм"
+url = "https://by-gr.gvcworld.eu/ru/informaciya-o-vizah-turizm"
+lang = "ru"
+selector = "main .l-content"
+applied_in = "BY"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_vn_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Вьетнам: информация о визах, туризм"
+url = "https://vn-gr.gvcworld.eu/en/visa-info-tourism"
+lang = "en"
+selector = "main .l-content"
+applied_in = "VN"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_id_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Индонезия: информация о визах, туризм"
+url = "https://id-gr.gvcworld.eu/en/visa-info-tourism"
+lang = "en"
+selector = "main .l-content"
+applied_in = "ID"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_in_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Индия: информация о визах, туризм"
+url = "https://in-gr.gvcworld.eu/en/visa-info-tourism"
+lang = "en"
+selector = "main .l-content"
+applied_in = "IN"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_lk_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Шри-Ланка: информация о визах, туризм"
+url = "https://lk-gr.gvcworld.eu/en/visa-info-tourism"
+lang = "en"
+selector = "main .l-content"
+applied_in = "LK"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_cn_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Китай: информация о визах, туризм"
+url = "https://cn-gr.gvcworld.eu/en/visa-info-tourism"
+lang = "en"
+selector = "main .l-content"
+applied_in = "CN"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_za_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, ЮАР: информация о визах, туризм"
+url = "https://za-gr.gvcworld.eu/en/visa-info-tourism"
+lang = "en"
+selector = "main .l-content"
+applied_in = "ZA"
+relevance = "residence_abroad"
+
+[document.gr_gvcw_gb_visa_info]
+country = "GR"
+operator = "gvcw"
+kind = "checklist"
+title = "GVCW Греция, Великобритания: информация о визах, туризм"
+url = "https://uk-gr.gvcworld.eu/en/visa-info-tourism"
+lang = "en"
+selector = "main .l-content"
+applied_in = "GB"
+relevance = "residence_abroad"
+
+# --- Италия и Германия за рубежом ---
+
+[document.it_tbilisi_tourism]
+country = "IT"
+operator = "consulate"
+kind = "checklist"
+title = "Посольство Италии в Тбилиси: чек-лист, туризм"
+url = "https://ambtbilisi.esteri.it/wp-content/uploads/2026/05/TURISMO-ITA-final.pdf"
+lang = "it"
+applied_in = "GE"
+relevance = "residence_abroad"
+
+[document.it_dubai_tourism]
+country = "IT"
+operator = "consulate"
+kind = "checklist"
+title = "Генконсульство Италии в Дубае: чек-лист, туризм"
+url = "https://consdubai.esteri.it/wp-content/uploads/2026/06/Tourism_202606.pdf"
+lang = "en"
+applied_in = "AE"
+relevance = "residence_abroad"
+
+[document.it_belgrade_visti]
+country = "IT"
+operator = "consulate"
+kind = "procedure"
+title = "Посольство Италии в Белграде: визы, английская версия"
+url = "https://ambbelgrado.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-english-version/"
+lang = "en"
+applied_in = "RS"
+relevance = "residence_abroad"
+
+[document.it_doha_visti]
+country = "IT"
+operator = "consulate"
+kind = "procedure"
+title = "Посольство Италии в Дохе: визы"
+url = "https://ambdoha.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/"
+lang = "it"
+applied_in = "QA"
+relevance = "residence_abroad"
+
+[document.de_ae_tourism]
+country = "DE"
+operator = "consulate"
+kind = "checklist"
+title = "Посольство Германии в ОАЭ: шенгенская виза, туризм"
+url = "https://uae.diplo.de/ae-en/service/05-visaeinreise/2633492-2633492"
+lang = "en"
+applied_in = "AE"
+relevance = "residence_abroad"
+
+[document.de_th_schengen]
+country = "DE"
+operator = "consulate"
+kind = "procedure"
+title = "Посольство Германии в Таиланде: шенгенская виза"
+url = "https://thailand.diplo.de/th-de/service/05-visa-und-einreise/schengen-visa-1352790"
+lang = "de"
+applied_in = "TH"
+relevance = "residence_abroad"
+
+# Города подачи: справочник, по которому поле consulate_city извлечённых кейсов
+# приводится к единому написанию. В document — источник, подтверждающий список.
+[[centers]]
+country = "IT"
+operator = "vms"
+cities = ["Москва", "Санкт-Петербург", "Архангельск"]
+document = "it_vms_contacts"
+
+[[centers]]
+country = "FR"
+operator = "vfs_global"
+cities = [
+  "Москва", "Санкт-Петербург", "Екатеринбург", "Калининград", "Краснодар", "Казань",
+  "Новосибирск", "Ростов-на-Дону", "Иркутск", "Хабаровск", "Красноярск", "Нижний Новгород",
+  "Омск", "Пермь", "Самара", "Саратов", "Уфа", "Владивосток",
+]
+document = "fr_fv_russie"
+
+[[centers]]
+country = "ES"
+operator = "bls"
+cities = [
+  "Москва", "Екатеринбург", "Казань", "Нижний Новгород", "Самара",
+  "Ростов-на-Дону", "Новосибирск", "Санкт-Петербург", "Калининград", "Мурманск",
+]
+document = "es_bls_districts"
+
+[[centers]]
+country = "GR"
+operator = "gvcw"
+cities = [
+  "Владивосток", "Воронеж", "Екатеринбург", "Иркутск", "Казань", "Калининград", "Красноярск",
+  "Москва", "Нижний Новгород", "Новосибирск", "Омск", "Пермь", "Самара", "Саратов", "Уфа", "Хабаровск",
+]
+document = "gr_gvcw_centers_moscow"
+
+[[centers]]
+country = "GR"
+operator = "gvcw"
+cities = ["Архангельск", "Мурманск", "Петрозаводск", "Псков", "Санкт-Петербург"]
+document = "gr_gvcw_centers_petersburg"
+
+[[centers]]
+country = "GR"
+operator = "gvcw"
+cities = ["Краснодар", "Новороссийск", "Ростов-на-Дону"]
+document = "gr_gvcw_centers_novorossiysk"

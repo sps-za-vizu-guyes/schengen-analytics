@@ -1,0 +1,80 @@
+[
+  {
+    "authCentCode": "FRA",
+    "authCentLabel": "France",
+    "codeApplicantStatus": null,
+    "documentCode": 10,
+    "documentId": 1,
+    "documentLabel": "Ordinary passport",
+    "emiterAuthCentCode": "RUS",
+    "emiterAuthCentLabel": "France",
+    "emiterInternOrgaCode": null,
+    "emiterInternOrgaLabel": null,
+    "languageCode": "EN"
+  },
+  {
+    "authCentCode": "FRA",
+    "authCentLabel": "France",
+    "codeApplicantStatus": null,
+    "documentCode": 30,
+    "documentId": 9,
+    "documentLabel": "Diplomatic passport",
+    "emiterAuthCentCode": "RUS",
+    "emiterAuthCentLabel": "France",
+    "emiterInternOrgaCode": null,
+    "emiterInternOrgaLabel": null,
+    "languageCode": "EN"
+  },
+  {
+    "authCentCode": "FRA",
+    "authCentLabel": "France",
+    "codeApplicantStatus": null,
+    "documentCode": 40,
+    "documentId": 10,
+    "documentLabel": "Service passport",
+    "emiterAuthCentCode": "RUS",
+    "emiterAuthCentLabel": "France",
+    "emiterInternOrgaCode": null,
+    "emiterInternOrgaLabel": null,
+    "languageCode": "EN"
+  },
+  {
+    "authCentCode": "FRA",
+    "authCentLabel": "France",
+    "codeApplicantStatus": "REF",
+    "documentCode": 110,
+    "documentId": 25,
+    "documentLabel": "Travel document (Refugees, Geneva Convention of 28 July 1951)",
+    "emiterAuthCentCode": "RUS",
+    "emiterAuthCentLabel": "France",
+    "emiterInternOrgaCode": null,
+    "emiterInternOrgaLabel": null,
+    "languageCode": "EN"
+  },
+  {
+    "authCentCode": "FRA",
+    "authCentLabel": "France",
+    "codeApplicantStatus": null,
+    "documentCode": 161,
+    "documentId": 146,
+    "documentLabel": "Seafarer's identity document",
+    "emiterAuthCentCode": "RUS",
+    "emiterAuthCentLabel": "France",
+    "emiterInternOrgaCode": null,
+    "emiterInternOrgaLabel": null,
+    "languageCode": "EN"
+  },
+  {
+    "authCentCode": "FRA",
+    "authCentLabel": "France",
+    "codeApplicantStatus": null,
+    "documentCode": 164,
+    "documentId": 39,
+    "documentLabel": "Seaman's book (dark blue colour)",
+    "emiterAuthCentCode": "RUS",
+    "emiterAuthCentLabel": "France",
+    "emiterInternOrgaCode": null,
+    "emiterInternOrgaLabel": null,
+    "languageCode": "EN"
+  }
+]

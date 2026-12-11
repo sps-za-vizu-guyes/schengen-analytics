@@ -1,0 +1,11 @@
+[
+  {
+    "currencyCode": "RUB",
+    "currencyId": 10408,
+    "currencyLabel": "RUSSIAN RUBLE",
+    "currencyShortLabel": "RUB",
+    "defaultCurrency": true,
+    "nbDecimal": 0,
+    "rateApplied": 8120.0
+  }
+]

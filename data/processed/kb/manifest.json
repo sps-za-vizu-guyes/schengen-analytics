@@ -1,0 +1,2576 @@
+{
+  "schema_version": 3,
+  "documents": [
+    {
+      "doc_id": "at_embassy_how_to_apply",
+      "country": "AT",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Посольство Австрии: как подать заявление",
+      "url": "https://www.bmeia.gv.at/ru/oeb-moskau/reisen-nach-oesterreich/einreise-und-aufenthalt/wie-stelle-ich-einen-antrag",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "1ec65d2c596bb9bbbc569f1bfe4ec08616f7291a80024a904989b75d284bdbf1",
+          "text_sha256": "e6dec4222ba177a60a333c2238759a6ad455d4936473c7a6dc528b5a786b1940",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 101593,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/at_embassy_how_to_apply/e6dec4222ba1.txt",
+          "text_chars": 7650
+        }
+      ]
+    },
+    {
+      "doc_id": "at_embassy_merkblatt_2025",
+      "country": "AT",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Посольство Австрии: памятка о визах, редакция 09.2025",
+      "url": "https://www.bmeia.gv.at/fileadmin/user_upload/Vertretungen/Moskau/Dokumente/Merkblatt_Visa_DE_RU_202509.docx",
+      "lang": "de, ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "3fbb7171b4914c16076acaf08db64c52c3f2d06c8a0ae904339084bbe6167658",
+          "text_sha256": "48a3380bbe2a1e9dca4731102ecede080263a5e08be5877602346243b5b1f22a",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 76515,
+          "format": "docx",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/at_embassy_merkblatt_2025/48a3380bbe2a.txt",
+          "text_chars": 15930
+        }
+      ]
+    },
+    {
+      "doc_id": "be_embassy_visa",
+      "country": "BE",
+      "operator": "consulate",
+      "kind": "requirements",
+      "title": "Посольство Бельгии: виза в Бельгию",
+      "url": "https://russia.diplomatie.belgium.be/ru/poezdka-v-belgiyu/viza-v-belgiyu",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "5cc08d0ecd4153b2fe2f6a8460fce4eb3bb3454df4dc78d67224905aa4481034",
+          "text_sha256": "57f27123d68aaa72e8f5094ca87a1e469c785075f7b5a7056006e03bc13d2c36",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 151988,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/be_embassy_visa/57f27123d68a.txt",
+          "text_chars": 2099
+        }
+      ]
+    },
+    {
+      "doc_id": "ch_sem_faq_entry",
+      "country": "CH",
+      "operator": "consulate",
+      "kind": "requirements",
+      "title": "Швейцария (SEM): въезд и виза, вопросы и ответы",
+      "url": "https://www.sem.admin.ch/en/faq-entry",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "60622b50f3bda2970da91aacee4d7f98bdb21d5c7a38c2c9ed4105d52f0dfbec",
+          "text_sha256": "48e82ecafecc208b4c1c095c98402a72c1bff26d2bf99dbd5998a79deffb59d9",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 570569,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/ch_sem_faq_entry/48e82ecafecc.txt",
+          "text_chars": 48458
+        }
+      ]
+    },
+    {
+      "doc_id": "cz_embassy_restrictions",
+      "country": "CZ",
+      "operator": "consulate",
+      "kind": "notice",
+      "title": "Посольство Чехии: ограничения визовой деятельности",
+      "url": "https://mzv.gov.cz/moscow/ru/vizy_i_konsulskaja/x2023_07_17/index.html",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "16f6c8162e90151127e751024e768f73f99fb90250e6f0e839c8170e59ccac24",
+          "text_sha256": "dd7b96eae102bd21693cb1c3a82c15ff2b2255eafe77125cf9316db4de3e93a6",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 25941,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/cz_embassy_restrictions/dd7b96eae102.txt",
+          "text_chars": 4865
+        }
+      ]
+    },
+    {
+      "doc_id": "cz_embassy_visa_c",
+      "country": "CZ",
+      "operator": "consulate",
+      "kind": "requirements",
+      "title": "Посольство Чехии: виза C, общая информация",
+      "url": "https://mzv.gov.cz/moscow/ru/vizy_i_konsulskaja/vizovaja/schengenskaja/x2022_05_26.html",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "limited",
+      "versions": [
+        {
+          "sha256": "a09dd0fc2011ab7e7f6fe3eb61347ffbc417a8f3fdf49eb2fb8ed3f777cbb1bf",
+          "text_sha256": "bbc3037fd010befe2c4ce63fcf925e5fec2abd0bfb4d4f8c539f6ed1e6388499",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 46319,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/cz_embassy_visa_c/bbc3037fd010.txt",
+          "text_chars": 12969
+        }
+      ]
+    },
+    {
+      "doc_id": "de_ae_tourism",
+      "country": "DE",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Посольство Германии в ОАЭ: шенгенская виза, туризм",
+      "url": "https://uae.diplo.de/ae-en/service/05-visaeinreise/2633492-2633492",
+      "lang": "en",
+      "applied_in": "AE",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "96043816c75b06f16cf5fadaa8956ec6d6e7045dae03a031c659236c520717ed",
+          "text_sha256": "00b102d851fefd2a23b0dd33da51be8e25ab8608aa6f3ec0227420b9c3cf502b",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 62006,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/de_ae_tourism/00b102d851fe.txt",
+          "text_chars": 6660
+        }
+      ]
+    },
+    {
+      "doc_id": "de_embassy_short_stay",
+      "country": "DE",
+      "operator": "consulate",
+      "kind": "requirements",
+      "title": "Посольство Германии: краткосрочное пребывание",
+      "url": "https://germania.diplo.de/ru-ru/service/05-visaeinreise/kurzfristigeraufenthalt/1224358-1224358",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "f47ad1a385867e4d97149d9f5654a28826920479c526cfc5fa27c3e3235c160a",
+          "text_sha256": "f96b182d5977c059745a77abb165158fa04e3dcdf628402a1479160d187f533d",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 91080,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/de_embassy_short_stay/f96b182d5977.txt",
+          "text_chars": 9690
+        }
+      ]
+    },
+    {
+      "doc_id": "de_th_schengen",
+      "country": "DE",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Посольство Германии в Таиланде: шенгенская виза",
+      "url": "https://thailand.diplo.de/th-de/service/05-visa-und-einreise/schengen-visa-1352790",
+      "lang": "de",
+      "applied_in": "TH",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "0924e6385a1e9bd5caa551933d88e4c467407567ec19470209f76e5ec9bb404e",
+          "text_sha256": "8b14c946a4e087129464de53230f0bfcdfdedf7a04d5eec663487781e089653b",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 60960,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/de_th_schengen/8b14c946a4e0.txt",
+          "text_chars": 2129
+        }
+      ]
+    },
+    {
+      "doc_id": "de_visametric_business",
+      "country": "DE",
+      "operator": "visametric",
+      "kind": "checklist",
+      "title": "VisaMetric: перечень документов, деловая поездка (по состоянию на 02.2023)",
+      "url": "https://www.visametric.com/storage/images/pages/files2/646e2573e0ab1-7-BUS-business-RUS.pdf",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "df30983a27350803c8aea8af340ed4613611d2aa92d6c6f4d5de66959af67045",
+          "text_sha256": "fa17e4b031400043b3e621372975bbf87274c1d9afa2c952b312019e9d288a7b",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 115620,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/de_visametric_business/fa17e4b03140.txt",
+          "text_chars": 5690
+        }
+      ]
+    },
+    {
+      "doc_id": "de_visametric_docs",
+      "country": "DE",
+      "operator": "visametric",
+      "kind": "checklist",
+      "title": "VisaMetric: список документов и необходимая информация",
+      "url": "https://www.visametric.com/Russia/Germany/ru/p/neobkhodimye-dokumenty",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "51bfe4e20b3044b08a9054fbff13525de0d8e2668f4f53164cb08ed4631c0efa",
+          "text_sha256": "af2f49a7a32ff718f0b0e45efd2b042cbc33e61f41480ee008cf23cbba6342ec",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 121535,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/de_visametric_docs/af2f49a7a32f.txt",
+          "text_chars": 23048
+        }
+      ]
+    },
+    {
+      "doc_id": "de_visametric_friends",
+      "country": "DE",
+      "operator": "visametric",
+      "kind": "checklist",
+      "title": "VisaMetric: перечень документов, посещение друзей (по состоянию на 06.2024)",
+      "url": "https://www.visametric.com/storage/images/pages/files2/6670725367a12-1-VISIT-vising-friends-RUS.pdf",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "89c5f29af844b35f850ae4d1b89959a2d59e4bc2e5c83435b53d878b92b5d9d8",
+          "text_sha256": "75390ea4b9411e9bc4ec6688b956384710b21db42f9b03339471523ab4c945e8",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 129017,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/de_visametric_friends/75390ea4b941.txt",
+          "text_chars": 6407
+        }
+      ]
+    },
+    {
+      "doc_id": "de_visametric_relatives",
+      "country": "DE",
+      "operator": "visametric",
+      "kind": "checklist",
+      "title": "VisaMetric: перечень документов, посещение близких родственников (по состоянию на 06.2024)",
+      "url": "https://www.visametric.com/storage/images/pages/files2/667073311f666-2-VISIT-visiting-close-relatives-RUS.pdf",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "884a32ca982d2a4d416c4bff4e118b98be57aee10f1e920089667daed0c432e4",
+          "text_sha256": "86690f19f9a80edd94b52e5be8bc2eec44735e063d15dfa0491b67c5ac05dcd9",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 132833,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/de_visametric_relatives/86690f19f9a8.txt",
+          "text_chars": 6640
+        }
+      ]
+    },
+    {
+      "doc_id": "de_visametric_tourist",
+      "country": "DE",
+      "operator": "visametric",
+      "kind": "checklist",
+      "title": "VisaMetric: перечень документов, туризм (по состоянию на 02.2023)",
+      "url": "https://www.visametric.com/storage/images/pages/files2/646e255b5ef10-4-TOURIST--RUS.pdf",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "35e42573b8f24a56276aa66c48cecb70ec0122b7c7755f46824a30f39401f5ff",
+          "text_sha256": "b8fe536a7423871b4ee911e631baff8cbd4bbd3805d9c4e6c0f14224f9605447",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 109608,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/de_visametric_tourist/b8fe536a7423.txt",
+          "text_chars": 5000
+        }
+      ]
+    },
+    {
+      "doc_id": "ec_applying",
+      "country": "EU",
+      "operator": "other",
+      "kind": "procedure",
+      "title": "Еврокомиссия: подача на шенгенскую визу",
+      "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+      "lang": "en",
+      "applied_in": "ALL",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "0ab54df28a818e5595d14fa705eabdded31d430e8a6b52b16e7260f7437ad45a",
+          "text_sha256": "cc6a3fb8b5cf25fef4b787065405535e11296b8fcbfd9b6f79530e8808fde2a3",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 323739,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/ec_applying/cc6a3fb8b5cf.txt",
+          "text_chars": 5307
+        }
+      ]
+    },
+    {
+      "doc_id": "ee_embassy_docs_c",
+      "country": "EE",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Посольство Эстонии: документы для визы C",
+      "url": "https://moscow.mfa.ee/ru/vizy/predstavlajemyje-pri-khodatajstve-o-vize-dokumenty/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "limited",
+      "versions": [
+        {
+          "sha256": "136677fbad4d81f67d2684bcd31de494f40a7eb730733d5681041d11382b6d70",
+          "text_sha256": "b2981cc43572eb175ea579b55d87d2d0a94412815f42a2da232770cb6b4963e7",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 273241,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/ee_embassy_docs_c/b2981cc43572.txt",
+          "text_chars": 14307
+        }
+      ]
+    },
+    {
+      "doc_id": "ee_embassy_restrictions",
+      "country": "EE",
+      "operator": "consulate",
+      "kind": "notice",
+      "title": "Посольство Эстонии: ограничения для граждан России и Беларуси",
+      "url": "https://moscow.mfa.ee/ru/vizy/ogranichenija-na-poluchenije-viz-dla-grazhdan-rossii-i-belarusi/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "0fbea26dc954fed27f710419e2bfb257bbb65814da5373fa675d510d0b610596",
+          "text_sha256": "76bd51ec953962706928d423ba7939b420911b5149a694d23cbf4658d0fcad62",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 236620,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/ee_embassy_restrictions/76bd51ec9539.txt",
+          "text_chars": 2597
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_ae_tourism_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, ОАЭ: туристическая виза",
+      "url": "https://uae.blsspainvisa.com/short_term_visa_tourism.php",
+      "lang": "en",
+      "applied_in": "AE",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "3bcd2bd30a47ed671a85d2ef8df9b69d72cdba2a7c1d4819287e93e1ac87847a",
+          "text_sha256": "459a36a5f8a1d1c2c0429926d32b92f747c72abe8ba380660720664d8cc61da9",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 80011,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_ae_tourism_page/459a36a5f8a1.txt",
+          "text_chars": 7153
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_ae_tourism_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, ОАЭ: чек-лист, туризм",
+      "url": "https://uae.blsspainvisa.com/assets/pdf/checklist-TOURISM.pdf",
+      "lang": "en",
+      "applied_in": "AE",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "875299440980e25647e314cfd685b992eb4663fe94e4caf82dc82f0e601dfbd5",
+          "text_sha256": "638516f01d89cf129ca696577661dffd5abdf8b674e0572020db102ea368b68a",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 359164,
+          "format": "pdf",
+          "pages": 4,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_ae_tourism_pdf/638516f01d89.txt",
+          "text_chars": 5920
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_am_short_term_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Армения: краткосрочная виза",
+      "url": "https://armenia.blsspainvisa.com/short-term-visa.php",
+      "lang": "en",
+      "applied_in": "AM",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "0d197ac8f937ad32fee6052ffd4e68a6cbd3fc473e042b93742c81345ab824be",
+          "text_sha256": "511a0a3be3be1ebf68f1139610da305c030f73dd81acdaf30c6389a308372de5",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 58757,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_am_short_term_page/511a0a3be3be.txt",
+          "text_chars": 9656
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_am_tourist_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Армения: чек-лист, туризм",
+      "url": "https://armenia.blsspainvisa.com/assets/pdf/Tourism_English.pdf",
+      "lang": "en",
+      "applied_in": "AM",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "442e465ccf9df42aec84f70aef911b1b77649d1085c534ba5b9c2bdd36a17f2a",
+          "text_sha256": "2a4f9c2318cbd9fc922c506d7b5e1e31838d0a54ea53b057969907acc8c0bb4c",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 93710,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_am_tourist_pdf/2a4f9c2318cb.txt",
+          "text_chars": 4879
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_by_short_term_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Беларусь: краткосрочная виза",
+      "url": "https://blsspainbelarus.by/short_term_visa.php",
+      "lang": "en",
+      "applied_in": "BY",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "3d7acb4fe9d65dc9152152ff31781e6d35c528ccad56e1d7c8bc6c2a332a6739",
+          "text_sha256": "6263b39f15f152c7d52eb14e1307409ee563cac024e9bb09511b376fb984e531",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 53568,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_by_short_term_page/6263b39f15f1.txt",
+          "text_chars": 15906
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_by_tourist_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Беларусь: чек-лист, туризм",
+      "url": "https://blsspainbelarus.by/assets/pdf/Tourism_English.pdf",
+      "lang": "en",
+      "applied_in": "BY",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "cbb0eafe8f300c8a34297d8f9adfa1b497a75a0a789252c808f1d10d6f3a1b1f",
+          "text_sha256": "7a57af156d27de21d61bc4a0661eebe961f9724c945aecf5bf0687354b6a4ec2",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 262355,
+          "format": "pdf",
+          "pages": 3,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_by_tourist_pdf/7a57af156d27.txt",
+          "text_chars": 5005
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_districts",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "centers",
+      "title": "BLS: консульские округа и города подачи",
+      "url": "https://blsspainrussia.ru/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "5461b9bbdad715724e4bb1fab844986951192caafde8082e1f62a67ea42ce440",
+          "text_sha256": "65abfffeb0d7e8ed8855784866e6f7834de1c762f0b76ac57ce1db4f0e268846",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 6673,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_districts/65abfffeb0d7.txt",
+          "text_chars": 1055
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_eg_tourist_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Египет: туристическая виза",
+      "url": "https://egypt.blsspainvisa.com/tourist-visit.php",
+      "lang": "en",
+      "applied_in": "EG",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "4684b3a8d28a35fd74d28ad43e6c54005fd34af269285a92142d8c1f00c1ca2a",
+          "text_sha256": "9394c7ded9b81c4ca4fb5de34db9c814457214b3214d0a58a9f76a70a4721326",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 74281,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_eg_tourist_page/9394c7ded9b8.txt",
+          "text_chars": 13532
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_id_tourist_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Индонезия: туристическая виза",
+      "url": "https://idn.blsspainvisa.com/short_term_visa_tourist.php",
+      "lang": "en",
+      "applied_in": "ID",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "a2dc74c4be2b4ce54cf9dfd212578f789a1d76a7841fc8e14ae3033672e7f91b",
+          "text_sha256": "669cdb0e0aea9c9ebbab2d4c5d3c891774a70b5e87b94759593514c0c8b00846",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 73580,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_id_tourist_page/669cdb0e0aea.txt",
+          "text_chars": 14019
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_ie_checklist_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Ирландия: чек-лист, туризм",
+      "url": "https://ireland.blsspainvisa.com/assets/pdf/checklist-tourist.pdf",
+      "lang": "en",
+      "applied_in": "IE",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "5e7bb1426debbcf0ea5513b16b7b666b3ae46385123f91570d87ae64df0f9f13",
+          "text_sha256": "39fde7aca3f201bf543de5d1017c29da7266b9e5ec2bce4aee042ffe74c491d4",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 577817,
+          "format": "pdf",
+          "pages": 1,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_ie_checklist_pdf/39fde7aca3f2.txt",
+          "text_chars": 5405
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_ie_tourist_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Ирландия: туристическая виза",
+      "url": "https://ireland.blsspainvisa.com/short-term-tourist.php",
+      "lang": "en",
+      "applied_in": "IE",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "23022adf800868f0d941a67a7ad1ef75be68a97b5f4e75f76dfe9970c7aca700",
+          "text_sha256": "99a6ec1607bbf9a53e53c69a097f4bf573a0cdfe994205502a19d84098c81ac7",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 61357,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_ie_tourist_page/99a6ec1607bb.txt",
+          "text_chars": 9456
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_in_short_term_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Индия: краткосрочная виза",
+      "url": "https://india.blsspainvisa.com/short_term_visa.php",
+      "lang": "en",
+      "applied_in": "IN",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "a247308fa3093c97bd4c22f38a34a221a78401e4d49aa4d40c5df09f4a0a0b0a",
+          "text_sha256": "33b0c65a4b41f69788cf92688e2a056f6985b7009742fd3c31e2fb2b7c79cd77",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 86025,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_in_short_term_page/33b0c65a4b41.txt",
+          "text_chars": 12320
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_in_tourist_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Индия: туристическая виза",
+      "url": "https://india.blsspainvisa.com/assets/pdf/english/Tourist-Visa.pdf",
+      "lang": "en",
+      "applied_in": "IN",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "23717b11a9252b6e76199a759a148098ac09778b0e6a48e1a57fcb2f6d21932b",
+          "text_sha256": "748d1f4bd2bbd8e85d7e47f0a09f66514b71e7ade624682cd1b72ceada99a48b",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 80260,
+          "format": "pdf",
+          "pages": 1,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_in_tourist_pdf/748d1f4bd2bb.txt",
+          "text_chars": 3699
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_kz_tourist_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Казахстан: чек-лист, туризм (страница центра обслуживает только граждан Казахстана, Кыргызстана и Таджикистана)",
+      "url": "https://kz.blsspainvisa.com/assets/images/pdf/List%20of%20documents%20-%20Schengen%20Spain%20-%20Tourism_Eng.pdf",
+      "lang": "en",
+      "applied_in": "KZ",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "27b258fd273a6f140a4f5f3bfd7cf6c32891c34b1225264f9eb705cf97973c71",
+          "text_sha256": "faa529eba2d55d2e9c065248b224df3c3ccc96e3579c180cddde2f55259575f8",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 625330,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_kz_tourist_pdf/faa529eba2d5.txt",
+          "text_chars": 7140
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_qa_non_qatari_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Катар: чек-лист для граждан других стран",
+      "url": "https://qatar.blsspainvisa.com/assets/pdf/Schengen-visa-checklist-Non-Qatari-Citizens.pdf",
+      "lang": "en",
+      "applied_in": "QA",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "0b7dd0cfecc4153615bb311f8dfe2e8f187a88a666e711d79bf2294daa0ce661",
+          "text_sha256": "5cde5d00734bfdccdfd202fc46ea2307a73e9aea212a2e63d6062a32c8ba85bc",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 136994,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_qa_non_qatari_pdf/5cde5d00734b.txt",
+          "text_chars": 4416
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_qa_short_term_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Катар: краткосрочная виза",
+      "url": "https://qatar.blsspainvisa.com/short-term-visa.php",
+      "lang": "en",
+      "applied_in": "QA",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "bf01c6c6f4a5d6fab3bea7c83010b4f837309563e88adb8982603f6473cd0267",
+          "text_sha256": "c518b7318956b48b1b32bed14eb3d3ebd930d247fc471a45cfe6b0d5aab88099",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 60165,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_qa_short_term_page/c518b7318956.txt",
+          "text_chars": 9178
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_sg_tourist_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Сингапур: туристическая виза",
+      "url": "https://singapore.blsspainvisa.com/short_term_visa_tourist.php",
+      "lang": "en",
+      "applied_in": "SG",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "3a008578aec851451ce9c2e00866c01b219a5f070f2454a329a5d112ac47eccc",
+          "text_sha256": "0511944ddae396c350246c2a15e2d4b10f050da863b528df2250c6e364f27296",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 80456,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_sg_tourist_page/0511944ddae3.txt",
+          "text_chars": 13393
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_short_term_moscow",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS: краткосрочная виза, консульский округ Москвы",
+      "url": "https://blsspainrussia.ru/moscow/short_term_visa.php",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "17e306638e8b49a04a7896a8e0735813f700211b65fbc9197c205db6f2b8fbaf",
+          "text_sha256": "a0df117372f29c06da7a795c258be8a6ecc183b67771cac8d24df18686adbedd",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 73865,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_short_term_moscow/a0df117372f2.txt",
+          "text_chars": 9415
+        },
+        {
+          "sha256": "9f7bbe0c8b86c3e1dc6017ec5ab7de4375281867935795b3a7ec4248cbfcc04c",
+          "text_sha256": "5cc2a0fb867d11508c8ef943303a715877229fd424c57f13fe9713f0d985b2cf",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 77390,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_short_term_moscow/5cc2a0fb867d.txt",
+          "text_chars": 10719
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_short_term_petersburg",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS: краткосрочная виза, консульский округ Санкт-Петербурга",
+      "url": "https://blsspainrussia.ru/peters/short_term_visa.php",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "282b992ccd54775d5f35592ee73d25c1121b9dd340ab76b814e34c7993cce56a",
+          "text_sha256": "3d5f0f00fcb65d884ebe6e0c93bc261b541b76a4c075c8e12dbf44894cdf103f",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 84540,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_short_term_petersburg/3d5f0f00fcb6.txt",
+          "text_chars": 14374
+        },
+        {
+          "sha256": "e6ded6d11c17f65eda01a2468c98510eb4c4c1f8fc89562a07f32229d0f0377b",
+          "text_sha256": "1840743ec46dc22d75eb7196d4eb5e0b1beffa98253349a269c005f4a6330da2",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 82183,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_short_term_petersburg/1840743ec46d.txt",
+          "text_chars": 14652
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_th_tourist_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Таиланд: туристическая виза",
+      "url": "https://thailand.blsspainvisa.com/short_term_visa_tourist.php",
+      "lang": "en",
+      "applied_in": "TH",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "f219d3d4b8eee404d131ba1b2d7a28b2a8ac9193d01864b2f1ccbf49fc475a03",
+          "text_sha256": "1c9f4461eb179dcb35b135564daef2680cb41e14ce0be7949935d41b7d41a279",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 97781,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_th_tourist_page/1c9f4461eb17.txt",
+          "text_chars": 28617
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_tr_ankara_tourist_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Турция (Анкара): перечень документов, туризм",
+      "url": "https://turkey.blsspainvisa.com/ankara/assets/pdf/english/Tourist-checklist-Eng.pdf",
+      "lang": "en",
+      "applied_in": "TR",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "f49301373e9c741dd92099a254b84d0a79e9722741ec4a8c81f4fffdebf94183",
+          "text_sha256": "7c1460732114255c4cbf03303c243c539b7f3ce5dcbee530c383b9ed3cdbf959",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 68197,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_tr_ankara_tourist_pdf/7c1460732114.txt",
+          "text_chars": 5820
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_uz_short_term_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Узбекистан: краткосрочная виза",
+      "url": "https://uzbek.blsspainvisa.com/short_term_visa.php",
+      "lang": "en",
+      "applied_in": "UZ",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "c8e0395e35771cb608867b7fc119a3251844e9c8e84fc7065425021ebe0cb074",
+          "text_sha256": "84c3a507bbbbe39150536f94b8282c4e14a4b8f8e2ec1b76c02fa8c8f967d9e7",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 64332,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_uz_short_term_page/84c3a507bbbb.txt",
+          "text_chars": 15220
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_uz_tourist_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, Узбекистан: чек-лист, туризм (чек-лист не требует от граждан РФ подтверждения проживания, а страница центра требует)",
+      "url": "https://uzbek.blsspainvisa.com/assets/pdf/Tourism_English.pdf",
+      "lang": "en",
+      "applied_in": "UZ",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "c09b76912f65a766dce381b95d51c3de589686debfb92d65deb72b6b897e1df2",
+          "text_sha256": "ff9deb6cddf2b6b05b9880d7e1ecdd0d76d3f3db7965022d34370669af06c22d",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 116450,
+          "format": "pdf",
+          "pages": 3,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_uz_tourist_pdf/ff9deb6cddf2.txt",
+          "text_chars": 4777
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_vn_tourist_pdf",
+      "country": "ES",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Посольство Испании во Вьетнаме: туризм, перечень документов",
+      "url": "https://www.exteriores.gob.es/DocumentosAuxiliaresSC/Vietnam/HANOI%20%28E%29/02c%20Turismo%20%28EN%29.pdf",
+      "lang": "en",
+      "applied_in": "VN",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "921a61a70432cef700fb757296a0f8177a976fdf285e994c9bf4046fe6a40110",
+          "text_sha256": "ce33542bdbe4b007a20e220166ae5a47c97588ce658e88c0e31beea4b5b76b3b",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 428531,
+          "format": "pdf",
+          "pages": 4,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_vn_tourist_pdf/ce33542bdbe4.txt",
+          "text_chars": 8829
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_za_checklist_pdf",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, ЮАР: чек-лист",
+      "url": "https://sa.blsspainvisa.com/assets/pdf/checklist.pdf",
+      "lang": "en",
+      "applied_in": "ZA",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "04fff1b59288081a0877eee20e01cda132827ba04822040dfd54f38522b47a35",
+          "text_sha256": "bfca0a7e79116b33c000060ba8bf8864a3884a526d8ed922ccb2e35df8da931d",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 108617,
+          "format": "pdf",
+          "pages": 6,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_za_checklist_pdf/bfca0a7e7911.txt",
+          "text_chars": 12590
+        }
+      ]
+    },
+    {
+      "doc_id": "es_bls_za_tourist_page",
+      "country": "ES",
+      "operator": "bls",
+      "kind": "checklist",
+      "title": "BLS Испания, ЮАР: туристическая виза",
+      "url": "https://sa.blsspainvisa.com/short_term_tourist.php",
+      "lang": "en",
+      "applied_in": "ZA",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "996eb9e23277bb457aaa4998062b02c4917006877d8c590958e51452f9c8e40e",
+          "text_sha256": "7fc53df964532f33fe07f11991dd878ef512e87288e367cf01242fa0c1ee155c",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 61856,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_bls_za_tourist_page/7fc53df96453.txt",
+          "text_chars": 5402
+        }
+      ]
+    },
+    {
+      "doc_id": "es_consulate_schengen",
+      "country": "ES",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Консульство Испании: перечень документов для краткосрочной визы",
+      "url": "https://www.exteriores.gob.es/Consulados/moscu/ru/ServiciosConsulares/Documents/Visados/DOC_SCHENGEN_RU.pdf",
+      "lang": "en, ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "87957dd15049951dc116a2f3ddd9ab716c903fe82c59219dcbeaa388bf5408cc",
+          "text_sha256": "d17c3034ec517f68463eb82de728c5ef8749ec74583d337993de1c4fe45b29a2",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 175950,
+          "format": "pdf",
+          "pages": 13,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/es_consulate_schengen/d17c3034ec51.txt",
+          "text_chars": 21176
+        }
+      ]
+    },
+    {
+      "doc_id": "fi_embassy_how_to_apply",
+      "country": "FI",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Финляндия: где и как подать заявление",
+      "url": "https://finlandabroad.fi/web/rus/gde-i-kak-podat-zaavlenie-na-vizu-",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "cd381dd66ce2436e9febe9838ae5d2bfd570aa4929b8282cea0380e8b3264532",
+          "text_sha256": "0a0cbfe329a2871f070ca5ee6f7465ee8a8ca9f467ef9b6a30c8cb351c7d701c",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 132754,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fi_embassy_how_to_apply/0a0cbfe329a2.txt",
+          "text_chars": 4250
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_centers",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "centers",
+      "title": "France-Visas: города подачи в России",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getTownsAndDepositServices/?depositCountryCode=RUS&languageCode=EN&validityDate={today}",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "8f297fce46330adaed5ebe433cafe3d2a51bf1e3e26a9ca728014b08a82fc5bb",
+          "text_sha256": "1a48f34276dbfd1d8e56c4f78c4cb96b44eb0521aef31cf518fb0e2c776bfa05",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 4756,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_centers/1a48f34276db.txt",
+          "text_chars": 7091
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_currency_rate",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "fees",
+      "title": "France-Visas: курс рубля консульства для визового сбора",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getCurrencyByReferenceRate/?countryCode=RUS&languageCode=EN&referenceRate=CSPL&validityDate={today}",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "e4a9548ba0b2287843741b6cc08aa22a5e96ac5ca85b016fbadb1300441e6494",
+          "text_sha256": "d871527eef827e76ef8bc47829db00685ec8a520d030957173bfd79547792496",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 162,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_currency_rate/d871527eef82.txt",
+          "text_chars": 209
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_fee_amount",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "fees",
+      "title": "France-Visas: сумма полного тарифа за краткосрочную визу",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getMontantsReference/?codeMontantReference=CSPL&codeMotifTarifaire=PLEINTAR&languageCode=EN&validityDate={today}&visaType=C",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "131e669952843bf5bef5742f9b0d113b9ea7a4c2ab86d759b75641a2ce9fe1f9",
+          "text_sha256": "d49fd28b39a9a371b9e82aeee28cb87e2b94feddbda156cb016df1b1482dceaf",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 94,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_fee_amount/d49fd28b39a9.txt",
+          "text_chars": 119
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_fee_note_rf",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "fees",
+      "title": "France-Visas: кому из граждан РФ виза стоит 80 евро вместо 90",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-ref-bre-rest/getMessagesByCodeAndLanguage/?language=EN&code=216",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "d6309514de220d77cef10baea0c3f45a7d6665c04e700636d86876f74f776b45",
+          "text_sha256": "d5e9505c12fce8fc927ea45682e592bba695718a055867c0891bcd7f925f3a91",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 641,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_fee_note_rf/d5e9505c12fc.txt",
+          "text_chars": 543
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_purposes",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "France-Visas: категории целей поездки для гражданина РФ",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getPurposeCategoryAndPurpose/?codeModule=3&authCentCode=RUS&validityDate={today}&depositCountryCode=RUS&visaTypeCode=C&languageCode=EN&travelDocCategoryCode=PO&destinationIsFranceOrOneOfItsTerritories=true&applicantNationalityCode=RUS&applicantHasNationalFamily=false&destinationPrincipale=MET",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "7c4a8fafe699471427c9efaa773b7dae7e836efd7124241f516e241cdcbc092e",
+          "text_sha256": "7cbbd5d57869d5564e75cf736599326a655ba68aa7bd5b88297f99fafef70a4c",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 7358,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_purposes/7cbbd5d57869.txt",
+          "text_chars": 10171
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_represented",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "France-Visas: какие страны Франция представляет в России",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getRepresentedCountry/?depositCountryCode=RUS&languageCode=EN&visaType=C&validityDate={today}",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "7db2de978c4f2bf61c087f1021f141a2bbd51af65e8f708e128f4371a506f895",
+          "text_sha256": "9b0c41500e12ea76c142c9f8459fbb8c3474a5d2924167d1b025febe1d56a8d4",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 85,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_represented/9b0c41500e12.txt",
+          "text_chars": 110
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_travel_docs",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "requirements",
+      "title": "France-Visas: документы РФ, признаваемые для поездки во Францию",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-ref-bo-rest/getRecognizedDocumentType/?languageCode=EN&validityDate={today}&authCentCode=FRA&emitterAuthCentCode=RUS&codeModule=3",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "8121816ace4766b42d87f16927d25414346ecd3e62a6bd2d105060fe69875ed9",
+          "text_sha256": "e2be0d25aaa30a39cf3028c172c62a59f41dd8fe064286e73db6054cbb78bd5e",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 1755,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_travel_docs/e2be0d25aaa3.txt",
+          "text_chars": 2188
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_visa_fee",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "fees",
+      "title": "France-Visas: код тарифа для туризма (гражданин РФ, до 90 дней)",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-mdr-rest/getVisaPrice/?stayDuration=C&destination=MET&typeOfDestination=T&documentOfTravel=10&documentOfTravelCategory=PO&applicantAge=35&familyIndicatorUE=false&conjointIndicator=false&nationality=RUS&purposeCategory=TOUR&purpose=1",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "6fe7b94a38f2a0ee5d73c4a46fd08acef95383369ef49bbfafc3bbfb9903f6c5",
+          "text_sha256": "63bba7ff660de3c83d8568bafc3d21b047951862ee2664e0e2b1f50b141275ce",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 118,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_visa_fee/63bba7ff660d.txt",
+          "text_chars": 147
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_api_visa_needed",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "France-Visas: нужна ли виза гражданину РФ с обычным паспортом (Франция, до 90 дней)",
+      "url": "https://api.france-visas.gouv.fr/fv-fo-mdr-rest/doINeedAShortStayVisas/?stayDuration=C&nationalite=RUS&destinationCode=MET&destinationTypeCode=T&centralAuthorityCode=RUS&travelDocumentCode=10&travelDocumentCategoryCode=PO",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "1bb967d8a9320a60511915f78a2270908dfd4df47d17f8972e495e7f59b75aeb",
+          "text_sha256": "99722812bd9c3599563c52992d6e564c5ef8dc48b7976eefb06d83208012a358",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 352,
+          "format": "json",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_fv_api_visa_needed/99722812bd9c.txt",
+          "text_chars": 463
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_faq",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "requirements",
+      "title": "France-Visas: часто задаваемые вопросы",
+      "url": "https://france-visas.gouv.fr/ru/faq",
+      "lang": "ru",
+      "applied_in": "ALL",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "e82116c802f4c45515578ef03541a96c6313ca0115f98e467811d0e3ad6dacc1",
+          "text_sha256": "6c1a76c642be28abed29771a3386ad1e7a66ca7709658ae5e711f70c1078ea94",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 52966,
+          "format": "html",
+          "pages": null,
+          "fetch": "browser",
+          "text_path": "data/processed/kb/docs/fr_fv_faq/6c1a76c642be.txt",
+          "text_chars": 27385
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_fv_russie",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "France-Visas: подача на визу во Францию из России",
+      "url": "https://france-visas.gouv.fr/ru/russie",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "aa789fb69b09706a29821f9ffd8d38029bd4a13e161c673b9420e37a409dffe1",
+          "text_sha256": "d33c240d7c19009f2df4dcf5a61df88071c9f75fc454674ffc0b055f3f96fda3",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 54944,
+          "format": "html",
+          "pages": null,
+          "fetch": "browser",
+          "text_path": "data/processed/kb/docs/fr_fv_russie/d33c240d7c19.txt",
+          "text_chars": 24597
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_sp_short_stay",
+      "country": "FR",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Service-Public (правительство Франции): виза для краткосрочного пребывания, условия, порядок и документы",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16146",
+      "lang": "fr",
+      "applied_in": "ALL",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "42e3005d2ab74ae13eb0db357a329b08552d6d88901f50f468145c0a4025d48a",
+          "text_sha256": "9e8ce1f0367ce9bca4050ca5030bf1d77b5f417fa8efb61614ed1b23d161461e",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 135497,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_sp_short_stay/9e8ce1f0367c.txt",
+          "text_chars": 13723
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_vfs_apply",
+      "country": "FR",
+      "operator": "vfs_global",
+      "kind": "procedure",
+      "title": "VFS Global: как подать заявление на визу, по шагам",
+      "url": "https://visa.vfsglobal.com/rus/ru/fra/apply-visa",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "5b7632c37e62dc22d8dba906853bdfa301ac1bde58ea725c86a5d1b998af165f",
+          "text_sha256": "a81f34a8cfc09046de296219aa533f269364dbdbe588a9563c6794bffa949a57",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 10486,
+          "format": "html",
+          "pages": null,
+          "fetch": "browser",
+          "text_path": "data/processed/kb/docs/fr_vfs_apply/a81f34a8cfc0.txt",
+          "text_chars": 4767
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_vfs_biometrics",
+      "country": "FR",
+      "operator": "vfs_global",
+      "kind": "requirements",
+      "title": "VFS Global: освобождение от повторной сдачи биометрии",
+      "url": "https://assets.ctfassets.net/xxg4p8gt3sg6/79p0fYZmJNDpevGboF7bJV/a877131e8a0d8776a408528465e366f1/note-biometrics-RU-SO.pdf",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "307db043fd34265a826cbad2794cc7b7212da216097a112f0a6b8db0bbd38f17",
+          "text_sha256": "7cd369772d9e009edd3e399d4fe3ae74de0b56d8b7733e227413dd1528d2ffbc",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 174812,
+          "format": "pdf",
+          "pages": 1,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/fr_vfs_biometrics/7cd369772d9e.txt",
+          "text_chars": 1101
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_vfs_fees",
+      "country": "FR",
+      "operator": "vfs_global",
+      "kind": "fees",
+      "title": "VFS Global: сборы",
+      "url": "https://visa.vfsglobal.com/rus/ru/fra/fees",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "c7c00741bd1738af24dc96f9aa4a1f1a16d062b2eb669885d28205a66d17c937",
+          "text_sha256": "7773a60e0c7a195aa02e55f0d63ed0515bc8e0c81c96000ac62288eae4d9aa7e",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 2081,
+          "format": "html",
+          "pages": null,
+          "fetch": "browser",
+          "text_path": "data/processed/kb/docs/fr_vfs_fees/7773a60e0c7a.txt",
+          "text_chars": 862
+        }
+      ]
+    },
+    {
+      "doc_id": "fr_vfs_news",
+      "country": "FR",
+      "operator": "vfs_global",
+      "kind": "notice",
+      "title": "VFS Global: новости визовых центров Франции в России",
+      "url": "https://visa.vfsglobal.com/rus/ru/fra/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "48e623a2b7136fd367684672c47ee685a26577d115edb359c43ec8ae14153fec",
+          "text_sha256": "0564c8d3f32ca73c9cca423579e0ecca21bdb957ba9f4eae010fe427e57b40ff",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 4136,
+          "format": "html",
+          "pages": null,
+          "fetch": "browser",
+          "text_path": "data/processed/kb/docs/fr_vfs_news/0564c8d3f32c.txt",
+          "text_chars": 1772
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_am_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Армения: информация о визах, туризм",
+      "url": "https://am-gr.gvcworld.eu/en/visa-info-tourism",
+      "lang": "en",
+      "applied_in": "AM",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "d03475617d41e9e3783664bd17bc2f028ae580eb8c1b9fb97d6dcf4f681b4ec9",
+          "text_sha256": "c4b875e4a45ce003cca1296e5b92442e49b5921ed0d40679542f0281094e7baf",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 98857,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_am_visa_info/c4b875e4a45c.txt",
+          "text_chars": 31401
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_by_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Беларусь: информация о визах, туризм",
+      "url": "https://by-gr.gvcworld.eu/ru/informaciya-o-vizah-turizm",
+      "lang": "ru",
+      "applied_in": "BY",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "b556e8bdc8cf0e98d3dc49624ffe3ce8398eca8eab0b211c3abe9c9ab38f8073",
+          "text_sha256": "8920ca0ad3a842d777d5503d12f12013176de4f94bddabac96eefcff72171e19",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 137463,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_by_visa_info/8920ca0ad3a8.txt",
+          "text_chars": 35422
+        },
+        {
+          "sha256": "d07f637650160d68da1be839f80294021fd1b8f571e2362cefb06a0854bf2e8c",
+          "text_sha256": "86f7226425069f247b56ff76a6c29c7eea77c18072e9087521ebcb85ba19a5f8",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 137463,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_by_visa_info/86f722642506.txt",
+          "text_chars": 35422
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_centers_moscow",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "centers",
+      "title": "GVCW: визовые центры, юрисдикция Москвы",
+      "url": "https://ru-gr.gvcworld.eu/ru/vyberite-vashe-mestonakhozhdenie-vizovye-centry-konsulskoy-yurisdikcii-g-moskvy",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "ed286fda7be519ff386adba5d71c3ad90b45cbbebd0243b6ef0483530330a5f2",
+          "text_sha256": "df3752f7dcf15ea99e06c9fcbd228279620109005e4ce9fc46d827efadf79c04",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 1976824,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_centers_moscow/df3752f7dcf1.txt",
+          "text_chars": 17672
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_centers_novorossiysk",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "centers",
+      "title": "GVCW: визовые центры, юрисдикция Новороссийска",
+      "url": "https://ru-gr.gvcworld.eu/ru/vyberite-vashe-mestonakhozhdenie-vizovye-centry-konsulskoy-yurisdikcii-g-novorossiyska",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "f759926036341c7f574ac92ec0f9f1e0cec9982f49fbb46e9e053bcbd0b14bf1",
+          "text_sha256": "9291e97f04570c9193baf9bb5831a57c0a4f96fb7b5ec84292c0a52a097d1782",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 1005413,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_centers_novorossiysk/9291e97f0457.txt",
+          "text_chars": 3578
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_centers_petersburg",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "centers",
+      "title": "GVCW: визовые центры, юрисдикция Санкт-Петербурга",
+      "url": "https://ru-gr.gvcworld.eu/ru/vyberite-vashe-mestonakhozhdenie-vizovye-centry-konsulskoy-yurisdikcii-g-sankt-peterburga",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "9706b0be2314fdb1e3b556ff5592e87472e1185a4c933a2865e9c17a787b26e7",
+          "text_sha256": "526a773009d23d9667b7a91cc0bc8fe9d7f5bfd6d5332c5981eb2f1362f7de5a",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 662461,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_centers_petersburg/526a773009d2.txt",
+          "text_chars": 5300
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_cn_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Китай: информация о визах, туризм",
+      "url": "https://cn-gr.gvcworld.eu/en/visa-info-tourism",
+      "lang": "en",
+      "applied_in": "CN",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "faae9412ee12978300120ba1be628822b15df0b4839d4eb8ae59984d1c716fdb",
+          "text_sha256": "d113a93c2feeb8ea378e542cf211a81b8e7401b8d1c02fda3a7f3a73d1465509",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 91766,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_cn_visa_info/d113a93c2fee.txt",
+          "text_chars": 29320
+        },
+        {
+          "sha256": "00d02c12ba81d6c434413c7e9652ea0a80e10f6718df9e77bf2817eb5d4077e7",
+          "text_sha256": "8b9cb431fcd91a9f559397c3f8383c8a1d883aa4c38a05f09a0adb43aa86b63b",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 91766,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_cn_visa_info/8b9cb431fcd9.txt",
+          "text_chars": 29320
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_gb_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Великобритания: информация о визах, туризм",
+      "url": "https://uk-gr.gvcworld.eu/en/visa-info-tourism",
+      "lang": "en",
+      "applied_in": "GB",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "7947a4b95d687c521730e89aaec872e26ecefa05d2a6a1d12de9b07b80dafbd5",
+          "text_sha256": "e4df03a94e35719243619699fd5488fba23595c12aacdaa70de3db760ad31a7e",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 103346,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_gb_visa_info/e4df03a94e35.txt",
+          "text_chars": 34634
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_id_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Индонезия: информация о визах, туризм",
+      "url": "https://id-gr.gvcworld.eu/en/visa-info-tourism",
+      "lang": "en",
+      "applied_in": "ID",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "37d0777f748323086b45c6bfe1a2104ccb078a9f35b6cbf97e67032eea11ecd0",
+          "text_sha256": "eb8a6333d3caf4ebcca950ecd2d7609b8d57ee314729e130ee0db90c183d3544",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 96100,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_id_visa_info/eb8a6333d3ca.txt",
+          "text_chars": 28586
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_in_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Индия: информация о визах, туризм",
+      "url": "https://in-gr.gvcworld.eu/en/visa-info-tourism",
+      "lang": "en",
+      "applied_in": "IN",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "07e819b8bc592feb7534670b724cbcc045df498deaf67c7594045b761d7f4d2f",
+          "text_sha256": "a94a07a264cc5eaac2021422ae018828ad7321f9e40355d2a14365b855d87275",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 102039,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_in_visa_info/a94a07a264cc.txt",
+          "text_chars": 33052
+        },
+        {
+          "sha256": "1755f21a38071f0e1a60671bebcdcb21345dc63634b35f18138851a9dfae8fa9",
+          "text_sha256": "eca2cf9a587ba80438a43cb981c0f0c43287d8d5812bee7dd6f961611bfd37a5",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 102477,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_in_visa_info/eca2cf9a587b.txt",
+          "text_chars": 33052
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_kz_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Казахстан: информация о визах, туризм",
+      "url": "https://kz-gr.gvcworld.eu/ru/informaciya-o-vizah-turizm",
+      "lang": "ru",
+      "applied_in": "KZ",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "47c5caa794c2545d110ad52e6a25c8fadf4471cb34c8a6e56613487ebb3fdd1d",
+          "text_sha256": "1f8e8d08c6a008b5e2654e000ff3d22ac1aaeeea965ba11389675ad6f67230b9",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 122300,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_kz_visa_info/1f8e8d08c6a0.txt",
+          "text_chars": 28481
+        },
+        {
+          "sha256": "6c9de0f9185d0cfe373689706c015d2a66c26adef0aba8de55049b39169dfd5d",
+          "text_sha256": "a279e902bb41b74a79ac8a68db061c35967c4fd1a20c5e489c41f0b6be64c4c7",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 122300,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_kz_visa_info/a279e902bb41.txt",
+          "text_chars": 28481
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_lk_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Шри-Ланка: информация о визах, туризм",
+      "url": "https://lk-gr.gvcworld.eu/en/visa-info-tourism",
+      "lang": "en",
+      "applied_in": "LK",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "1bab7285bf2567676fdcd4d847ce56c0d81da4a9ca85ba179c65c3d7c7d958ce",
+          "text_sha256": "917ee1d790ddb485450075bfbf6658055ecbb970d92f3c4d6b15f9da3c551fce",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 101743,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_lk_visa_info/917ee1d790dd.txt",
+          "text_chars": 32254
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_processing_time",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "notice",
+      "title": "GVCW: срок рассмотрения заявления от 30 до 45 дней",
+      "url": "https://ru-gr.gvcworld.eu/ru/news/srok-rassmotreniya-zayavleniya-na-vizu-sostavlyaet-ot-30-do-45-dney",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "232ba4b75039bb4ba5914efee00c572a77c370cfb221067bafe863da78a2fbbe",
+          "text_sha256": "efbf2e9b898b80fe7312884cbcef36d4f39309b0008d47132150eb3277de2abf",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 40204,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_processing_time/efbf2e9b898b.txt",
+          "text_chars": 768
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_uz_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Узбекистан: информация о визах, туризм",
+      "url": "https://uz-gr.gvcworld.eu/ru/informaciya-o-vizah-turizm",
+      "lang": "ru",
+      "applied_in": "UZ",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "3a632ccd7d36788c3c544a9a068904848ea2bcff1258d574ea0b8b2a1ba0cb79",
+          "text_sha256": "eb697673cf407e94113beeebadaf8dcb052da814b74cd407de9404c040079d33",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 127756,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_uz_visa_info/eb697673cf40.txt",
+          "text_chars": 32170
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW: информация о визах: обзор, общий список документов, сборы",
+      "url": "https://ru-gr.gvcworld.eu/ru/informaciya-o-vizakh-turizm-0",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "e60415af13d58e8f37abe81ad091bb90cf8e4d688c3de8ff0c7cfeba32dcb5f7",
+          "text_sha256": "4fc2efe2f2538a91e3dbd17fe550139474362f3ea50bc7d3d8efb3a31e8d84c6",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 139542,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_visa_info/4fc2efe2f253.txt",
+          "text_chars": 37394
+        },
+        {
+          "sha256": "1d1cc4c7a2f7fec6a1a2318d452997c75b5c40ed82867b916b657f97f7ccefae",
+          "text_sha256": "243ee8175daa5228d562c5853dc94b2c7dffb0870721370ee351672e026a0abf",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 139542,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_visa_info/243ee8175daa.txt",
+          "text_chars": 37394
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_vn_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, Вьетнам: информация о визах, туризм",
+      "url": "https://vn-gr.gvcworld.eu/en/visa-info-tourism",
+      "lang": "en",
+      "applied_in": "VN",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "18cc5a5e788df791ecaff7204820da97414b5820347185d183ca7d2d2d0c7121",
+          "text_sha256": "af0cbb6400da48aa46ca96328dd3e199257b57e31b31c52fbdbb86170f040bc3",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 95905,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_vn_visa_info/af0cbb6400da.txt",
+          "text_chars": 28534
+        },
+        {
+          "sha256": "d69a74b1336cd008c597eb0bd1d2ddf87589e2b4b6d77e735f860f6549f3f473",
+          "text_sha256": "e9ed2f624bc2d039c9d9165d4577fa5fcc387da25634fec8e891d4b2b90b965a",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 96001,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_vn_visa_info/e9ed2f624bc2.txt",
+          "text_chars": 28536
+        }
+      ]
+    },
+    {
+      "doc_id": "gr_gvcw_za_visa_info",
+      "country": "GR",
+      "operator": "gvcw",
+      "kind": "checklist",
+      "title": "GVCW Греция, ЮАР: информация о визах, туризм",
+      "url": "https://za-gr.gvcworld.eu/en/visa-info-tourism",
+      "lang": "en",
+      "applied_in": "ZA",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "abab942d43bf5118c2d3a347b9c8d558f0f0d0b02ed64c79ea44e76314f2ce0e",
+          "text_sha256": "69fd1ddfbc49257e2f8bd90783927e0138619e70d0ad4137a457b7e7f39c8fa6",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 97617,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/gr_gvcw_za_visa_info/69fd1ddfbc49.txt",
+          "text_chars": 29044
+        }
+      ]
+    },
+    {
+      "doc_id": "hu_short_term",
+      "country": "HU",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Венгрия: краткосрочное пребывание, кто и где может подать",
+      "url": "https://konzinfo.mfa.gov.hu/en/short-term-stay",
+      "lang": "en",
+      "applied_in": "ALL",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "5765400865e123a170504687c199ed04d10674ad52e2f1ba7ef87f0fc64fe943",
+          "text_sha256": "eaf523fb95b93fd2e5af3b175037aa2ef6afcd5ae4322a895b34d3fb4863af50",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 133617,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/hu_short_term/eaf523fb95b9.txt",
+          "text_chars": 19893
+        }
+      ]
+    },
+    {
+      "doc_id": "is_supporting_docs",
+      "country": "IS",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Исландия: базовый перечень документов",
+      "url": "https://island.is/en/get-a-visa/supporting-documents",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "e6fa689e6e1702745fee4d52ba1ae892844a530ce4dbcf1dd8f4ef90b555d1aa",
+          "text_sha256": "c614c7ddefd6a3be4b9a43ff43c6d475151086a768ad79291de1905581399b5a",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 534318,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/is_supporting_docs/c614c7ddefd6.txt",
+          "text_chars": 2783
+        }
+      ]
+    },
+    {
+      "doc_id": "is_where_to_apply",
+      "country": "IS",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Исландия: где подавать заявление",
+      "url": "https://island.is/en/get-a-visa/where-to-apply-schengen",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "f55b9ea87e69965aba4083a9690e6c272b8a710da32110c1a01a607d53ae961b",
+          "text_sha256": "90887d4da7529974ccfe6e525576c4df805be1f9c9019505ca8a7a35fe610668",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 806853,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/is_where_to_apply/90887d4da752.txt",
+          "text_chars": 9834
+        }
+      ]
+    },
+    {
+      "doc_id": "it_belgrade_visti",
+      "country": "IT",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Посольство Италии в Белграде: визы, английская версия",
+      "url": "https://ambbelgrado.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visas-english-version/",
+      "lang": "en",
+      "applied_in": "RS",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "29b64bbfb09e7831ffad35323ace403e27b40ab56f1a456fefe9d107e5fc0b9f",
+          "text_sha256": "6aa35a0a624f08e6be64584908ad62d58ae95b20b1dcfccfebf2b0b69aa0af26",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 65082,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_belgrade_visti/6aa35a0a624f.txt",
+          "text_chars": 5336
+        }
+      ]
+    },
+    {
+      "doc_id": "it_competence",
+      "country": "IT",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "МИД Италии: компетенция по выдаче виз",
+      "url": "https://www.esteri.it/it/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/competenza_rilascio_visto/",
+      "lang": "it",
+      "applied_in": "ALL",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "dcfabf21ccef3e639707a1931b614b8d744fdf3df7b26d33baab56ff15a07799",
+          "text_sha256": "57767c0bf3668e89fe33a786b5856a0a1c0f526de995c60818371e2a2ee3fe64",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 95019,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_competence/57767c0bf366.txt",
+          "text_chars": 2181
+        }
+      ]
+    },
+    {
+      "doc_id": "it_consulate_tourism",
+      "country": "IT",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Консульство Италии: документы на туристическую визу",
+      "url": "https://consmosca.esteri.it/wp-content/uploads/2026/07/tourism.pdf",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "cb243c1dbd4d5cb31129382a20803f2ad375a01932558406c97497a501af74b8",
+          "text_sha256": "60da57c6a3869df2d37884689bd99d4503660b96d39df11aef4a4505507d914e",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 170129,
+          "format": "pdf",
+          "pages": 1,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_consulate_tourism/60da57c6a386.txt",
+          "text_chars": 2244
+        }
+      ]
+    },
+    {
+      "doc_id": "it_doha_visti",
+      "country": "IT",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Посольство Италии в Дохе: визы",
+      "url": "https://ambdoha.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/",
+      "lang": "it",
+      "applied_in": "QA",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "24c832c03dfefaac2e1ee79cb7639149d4a01cb526ec12256b0b5460795a039f",
+          "text_sha256": "6c7d7191c0153cfb1efbe1bbeeef0ffac5f05e45345b79a1ca8b55b528487994",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 62071,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_doha_visti/6c7d7191c015.txt",
+          "text_chars": 8995
+        }
+      ]
+    },
+    {
+      "doc_id": "it_dubai_tourism",
+      "country": "IT",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Генконсульство Италии в Дубае: чек-лист, туризм",
+      "url": "https://consdubai.esteri.it/wp-content/uploads/2026/06/Tourism_202606.pdf",
+      "lang": "en",
+      "applied_in": "AE",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "89ef7c76012bf283fa0213ac3e83cd21cb3c4dcf109245acd5b8e57d8e055c9f",
+          "text_sha256": "bcb171f883667b98888d9f7439d0efefbc7a152fc75bbdec8aba3b0440570c84",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 299949,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_dubai_tourism/bcb171f88366.txt",
+          "text_chars": 3673
+        }
+      ]
+    },
+    {
+      "doc_id": "it_tbilisi_tourism",
+      "country": "IT",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Посольство Италии в Тбилиси: чек-лист, туризм",
+      "url": "https://ambtbilisi.esteri.it/wp-content/uploads/2026/05/TURISMO-ITA-final.pdf",
+      "lang": "it",
+      "applied_in": "GE",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "28ed088fafdac94226f56e28a0f95551a1e9991b566b7a4ba644f685ff6e423b",
+          "text_sha256": "e873ab51becf93d886af2f98b5c886f34f3b0ea2c8a571ed1ec261ac9a3fd74e",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 168175,
+          "format": "pdf",
+          "pages": 3,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_tbilisi_tourism/e873ab51becf.txt",
+          "text_chars": 6453
+        }
+      ]
+    },
+    {
+      "doc_id": "it_vms_consular_fee",
+      "country": "IT",
+      "operator": "vms",
+      "kind": "fees",
+      "title": "VMS: консульский сбор",
+      "url": "https://italyvms.com/konsulskij-sbor/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "4c19b1080e33ab2dd6bdeb1bfa4da4c44469047764a93838678857cec3240508",
+          "text_sha256": "184845335c159eb6a1d4ae95d59f990e3f43dd59f285fecf789be7861666ef94",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 39160,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_vms_consular_fee/184845335c15.txt",
+          "text_chars": 790
+        }
+      ]
+    },
+    {
+      "doc_id": "it_vms_contacts",
+      "country": "IT",
+      "operator": "vms",
+      "kind": "centers",
+      "title": "VMS: контакты визовых центров",
+      "url": "https://italyvms.com/kontakty/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "62c400ab4b9ea6da217935023c8f8877ba5ee3bc7fed46d29566e2768d082032",
+          "text_sha256": "db6f81427ace0c45f83f25dfcc562e14b0f657ff4e00002d08419a60be43785d",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 38790,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_vms_contacts/db6f81427ace.txt",
+          "text_chars": 415
+        }
+      ]
+    },
+    {
+      "doc_id": "it_vms_fee_table",
+      "country": "IT",
+      "operator": "vms",
+      "kind": "fees",
+      "title": "VMS: таблица консульских сборов",
+      "url": "https://italyvms.com/files/Tabella-da-11-giugno-2024REV.pdf",
+      "lang": null,
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "d4e0c3a0d13e9d86c6117be7f67e5f75f9a9f99b088d6292ba8d7fe956084bf1",
+          "text_sha256": "028da4fc11a1d47fa275bb83ba04fad8d21f520cd595eda4dfe2ddfec1ce64ea",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 609846,
+          "format": "pdf",
+          "pages": 2,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_vms_fee_table/028da4fc11a1.txt",
+          "text_chars": 4102
+        }
+      ]
+    },
+    {
+      "doc_id": "it_vms_financial_guarantee",
+      "country": "IT",
+      "operator": "vms",
+      "kind": "requirements",
+      "title": "VMS: финансовая гарантия",
+      "url": "https://italyvms.com/finansovaya-garantiya-2/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "018f58b514fa972e259a4ba89eaf79ae95683f7f920eacf98668a279042a758b",
+          "text_sha256": "16a267521340c93f056d706ec10914336d3061a670dccc5e0901f2cbe46a4e7d",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 49990,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_vms_financial_guarantee/16a267521340.txt",
+          "text_chars": 4520
+        }
+      ]
+    },
+    {
+      "doc_id": "it_vms_minors",
+      "country": "IT",
+      "operator": "vms",
+      "kind": "checklist",
+      "title": "VMS: несовершеннолетние граждане",
+      "url": "https://italyvms.com/nesovershennoletnie-grazhdane/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "8bcd0f12021f392cc1b8ae134fc4629e90600df2bcfdeb0109e8c77880965fd2",
+          "text_sha256": "b7abe7d3a0d05dcf61a20b0ca8d8e03443303bee27e46298533e25b30b1ebdae",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 50870,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_vms_minors/b7abe7d3a0d0.txt",
+          "text_chars": 6432
+        }
+      ]
+    },
+    {
+      "doc_id": "it_vms_photo",
+      "country": "IT",
+      "operator": "vms",
+      "kind": "requirements",
+      "title": "VMS: требования к фотографии",
+      "url": "https://italyvms.com/trebovaniya-k-fotografii/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "71bb15d2895532b5fa729df744239a8de0d350ad985346b1a8e5734a3892e59c",
+          "text_sha256": "35a2fe0812da9fa2950661582b0515ce1aed5b36b4a775d11cceb125e9f4e127",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 39802,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_vms_photo/35a2fe0812da.txt",
+          "text_chars": 1043
+        }
+      ]
+    },
+    {
+      "doc_id": "it_vms_required_docs",
+      "country": "IT",
+      "operator": "vms",
+      "kind": "checklist",
+      "title": "VMS: типы виз, описания и консульские сборы",
+      "url": "https://italyvms.com/neobxodimye-dokumenty/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "207cb5d54e2717822506edd116619ee3412fbd9fe3f514f1acf979a8c1e25be5",
+          "text_sha256": "f6b092e6a7a697cd2cc75fab610b80b5ab98ba4e2fa0d270a673a0c0df2927bd",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 91983,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/it_vms_required_docs/f6b092e6a7a6.txt",
+          "text_chars": 10399
+        }
+      ]
+    },
+    {
+      "doc_id": "lu_embassy_checklist_rf",
+      "country": "LU",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Посольство Люксембурга: перечень документов для граждан РФ, 2026",
+      "url": "https://moscou.mae.lu/dam-assets/services-consulaires/2026/short-stay-visa-c/ru-short-stay-c/ru-checklist-for-schengen-visa-c-application.pdf",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "1952d57126c2974d33ca732d828768082c5eb52f40c74c618c090a1d3a0c49dd",
+          "text_sha256": "2052d0bcf680f8ff76cee2423586a66ae1db5e841e9b5997fcae42ca557428cd",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 286076,
+          "format": "pdf",
+          "pages": 3,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/lu_embassy_checklist_rf/2052d0bcf680.txt",
+          "text_chars": 11397
+        }
+      ]
+    },
+    {
+      "doc_id": "lu_embassy_short_stay",
+      "country": "LU",
+      "operator": "consulate",
+      "kind": "requirements",
+      "title": "Посольство Люксембурга: краткосрочная виза C",
+      "url": "https://moscou.mae.lu/ru/service_citoyens/short-stay-visa-schengen-visa-c-visa.html",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "7755cd77c4ed85d2ac1facecfd48ac2e6c5074ab4067e57586fd090005532709",
+          "text_sha256": "973f4bae39fbb93d6ce2d85b69913e4fcc918bc6c46e381c90b906494d61e8bb",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 100717,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/lu_embassy_short_stay/973f4bae39fb.txt",
+          "text_chars": 8852
+        }
+      ]
+    },
+    {
+      "doc_id": "lv_mfa_rf_applications",
+      "country": "LV",
+      "operator": "consulate",
+      "kind": "notice",
+      "title": "МИД Латвии: приём заявлений граждан России",
+      "url": "https://www.mfa.gov.lv/lv/krievijas-federacijas-pilsonu-vizu-pieteikumu-pienemsana",
+      "lang": "lv",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "f04c8e6840c5d6a17c7b3f07b89784d965e30641734d6bb1e1b4403bb14492f9",
+          "text_sha256": "ed916d6c4fe82883471d8b0b9f577c360414688de6687a3736a2c884fa174b16",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 473955,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/lv_mfa_rf_applications/ed916d6c4fe8.txt",
+          "text_chars": 1708
+        }
+      ]
+    },
+    {
+      "doc_id": "mt_representation",
+      "country": "MT",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Мальта (Identità): страны, представляющие Мальту по визовым вопросам",
+      "url": "https://identita.gov.mt/wp-content/uploads/2025/09/VISA-Representation-Agreements.pdf",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "a1fdf90569274526690e5af29aa5b4e599cc053586ed299edf9ac70fcc782662",
+          "text_sha256": "dbbbb100325f558b85a53b478a750d478f8d9d3ddfb199ef30d203b1915fef93",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 163683,
+          "format": "pdf",
+          "pages": 3,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/mt_representation/dbbbb100325f.txt",
+          "text_chars": 3282
+        }
+      ]
+    },
+    {
+      "doc_id": "nl_apply_in_russia",
+      "country": "NL",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Нидерланды: подача заявления в России",
+      "url": "https://www.nederlandwereldwijd.nl/visum-nederland/schengenvisum/aanvragen-rusland",
+      "lang": "nl",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "55db9fc379f0f0d3b47025ccfe46c3085e288844606bb5f9a8e9efa20ba21a77",
+          "text_sha256": "78ef445c0da0a5c7c70bed70bf04660cadbeb141732c8f412eb9049cfa7456db",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 94752,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/nl_apply_in_russia/78ef445c0da0.txt",
+          "text_chars": 6175
+        },
+        {
+          "sha256": "6d18035bf05d5ee3f3ebc8b53bb8de596cec8520c5b2b4b8c64b394fd44a0747",
+          "text_sha256": "d0e21b73992fc4f3c485fc0eb0acee27631292975ab376e8ad2cc09d7c7f2aac",
+          "fetched_at": "2026-11-30T15:04:03Z",
+          "bytes": 102826,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/nl_apply_in_russia/d0e21b73992f.txt",
+          "text_chars": 8488
+        }
+      ]
+    },
+    {
+      "doc_id": "nl_checklist_tourism",
+      "country": "NL",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Нидерланды: чек-лист для туристической визы",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/checklist-schengen-visa-tourism",
+      "lang": "en",
+      "applied_in": "ALL",
+      "relevance": "residence_abroad",
+      "versions": [
+        {
+          "sha256": "278dfd70bbb2e22f0cc73b6721218b3160578fcbc4a5f9d4fb2bf49116c864dd",
+          "text_sha256": "3e65261a11742598702746211637a871db1ae885313332399c70fd6fedbcd80e",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 99972,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/nl_checklist_tourism/3e65261a1174.txt",
+          "text_chars": 6655
+        }
+      ]
+    },
+    {
+      "doc_id": "nl_where_to_apply",
+      "country": "NL",
+      "operator": "consulate",
+      "kind": "procedure",
+      "title": "Нидерланды: где можно подать заявление",
+      "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/where-to-apply",
+      "lang": "en",
+      "applied_in": "ALL",
+      "relevance": "general",
+      "versions": [
+        {
+          "sha256": "04b748acbb0dcd387120f0b295ff94fceebb21e99365315d672895d65a3f8c3d",
+          "text_sha256": "20531bf45aa0210de1d464cb1c8f912077bd47144fac24496293529eb8694707",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 82463,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/nl_where_to_apply/20531bf45aa0.txt",
+          "text_chars": 3668
+        }
+      ]
+    },
+    {
+      "doc_id": "no_embassy_checklist_rf",
+      "country": "NO",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Посольство Норвегии: перечень документов для граждан РФ, 2025",
+      "url": "https://www.norway.no/contentassets/c622df2fc35c401e97b7483612d4dc53/new-folder/document-checklist-rf---2025-.pdf",
+      "lang": "en",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "2c99ac0cf77e585b42a5682fdc2279d2384e0705b78bda6f75d1de15b5fece39",
+          "text_sha256": "8a7a5e3962fbd3c67285f2d9aaaea624f7d928363e4237bde3d029c6a6fd77d8",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 277895,
+          "format": "pdf",
+          "pages": 4,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/no_embassy_checklist_rf/8a7a5e3962fb.txt",
+          "text_chars": 8742
+        }
+      ]
+    },
+    {
+      "doc_id": "no_embassy_visitor_visa",
+      "country": "NO",
+      "operator": "consulate",
+      "kind": "checklist",
+      "title": "Посольство Норвегии: гостевая виза, необходимые документы",
+      "url": "https://www.norway.no/ru/russia/service-info/visitors-visa-res-permit/visitors-visa/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "d4901f572086c5a5da683a704cf739b36b7be405e8918a3b12c0008e39af1df9",
+          "text_sha256": "8663f89436dfa9514c50d106dba1086b4bd0855d2e0b14df32e0636d30e191cc",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 62989,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/no_embassy_visitor_visa/8663f89436df.txt",
+          "text_chars": 12384
+        }
+      ]
+    },
+    {
+      "doc_id": "no_udi_rf_info",
+      "country": "NO",
+      "operator": "consulate",
+      "kind": "notice",
+      "title": "УДИ Норвегии: информация для граждан России",
+      "url": "https://www.udi.no/ru/important-messages/information-to-russian-citizens/",
+      "lang": "ru",
+      "applied_in": "RU",
+      "relevance": "applicants_rf",
+      "versions": [
+        {
+          "sha256": "efdfcdec3cdb7c1911aeb71e0e53bf0ad78c891b96d307b3c3bccc59526f5ba0",
+          "text_sha256": "e34d7076932e10b37b9e5e7cdd83823c5bdb66a4bd7bb46ad6cacf6ae27d42e0",
+          "fetched_at": "2026-11-23T21:37:50Z",
+          "bytes": 76871,
+          "format": "html",
+          "pages": null,
+          "fetch": "http",
+          "text_path": "data/processed/kb/docs/no_udi_rf_info/e34d7076932e.txt",
+          "text_chars": 13544
+        }
+      ]
+    }
+  ]
+}

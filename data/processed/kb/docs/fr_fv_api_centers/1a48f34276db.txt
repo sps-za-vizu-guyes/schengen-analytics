@@ -1,0 +1,317 @@
+[
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1IR",
+        "fullCapacityService": true,
+        "serviceId": 1156,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 439,
+        "townId": 0,
+        "townLabel": "Irkutsk"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 439,
+    "townLabel": "Irkutsk"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1KL",
+        "fullCapacityService": true,
+        "serviceId": 1143,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 442,
+        "townId": 0,
+        "townLabel": "Kaliningrad"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 442,
+    "townLabel": "Kaliningrad"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1KZ",
+        "fullCapacityService": true,
+        "serviceId": 1144,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 443,
+        "townId": 0,
+        "townLabel": "Kazan"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 443,
+    "townLabel": "Kazan"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1KB",
+        "fullCapacityService": true,
+        "serviceId": 1157,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 444,
+        "townId": 0,
+        "townLabel": "Khabarovsk"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 444,
+    "townLabel": "Khabarovsk"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1KR",
+        "fullCapacityService": true,
+        "serviceId": 1145,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 445,
+        "townId": 0,
+        "townLabel": "Krasnodar"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 445,
+    "townLabel": "Krasnodar"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1KY",
+        "fullCapacityService": true,
+        "serviceId": 1158,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 446,
+        "townId": 0,
+        "townLabel": "Krasnoyarsk"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 446,
+    "townLabel": "Krasnoyarsk"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1MO",
+        "fullCapacityService": true,
+        "serviceId": 1142,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 265,
+        "townId": 0,
+        "townLabel": "Moscow"
+      },
+      {
+        "code": "MOW",
+        "fullCapacityService": true,
+        "serviceId": 1432,
+        "serviceType": "OFFICE",
+        "townCode": 265,
+        "townId": 0,
+        "townLabel": "Moscow"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 265,
+    "townLabel": "Moscow"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1NN",
+        "fullCapacityService": true,
+        "serviceId": 1146,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 447,
+        "townId": 0,
+        "townLabel": "Nizhny Novgorod"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 447,
+    "townLabel": "Nizhny Novgorod"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1NK",
+        "fullCapacityService": true,
+        "serviceId": 1159,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 448,
+        "townId": 0,
+        "townLabel": "Novosibirsk"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 448,
+    "townLabel": "Novosibirsk"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1OK",
+        "fullCapacityService": true,
+        "serviceId": 1160,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 449,
+        "townId": 0,
+        "townLabel": "Omsk"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 449,
+    "townLabel": "Omsk"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1PR",
+        "fullCapacityService": true,
+        "serviceId": 1161,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 450,
+        "townId": 0,
+        "townLabel": "Perm"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 450,
+    "townLabel": "Perm"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1RD",
+        "fullCapacityService": true,
+        "serviceId": 1147,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 452,
+        "townId": 0,
+        "townLabel": "Rostov on Don"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 452,
+    "townLabel": "Rostov on Don"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1SP",
+        "fullCapacityService": true,
+        "serviceId": 1148,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 350,
+        "townId": 0,
+        "townLabel": "Saint Petersburg"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 350,
+    "townLabel": "Saint Petersburg"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1SR",
+        "fullCapacityService": true,
+        "serviceId": 1149,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 453,
+        "townId": 0,
+        "townLabel": "Samara"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 453,
+    "townLabel": "Samara"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1SV",
+        "fullCapacityService": true,
+        "serviceId": 1150,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 454,
+        "townId": 0,
+        "townLabel": "Saratov"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 454,
+    "townLabel": "Saratov"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1UF",
+        "fullCapacityService": true,
+        "serviceId": 1162,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 455,
+        "townId": 0,
+        "townLabel": "Ufa"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 455,
+    "townLabel": "Ufa"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1VK",
+        "fullCapacityService": true,
+        "serviceId": 1163,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 456,
+        "townId": 0,
+        "townLabel": "Vladivostok"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 456,
+    "townLabel": "Vladivostok"
+  },
+  {
+    "depositCountryCode": "RUS",
+    "depositServicesOftown": [
+      {
+        "code": "1EK",
+        "fullCapacityService": true,
+        "serviceId": 1155,
+        "serviceType": "CONTRACTOR_OFFICE",
+        "townCode": 143,
+        "townId": 0,
+        "townLabel": "Yekaterinburg"
+      }
+    ],
+    "languageCode": "EN",
+    "townCode": 143,
+    "townLabel": "Yekaterinburg"
+  }
+]

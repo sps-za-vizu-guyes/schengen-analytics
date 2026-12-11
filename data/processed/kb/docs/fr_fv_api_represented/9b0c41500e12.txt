@@ -1,0 +1,7 @@
+[
+  {
+    "centralAuthorityCode": "MCO",
+    "centralAuthorityLabel": "Monaco",
+    "languageCode": "EN"
+  }
+]

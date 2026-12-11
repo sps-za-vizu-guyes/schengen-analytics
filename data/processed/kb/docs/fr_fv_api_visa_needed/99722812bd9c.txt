@@ -1,0 +1,21 @@
+{
+  "idPacket": "ShortStayVisaNeed_20261105_172408",
+  "response": true,
+  "rulesList": {
+    "executedRule": [
+      "Règlement CE 539/2001 du Conseil du 15.03.01_18",
+      "Sans-règle MACRO_13",
+      "Sans-règle MACRO_11",
+      "Arrêté Outre-Mer_1979"
+    ]
+  },
+  "codeMessagesRules": {
+    "messageRuleList": [
+      {
+        "message": 0,
+        "rawMessage": null,
+        "idRule": "Règlement CE 539/2001 du Conseil du 15.03.01_18"
+      }
+    ]
+  }
+}
