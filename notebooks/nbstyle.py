@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap
 
@@ -52,5 +53,32 @@ def hbar(series: pd.Series, title: str, digits: int = 0, figsize=(9, 5)):
     for y, value in enumerate(data.values):
         ax.annotate(number(value, digits), (value, y), xytext=(5, 0), textcoords="offset points",
                     va="center", fontsize=9, color=INK_2)
+    fig.tight_layout()
+    return ax
+
+
+def heatmap(table: pd.DataFrame, title: str, digits: int = 0, as_percent: bool = False, figsize=(9, 5)):
+    """Таблица чисел цветом: чем больше значение, тем темнее ячейка; пустые ячейки остаются фоном."""
+    values = table.to_numpy(dtype=float)
+    fig, ax = plt.subplots(figsize=figsize)
+    ax.imshow(np.ma.masked_invalid(values), cmap=BLUES, aspect="auto", vmin=0)
+    ax.set_title(title)
+    ax.set_xticks(range(table.shape[1]), table.columns)
+    ax.set_yticks(range(table.shape[0]), table.index)
+    ax.xaxis.tick_top()
+    ax.grid(False)
+    for side in ax.spines.values():
+        side.set_visible(False)
+    # Просвет в цвет фона между ячейками.
+    ax.set_xticks(np.arange(-0.5, table.shape[1]), minor=True)
+    ax.set_yticks(np.arange(-0.5, table.shape[0]), minor=True)
+    ax.grid(which="minor", color=SURFACE, linewidth=2)
+    ax.tick_params(which="minor", length=0)
+    dark = np.nanmax(values) * 0.55
+    for (row, column), value in np.ndenumerate(values):
+        if np.isfinite(value):
+            label = f"{value:.{digits}%}".replace(".", ",") if as_percent else number(value, digits)
+            ax.text(column, row, label, ha="center", va="center", fontsize=9,
+                    color="white" if value > dark else INK)
     fig.tight_layout()
     return ax
