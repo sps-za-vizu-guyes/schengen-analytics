@@ -124,3 +124,65 @@ def test_no_files_gives_empty_labels(tmp_path):
 
     assert labels.empty
     assert labeling.agreement(labels)["сообщений с двумя голосами"] == 0
+
+
+def _votes(**by_annotator):
+    """{"человек": ["да", "нет"]} -> строки разметки по сообщениям m1, m2, ..."""
+    return pd.DataFrame([
+        {"item_id": f"m{number}", "annotator": annotator, "label": label}
+        for annotator, given in by_annotator.items()
+        for number, label in enumerate(given, start=1)
+    ])
+
+
+def test_model_labels_are_read_from_named_columns(tmp_path):
+    path = tmp_path / "models.xlsx"
+    pd.DataFrame({
+        "№": ["t-001", "t-002"],
+        "текст": ["подался 3 мая, одобрили", "кто подавался в Казани?"],
+        "кейс_alpha": ["да", " Нет "],
+        "кейс_beta": ["да", "не уверен"],
+        "комментарий_alpha": [None, "это вопрос"],
+    }).to_excel(path, index=False)
+
+    labels = labeling.read_model_labels(path)
+
+    assert labels.to_dict("records") == [
+        {"item_id": "t-001", "annotator": "alpha", "label": "да", "comment": ""},
+        {"item_id": "t-002", "annotator": "alpha", "label": "нет", "comment": "это вопрос"},
+        {"item_id": "t-001", "annotator": "beta", "label": "да", "comment": ""},
+        {"item_id": "t-002", "annotator": "beta", "label": "не уверен", "comment": ""},
+    ]
+
+
+def test_model_file_without_label_columns_is_reported(tmp_path):
+    path = tmp_path / "models.xlsx"
+    pd.DataFrame({"№": ["t-001"], "кейс": ["да"]}).to_excel(path, index=False)
+
+    with pytest.raises(ValueError, match="кейс_"):
+        labeling.read_model_labels(path)
+
+
+def test_majority_needs_more_than_half_of_votes():
+    votes = _votes(a=["да", "да", "да", "нет"], b=["да", "нет", "нет", "нет"], c=["да", "да", "не уверен", "нет"])
+
+    result = labeling.majority(votes).set_index("item_id")["label"].to_dict()
+
+    assert result == {"m1": "да", "m2": "да", "m3": "не уверен", "m4": "нет"}
+    assert set(labeling.majority(votes).annotator) == {labeling.MAJORITY}
+
+
+def test_compare_counts_agreement_and_quality_of_yes():
+    votes = _votes(
+        человек=["да", "да", "да", "нет", "нет", "не уверен"],
+        модель=["да", "да", "нет", "да", "нет", "не уверен"],
+    )
+
+    row = labeling.compare(votes, "человек").loc["модель"]
+
+    assert row["строк"] == 6 and row["не уверен"] == 1
+    assert row["совпало"] == pytest.approx(4 / 6)
+    assert row["точность «да»"] == pytest.approx(2 / 3)
+    assert row["полнота «да»"] == pytest.approx(2 / 3)
+    assert row["F1 «да»"] == pytest.approx(2 / 3)
+    assert 0 < row["каппа"] < 1

@@ -3,6 +3,9 @@
 Разметчик видит номер строки, дату, текст и сообщение, на которое это ответ.
 Откуда строка и сработал ли на ней предфильтр, записано в key.csv и подставляется обратно по номеру.
 Все файлы с текстами лежат в data/interim/ и в git не попадают.
+
+Ту же выгрузку можно прогнать через модели: их ответы читает read_model_labels,
+а compare сравнивает любого разметчика, человека или модель, с выбранным за основу.
 """
 
 from __future__ import annotations
@@ -30,6 +33,9 @@ COLUMNS = {
     "comment": ("комментарий", 30),
 }
 CONTEXT_CHARS = 600
+# В файле с ответами моделей у каждой модели свои столбцы: «кейс_<имя>» и «комментарий_<имя>».
+MODEL_LABEL, MODEL_COMMENT = "кейс_", "комментарий_"
+MAJORITY = "большинство"
 
 
 def load_messages(db: Path) -> pd.DataFrame:
@@ -204,3 +210,64 @@ def agreement(labels: pd.DataFrame) -> dict[str, float]:
         "совпало": float((first == second).mean()),
         "каппа": float(cohen_kappa_score(first, second, labels=list(LABELS))),
     }
+
+
+def read_model_labels(path: Path) -> pd.DataFrame:
+    """Файл с ответами моделей -> строки (item_id, annotator, label, comment).
+
+    Имя модели берётся из заголовка столбца: «кейс_opus» даёт разметчика «opus».
+    """
+    rows = pd.read_excel(path, dtype=str)
+    names = [column.removeprefix(MODEL_LABEL) for column in rows.columns if column.startswith(MODEL_LABEL)]
+    if not names:
+        raise ValueError(f"в {path.name} нет столбцов «{MODEL_LABEL}<имя модели>»")
+    frames = []
+    for name in names:
+        comment = rows.get(MODEL_COMMENT + name, pd.Series(pd.NA, index=rows.index))
+        frames.append(pd.DataFrame({
+            "item_id": rows[COLUMNS["item_id"][0]],
+            "annotator": name,
+            "label": rows[MODEL_LABEL + name].str.strip().str.lower(),
+            "comment": comment.fillna(""),
+        }))
+    labels = pd.concat(frames, ignore_index=True).dropna(subset="label")
+    unknown = sorted(set(labels["label"]) - set(LABELS))
+    if unknown:
+        raise ValueError(f"в ответах моделей есть значения вне списка {LABELS}: {unknown}")
+    return labels
+
+
+def majority(labels: pd.DataFrame, name: str = MAJORITY) -> pd.DataFrame:
+    """Общий ответ нескольких разметчиков: метка, за которую больше половины голосов, иначе «не уверен»."""
+    votes = labels.groupby("item_id")["label"].agg(list)
+    top = votes.map(lambda given: max(LABELS, key=given.count))
+    won = [given.count(label) * 2 > len(given) for given, label in zip(votes, top)]
+    return pd.DataFrame({"item_id": votes.index, "annotator": name, "label": top.where(won, "не уверен").to_numpy()})
+
+
+def compare(labels: pd.DataFrame, reference: str) -> pd.DataFrame:
+    """Каждый разметчик против взятого за основу, на строках, которые разметили оба.
+
+    «совпало» и каппа считаются по трём меткам. Точность, полнота и F1 — для метки «да»:
+    «не уверен» с любой стороны считается как «не да».
+    """
+    from sklearn.metrics import cohen_kappa_score
+
+    wide = labels.pivot(index="item_id", columns="annotator", values="label")
+    rows = {}
+    for name in wide.columns.drop(reference):
+        both = wide[[reference, name]].dropna()
+        truth, given = both[reference] == "да", both[name] == "да"
+        hits = int((truth & given).sum())
+        precision = hits / given.sum() if given.sum() else float("nan")
+        recall = hits / truth.sum() if truth.sum() else float("nan")
+        rows[name] = {
+            "строк": len(both),
+            "совпало": float((both[reference] == both[name]).mean()),
+            "каппа": float(cohen_kappa_score(both[reference], both[name], labels=list(LABELS))),
+            "точность «да»": precision,
+            "полнота «да»": recall,
+            "F1 «да»": 2 * precision * recall / (precision + recall) if hits else 0.0,
+            "не уверен": int((both[name] == "не уверен").sum()),
+        }
+    return pd.DataFrame.from_dict(rows, orient="index").rename_axis("разметчик")
