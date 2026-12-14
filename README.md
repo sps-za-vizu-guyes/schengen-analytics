@@ -20,6 +20,8 @@ _TODO_
 | `notebooks/` | аналитика |
 | `data/schemas/` | схемы БД и JSON-схема кейса |
 | `data/processed/` | агрегаты |
+| `docs/product/` | сценарии продукта: [scenarios.md](docs/product/scenarios.md) |
+| `docs/research/` | исследования команды |
 
 ## Установка
 
