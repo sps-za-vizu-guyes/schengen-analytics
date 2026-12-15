@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эталон дат</title>
+<style>
+:root {
+  --paper: #14181b; --card: #1d2327; --ink: #e7ebe8; --muted: #9aa6ae; --line: #37414a;
+  --accent: #7fb8cf; --yes: #6fc492; --no: #e58c83; --warn-bg: #3d3318;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; max-width: 1180px; padding: 16px; background: var(--paper); color: var(--ink);
+  font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; min-height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+button:disabled { opacity: .45; cursor: default; }
+button.main { background: var(--accent); border-color: var(--accent); color: var(--paper); font-weight: 600; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+header { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-bottom: 12px; }
+header .count { font-weight: 600; font-variant-numeric: tabular-nums; }
+header .actions { margin-left: auto; display: flex; gap: 8px; }
+.notice { background: var(--warn-bg); border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
+details { margin-bottom: 12px; }
+summary { color: var(--accent); cursor: pointer; font-weight: 500; }
+details li { margin: 6px 0; }
+.work { display: grid; gap: 16px; }
+@media (min-width: 860px) { .work { grid-template-columns: minmax(0, 1fr) 420px; align-items: start; } }
+.meta { color: var(--muted); font-size: 14px; margin-bottom: 6px; }
+.meta b { color: var(--ink); }
+.text { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; white-space: pre-wrap; overflow-wrap: anywhere; }
+form { display: grid; gap: 14px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; }
+.labels button { flex: 1; min-height: 48px; font-weight: 600; }
+.labels button[aria-pressed="true"] { border: 2px solid var(--accent); }
+.labels [data-label="да"] { color: var(--yes); }
+.labels [data-label="нет"] { color: var(--no); }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 14px; }
+.field { display: grid; gap: 6px; }
+.field > label, .field > .name { font-size: 14px; color: var(--muted); }
+input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.date input[type="text"] { flex: 1 1 130px; width: auto; min-width: 0; font-variant-numeric: tabular-nums; }
+.check { display: flex; align-items: center; gap: 8px; font-size: 15px; }
+.check input { width: 18px; height: 18px; accent-color: var(--accent); }
+.hint { font-size: 14px; color: var(--muted); min-height: 1.4em; }
+.hint.bad { color: var(--no); }
+.nav { justify-content: space-between; flex-wrap: nowrap; }
+.nav button { padding: 0 10px; }
+</style>
+
+<header>
+  <span class="count" id="count"></span>
+  <span class="meta" id="parts" style="margin:0"></span>
+  <span class="actions">
+    <button type="button" id="empty">к первой без ответа</button>
+    <button type="button" id="download">скачать ответы</button>
+  </span>
+</header>
+<div class="notice" id="notice" hidden></div>
+
+<details id="rules">
+  <summary>Правила разметки</summary>
+  <ul>
+    <li><b>Отчёт</b> — человек рассказывает о подаче на шенгенскую визу, своей или семьи, с которой подавался, и документы уже сданы. «Подался, ещё жду» — тоже «да», дата готовности тогда пустая.</li>
+    <li><b>«нет»</b> — вопросы, советы, планы, чужая история, национальная виза. <b>«не уверен»</b> — по тексту не понять.</li>
+    <li>Судите только по тексту и дате сообщения. Чего в тексте нет, то оставляйте пустым, даже если догадываетесь.</li>
+    <li><b>Дата подачи</b> — день, когда документы сдали в визовый центр, а не день передачи в консульство.</li>
+    <li><b>Дата готовности</b> — первый день, когда паспорт можно забрать. Берите первое, что есть в тексте, по порядку: 1) СМС, «готов к выдаче» или «отправили мне курьером»; 2) «забрала сама» в визовом центре; 3) вклейка, статус, французская «корзинка» — последнее из них.</li>
+    <li><b>Доставлен домой</b> — день, когда паспорт привёз курьер. В срок он не входит. Названа только доставка — готовность оставьте пустой.</li>
+    <li>СМС 20.04, забрала 25.04 — готовность 20.04. Дорога из консульства в визовый центр — ещё не «отправили мне»: это статус.</li>
+    <li><b>Дата словами.</b> Указывает на один день — восстановите по дате сообщения и поставьте отметку: «сегодня», «вчера», «3 дня назад», «в пятницу», «на 13-й день». Период примерный — оставьте пустым: «на днях», «неделю назад», «в начале мая».</li>
+    <li>«Сегодня пишу статистику, забрала давно» — «сегодня» относится не к паспорту, поле пустое.</li>
+    <li>Подач несколько — берите последнюю, по которой есть результат. Результата нет ни у одной — последнюю.</li>
+  </ul>
+</details>
+
+<div class="work">
+  <section>
+    <div class="meta" id="where"></div>
+    <div class="text" id="text"></div>
+  </section>
+  <form id="form" autocomplete="off">
+    <div class="row labels" role="group" aria-label="Это отчёт?">
+      <button type="button" data-label="да" aria-pressed="false">1 · отчёт</button>
+      <button type="button" data-label="нет" aria-pressed="false">2 · нет</button>
+      <button type="button" data-label="не уверен" aria-pressed="false">3 · не уверен</button>
+    </div>
+    <fieldset id="fields" hidden>
+      <div class="field date" data-date="submit">
+        <label for="submit">Дата подачи</label>
+        <div class="row">
+          <input type="text" id="submit" placeholder="12.03" inputmode="decimal">
+          <button type="button" data-back="0">в день сообщения</button>
+          <button type="button" data-back="1">накануне</button>
+        </div>
+        <label class="check"><input type="checkbox" id="submit_restored"> восстановлена по словам</label>
+      </div>
+      <div class="field date" data-date="ready">
+        <label for="ready">Дата готовности</label>
+        <div class="row">
+          <input type="text" id="ready" placeholder="21.04" inputmode="decimal">
+          <button type="button" data-back="0">в день сообщения</button>
+          <button type="button" data-back="1">накануне</button>
+        </div>
+        <label class="check"><input type="checkbox" id="ready_restored"> восстановлена по словам</label>
+      </div>
+      <div class="field">
+        <label for="event">Что произошло в дату готовности</label>
+        <select id="event">
+          <option value="">—</option>
+          <option>СМС, готов к выдаче</option>
+          <option>отправлен курьером</option>
+          <option>забрал сам</option>
+          <option>вклеена</option>
+          <option>статус</option>
+          <option>другое</option>
+        </select>
+      </div>
+      <div class="field date" data-date="delivered">
+        <label for="delivered">Доставлен домой, если везли курьером</label>
+        <div class="row">
+          <input type="text" id="delivered" placeholder="28.04" inputmode="decimal">
+          <button type="button" data-back="0">в день сообщения</button>
+          <button type="button" data-back="1">накануне</button>
+        </div>
+        <label class="check"><input type="checkbox" id="delivered_restored"> восстановлена по словам</label>
+      </div>
+      <div class="field">
+        <label for="country">Страна, если названа в тексте</label>
+        <select id="country">
+          <option value="">не названа</option>
+          <option>Италия</option>
+          <option>Франция</option>
+          <option>Испания</option>
+          <option>другая</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="city">Город подачи, если назван</label>
+        <input type="text" id="city" list="cities">
+        <datalist id="cities">
+          <option>Москва</option><option>Санкт-Петербург</option><option>Екатеринбург</option><option>Казань</option>
+          <option>Самара</option><option>Новосибирск</option><option>Ростов-на-Дону</option><option>Краснодар</option>
+          <option>Нижний Новгород</option><option>Калининград</option><option>Уфа</option><option>Пермь</option>
+          <option>Красноярск</option><option>Иркутск</option><option>Владивосток</option>
+        </datalist>
+      </div>
+    </fieldset>
+    <div class="field">
+      <label for="comment">Комментарий, если случай спорный</label>
+      <input type="text" id="comment">
+    </div>
+    <div class="hint" id="hint" role="status"></div>
+    <div class="row nav">
+      <button type="button" id="prev">← назад</button>
+      <button type="submit" class="main" id="done">сохранить и дальше</button>
+      <button type="button" id="next">пропустить →</button>
+    </div>
+  </form>
+</div>
+
+<script>
+(function () {
+  const ITEMS = /*ITEMS*/[];
+  const KEY = "dates1-answers", POS = "dates1-pos";
+  const DATES = ["submit", "ready", "delivered"], TEXTS = ["event", "country", "city"];
+  const $ = id => document.getElementById(id);
+  const labels = [...document.querySelectorAll(".labels button")];
+
+  let answers = {}, label = "", pos = 0, stored = true;
+  function read(key) { try { return localStorage.getItem(key); } catch (e) { stored = false; return null; } }
+  function write(key, value) { try { localStorage.setItem(key, value); } catch (e) { stored = false; } }
+  try { answers = JSON.parse(read(KEY)) || {}; } catch (e) { answers = {}; }
+  // Ответы по первой версии правил. «Паспорт на руках» мог быть и доставкой: такие строки нужно пересмотреть.
+  for (const answer of Object.values(answers)) {
+    if (answer.event === "СМС") answer.event = "СМС, готов к выдаче";
+    if (answer.event === "паспорт на руках") answer.event = "";
+  }
+  const isDone = item => { const a = answers[item.id]; return !!a && !(a.ready && !a.event); };
+
+  // Даты считаем в UTC: иначе перевод часов сдвинул бы день.
+  const iso = date => date.toISOString().slice(0, 10);
+  const show = value => value ? value.split("-").reverse().join(".") : "";
+  function daysBefore(item, days) { const d = new Date(item.date + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() - days); return iso(d); }
+
+  // «12.03» -> дата с годом: последняя такая, что уже прошла к дню сообщения. null — не дата.
+  function parse(raw, item) {
+    const found = raw.trim().match(/^(\d{1,2})[.,\/ ](\d{1,2})(?:[.,\/ ](\d{4}|\d{2}))?$/);
+    if (!found) return null;
+    const build = year => {
+      const d = new Date(Date.UTC(year, found[2] - 1, found[1]));
+      return d.getUTCMonth() === found[2] - 1 && d.getUTCDate() === +found[1] ? iso(d) : null;
+    };
+    if (found[3]) return build(+found[3] + (found[3].length === 2 ? 2000 : 0));
+    const year = +item.date.slice(0, 4), value = build(year);
+    return value && value > item.date ? build(year - 1) : value;
+  }
+
+  function hint(text, bad) { $("hint").textContent = text || ""; $("hint").className = "hint" + (bad ? " bad" : ""); }
+  function setLabel(value) {
+    label = value;
+    for (const b of labels) b.setAttribute("aria-pressed", String(b.dataset.label === value));
+    $("fields").hidden = value !== "да";
+  }
+
+  // Собирает ответ из формы. Ошибку возвращает текстом, сомнительный срок — предупреждением.
+  function collect(item) {
+    if (!label) return { error: "Сначала выберите: отчёт, нет или не уверен." };
+    const answer = { label: label, comment: $("comment").value.trim() };
+    if (label !== "да") return { answer: answer };
+    for (const name of DATES) {
+      const raw = $(name).value.trim();
+      answer[name] = raw ? parse(raw, item) : null;
+      if (raw && !answer[name]) return { error: "Не похоже на дату: «" + raw + "». Нужно 12.03 или 12.03.2026." };
+      if (answer[name] > item.date) return { error: "Дата " + show(answer[name]) + " позже самого сообщения." };
+      answer[name + "_restored"] = !!answer[name] && $(name + "_restored").checked;
+    }
+    for (const name of TEXTS) answer[name] = $(name).value.trim();
+    if (answer.ready && !answer.event) return { error: "Укажите, что произошло в дату готовности." };
+    if (!answer.ready) answer.event = "";
+    if (answer.submit && answer.ready && answer.ready < answer.submit) return { error: "Готовность раньше подачи." };
+    const before = answer.ready || answer.submit;
+    if (answer.delivered && before && answer.delivered < before) return { error: "Доставка раньше подачи или готовности." };
+    return { answer: answer };
+  }
+
+  function term() {
+    const item = ITEMS[pos], [from, to] = DATES.map(name => parse($(name).value, item));
+    if (!from || !to) return hint("");
+    const days = Math.round((new Date(to) - new Date(from)) / 864e5);
+    hint("Срок: " + days + " дн." + (days > 200 ? " Больше 200, проверьте год." : ""), days < 0 || days > 200);
+  }
+
+  function counts() {
+    const done = ITEMS.filter(isDone).length;
+    $("count").textContent = done + " из " + ITEMS.length;
+    const parts = [...new Set(ITEMS.map(item => item.part))].map(part => {
+      const rows = ITEMS.filter(item => item.part === part);
+      return part + " " + rows.filter(isDone).length + "/" + rows.length;
+    });
+    $("parts").textContent = parts.join(" · ");
+    $("notice").hidden = stored;
+    $("notice").textContent = stored ? "" : "Браузер не хранит ответы. Не закрывайте вкладку, пока не скачаете их.";
+  }
+
+  function go(to) {
+    pos = Math.max(0, Math.min(ITEMS.length - 1, to));
+    write(POS, String(pos));
+    const item = ITEMS[pos], answer = answers[item.id] || {};
+    $("where").innerHTML = "<b></b> · чат по стране: <span></span> · часть: <span></span> · <span></span>";
+    const slots = $("where").children;
+    slots[0].textContent = "Сообщение от " + show(item.date) + ", " +
+      new Date(item.date + "T00:00:00Z").toLocaleDateString("ru", { weekday: "long", timeZone: "UTC" });
+    slots[1].textContent = item.chat; slots[2].textContent = item.part; slots[3].textContent = item.id;
+    $("text").textContent = item.text;
+    setLabel(answer.label || "");
+    for (const name of DATES) { $(name).value = show(answer[name]); $(name + "_restored").checked = !!answer[name + "_restored"]; }
+    for (const name of TEXTS) $(name).value = answer[name] || "";
+    $("comment").value = answer.comment || "";
+    $("prev").disabled = pos === 0; $("next").disabled = pos === ITEMS.length - 1;
+    term(); counts(); window.scrollTo(0, 0);
+  }
+  function firstEmpty(from) {
+    for (let k = 0; k < ITEMS.length; k++) { const i = (from + k) % ITEMS.length; if (!isDone(ITEMS[i])) return i; }
+    return -1;
+  }
+  function save() {
+    const item = ITEMS[pos], result = collect(item);
+    if (result.error) return hint(result.error, true);
+    answers[item.id] = result.answer;
+    write(KEY, JSON.stringify(answers));
+    if (document.activeElement) document.activeElement.blur();
+    const empty = firstEmpty(pos + 1);
+    go(empty === -1 ? pos : empty);
+    if (empty === -1) hint("Всё размечено. Скачайте ответы.");
+  }
+  // «Нет» не требует полей, поэтому сразу ведёт дальше.
+  function choose(value) {
+    setLabel(value);
+    if (value === "нет") save(); else if (value === "да") { hint(""); $("submit").focus(); } else hint("");
+  }
+
+  for (const b of labels) b.addEventListener("click", () => choose(b.dataset.label));
+  for (const box of document.querySelectorAll("[data-date]")) {
+    const name = box.dataset.date;
+    for (const b of box.querySelectorAll("[data-back]")) b.addEventListener("click", () => {
+      $(name).value = show(daysBefore(ITEMS[pos], +b.dataset.back));
+      $(name + "_restored").checked = true;
+      term();
+    });
+    $(name).addEventListener("change", () => {
+      const value = parse($(name).value, ITEMS[pos]);
+      if (value) $(name).value = show(value);
+      term();
+    });
+  }
+  $("form").addEventListener("submit", event => { event.preventDefault(); save(); });
+  $("prev").addEventListener("click", () => go(pos - 1));
+  $("next").addEventListener("click", () => go(pos + 1));
+  $("empty").addEventListener("click", () => { const i = firstEmpty(0); if (i !== -1) go(i); });
+  $("download").addEventListener("click", () => {
+    const rows = ITEMS.filter(isDone).map(item => Object.assign({ item_id: item.id }, answers[item.id]));
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(rows, null, 1)], { type: "application/json" }));
+    link.download = "dates1_answers.json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+  });
+  document.addEventListener("keydown", event => {
+    if (event.metaKey || event.ctrlKey || event.altKey || /^(INPUT|SELECT)$/.test(event.target.tagName)) return;
+    const b = labels[+event.key - 1];
+    if (b) { event.preventDefault(); choose(b.dataset.label); }
+  });
+
+  write(KEY, JSON.stringify(answers));
+  const saved = parseInt(read(POS), 10);
+  go(Number.isInteger(saved) ? saved : 0);
+})();
+</script>
+</html>
