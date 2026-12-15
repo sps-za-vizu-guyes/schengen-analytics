@@ -1,0 +1,415 @@
+{
+  "review_scope": "Independent numerical review of report PDF, Markdown tables, plotted statistic IDs and direct source cells; no visual layout review.",
+  "inputs": [
+    {
+      "path": "data/processed/eu/comprehensive/plot_manifest.json",
+      "sha256": "98a19dbac1c848206d72b0e214864725cab930647817ea630e0705c09ddca285"
+    },
+    {
+      "path": "data/processed/eu/comprehensive/ec_consulates.json",
+      "sha256": "48db118eb6346afa201589bac95b142d06d77235def616f600e93e7f618bc252"
+    },
+    {
+      "path": "data/processed/eu/comprehensive/comprehensive_country_statistics.csv",
+      "sha256": "6a333a53d155718caa0ea6838c21c7d30ce32af0bcbbd1ef1c6f7350b1aa409b"
+    },
+    {
+      "path": "data/processed/eu/comprehensive/comprehensive_observations.csv",
+      "sha256": "955d5ca42ce9f009a78faf0e6c1cd7cf2028573e4d24bfe20a40183658d697ef"
+    },
+    {
+      "path": "output/pdf/eu_visa_trends_2009_2025_report.pdf",
+      "sha256": "ce23af9ed5f9be4835f91d1deab51623d0658c1bc907172b183391adff1f726f"
+    },
+    {
+      "path": "docs/research/eu_visa_trends_2009_2025_report.md",
+      "sha256": "58bcb612ad15d8f110c93b41a141827d5df721a9876278ce5df549a70587c7aa"
+    }
+  ],
+  "checks": [
+    {
+      "check": "all_exported_consulate_country_aggregates_match_frozen_extractor",
+      "passed": true,
+      "details": {
+        "checked": 5674,
+        "errors": []
+      }
+    },
+    {
+      "check": "all_country_markdown_C_uniform_LTV_cells_match_source_aggregates",
+      "passed": true,
+      "details": {
+        "cells_checked": 1972,
+        "country_year_rows": 493,
+        "errors": []
+      }
+    },
+    {
+      "check": "all_country_PDF_numeric_tables_match_source_aggregates",
+      "passed": true,
+      "details": {
+        "country_pages_checked": 29,
+        "cells_checked": 1972,
+        "errors": []
+      }
+    },
+    {
+      "check": "country_geography_graph_points_match_source_and_exclude_LTV",
+      "passed": true,
+      "details": {
+        "points_checked": 1212,
+        "errors": []
+      }
+    },
+    {
+      "check": "overall_series_prefers_published_Russia_controls_and_sums_earlier_detail",
+      "passed": true,
+      "details": {
+        "points_checked": 49,
+        "errors": []
+      }
+    },
+    {
+      "check": "2013_published_vs_detail_disagreement_is_retained",
+      "passed": true,
+      "details": [
+        {
+          "metric": "applications",
+          "published": 6995141.0,
+          "derived": 6995221.0,
+          "difference": 80.0,
+          "alternative_status": "reconciliation_alternative"
+        },
+        {
+          "metric": "not_issued",
+          "published": 70434.0,
+          "derived": 70435.0,
+          "difference": 1.0,
+          "alternative_status": "reconciliation_alternative"
+        }
+      ]
+    },
+    {
+      "check": "2025_overall_values_and_percent_headlines",
+      "passed": true,
+      "details": {
+        "applications": 679425.0,
+        "issued": 618806.0,
+        "not_issued": 42953.0,
+        "change_2024_percent": 12.006548037072573,
+        "change_2019_percent": -83.56137039994194,
+        "LTV_issued": 11799
+      }
+    },
+    {
+      "check": "IT_GR_HU_headline_table_and_LTV_separation",
+      "passed": true,
+      "details": {
+        "values": {
+          "IT": {
+            "applications_2019": 557310,
+            "applications_2025": 170511,
+            "issued_C_2025": 161121,
+            "not_issued_C_2025": 9390,
+            "LTV_issued_2025": 2787,
+            "statistic_ids": [
+              "ec-derived-bfb45b6f6dd4cb27c8df",
+              "ec-derived-e03789698c716452c4dc",
+              "ec-derived-03d02ef1d4b1339e969b",
+              "ec-derived-829dfc84e13d2b15f025",
+              "ec-derived-43af8b3d452f377a45be"
+            ]
+          },
+          "GR": {
+            "applications_2019": 413083,
+            "applications_2025": 67579,
+            "issued_C_2025": 59020,
+            "not_issued_C_2025": 7480,
+            "LTV_issued_2025": 34,
+            "statistic_ids": [
+              "ec-derived-8fd27916cc721ae6b083",
+              "ec-derived-31b9ab69427f65fca292",
+              "ec-derived-fd58ebfb191e3a88641a",
+              "ec-derived-2a421712ec50b49a2ca2",
+              "ec-derived-a2bf7a60d32e1f32e775"
+            ]
+          },
+          "HU": {
+            "applications_2019": 70454,
+            "applications_2025": 28540,
+            "issued_C_2025": 26292,
+            "not_issued_C_2025": 1972,
+            "LTV_issued_2025": 32,
+            "statistic_ids": [
+              "ec-derived-5aff5b70a13171cc80a9",
+              "ec-derived-1032d0a76c82e1f9bf4d",
+              "ec-derived-11e3efa347e7313089b7",
+              "ec-derived-9de8d7e194f222806b35",
+              "ec-derived-8528f5b12f3fe18af902"
+            ]
+          }
+        },
+        "errors": []
+      }
+    },
+    {
+      "check": "all_country_percent_changes_use_comparable_full_year_C_scope",
+      "passed": true,
+      "details": {
+        "changes_checked": 69,
+        "errors": []
+      }
+    },
+    {
+      "check": "coverage_geography_cells_and_missing_values_match_source",
+      "passed": true,
+      "details": {
+        "cells_checked": 493,
+        "geographic_available": 423,
+        "errors": []
+      }
+    },
+    {
+      "check": "all_figure_hashes_match_manifest",
+      "passed": true,
+      "details": {
+        "figures_checked": 33,
+        "errors": []
+      }
+    },
+    {
+      "check": "counts_in_report_manifest_metadata_and_CSV_agree",
+      "passed": true,
+      "details": {
+        "observations": 38626,
+        "numeric_observations": 34410,
+        "statistics": 6652,
+        "geographic_country_year_pairs": 423
+      }
+    },
+    {
+      "check": "border_2025_values_match_source_cells_and_all_manifest_rows_drawn",
+      "passed": true,
+      "details": {
+        "source_cells_checked": 28,
+        "uniform_C_sum": 83790.0,
+        "all_28_drawn": true,
+        "values": [
+          {
+            "country": "ES",
+            "value": 27007.0,
+            "record_id": "ec_border_69e74d909cbe4e93f15f8383"
+          },
+          {
+            "country": "NL",
+            "value": 13994.0,
+            "record_id": "ec_border_b959efdc8625342b04884327"
+          },
+          {
+            "country": "IT",
+            "value": 9036.0,
+            "record_id": "ec_border_ac69dfb270b632ec51be8e53"
+          },
+          {
+            "country": "DE",
+            "value": 8512.0,
+            "record_id": "ec_border_294a6e653981696fe93ba960"
+          },
+          {
+            "country": "GR",
+            "value": 7001.0,
+            "record_id": "ec_border_fb63951a105cd5bf11906047"
+          },
+          {
+            "country": "FR",
+            "value": 5891.0,
+            "record_id": "ec_border_bae4980069205029f21cac0d"
+          },
+          {
+            "country": "BE",
+            "value": 5812.0,
+            "record_id": "ec_border_4596ab09e6b23705f9658c36"
+          },
+          {
+            "country": "PT",
+            "value": 2743.0,
+            "record_id": "ec_border_d0e432e47a3fc1b26de707a7"
+          },
+          {
+            "country": "PL",
+            "value": 1280.0,
+            "record_id": "ec_border_352932fe95facec8102e367c"
+          },
+          {
+            "country": "SI",
+            "value": 952.0,
+            "record_id": "ec_border_85214a96d1078e94d14801dd"
+          },
+          {
+            "country": "RO",
+            "value": 306.0,
+            "record_id": "ec_border_dd0cd627cd6e5f193d96154e"
+          },
+          {
+            "country": "LV",
+            "value": 256.0,
+            "record_id": "ec_border_8d802ad6df601b7181307b82"
+          },
+          {
+            "country": "HR",
+            "value": 243.0,
+            "record_id": "ec_border_23243bb15905c04449410203"
+          },
+          {
+            "country": "LT",
+            "value": 197.0,
+            "record_id": "ec_border_77e71051919aece96311dc00"
+          },
+          {
+            "country": "BG",
+            "value": 135.0,
+            "record_id": "ec_border_ba16ede8b066099544494120"
+          },
+          {
+            "country": "FI",
+            "value": 114.0,
+            "record_id": "ec_border_51c126b0d691fa46dfab586c"
+          },
+          {
+            "country": "MT",
+            "value": 91.0,
+            "record_id": "ec_border_5b34d6c1f11597bb20c27850"
+          },
+          {
+            "country": "SE",
+            "value": 66.0,
+            "record_id": "ec_border_99dac9f7b370a1168467cf47"
+          },
+          {
+            "country": "IS",
+            "value": 63.0,
+            "record_id": "ec_border_10f5c1180e7745c9d4f16a27"
+          },
+          {
+            "country": "CH",
+            "value": 46.0,
+            "record_id": "ec_border_cdc89f2f5680836110482b94"
+          },
+          {
+            "country": "AT",
+            "value": 15.0,
+            "record_id": "ec_border_be873aadcefbf7493eba5c75"
+          },
+          {
+            "country": "NO",
+            "value": 13.0,
+            "record_id": "ec_border_0f04bed457ecd5a376329414"
+          },
+          {
+            "country": "EE",
+            "value": 11.0,
+            "record_id": "ec_border_34b3147998c35f5fa23dd106"
+          },
+          {
+            "country": "CZ",
+            "value": 3.0,
+            "record_id": "ec_border_6c8ced9a27de5ad6091e714b"
+          },
+          {
+            "country": "LU",
+            "value": 2.0,
+            "record_id": "ec_border_5a66ce77f638864d4336cf2f"
+          },
+          {
+            "country": "SK",
+            "value": 1.0,
+            "record_id": "ec_border_1cb1a6ab05034f6296ab6c9d"
+          },
+          {
+            "country": "DK",
+            "value": 0.0,
+            "record_id": "ec_border_98541e40657d3020671ddc0d"
+          },
+          {
+            "country": "HU",
+            "value": 0.0,
+            "record_id": "ec_border_818738528843851fa1073c67"
+          }
+        ],
+        "errors": []
+      }
+    },
+    {
+      "check": "old_citizenship_notes_are_explicitly_limited_to_old_layer",
+      "passed": true,
+      "details": {
+        "affected_pdf_pages": [
+          4
+        ],
+        "required_prefix": "Примечания к прежнему ряду гражданства РФ:"
+      }
+    },
+    {
+      "check": "BG_RO_partial_period_publication_boundaries_preserved_and_not_annualized",
+      "passed": true,
+      "details": {
+        "periods": [
+          [
+            "BG",
+            "national_non_schengen",
+            "2024-01-01",
+            "2024-03-31",
+            false
+          ],
+          [
+            "BG",
+            "schengen",
+            "2024-04-01",
+            "2024-12-31",
+            false
+          ],
+          [
+            "RO",
+            "national_non_schengen",
+            "2024-01-01",
+            "2024-03-31",
+            false
+          ],
+          [
+            "RO",
+            "schengen",
+            "2024-04-01",
+            "2024-12-31",
+            false
+          ]
+        ],
+        "source_evidence": "EC2024 Description!B2/B9/B20; until/after31.03.2024",
+        "interpretation": "Publication reporting boundary, not a claim about exact legal-day commencement."
+      }
+    }
+  ],
+  "issues": [],
+  "resolved_findings": [
+    {
+      "issue": "border chart rendered only22of28manifest countries",
+      "fix": "Builder now renders all28 and retains all28IDs; omitted positive values EE11/CZ3/LU2/SK1 now represented."
+    },
+    {
+      "issue": "unqualified old citizenship notes could be read as describing EC geography",
+      "fix": "Builder prefixes notes with the old citizenship layer label."
+    }
+  ],
+  "minimal_changes_recommended": [],
+  "limitations_ru": [
+    "Внешние сайты не открывались. Исходники и отчёт не изменялись.",
+    "Проверены числовые таблицы PDF/Markdown, источник каждой показанной границы2025 и все IDs верхних географических графиков; визуальная компоновка PDF не оценивалась.",
+    "ГраницаBG/RO2024 сохранена по буквальной конвенции публикации, точное юридическое начало не выводилось."
+  ],
+  "summary": {
+    "checks": 15,
+    "passed": 15,
+    "failed": 0,
+    "pdf_pages": 38,
+    "critical_numeric_errors": 0
+  }
+}

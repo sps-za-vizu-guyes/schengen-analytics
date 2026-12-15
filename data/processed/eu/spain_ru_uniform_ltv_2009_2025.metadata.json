@@ -1,0 +1,288 @@
+{
+  "created_at": "2026-10-27T10:42:10+00:00",
+  "issuer_country": "ES",
+  "citizenship": "RUS",
+  "years_requested": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "years_with_observed_values": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "requested_rows": 34,
+  "observed_values": 32,
+  "missing_rows": 2,
+  "full_requested_category_coverage": false,
+  "row_grain": "issuer_country x citizenship x issuance_year x visa_category",
+  "category_mapping": {
+    "uniform_C": "Visado uniforme",
+    "LTV": "Validez territorial limitada"
+  },
+  "metric": "visas_issued",
+  "unit": "visas",
+  "time_basis": "visa_issuance_year",
+  "sources": [
+    {
+      "source_id": "ES-full-table",
+      "source_url": "https://expinterweb.inclusion.gob.es/jaxiPx/files/_px/es/xlsx/visados/l0/VI_CO_NAC_SX_TI.xlsx",
+      "source_file": "data/eu_data/ES/exports/ES-full-table.xlsx",
+      "sha256": "1b0cf7626e8ded1f1f89503eee6bb75d385bc0ea6c8b444ba84a08eb6c9dc344",
+      "retrieved_at": "2026-10-27T08:25:44+00:00",
+      "imported_at": null
+    },
+    {
+      "source_id": "ES-detail-2009",
+      "source_url": "https://www.inclusion.gob.es/documents/3976286/3988609/Visados_RD_2009.xls",
+      "source_file": "data/eu_data/Visados_RD_2009.xls",
+      "sha256": "a0a59d5a910ca433472cae5ca15064047e2165ab6ddab55cc51ce0dc2854ee76",
+      "retrieved_at": null,
+      "imported_at": "2026-10-27T10:11:27+00:00"
+    },
+    {
+      "source_id": "MANUAL-ES-methodology",
+      "source_url": "https://www.inclusion.gob.es/documents/3976286/3994811/visados_metodologia.pdf/4c9cbc78-9618-87a0-6fd6-9b6782c5625a?t=1779953302179",
+      "source_file": "data/eu_data/visados_metodologia.pdf",
+      "sha256": "2e93c18674dfd7348f391301e26b9f4567284f555cccfd977f5b5154c6014b87",
+      "retrieved_at": null,
+      "imported_at": "2026-10-27T10:11:27+00:00"
+    }
+  ],
+  "modern_source_selection": {
+    "sheet": "tabla-0",
+    "citizenship_cell": "A1099",
+    "sex_cell": "B7",
+    "year_header_range": "B8:Q8",
+    "uniform_range": "B1102:Q1102",
+    "LTV_range": "B1101:Q1101"
+  },
+  "legacy_2009_unmapped_observation": {
+    "source_id": "ES-detail-2009",
+    "source_category_original": "Estancia",
+    "value": 284448,
+    "source_sheet": "2",
+    "source_cell": "K18",
+    "source_year_cell": "H5",
+    "source_category_cell": "K6",
+    "source_citizenship_cell": "A18",
+    "source_sex_cell": "A7",
+    "cross_checks": [
+      "sheet 3, E17 = 284448",
+      "sheet 6, C15 = 284448"
+    ],
+    "used_as_uniform_C_or_LTV": false,
+    "reason": "Source does not publish the requested territorial-validity split; neither component is inferred from aggregate Estancia"
+  },
+  "notes_ru": [
+    "За 2010–2025 извлечены опубликованные родительские строки Visado uniforme и Validez territorial limitada, только Ambos sexos.",
+    "Подкатегории, включая Múltiples entradas, не прибавлялись к родительским итогам.",
+    "LTV включает ограниченные визы Сеуты и Мелильи согласно методологии.",
+    "Гражданство Rusia учитывается независимо от страны испанского консульства; пограничные выдачи исключены.",
+    "Охват выдач иностранными учреждениями по представительству Испании не установлен из методологии.",
+    "Каталог помечает 2023 как предварительный; флаг сохранён для обоих значений.",
+    "В XLS2009 доступны только агрегаты Estancia. Два пропуска отмечены пустыми value и missing_reason; это не нули.",
+    "Транзитные A и прежние территориальные B, национальные D и география консульств не подставлялись вместо requested uniform C/LTV.",
+    "У source_cell и source_category_cell за2009 нет значения, потому что нужных категорий нет в книге; source_context_locator ссылается на общий Estancia только для проверки причины пропуска."
+  ],
+  "controls": [
+    {
+      "year": 2010,
+      "total_source_cell": "Q1100",
+      "total": 516659,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2011,
+      "total_source_cell": "P1100",
+      "total": 753467,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2012,
+      "total_source_cell": "O1100",
+      "total": 910749,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2013,
+      "total_source_cell": "N1100",
+      "total": 1058161,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2014,
+      "total_source_cell": "M1100",
+      "total": 828272,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2015,
+      "total_source_cell": "L1100",
+      "total": 427888,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2016,
+      "total_source_cell": "K1100",
+      "total": 426122,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2017,
+      "total_source_cell": "J1100",
+      "total": 476075,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2018,
+      "total_source_cell": "I1100",
+      "total": 469228,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2019,
+      "total_source_cell": "H1100",
+      "total": 513981,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2020,
+      "total_source_cell": "G1100",
+      "total": 56199,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2021,
+      "total_source_cell": "F1100",
+      "total": 45697,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2022,
+      "total_source_cell": "E1100",
+      "total": 129924,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2023,
+      "total_source_cell": "D1100",
+      "total": 80405,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2024,
+      "total_source_cell": "C1100",
+      "total": 94179,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    },
+    {
+      "year": 2025,
+      "total_source_cell": "B1100",
+      "total": 96742,
+      "uniform_plus_LTV_reconciles": true,
+      "both_sexes_reconciles": true
+    }
+  ],
+  "additional_primary_source_check": {
+    "catalog_url": "https://ciudadaniaexterior.inclusion.gob.es/web/opi/estadisticas/catalogo/visados",
+    "checked_at": "2026-10-27T10:42:10+00:00",
+    "result": "Official catalogue identifies current series as starting in 2010 and gives only the legacy detailed XLS for 2009; no alternative citizenship x uniform/LTV table for 2009 found in targeted official-source searches"
+  },
+  "validation": {
+    "all_32_modern_values_match_independent_OOXML_extraction": true,
+    "all_16_total_equal_uniform_plus_LTV": true,
+    "all_32_both_sexes_equal_male_plus_female": true,
+    "all_32_observed_cells_numeric_without_formulas": true,
+    "all_observed_values_nonnegative_integers": true,
+    "legacy_workbook_all_9_sheets_reviewed": true,
+    "source_hashes_match_registry": true,
+    "counts_not_reconstructed_for_2009": true
+  },
+  "csv_file": "data/processed/eu/spain_ru_uniform_ltv_2009_2025.csv",
+  "csv_encoding": "UTF-8 with BOM",
+  "csv_delimiter": ",",
+  "timestamp_format": "ISO 8601 UTC with milliseconds and Z; unknown manual retrieval timestamps left empty",
+  "csv_sha256": "77e43850b4049c2e034a165f6d4f21592777d36141815f41e438e365d20d28ee",
+  "fields": [
+    "issuer_country",
+    "citizenship",
+    "citizenship_original",
+    "year",
+    "period_start",
+    "period_end",
+    "visa_category",
+    "visa_category_original",
+    "metric",
+    "metric_original",
+    "value",
+    "unit",
+    "time_basis",
+    "sex_original",
+    "coverage",
+    "row_status",
+    "missing_reason",
+    "quality_flags",
+    "source_id",
+    "source_url",
+    "source_file",
+    "source_sheet",
+    "source_cell",
+    "source_year_cell",
+    "source_citizenship_cell",
+    "source_category_cell",
+    "source_sex_cell",
+    "source_context_locator",
+    "source_sha256",
+    "source_retrieved_at",
+    "source_imported_at",
+    "methodology_source_url",
+    "methodology_source_locator",
+    "extracted_at"
+  ],
+  "source_file_paths_relative_to": "repository root",
+  "missing_value_representation": "empty CSV field; see row_status and missing_reason"
+}

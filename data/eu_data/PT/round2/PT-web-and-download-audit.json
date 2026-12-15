@@ -1,0 +1,19 @@
+{
+  "retrieved_at": "2026-10-27",
+  "kind": "research_access_audit_not_original_report",
+  "checks": [
+    {
+      "url": "https://portaldascomunidades.mne.gov.pt/images/GADG/Relatorio_da_Emigra%C3%A7%C3%A3o_2016.pdf",
+      "result": "New exact report URL identified from bibliographic references; curl403after escalation, webopen403. Original not read; no observed numbers extracted."
+    },
+    {
+      "url": "https://www.dn.pt/arquivo/diario-de-noticias/um-em-cada-tres-vistos-emitidos-por-portugal-em-2017-foi-para-angolanos-9064927.html",
+      "result": "Secondary trail cites MNE/Relatório da Emigração2016and claims18609short-stay issues for Russia; citizenship versus mission geography unverified without original, so rejected."
+    },
+    {
+      "url": "https://ces.uc.pt/pt/ces/pessoas/investigadoras-es/pedro-gois/publicacoes/relatorios",
+      "result": "Author bibliography confirms2012SEF report Visa Policy as Migration Channel.Portugal by PedroGóis/JoséCarlosMarques. No original national report located in this scoped search."
+    }
+  ],
+  "foi_route": "Queries site:cada.pt with vistos estatísticas/russa yielded no relevant released dataset; this is scoped search evidence only."
+}

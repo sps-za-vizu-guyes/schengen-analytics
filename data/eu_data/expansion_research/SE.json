@@ -1,0 +1,313 @@
+{
+  "country": "SE",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "status": "No new admissible Russian-citizenship Schengen C observations found in bounded catalogue, annual report and government/embassy search.",
+  "sources": [
+    {
+      "url": "https://www.migrationsverket.se/Om-Migrationsverket/Statistik.html",
+      "path": "data/eu_data/SE/SE-01.html",
+      "sha256": "e04f81baf76e8320df3bd1ac97ef42c9dccefbee23c532260a248c52890b14e1",
+      "title": "Migrationsverket statistics catalogue",
+      "scope": "Catalogue covers residence, work, asylum, study, citizenship, reception and return, not a downloadable consular C table by nationality.",
+      "methodology": "Catalogue covers residence, work, asylum, study, citizenship, reception and return, not a downloadable consular C table by nationality.",
+      "locator": null,
+      "admitted": false
+    },
+    {
+      "url": "https://www.migrationsverket.se/om-migrationsverket/statistik/oppna-data.html",
+      "path": "data/eu_data/SE/SE-02.html",
+      "sha256": "908f35b39adfc0802ac86fc136e926f824e851ec44e20cc2b1ab88ba2bf2b9d8",
+      "title": "Migrationsverket open-data catalogue",
+      "scope": "Monthly and historical public datasets by citizenship concern asylum, residence, work etc.; no visa/citizenship table in checked catalogue.",
+      "methodology": "Monthly and historical public datasets by citizenship concern asylum, residence, work etc.; no visa/citizenship table in checked catalogue.",
+      "locator": null,
+      "admitted": false
+    },
+    {
+      "url": "https://www.migrationsverket.se/download/18.f09188f19bb7cf3a2ad60/1771595185205/Migrationsverkets_arsredovisning_2025.pdf",
+      "path": "data/eu_data/SE/SE-03.pdf",
+      "sha256": "8446e1957b32c6b884b91cfd1d9cc22040a32d0929ad7fbea2a8fef32f537239",
+      "title": "Annual report 2025",
+      "scope": "Visa table 3.28 covers 2023–2025 by sex only; text lists China, India and Turkey as leading origin countries, without Russian citizenship counts. Adjacent Besöksärenden are a separate permit class.",
+      "methodology": "Visa table 3.28 covers 2023–2025 by sex only; text lists China, India and Turkey as leading origin countries, without Russian citizenship counts. Adjacent Besöksärenden are a separate permit class.",
+      "locator": "PDF page 42, section 3.8, Table 3.28; page 43 section 3.9",
+      "admitted": false
+    },
+    {
+      "url": "https://www.migrationsverket.se/download/18.2cd2e409193b84c506a346f2/1744638139545/Migrationsverkets_arsredovisning_2024.pdf",
+      "path": "data/eu_data/SE/expansion/SE-exp-annual-report-2024.pdf",
+      "sha256": "4be4fff8109abe7d3a07380047f6b1641c475f54d71d7cf91d7b411b1028664e",
+      "title": "Annual report 2024",
+      "scope": "Table 8.11 provides incoming/decided visa cases and approval share for 2022–2024 by sex; no citizenship rows. No refusal count derived from share.",
+      "methodology": "Table 8.11 provides incoming/decided visa cases and approval share for 2022–2024 by sex; no citizenship rows. No refusal count derived from share.",
+      "locator": "PDF page 85, section 8.5, Table 8.11",
+      "admitted": false
+    },
+    {
+      "url": "https://www.migrationsverket.se/Om-Migrationsverket/Styrning-och-uppfoljning.html",
+      "path": "data/eu_data/SE/expansion/SE-exp-governance-index.html",
+      "sha256": "4393f897aaca477a9bf9262c74dd88c863183314645566e39336d743a7665466",
+      "title": "Annual-report catalogue",
+      "scope": "Current public catalogue links annual reports for 2023, 2024 and 2025. Older found URLs 2014/2019 returned 404.",
+      "methodology": "Current public catalogue links annual reports for 2023, 2024 and 2025. Older found URLs 2014/2019 returned 404.",
+      "locator": "Migrationsverkets årsredovisningar",
+      "admitted": false
+    },
+    {
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/statens-offentliga-utredningar/eus-viseringskodex_GXB377/html/",
+      "path": "data/eu_data/SE/expansion/SE-exp-sou-2009-77.html",
+      "sha256": "b1514b80f1ba80f2d18fa57554d388ba14ef63d9948ba8a5b7f5131b429067f8",
+      "title": "Official inquiry SOU 2009:77",
+      "scope": "Section 7.3.4 explicitly says Moscow visa applications in 2008 were mostly Russian citizens, with about ten percent Belarusian; demonstrates posts must not be equated to citizenship. Outside requested year range; no observation admitted.",
+      "methodology": "Section 7.3.4 explicitly says Moscow visa applications in 2008 were mostly Russian citizens, with about ten percent Belarusian; demonstrates posts must not be equated to citizenship. Outside requested year range; no observation admitted.",
+      "locator": "section 7.3.4 Moskva; printed page 147",
+      "admitted": false
+    }
+  ],
+  "observations": [],
+  "gaps": [
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    },
+    {
+      "country": "SE",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No admissible public observation jointly identifying Russian citizenship and consular Schengen C visa scope found in documented expansion checks. Missing is not zero."
+    }
+  ],
+  "checked_searches": [
+    {
+      "direction": "Migrationsverket statistics/open data",
+      "queries": [
+        "visering statistik medborgarskap Ryssland Migrationsverket",
+        "viseringar medborgarskap xlsx",
+        "site:migrationsverket.se viseringar Ryssland"
+      ],
+      "outcome": "Current catalogue has no visa citizenship dataset; other citizenship datasets are residence/asylum/work/naturalisation."
+    },
+    {
+      "direction": "Annual reports and archives",
+      "queries": [
+        "Migrationsverket årsredovisning 2010 viseringar pdf",
+        "Migrationsverket årsredovisning 2014 viseringar pdf",
+        "Migrationsverket årsredovisning 2019 viseringar pdf",
+        "site:migrationsverket.se årsredovisningar"
+      ],
+      "outcome": "2024 and 2025 reports checked, visa tables aggregate by sex. Old 2014 and 2019 original URLs returned 404, not used as data."
+    },
+    {
+      "direction": "Government inquiries, parliamentary and official embassy publications",
+      "queries": [
+        "ryska medborgare viseringar antal Sverige",
+        "Russian citizens visas Sweden site:swedenabroad.se",
+        "viseringar Ryssland 2022 statistik"
+      ],
+      "outcome": "No qualifying RUS counts found. SOU 2009:77 confirms Moscow includes Belarusian nationals; SOU 2017:14 reports geographic application figures, not citizenship."
+    }
+  ],
+  "retrieval_failures": [
+    {
+      "url": "https://www.migrationsverket.se/download/18.39a9cd9514a346077212ead/1424702424160/%C3%85rsredovisning+2014.pdf",
+      "result": "404"
+    },
+    {
+      "url": "https://www.migrationsverket.se/download/18.2b2a286016dabb81a186962/1582201496682/%C3%85rsredovisning%202019.pdf",
+      "result": "404"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://data.riksdagen.se/dokument/H5B314.html",
+      "reason": "SOU2017:14 figures for Russia/Moscow are geographic applications; not citizenship."
+    },
+    {
+      "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/russia/going-to-sweden/travelling-to-sweden/required-documents/",
+      "reason": "Procedure page distinguishes Russian citizens and other citizens resident in Russia, no statistical counts."
+    }
+  ],
+  "next_action": {
+    "authority": "Swedish Migration Agency (Migrationsverket), statistics/records; Ministry for Foreign Affairs for older consular WILMA data",
+    "request_scope": "If separately authorised later, request aggregate calendar-year 2009–2025 Schengen C applications, C grants, C refusals for nationality=Russian Federation, all Swedish and representing posts; state whether national D, LTV, referrals, represented countries and border visas are included. Do not infer refusals from decided minus grants.",
+    "sent": false
+  }
+}

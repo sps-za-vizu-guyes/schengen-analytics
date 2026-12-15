@@ -1,0 +1,357 @@
+Representation: exact web.run textual result excerpt, not original HTML/PDF bytes.
+Retrieved 2026-10-27.
+
+Skýrsla utanríkisráðherra um utanríkis- og alþjóðamál 2022 (https://www.althingi.is/altext/pdf/153/fylgiskjol/s1323-f_I.pdf)
+citeturn239view0 [wordlim: 200] Crawled: yesterday; Content type: application/pdf; Number of pages: 144; Source: open({"ref_id":"turn210view0","lineno":6921}); Total lines: 10980
+L6818@P95: einnig að viðnámsþoli aðfangakeðja.
+L6819@P95: Utanríkisráðuneytið tók virkan þátt í mótun
+L6820@P95: 87. gr. nýrra fjarskiptalaga og annarra ákvæða
+L6821@P95: er varða öryggishagsmuni. Ráðuneytið á í virku
+L6822@P95: samstarfi við stofnanir sem koma að öruggum
+L6823@P95: fjarskiptum og fylgist náið með þróun löggjafar í
+L6824@P95: okkar nánustu vina- og bandalagsríkjum, einkum
+L6825@P95: með tilliti til þjóðaröryggis og almannahagsmuna
+L6826@P95: enda liggur fyrir að 5G-tæknin verður nýtt til
+L6827@P95: samskipta innan herja Atlantshafsbandalagsins
+L6828@P95: og tengdra aðila.
+L6829@P95: Upplýsingaóreiða
+L6830@P95: Falsfréttir, misvísandi eða rangar upplýsingar
+L6831@P95: og áróður eru birtingarmyndir breytts öryggisumhverfis ríkja. Upplýsingaóreiða og áróðursstarfsemi af hálfu ríkja eða aðila þeim tengdum er
+L6832@P95: ekki ný af nálinni en undanfarin ár hefur vægi
+L6833@P95: þessara þátta aukist samhliða vexti samfélagsmiðla og gjörbreytts fjölmiðlaumhverfis. Eftir
+L6834@P95: innrás Rússlands í Úkraínu hafa aðgerðir Rússlands á sviði upplýsingaóreiðu færst á nýtt stig,
+L6835@P95: bæði hvað varðar umfang og inntak. Þær eru
+L6836@P95: mikilvægur liður í fjölþáttaógnum sem beitt er
+L6837@P95: til að ná fram öryggispólítískum markmiðum,
+L6838@P95: oft samhliða eiginlegum árásum, til dæmis á
+L6839@P95: innviði. Má nefna í því sambandi þá kerfisbundnu
+L6840@P95: upplýsingaóreiðu sem fylgdi spellvirkjunum á
+L6841@P95: NordStream-leiðslunni. Slíkar aðgerðir geta verið
+L6842@P95: liður í að grafa undan trausti á lýðræðislega
+L6843@P95: kjörnum stjórnvöldum og aðgerðum þeirra, valda
+L6844@P95: klofningi í samfélaginu og hafa áhrif á hegðun og
+L6845@P95: afstöðu borgaranna.
+L6846@P95: Reynslan hefur sýnt að viðnámsþol hér á landi
+L6847@P95: gagnvart upplýsingaóreiðu er gott. Íslenskur
+L6848@P95: almenningur var lítt móttækilegur fyrir falsfréttum og misvísandi upplýsingum um COVID-19
+L6849@P95: faraldurinn og sýnt þykir að falsfréttir tengdar
+L6850@P95: stríðinu í Úkraínu hafa náð litlu flugi hérlendis.
+L6851@P95: Engu að síður er mikilvægt að almenningur sé á
+L6852@P95: varðbergi gagnvart slíkum ógnum.
+L6853@P95: Í samræmi við þróun undanfarinna ára hefur
+L6854@P95: alþjóðlegt samráð um viðbrögð við upplýsingaóreiðu aukist og um leið samstarf um stefnumiðuð samskipti (Strategic Communications,
+L6855@P95: StratCom). Ísland tekur virkan þátt í slíku
+L6856@P95: samstarfi með líkt þenkjandi ríkjum. Má þar nefna
+L6857@P95: aðild að vinnuhópi Norðurlanda og Eystrasaltsríkja sem öndvegissetur Atlantshafsbandalagsins
+L6858@P95: á sviði stefnumiðaðra samskipta í Ríga í Lettlandi
+L6859@P95: (NATO StratCom CoE) heldur utan um. Hópurinn
+L6860@P95: kemur reglulega saman til að bera saman bækur
+L6861@P95: um stöðuna í aðildarríkjunum og kallar til
+L6862@P95: sérfræðinga sem kynna rannsóknir á straumum
+L6863@P95: og stefnum í þessum efnum. Ísland hefur líka
+L6864@P95: tekið þátt í óformlegu samstarfi þessara sömu
+L6865@P95: ríkja, Bandaríkjanna, Kanada, Bretlands og fleiri,
+L6866@P95: Skýrsla utanríkisráðherra um utanríkis- og alþjóðamál 2022
+L6867@P95-96: 96um þessi málefni. Málaflokkurinn hefur verið
+L6868@P96: sameiginlega á ábyrgð varnarmálaskrifstofu og
+L6869@P96: upplýsingadeildar ráðuneytisins. Loks má nefna
+L6870@P96: í þessu sambandi að Ísland hefur tekið þátt
+L6871@P96: í að manna stöður upplýsingafulltrúa á vettvangi Atlantshafsbandalagsins og Sameiginlegu
+L6872@P96: viðbragðssveitarinnar (JEF), meðal annars til að
+L6873@P96: stuðla að því að efla reynslu og þekkingu á málaflokknum hérlendis.
+L6874@P96: Upplýsingaóreiða er hugtak sem vísar til
+L6875@P96: þess þegar röngum eða misvísandi upplýsingum er dreift viljandi eða óviljandi.
+L6876@P96: Því má skipta í þrennt: Misupplýsingar
+L6877@P96: (Misinformation) þar sem röngum eða misvísandi upplýsingum er deilt án ásetnings
+L6878@P96: og ekki til að valda skaða, rangupplýsingar
+L6879@P96: (Disinformation) þar sem fölskum upplýsingunum er deilt af ásetningi og til þess
+L6880@P96: að valda skaða og meinupplýsingar (Malinformation) þar sem réttum upplýsingum er
+L6881@P96: deilt af ásetningi og til þess að valda skaða,
+L6882@P96: til dæmis þegar persónulegum gögnum er
+L6883@P96: miðlað til almennings. Þegar ríki eða aðilar
+L6884@P96: þeim tengdum beita upplýsingaóreiðu er
+L6885@P96: það yfirleitt til að ná efnahagslegum og
+L6886@P96: pólitískum markmiðum eða til að blekkja
+L6887@P96: almenning vísvitandi og grafa þannig
+L6888@P96: undan trausti á stjórnvöldum, alþjóðakerfinu, lýðræði, samfélagslegri samheldni og
+L6889@P96: mannréttindum.
+L6890@P96: Stefnumiðaðar efnahagsaðgerðir
+L6891@P96: - fjárfestingarýni
+L6892@P96: Mikilvægt er að íslensk stjórnvöld geti tryggt
+L6893@P96: að viðskiptaráðstafanir sem skapa erlendum
+L6894@P96: aðilum eignaraðild, yfirráð eða veruleg áhrif
+L6895@P96: yfir mikilvægum innviðum hér á landi gangi
+L6896@P96: ekki gegn öryggishagsmunum, þjóðaröryggi eða
+L6897@P96: allsherjarreglu. Í því sambandi er mikilvægt að
+L6898@P96: huga að öryggispólitískum þáttum enda kann að
+L6899@P96: felast ógn í því að erlent ríki komist í þá stöðu,
+L6900@P96: beint eða óbeint, að vera með ráðandi eignarhlut í mikilvægum innviðum eða fyrirtækjum
+L6901@P96: sem samfélagið reiðir sig á. Slíkar fjárfestingar í
+L6902@P96: mikilvægum innviðum geta haft áhrif á svigrúm
+L6903@P96: stjórnvalda til stefnumótunar og ákvarðanatöku
+L6904@P96: og ógnað öryggi Íslands ef undirliggjandi áform
+L6905@P96: eru af öryggispólitískum toga.
+L6906@P96: Þróun löggjafar um fjárfestingarýni í bandalags- og samstarfsríkjum Íslands tekur mið af
+L6907@P96: þessari þróun og reynslu ríkja af mikilvægi þess
+L6908@P96: að hafa skýra lagaumgjörð í þessum efnum. Fjárfestingarýni bandalags- og samstarfsríkja felur
+L6909@P96: í sér ítarlega og faglega greiningu á því hvort af
+L6910@P96: erlendri fjárfestingu stafi hætta fyrir þjóðaröryggi
+L6911@P96: eða allsherjarreglu. Evrópusambandið og Atlantshafsbandalagið leggja aukna áherslu á að efla
+L6912@P96: viðnámsþol aðildarríkjanna á þessu sviði.
+L6913@P96: Mikilvægt er að íslensk stjórnvöld láti ekki sitt
+L6914@P96: eftir liggja í þessum efnum og móti skýra löggjöf
+L6915@P96: um fjárfestingarýni. Að sama skapi er mikilvægt
+L6916@P96: að slík löggjöf sé til þess fallin að auka traust til
+L6917@P96: erlendra fjárfestinga á samfélagslega mikilvægum
+L6918@P96: sviðum sem og á íslensku fjárfestingaumhverfi út
+L6919@P96: á við.
+L6920@P96: Mars 2023
+L6921@P96-97: Öryggis- og varnarmál | 975 Borgaraþjónusta
+L6922@P97: og upplýsingamál
+L6923@P97: Ben Wallace, varnarmálaráðherra Bretlands, á opnum fundi sem Varðberg og Alþjóðamálastofnun Háskóla
+L6924@P97-98: Íslands stóðu fyrir í samvinnu við utanríkisráðuneytið í tengslum við ráðherrafund Norðurhópsins í júní 2022.5.1 Borgaraþjónusta
+L6925@P98: og áritanamál
+L6926@P98: Borgaraþjónusta utanríkisráðuneytisins
+L6927@P98: aðstoðar íslenska ríkisborgara sem staðsettir
+L6928@P98: eða búsettir eru erlendis. Sú aðstoð getur til að
+L6929@P98: mynda verið vegna veikinda eða slysa, vegna
+L6930@P98: heimflutnings látinna, veikra eða vegalausra
+L6931@P98: ríkisborgara eða vegna sakamála og afplánunar
+L6932@P98: refsidóma erlendis. Í ákveðnum tilfellum kemur
+L6933@P98: félags- og vinnumarkaðsráðuneytið einnig að
+L6934@P98: málum er varða heimferðaraðstoð, í samstarfi
+L6935@P98: við borgaraþjónustu utanríkisráðuneytisins.
+L6936@P98: Einnig er leitað til borgaraþjónustunnar vegna
+L6937@P98: útgáfu neyðarvegabréfa, vottunar skilríkja og
+L6938@P98: skjala, yfirsetu í prófum og framkvæmd utankjörfundaratkvæðagreiðslna erlendis, auk móttöku
+L6939@P98: umsókna um almenn vegabréf. Borgaraþjónustan
+L6940@P98: skipuleggur enn fremur aðgerðir til hjálpar
+L6941@P98: Íslendingum á hættu- og hamfarasvæðum og
+L6942@P98: getur liðsinnt við leit að íslenskum ríkisborgurum
+L6943@P98: erlendis.
+L6944@P98: Eftir því sem heimsfaraldurinn fjaraði út og
+L6945@P98: takmörkunum á ferðalög létti tóku Íslendingar
+L6946@P98: að ferðast aftur í talsverðum mæli. Þar með jókst
+L6947@P98: nokkuð álag á borgaraþjónustu sem bárust 6.193
+L6948@P98: fyrirspurnir og erindi á árinu 2022, jafnt hingað
+L6949@P98: heim í ráðuneytið sem og til kjörræðismanna og
+L6950@P98: sendiskrifstofa Íslands erlendis. Kjörræðismenn
+L6951@P98: Íslands voru í lok árs 207 talsins. Kjörræðismenn
+L6952@P98: gegna lykilhlutverki í að veita íslenskum ríkisborgurum aðstoð á stöðum þar sem Ísland heldur
+L6953@P98: ekki úti sendiskrifstofum. Þeir geta meðal annars
+L6954@P98: gefið út neyðarvegabréf þegar nauðsyn krefur.
+L6955@P98: Árið 2022 voru samkvæmt Þjóðskrá gefin út 532
+L6956@P98: neyðarvegabréf.
+L6957@P98: Íslendingar voru ekki einir um að flykkjast
+L6958@P98: í ferðalög á árinu. Í kjölfar afnáms ferðatakmarkana fór útgáfa vegabréfsáritana til Íslands
+L6959@P98: að sama skapi á flug að nýju en lítið sem ekkert
+L6960@P98: hafði verið gefið út af áritunum síðan heimsfaraldur COVID-19 skall á snemma árs 2020. Heilt
+L6961@P98: yfir hefur aðildarríkjum Schengen-samstarfsins
+L6962@P98: gengið misvel að fóta sig í kjölfar afléttingar
+L6963@P98: ferðatakmarkana á árinu. Þannig barst til dæmis
+L6964@P98: metfjöldi umsókna um vegabréfaáritun til Íslands
+L6965@P98: árið 2022 ef frá eru taldar umsóknir frá Moskvu og
+L6966@P98: Peking sem lágu nánast alfarið niðri á árinu.
+L6967@P98: Fjöldi útgefinna C-áritana 2019 - 2022
+L6968@P98: Sendiráð 2019 2020 2021 2022
+L6969@P98: Nýja-Delí* 644 726 638 1.720
+L6970@P98: Moskva 2.505 436 153 180
+L6971@P98: London* - 6 795 2.041
+L6972@P98: Washington* - 27 786 3.322
+L6973@P98: Peking 15.034 1.896 23 75
+L6974@P98: KL / Annað 0 0 0 52
+L6975@P98: Samtals 18.183 3.091 2.395 7.390
+L6976@P98: * Umsóknir afgreiddar í áritanadeild UTN á Íslandi.
+L6977@P98: Í ljósi þess hve skarpt ferðalög hófust að nýju
+L6978@P98: og hve langan tíma tekur að þjálfa upp starfsfólk
+L6979@P98: til áritanaútgáfu hafa flest aðildarríki Schengensamstarfsins þurft að takmarka fjölda umsókna
+L6980@P98: sem hægt er að taka á móti. Því munu áskoranir
+L6981@P98: næsta árs meðal annars felast í að útfæra leiðir
+L6982@P98: til að afnema þær takmarkanir sem settar hafa
+L6983@P98: verið á móttöku umsókna um vegabréfsáritanir til
+L6984@P98: Íslands.
+L6985@P98: Eitt af verkefnum deildar borgaraþjónustu og
+L6986@P98: áritunarmála er að staðfesta lögmæti íslenskra
+L6987@P98: skjala sem nota á erlendis. Á árinu fór fjöldi
+L6988@P98: útgefinna Apostille-vottana og keðjustimplana í
+L6989@P98: fyrsta skipti yfir 6.000. Talsverð hagræðing varð
+L6990@P98: vegna notkunar nýrrar gáttar á island.is/apostille
+L6991@P98: sem var liður í grænum skrefum í ríkisrekstri og
+L6992@P98: einfaldaði almenningi umsóknarferlið.
+L6993@P98: Framundan er innleiðing á nýju upplýsingakerfi
+L6994@P98: fyrir borgaraþjónustu sem mun auka sjálfvirknivæðingu í starfsemi deildarinnar og einfalda
+L6995@P98: starfsmönnum að veita Íslendingum erlendis
+L6996@P98: framúrskarandi þjónustu.
+L6997@P98: Borgaraþjónusta 2022 Borgaraþjónusta 2022
+L6998@P98: Borgaraþjónustan skráði 109
+L6999@P98: erindi tengd Úkraínu og
+L7000@P98: Rússlandi á árinu.
+L7001@P98: Rúmlega sex þúsund
+L7002@P98: fyrirspurnir og erindi bárust
+L7003@P98: sendiráðum og ráðuneyti.
+L7004@P98: Vegabr
+L7005@P98: 2.355 ta
+L7006@P98: neyðar
+L7007@P98: 6.193 109 2.35
+L7008@P98: Borgaraþjónusta 2022
+L7009@P98: Borgaraþjónustan skráði 109
+L7010@P98: erindi tengd Úkraínu og
+L7011@P98: Rússlandi á árinu.
+L7012@P98: Rúmlega sex þúsund
+L7013@P98: fyrirspurnir og erindi bárust
+L7014@P98: sendiráðum og ráðuneyti.
+L7015@P98: Vegabréfsumsóknir voru
+L7016@P98: 2.355 talsins árið 2022 og 461
+L7017@P98: neyðarvegabréf var gefin út.
+L7018@P98: Í heild voru gefnar út 6.004
+L7019@P98: Apostille-vottanir og
+L7020@P98: keðjustimplanir skjala.
+L7021@P98: 6.193 109 2.355 6.004
+L7022@P98: Mars 2023
+L7023@P98-99: Borgaraþjónusta og upplýsingamál | 99Úkraína
+L7024@P99: Samhliða reglubundinni þjónustu við Íslendinga
+L7025@P99: tókst borgaraþjónustan á við það krefjandi
+L7026@P99: verkefni í upphafi árs að aðstoða einstaklinga
+L7027@P99: við að komast frá Úkraínu vegna innrásar Rússa.
+L7028@P99: Borgaraþjónustur Norðurlandanna unnu þétt
+L7029@P99: saman frá byrjun og eins naut borgaraþjónustan
+L7030@P99: náins samstarfs við önnur ráðuneyti, Útlendingastofnun og fleiri stofnanir innanlands.
+L7031@P99: Áhrif innrásarinnar á áritanamál voru helst
+L7032@P99: þau að afgreiðsla almennra umsókna frá Rússlandi dróst verulega saman í kjölfar refsiaðgerða
+L7033@P99: Evrópusambandsins (ESB) sem meðal annars
+L7034@P99: sneru beint að útgáfu áritana. Þótt Ísland sé ekki
+L7035@P99: aðili að ESB var í gildi sambærilegur samningur
+L7036@P99: um vegabréfsáritanir milli Íslands og Rússlands
+L7037@P99: vegna þátttöku Íslands í Schengen-samstarfinu.
+L7038@P99: Ísland fylgdi því frumkvæði ESB í mars og felldi úr
+L7039@P99: gildi sömu ákvæði samningsins og ESB gerði og
+L7040@P99: loks gervallan samninginn í september.
+L7041@P99: Sveitarstjórnarkosningar 2022
+L7042@P99: Sveitarstjórnarkosningar fóru fram 14. maí
+L7043@P99: 2022. Utanríkisráðuneytið sá um framkvæmd
+L7044@P99: utankjörfundaratkvæðagreiðslu erlendis, bæði í
+L7045@P99: sendiráðum og hjá kjörræðismönnum. Borgaraþjónustan fer með það hlutverk að skipuleggja
+L7046@P99: undirbúning utankjörfundaratkvæðagreiðslu
+L7047@P99: erlendis með það að markmiði að standa vörð
+L7048@P99: um kosningarétt íslenskra ríkisborgara erlendis.
+L7049@P99: Borgaraþjónustan sá meðal annars um gerð
+L7050@P99: leiðbeininga um framkvæmd kosninganna fyrir
+L7051@P99: sendiskrifstofur og kjörræðismenn, að skipaðir
+L7052@P99: yrðu kjörstjórar og annaðist einnig sendingu kjörgagna til sendiskrifstofa og kjörræðismanna.
+L7053@P99: Íslendingar búsettir erlendis
+L7054@P99: Um fimmtíu þúsund Íslendingar eru skráðir með
+L7055@P99: búsetu erlendis, að námsmönnum meðtöldum.
+L7056@P99: Enn fremur færist í vöxt að íslenskir ríkisborgarar búi erlendis hluta úr ári, án þess að
+L7057@P99: flytja lögheimili sitt eða skrá þar búsetu. Má í
+L7058@P99: þessu samhengi nefna að óformlega er metið að
+L7059@P99: þúsundir Íslendinga dveljist langdvölum á Spáni
+L7060@P99: þar sem þörf fyrir borgaraþjónustu og þjónustu
+L7061@P99: kjörræðismanna hefur aukist undanfarin ár.
+L7062@P99: Almennt einkenndist árið af fjölmörgum
+L7063@P99: viðkvæmum málum, svo sem andlátum Íslendinga erlendis, slysum, líkamlegum og andlegum
+L7064@P99: veikindum, sem og afbrotum og afplánun refsidóma fjarri Íslands ströndum. Slík mál geta oft
+L7065@P99: og tíðum verið bæði erfið og flókin í vinnslu og
+L7066@P99: krefjast mikillar og góðar samvinnu aðstandenda
+L7067@P99: við borgaraþjónustu í ráðuneytinu eða sendi- og
+L7068@P99: ræðisskrifstofur, auk annarra stjórnsýslustofnana.
+L7069@P99: Íslendingar búsettir erlendis
+L7070@P99: Danmörk
+L7071@P99: Noregur
+L7072@P99: Svíþjóð
+L7073@P99: Bandaríkin
+L7074@P99: Bretland
+L7075@P99: Þýskaland
+L7076@P99: Kanada
+L7077@P99: Spánn
+L7078@P99: Sviss
+L7079@P99: Holland
+L7080@P99: Ástralía
+L7081@P99: Frakkland
+L7082@P99: Lúxemborg
+L7083@P99: Pólland
+L7084@P99: Finnland
+L7085@P99: Austurríki
+L7086@P99: Færeyjar
+L7087@P99: Ítalía
+L7088@P99: Belgía
+L7089@P99: Nýja-Sjáland
+L7090@P99: Portúgal
+L7091@P99: Írland
+L7092@P99: Grænland
+L7093@P99: Japan
+L7094@P99: Suður-Afríka
+L7095@P99: Taíland
+L7096@P99: Rússland
+L7097@P99: Kína
+L7098@P99: Úganda
+L7099@P99: Indland
+L7100@P99: Malaví
+L7101@P99: Önnur lönd
+L7102@P99: 0 2.000 4.000 6.000 8.000 10.000 12.000
+L7103@P99: Íslendingar búsettir erlendis
+L7104@P99: * Samkvæmt tölum Þjóðskrár Íslands um fjölda íslenskra
+L7105@P99: ríkisborgara, sem búsettir eru erlendis 1. desember 2022
+L7106@P99: Samtals: 48.951
+L7107@P99: Lönd þar sem Ísland starfrækir sendiskrifstofu: 44.414
+L7108@P99: Lönd þar sem Ísland starfrækir ekki sendiskrifstofu: 4.537
+L7109@P99: Skýrsla utanríkisráðherra um utanríkis- og alþjóðamál 2022
+L7110@P99-100: 100Mánaðarlegir borgaraþjónustufundir
+L7111@P100: Til að styrkja samvinnu og samræmda þjónustu
+L7112@P100: og verklag fundaði borgaraþjónustan mánaðarlega með sendiskrifstofum Íslands á árinu. Fundirnir hafa reynst þarfur og mikilvægur vettvangur
+L7113@P100: til að taka fyrir hefðbundin verkefni borgaraþjónustunnar og helstu verkefni á sviði málefnaflokksins auk þess að miðla reynslu og ráðgjöf í
+L7114@P100: báðar áttir. Borgaraþjónustan starfar einnig náið
+L7115@P100: með öðrum opinberum aðilum á Íslandi og auk
+L7116@P100: þess með utanríkisþjónustum annarra ríkja og
+L7117@P100: fundar að jafnaði einu sinni í viku með borgaraþjónustum Norðurlanda.
+L7118@P100: Viðbragðsáætlun fyrir neyðartilvik
+L7119@P100: vegna Íslendinga erlendis
+L7120@P100: Virkur liður í samstarfi borgaraþjónustu og
+L7121@P100: sendiskrifstofa Íslands eru æfingar fyrir neyðartilvik Íslendinga erlendis. Samhæfð og örugg
+L7122@P100: viðbrögð við umfangsmiklum neyðartilvikum
+L7123@P100: erlendis er eitt af meginmarkmiðum borgaraþjónustunnar. Afar mikilvægt er að allt starfsfólk
+L7124@P100: þekki viðbragðsáætlun ráðuneytisins fyrir þess
+L7125@P100: háttar neyðartilvik. Því eru slík viðbrögð æfð
+L7126@P100: reglulega með sendiskrifstofum til að tryggt
+L7127@P100: sé að hlutverk hvers viðbragðsaðila sé skýrt.
+L7128@P100: Áætlun um æfingar var sett upp í árslok 2021. Á
+L7129@P100: vormánuðum 2022 höfðu æfingar verið haldnar
+L7130@P100: með öllum sendiskrifstofum Íslands í samræmi
+L7131@P100: við viðbragðsáætlun ráðuneytisins.
+L7132@P100: Schengen – áritanamál
+L7133@P100: Áritanamál urðu umfangsmeiri á árinu. Útlendingastofnun er miðlægt stjórnvald fyrir útgáfu
+L7134@P100: áritana og sinnir eftirlitshlutverki í þeim efnum
+L7135@P100: en ferðabönn vegna COVID-19 komu í veg fyrir
+L7136@P100: að slíkar úttektir allt fram til ársins 2022 er tvær
+L7137@P100: úttektir fóru fram í sendiráðum Íslands í Washington og Nýju-Delí.
+L7138@P100: Úttektir á útgáfu áritana á vegum framkvæmdastjórnar Evrópusambandsins hafa einnig legið í
+L7139@P100: dvala undanfarin tvö ár vegna COVID-19. Ein slík
+L7140@P100: úttekt fór fram í sendiráði Íslands í Nýju-Delí í
+L7141@P100: nóvember en fyrr um haustið hafði starfsfólk
+L7142@P100: Útlendingastofnunar verið þar við úttekt. Um
+L7143@P100: veigamikla framkvæmd er að ræða sem krefst
+L7144@P100: umtalsverðs undirbúnings áritunardeildar utanríkisráðuneytisins og viðkomandi sendiráðs. Fjöldi
+L7145@P100: verkferla var endurskoðaður og bættur, gátlistar
+L7146@P100: uppfærðir, tölvukerfi áritana uppfært að hluta og
+L7147@P100: samningur endurnýjaður við þjónustuaðila sem
+L7148@P100: tekur á móti umsóknum um áritanir. Schengenáritanir eru samkvæmt bráðabirgðaniðurstöðum
+L7149@P100: úttektanna í góðu horfi af hálfu Íslands.
+L7150@P100: Á árinu 2022 var útgáfa vegabréfsáritana tekin
+L7151@P100: út á vegum framkvæmdastjórnar Evrópusambandsins hjá átta aðildarríkjum Schengensamstarfsins, auk Íslands. Sérfræðingur áritana
+L7152@P100: hjá utanríkisráðuneytinu tók þátt í tveimur þeirra
+L7153@P100: og var það í fyrsta sinn sem Ísland leggur slíkri
+L7154@P100: úttekt lið.
+L7155@P100: Norrænn fundur um áritanamál
+L7156@P100: haldinn á Íslandi
+L7157@P100: Árlegur fundur Norðurlanda um áritanamál
+L7158@P100: fór fram í utanríkisráðuneytinu á síðasta
+L7159@P100: ári. Helstu umræðuefni voru opnun nýrra
+L7160@P100: sendiráða og mikil ásókn í áritanir. Þessi
+L7161@P100: mikla ásókn hefur skapað álag á fjölmörg
+L7162@P100: sendiráð Norðurlanda sem hefur í för með
+L7163@P100: sér áskoranir sem takast þarf á við á næstu
+L7164@P100: árum. Norrænt samstarf á grundvelli vegabréfsáritana hefur um langa hríð verið
+L7165@P100: farsælt og nýtur Ísland góðs af því enda eru
+L7166@P100: flestir fyrirsvarssamningar Íslands gerðir
+L7167@P100: við Danmörku, Finnland, Noreg og Svíþjóð.
+L7168@P100: 5.2 Upplýsingamál
+

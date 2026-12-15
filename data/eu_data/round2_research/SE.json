@@ -1,0 +1,125 @@
+{
+  "country": "SE",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "observations": [],
+  "contextual_observations": [],
+  "sources": [
+    {
+      "source_id": "SE-R2-EMN-national",
+      "url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/26a._sweden_visa_policy_as_migration_channel_final_version_5sep2011_en.pdf",
+      "path": "data/eu_data/SE/round2/SE-round2-emn-visa2011.pdf",
+      "sha256": "642c2abd37260d55ecad79eb6764c477b83cf99e9eec17e5e665c90bdced14bd",
+      "title": "Visa Policy as Migration Channel: Sweden, final5September2011",
+      "scope": "41 physical PDF pages. Section6 directs statistics to Appendix1, but recovered PDF ends with references; no embedded attachments. No RUS table in body.",
+      "locator": "PDF p7 definitions/method; p38 §6; pp40–41 references",
+      "archive_url": "https://web.archive.org/web/20190918113053id_/https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/26a._sweden_visa_policy_as_migration_channel_final_version_5sep2011_en.pdf",
+      "representation": "archived_original_pdf"
+    },
+    {
+      "source_id": "SE-R2-EMN-studies",
+      "url": "https://www.emnsweden.se/Publikationer/Komparativa-studier-och-nationella-rapporter.html",
+      "path": "data/eu_data/SE/round2/SE-round2-emn-studies.html",
+      "sha256": "36f26bffb1548995f0896747bfedf623934ada2030ee5e641b763d95a4bc6a93",
+      "title": "EMN Sweden national reports catalogue",
+      "scope": "Current catalogue says reports older than five years can be ordered by contacting EMN Sweden; no contact made.",
+      "locator": "Mer information; last bullet; HTML line237"
+    },
+    {
+      "source_id": "SE-R2-budget2012",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/proposition/budgetpropositionen-for-2012-utgiftsomrade-8_gz031d20/html/",
+      "path": "data/eu_data/SE/round2/SE-round2-budget-2012.html",
+      "sha256": "a2a027764e4670452a24cac9e4c81f213b22651721cd81e171a85b9b43acc7b1",
+      "title": "Swedish government budget proposition2012, Migration",
+      "scope": "Tables2.31–2.32 give total cases; Russia appears only in combined top-five-citizenship share. No individual Russia visa count.",
+      "locator": "Tables2.31–2.32, section Viseringsärenden"
+    },
+    {
+      "source_id": "SE-R2-EMN-CDX",
+      "url": "https://web.archive.org/cdx/search/cdx?url=https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/26a._sweden_visa_policy_as_migration_channel_final_version_5sep2011_en.pdf&output=json&collapse=digest",
+      "path": "data/eu_data/SE/round2/SE-round2-emn-visa2011-cdx-sites.json",
+      "sha256": "6cee4b8ddb041e433e1284c20fee53c4941cab6177c8e750ab91ebcb056839ba",
+      "title": "Archive lookup identifying Swedish EMN PDF",
+      "scope": "Exact primary PDF archive capture located20190918113053.",
+      "locator": null
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "source_id": "SE-R2-budget2012",
+      "reason": "All citizenship totals and combined share for India/Iran/China/Russia/Thailand cannot be decomposed into RUS."
+    },
+    {
+      "source_id": "SE-R2-EMN-national",
+      "reason": "Statistics explicitly in separate Appendix1; Appendix1 not included in PDF, no numeric RUS visa evidence. PDF attachment list checked and empty."
+    },
+    {
+      "source_file": "data/eu_data/SE/SE-02.html",
+      "reason": "Existing current open-data HTML link inventory contains asylum/residence spreadsheets and historical overview, no publicly linked visa-nationality Excel; those files not treated as C."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "viseringar xls; visa applications nationality Sweden; Avgjorda viseringsärenden medborgarskap",
+      "checked_at": "2026-10-27",
+      "outcome": "No new publicly linked visa-nationality Excel; inspected link inventory of existing official open-data HTML."
+    },
+    {
+      "query": "Migrationsverket visum statistik medborgarskap; parliamentary2009–2010 tables",
+      "checked_at": "2026-10-27",
+      "outcome": "Read new budget proposition2012; nationality RUS not separately quantified."
+    },
+    {
+      "query": "Sweden Visa Policy as Migration Channel; exact2011report filename",
+      "checked_at": "2026-10-27",
+      "outcome": "Recovered archived original PDF via EC catalogue and Wayback; checked all41pages text and PDF attachments; statistical Appendix1 absent."
+    },
+    {
+      "query": "EMN Sweden publications and national studies catalogue",
+      "checked_at": "2026-10-27",
+      "outcome": "Read current catalogue and documented older-than-five-year request route without sending a request."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "citizenship": "RUS",
+      "visa_scope": "Schengen C (short-stay)",
+      "metrics_missing": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "status": "not_verified_not_zero"
+    }
+  ],
+  "verification": {
+    "shared_manifests_edited": false,
+    "prior_raw_files_modified": false,
+    "refusals_inferred_by_subtraction": false,
+    "requests_sent": false,
+    "eligible_count": 0,
+    "context_count": 0
+  },
+  "status": "No new RUS C values; national EMN2011 PDF recovered and checked, but statistical Appendix1 is absent from recovered PDF.",
+  "next_action": "Recover separate Appendix1 of final5Sep2011 EMN Sweden national study (possibly spreadsheet), or separately authorise an archive/statistics request to Migrationsverket/EMN Sweden.",
+  "research_note": "docs/research/eu_round2_sweden.md"
+}

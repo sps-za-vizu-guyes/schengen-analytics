@@ -1,0 +1,113 @@
+{
+  "schema_version": 2,
+  "verified_at": "2026-10-27T10:12:27+00:00",
+  "original_registry_entries": 75,
+  "original_registry_availability": {
+    "downloaded": 66,
+    "available_manual_snapshot": 2,
+    "content_available_manual": 2,
+    "http_error": 3,
+    "available_manual_file": 2
+  },
+  "manifests": {
+    "manifest": {
+      "downloaded": 66,
+      "available_manual_snapshot": 2,
+      "content_available_manual": 2,
+      "http_error": 3,
+      "available_manual_file": 2
+    },
+    "eu_archive_manifest": {
+      "downloaded": 31
+    },
+    "es_exports_manifest": {
+      "downloaded": 1
+    },
+    "manual_sources_manifest": {
+      "available_manual": 15
+    },
+    "additional_sources_manifest": {
+      "available_manual_file": 1,
+      "downloaded": 17
+    }
+  },
+  "available_local_source_files": 129,
+  "distinct_source_contents_by_sha256": 126,
+  "duplicate_local_source_files": 3,
+  "automatically_downloaded_local_files": 114,
+  "manually_supplied_local_files": 15,
+  "distinct_content_formats": {
+    "html": 35,
+    "xlsx": 44,
+    "pdf": 39,
+    "json": 5,
+    "xlsm": 2,
+    "xls": 1
+  },
+  "available_local_source_bytes": 138271763,
+  "failed_source_ids": [
+    "FR-02",
+    "LT-01",
+    "LI-01"
+  ],
+  "all_local_file_sizes_and_sha256_verified": true,
+  "limited_content_checks_performed": true,
+  "normalized_dataset_created": true,
+  "normalized_datasets": [
+    {
+      "csv_file": "data/processed/eu/belgium_ru_2016_2025.csv",
+      "metadata_file": "data/processed/eu/belgium_ru_2016_2025.metadata.json",
+      "issuer_country": "BE",
+      "citizenship": "RUS",
+      "years": [
+        2016,
+        2025
+      ],
+      "metrics": [
+        "applications",
+        "positive_decisions",
+        "negative_decisions"
+      ],
+      "observations": 30,
+      "csv_sha256": "f19179fd0965c261d03c665d2db5e0264e3a0d65bf187510eaf4334914b231f8",
+      "verified_at": "2026-10-27T10:32:46+00:00"
+    },
+    {
+      "csv_file": "data/processed/eu/spain_ru_uniform_ltv_2009_2025.csv",
+      "metadata_file": "data/processed/eu/spain_ru_uniform_ltv_2009_2025.metadata.json",
+      "issuer_country": "ES",
+      "citizenship": "RUS",
+      "years": [
+        2009,
+        2025
+      ],
+      "visa_categories": [
+        "uniform_C",
+        "LTV"
+      ],
+      "metric": "visas_issued",
+      "rows": 34,
+      "observed_values": 32,
+      "missing_rows": 2,
+      "full_requested_category_coverage": false,
+      "csv_sha256": "77e43850b4049c2e034a165f6d4f21592777d36141815f41e438e365d20d28ee",
+      "verified_at": "2026-10-27T10:44:36+00:00"
+    }
+  ],
+  "all_sources_analysis": {
+    "source_registry_entries": 140,
+    "available_local_source_files": 129,
+    "distinct_available_contents": 126,
+    "countries_reviewed": 29,
+    "countries_with_target_RUS_observations": 14,
+    "published_numeric_observations": 751,
+    "context_observations": 41,
+    "report": "docs/research/eu_sources_audit_2009_2025.md",
+    "source_audit_csv": "data/processed/eu/all_sources_audit.csv",
+    "observations_csv": "data/processed/eu/all_verified_observations.csv",
+    "country_coverage_csv": "data/processed/eu/country_coverage_2009_2025.csv",
+    "metadata_file": "data/processed/eu/all_sources_analysis.metadata.json",
+    "analysed_at": "2026-10-27T11:19:11+00:00",
+    "observations_must_not_be_summed_without_filtering": true
+  }
+}

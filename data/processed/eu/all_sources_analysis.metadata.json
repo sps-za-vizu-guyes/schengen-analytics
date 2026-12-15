@@ -1,0 +1,619 @@
+{
+  "analysed_at": "2026-10-27T11:19:11+00:00",
+  "source_registry_entries": 140,
+  "available_local_source_files": 129,
+  "distinct_available_contents": 126,
+  "unavailable_source_ids": [
+    "FR-02",
+    "LT-01",
+    "LI-01"
+  ],
+  "all_source_bytes_and_sha256_match_registry": true,
+  "sources_by_status": {
+    "catalog_only": 30,
+    "geographic_only": 34,
+    "context_only": 22,
+    "usable_citizenship_data": 24,
+    "partial_citizenship_data": 12,
+    "unavailable_http_error": 3,
+    "app_shell_only": 2,
+    "wrong_metric_scope": 8,
+    "scope_unconfirmed": 5
+  },
+  "observations": 751,
+  "observations_by_country": {
+    "AT": 468,
+    "BE": 30,
+    "CH": 15,
+    "CZ": 70,
+    "DE": 1,
+    "DK": 8,
+    "ES": 65,
+    "FI": 1,
+    "FR": 25,
+    "LT": 3,
+    "LU": 1,
+    "NL": 8,
+    "NO": 24,
+    "PL": 8,
+    "SK": 24
+  },
+  "observations_by_coverage_bucket": {
+    "restricted_geography": 545,
+    "national_full_year": 132,
+    "national_subcategory": 13,
+    "border_only": 1,
+    "context_only": 41,
+    "national_partial_period": 19
+  },
+  "countries_with_target_RUS_observations": [
+    "AT",
+    "BE",
+    "CH",
+    "CZ",
+    "DE",
+    "DK",
+    "ES",
+    "FI",
+    "FR",
+    "LT",
+    "NL",
+    "NO",
+    "PL",
+    "SK"
+  ],
+  "country_status_counts": {
+    "restricted_target_data_only": 3,
+    "national_full_year_values_available": 9,
+    "no_target_RUS_values_confirmed_in_local_sources": 14,
+    "national_full_year_approximate_or_unstated_only": 1,
+    "RUS_context_only": 1,
+    "national_partial_period_only": 1
+  },
+  "machine_checks": {
+    "workbook_cells": 135,
+    "legacy_XLS": 1,
+    "PDF_page_locators": 596,
+    "HTML_observations": 19
+  },
+  "PDF_observations_without_machine_literal_match": [
+    {
+      "source_id": "FR-01",
+      "page": 3,
+      "value": 169061,
+      "locator": "Figure4, paragraph below chart, right column, last sentence"
+    },
+    {
+      "source_id": "FR-01",
+      "page": 3,
+      "value": 6,
+      "locator": "Figure4 pie chart label Russe6%"
+    }
+  ],
+  "austria_independent_verification": {
+    "source_file": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/AT/AT-02.pdf",
+    "source_sha256": "33218536f174fdda5eb457686558aa567c23a259971f929ac3236bff8fc895ae",
+    "audit_input_file": "/private/tmp/eu_audit_group_a.json",
+    "audit_input_sha256": "345799515106f138c731989c3b9244df145ef586e4ab2487e3f0a440f427bbc0",
+    "verification_method": "Independent pdfplumber.extract_tables default line-based extraction on physical pages 6–8; independent 10-column post/period/metric mapping. No code from agent A used.",
+    "verification_coverage": "Complete comparison of all 468 AT observations; no national totals computed.",
+    "physical_pages": [
+      6,
+      7,
+      8
+    ],
+    "data_rows_by_page": {
+      "6": 16,
+      "7": 18,
+      "8": 18
+    },
+    "posts_in_pdf": 52,
+    "source_cell_count": 468,
+    "observations_checked": 468,
+    "fully_matched_observations": 468,
+    "numeric_and_period_mismatches": 0,
+    "value_original_matches": 468,
+    "explicit_zero_source_cells": 185,
+    "explicit_zero_matches": 185,
+    "missing_observations": [],
+    "mismatches": [],
+    "table_parse_errors": [],
+    "matched_by_metric": {
+      "applications": 156,
+      "visas_issued": 156,
+      "refusals": 156
+    },
+    "matched_by_page": {
+      "6": 144,
+      "7": 162,
+      "8": 162
+    },
+    "periods_verified": [
+      {
+        "year": 2022,
+        "period_start": "2022-02-24",
+        "period_end": "2022-12-31",
+        "full_year": false
+      },
+      {
+        "year": 2023,
+        "period_start": "2023-01-01",
+        "period_end": "2023-12-31",
+        "full_year": true
+      },
+      {
+        "year": 2024,
+        "period_start": "2024-01-01",
+        "period_end": "2024-03-20",
+        "full_year": false
+      }
+    ],
+    "source_column_labels_verified": [
+      "Anträge",
+      "Erteilt",
+      "Versagt"
+    ],
+    "RF_citizenship_context_p3_verified": true,
+    "only_posts_with_applications_context_p3_verified": true,
+    "not_checked": [
+      "application_country ISO mappings are not printed in the attachment and were not independently verified",
+      "No national aggregation; no inferred refusals or visa-application cohort matching"
+    ],
+    "result": "pass"
+  },
+  "cross_source_version_groups": [
+    {
+      "key": [
+        "SK",
+        2024,
+        "2024-01-01",
+        "2024-12-31",
+        "C_uniform_as_defined_by_source",
+        "applications",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "SK-02",
+        "SK-03"
+      ],
+      "values": [
+        567,
+        567
+      ]
+    },
+    {
+      "key": [
+        "SK",
+        2024,
+        "2024-01-01",
+        "2024-12-31",
+        "C_uniform_as_defined_by_source",
+        "visas_issued",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "SK-02",
+        "SK-03"
+      ],
+      "values": [
+        513,
+        513
+      ]
+    },
+    {
+      "key": [
+        "SK",
+        2023,
+        "2023-01-01",
+        "2023-12-31",
+        "C_uniform_as_defined_by_source",
+        "applications",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "SK-03",
+        "SK-yearbook-2023"
+      ],
+      "values": [
+        697,
+        697
+      ]
+    },
+    {
+      "key": [
+        "SK",
+        2023,
+        "2023-01-01",
+        "2023-12-31",
+        "C_uniform_as_defined_by_source",
+        "visas_issued",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "SK-03",
+        "SK-yearbook-2023"
+      ],
+      "values": [
+        666,
+        666
+      ]
+    },
+    {
+      "key": [
+        "SK",
+        2021,
+        "2021-01-01",
+        "2021-12-31",
+        "C_uniform_and_LTV_unsplit",
+        "applications",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "SK-04",
+        "SK-yearbook-2021"
+      ],
+      "values": [
+        1106,
+        1106
+      ]
+    },
+    {
+      "key": [
+        "SK",
+        2021,
+        "2021-01-01",
+        "2021-12-31",
+        "C_uniform_and_LTV_unsplit",
+        "visas_issued",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "SK-04",
+        "SK-yearbook-2021"
+      ],
+      "values": [
+        1081,
+        1081
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2014,
+        "2014-01-01",
+        "2014-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        312375,
+        312375
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2015,
+        "2015-01-01",
+        "2015-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        181621,
+        181621
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2016,
+        "2016-01-01",
+        "2016-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        174116,
+        174116
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2017,
+        "2017-01-01",
+        "2017-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        263018,
+        263018
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2018,
+        "2018-01-01",
+        "2018-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        373051,
+        373051
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2019,
+        "2019-01-01",
+        "2019-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        487123,
+        487123
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2020,
+        "2020-01-01",
+        "2020-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        78827,
+        78827
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2021,
+        "2021-01-01",
+        "2021-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        12504,
+        12504
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2022,
+        "2022-01-01",
+        "2022-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        68746,
+        68746
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2023,
+        "2023-01-01",
+        "2023-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "overlapping_source_versions_same_value",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        116401,
+        116401
+      ]
+    },
+    {
+      "key": [
+        "FR",
+        2024,
+        "2024-01-01",
+        "2024-12-31",
+        "all_types_not_short_stay",
+        "visas_issued_all_types_context",
+        "citizenship_all_published_posts",
+        null,
+        null,
+        null
+      ],
+      "status": "cross_source_or_version_value_conflict",
+      "sources": [
+        "MANUAL-FR-2024-tables",
+        "MANUAL-FR-2025-tables"
+      ],
+      "values": [
+        141458,
+        141448
+      ]
+    }
+  ],
+  "scope_notes_ru": [
+    "Только локально собранные источники; отсутствие нужной таблицы не означает отсутствие данных у ведомства.",
+    "Наблюдения не являются готовой суммой: встречаются месяцы, полугодия, учреждения, цели, родительские итоги, версии и контекст всех типов виз.",
+    "Данные Еврокомиссии о месте консульства и все-гражданские пограничные показатели в российский набор наблюдений не включены.",
+    "Числа с контекстным/ограниченным охватом и неопределённой точностью сохранены с отдельными полями; пропуски не нули.",
+    "Латвийский внешний график не получен из-за ошибок HTTP2/TLS; наличие/отсутствие РФ в его пикселях не установлено."
+  ],
+  "prior_country_csvs_preserved": [
+    "data/processed/eu/belgium_ru_2016_2025.csv",
+    "data/processed/eu/spain_ru_uniform_ltv_2009_2025.csv"
+  ],
+  "metric_family_is_a_navigation_label_not_harmonized_measure": true,
+  "cross_source_version_detection_is_dimension_based_not_exhaustive": true,
+  "additional_visual_verification": [
+    {
+      "source_id": "FR-01",
+      "source_page": 3,
+      "confirmed_values": [
+        169061,
+        6
+      ],
+      "method": "Rendered original PDF page with pypdfium2; independently inspected nationality figure4 and the adjacent paragraph"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/processed/eu/all_sources_audit.csv",
+      "rows": 140,
+      "columns": 25,
+      "sha256": "ed33a148f0eb233437cbfc5716375bd26241ae8f00058c1bbe8efa0cf079edba"
+    },
+    {
+      "path": "data/processed/eu/all_verified_observations.csv",
+      "rows": 751,
+      "columns": 37,
+      "sha256": "fc8a2708e32ebb328ede50a26d1c41f8c3b2000ccca8d244dbf9b5bd67659a74"
+    },
+    {
+      "path": "data/processed/eu/country_coverage_2009_2025.csv",
+      "rows": 29,
+      "columns": 19,
+      "sha256": "5642bdbb37627b3f84e7d784a7d5a7ebbe49a1ea12f252f7eeca18c610580a71"
+    }
+  ],
+  "csv_encoding": "UTF-8 with BOM",
+  "csv_delimiter": ",",
+  "source_paths_relative_to": "repository root",
+  "no_new_missing_values_or_zeros_imputed": true,
+  "warning": "Published observations overlap by scope, period, consulate, purpose, category and source version. metric_family is a navigation label, not permission to aggregate.",
+  "final_verification": {
+    "verified_at": "2026-10-27T11:28:03+00:00",
+    "all140_source_entries_unique_and_covered": true,
+    "all_source_file_sizes_and_sha256_unchanged": true,
+    "all3_CSVs_round_trip_match_verified_payload": true,
+    "country_rows": 29,
+    "numeric_observations": 751,
+    "target_or_restricted_country_count": 14,
+    "austria468_values_independently_match": true,
+    "all_report_links_valid": true,
+    "prior_Belgium_and_Spain_CSVs_unchanged": true,
+    "independent_review": "Three NL application-country subset issuance rows corrected to metric_family=visas_issued; no other material integration issues found"
+  }
+}

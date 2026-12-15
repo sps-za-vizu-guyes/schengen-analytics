@@ -1,0 +1,351 @@
+{
+  "country": "IS",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "round": 2,
+  "status": "No new admissible citizenship RUS × short-stay observations in bounded round-2 checks. This is not a finding that underlying registers lack such records.",
+  "sources": [
+    {
+      "url": "https://www.althingi.is/altext/erindi/156/156-1432.pdf",
+      "path": "data/eu_data/IS/round2/IS-parliament-questions-2025.web-extract.txt",
+      "sha256": "860e9bf27ee1851b149554b56aff4882df2559fd753c29f34267afa69d55e95f",
+      "title": "Questions and answers regarding bill on visas, Parliament156/431",
+      "locator": "PDF p1, questions2,3,10,12",
+      "scope": "New ministerial/parliamentary supporting appendix gives total2024 applications and2025 forecast, no nationality table. Forecast not observed2025 outcomes.",
+      "primary_source": true,
+      "representation": "exact web.run text excerpt; PDF download blocked also after require_escalated retry",
+      "admitted": false
+    },
+    {
+      "url": "https://www.althingi.is/altext/pdf/153/fylgiskjol/s1323-f_I.pdf",
+      "path": "data/eu_data/IS/round2/IS-MFA-report-2022.web-extract.txt",
+      "sha256": "c1ad0c5150296be43909445ec297ed86ec5fcb65fef2a31bbf06baf94e6c8a61",
+      "title": "MFA report on foreign and international affairs2022, March2023",
+      "locator": "PDF pp99–101/printed98–100; C-issued table printed98; Russia narrative printed99",
+      "scope": "New MFA statistical appendix separates C but uses embassy/location. Moscow2019–2022=2505,436,153,180 is not citizenship RUS. Narrative says processing from Russia decreased; does not establish a zero or exact citizenship count.",
+      "primary_source": true,
+      "representation": "exact web.run text excerpt; original PDF curlHTTP403",
+      "admitted": false
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "rejected_candidates": [
+    {
+      "source_url": "https://www.althingi.is/altext/pdf/153/fylgiskjol/s1323-f_I.pdf",
+      "source_file": "data/eu_data/IS/round2/IS-MFA-report-2022.web-extract.txt",
+      "source_sha256": "c1ad0c5150296be43909445ec297ed86ec5fcb65fef2a31bbf06baf94e6c8a61",
+      "locator": "PDF p99/printed98, C-issued table",
+      "candidate": "Moscow C-issued2019=2505;2020=436;2021=153;2022=180",
+      "reason": "Explicitly table of embassies, not nationality. Not admitted even though C is explicit."
+    },
+    {
+      "source_url": "https://www.althingi.is/altext/erindi/156/156-1432.pdf",
+      "source_file": "data/eu_data/IS/round2/IS-parliament-questions-2025.web-extract.txt",
+      "source_sha256": "860e9bf27ee1851b149554b56aff4882df2559fd753c29f34267afa69d55e95f",
+      "locator": "Q2",
+      "candidate": "About35,000 applications2024;2025 estimate60,000",
+      "reason": "All nationalities;2025 is projected. No RUS component inferred."
+    },
+    {
+      "source_url": "https://www.althingi.is/altext/156/s/0588.html",
+      "locator": "§2",
+      "reason": "Shares from China/India/US/UK concern application locations/residence and total demand; no Russia citizenship count. Detailed modern successor0079 was already checked in prior expansion and not duplicated."
+    },
+    {
+      "source_url": "https://www.stjornarradid.is/frettir/grein/2022-02-27-Aframhaldandi-samstoduadgerdir-/",
+      "reason": "Changes visa facilitation rules for Russian citizens; policy text supplies no realised count. Not converted to zero."
+    }
+  ],
+  "checked_searches": [
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.althingi.is \"vegabréfsáritanir\" \"Rúss\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "vegabréfsáritanir Rússlandi fjöldi",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vegabréfsáritanir\" \"rússneskra ríkisborgara\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vegabréfsáritanir\" \"ríkisfang\" \"Rússland\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vegabréfsáritanir\" \"upplýsingabeiðni\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vegabréfsáritanir\" \"upplýsingalög\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"áritanir\" \"Rússland\" \"fyrirspurn\" site.althingi.is",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vegabréfsáritanir\" \"fjöldi\" \"Rússland\" site.althingi.is -2026 -0079 -0588",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vegabréfsáritanir\" site.gogn.is",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2009,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2010,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2011,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2012,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2013,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2014,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2015,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2016,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2017,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2018,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2019,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2020,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2021,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2022,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2023,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2024,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    },
+    {
+      "country": "IS",
+      "citizenship": "RUS",
+      "year": 2025,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new RUS count in fresh parliamentary supporting statistics/FOI-text checks. Embassy values are geographical, restrictions do not imply zero."
+    }
+  ],
+  "concrete_next_paths": [
+    {
+      "path": "MFA visa department and historical Directorate of Immigration N-VIS aggregate extracts",
+      "basis_url": "https://www.althingi.is/altext/pdf/153/fylgiskjol/s1323-f_I.pdf",
+      "action_needed": "Request citizenship RUS rather than Moscow; distinguish Iceland-issued decisions from represented Iceland decisions; calendar year, C/LTV/A/D and initial/appeal outcomes separately. No request sent."
+    },
+    {
+      "path": "Parliament156/431 supporting submissions and ministry response appendix156-1432",
+      "basis_url": "https://www.althingi.is/altext/erindi/156/156-1432.pdf",
+      "action_needed": "Ask for source statistical annex behind totals broken down by nationality; public one-page Q&A has no such breakdown."
+    }
+  ],
+  "handling_rules": [
+    "No zero assigned from a missing row or policy restriction.",
+    "Consular location and residence are not citizenship.",
+    "Refusals not calculated by subtracting issued visas from applications.",
+    "D visas, residence permits and border refusals do not replace C outcomes."
+  ],
+  "letters_sent": false,
+  "download_failures": [
+    {
+      "url": "https://www.althingi.is/altext/erindi/156/156-1432.pdf",
+      "status": "curlHTTP403 also after require_escalated retry; text fetched via web.run"
+    },
+    {
+      "url": "https://www.althingi.is/altext/pdf/153/fylgiskjol/s1323-f_I.pdf",
+      "status": "curlHTTP403; text fetched via web.run"
+    }
+  ]
+}

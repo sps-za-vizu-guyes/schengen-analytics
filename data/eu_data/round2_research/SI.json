@@ -1,0 +1,534 @@
+{
+  "country": "SI",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "round": 2,
+  "status": "No new admissible citizenship RUS × short-stay observations in bounded round-2 checks. This is not a finding that underlying registers lack such records.",
+  "sources": [
+    {
+      "url": "https://podatki.gov.si/api/3/action/package_search?q=vizum&rows=100",
+      "path": "data/eu_data/SI/round2/SI-OPSI-api-vizum.json",
+      "sha256": "f39475b5038b885244a4a799692d3ae41cef5853d0bcf34396c262d3c4beaa78",
+      "title": "OPSI CKAN API keyword searchvizum",
+      "locator": "JSON result.results[0],name=evidenca-o-vizumih; dostopnost_zbirke,isopen,resources[0]",
+      "scope": "New API route exposes record metadata, not data: accessRights=public describes record access; dostopnost_zbirke says data wholly/mostly not publicly accessible, isopen=false,bulk_download=false, sole resource is documentation HTML with datastore_active=false. No hidden table found.",
+      "primary_source": true,
+      "representation": "original downloaded bytes",
+      "admitted": false
+    },
+    {
+      "url": "https://www.gov.si/zbirke/katalogi-informacij-javnega-znacaja/?org=3745",
+      "path": "data/eu_data/SI/round2/SI-MZEZ-public-information-catalog.html",
+      "sha256": "aa218c7e8e0e19d90fc99ed72045e8b73d893265fe64b9ab1f19ab32b5a983f6",
+      "title": "MZEZ official public-information catalogue",
+      "locator": "Kontaktni podatki uradne osebe...; Informatizirane zbirke...; Dostop...",
+      "scope": "Confirms public-information contact and links ministry databases to OPSI. Provides a concrete request route, not statistical data.",
+      "primary_source": true,
+      "representation": "original downloaded bytes",
+      "admitted": false
+    },
+    {
+      "url": "https://www.gov.si/assets/ministrstva/MZEZ/Dokumenti/javne-objave/letna-porocila/PorociloMZZ_2017.pdf",
+      "path": "data/eu_data/SI/round2/SI-MZZ-report-2017.pdf",
+      "sha256": "316effa293689ab61faa17da575e7b564ce3752ef17473212d7fbd6a4acb676a",
+      "title": "Slovenia MFA Annual Report2017",
+      "locator": "PDF/printed p101; paragraph Slovenskih konzuli...; p100VizisNG",
+      "scope": "New selected report explicitly separates C-issued30,457 and D-issued954 for all citizenships. It describes national Vizis/VizisNG system, without a Russian count in visa passages.",
+      "primary_source": true,
+      "representation": "original downloaded bytes",
+      "admitted": false
+    },
+    {
+      "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-zunanje-in-evropske-zadeve/o-ministrstvu/",
+      "path": "data/eu_data/SI/expansion/mzez_report_archive.html",
+      "sha256": "bc559a8185ae3b9d4811f678a60d0d18fcd7a53d0e6c5f23ae1b1282d892b702",
+      "title": "MZEZ annual-publication directory",
+      "locator": "Letna poročila;2017 link; Katalog informacij javnega značaja link",
+      "scope": "Official chain for selected2017 PDF and public-information catalogue; repeated directory lookup only, no claim remaining annual PDFs read.",
+      "primary_source": true,
+      "representation": "Existing identical original raw reused; redundant new download removed",
+      "admitted": false
+    },
+    {
+      "url": "https://n1info.si/novice/slovenija/slovenija-rusom-izdaja-vse-manj-vizumov/",
+      "path": "data/eu_data/SI/round2/SI-STA-N1-2025-secondary.web-extract.txt",
+      "sha256": "7abaf1a530df1356b889b9abb2233aad3626dee92e649426d87f1c6c7f226dd2",
+      "title": "STA report republished by N1,13 November2025",
+      "locator": "Article main body, source attribution toMZEZ",
+      "scope": "Secondary trail expressly names Russian citizens but does not link original MZEZ table/answer or separate C/D. Excluded from observations and contextual_observations.",
+      "primary_source": false,
+      "representation": "exact web.run text excerpt; secondary lead only",
+      "admitted": false
+    },
+    {
+      "url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf",
+      "download_url": "https://web.archive.org/web/20190923135131id_/https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf",
+      "path": "data/eu_data/SI/round2/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf.partial",
+      "sha256": "2271f8edeab998340e462e8fe704d49238d52aa74629a41c8cfcbc04206b92bc",
+      "title": "SI national EMN2011 Visa Policy as Migration Channel report, archived truncated response",
+      "locator": "Archived capture2019-09-23; first1048576bytes only; EOF absent",
+      "scope": "Original official report located via archived2014 EC catalogue. Archived payload is truncated by length and cannot be treated as a complete or successfully text-inspected PDF. No figures extracted from this partial file.",
+      "primary_source": true,
+      "representation": "Incomplete archived official PDF bytes, not an intact PDF",
+      "admitted": false,
+      "bytes_complete": false
+    },
+    {
+      "url": "https://web.archive.org/cdx/search/cdx?url=https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf&output=json&collapse=digest",
+      "path": "data/eu_data/SI/round2/SI-EMN-national-2011-cdx.json",
+      "sha256": "07cb467423f8369758b17a059ca00dbafd42e445e354d27428c7cf824030d38a",
+      "title": "Wayback CDX inventory of exact official EMN report URL",
+      "locator": "JSON recordtimestamp20190923,mimetypeapplication/pdf,status200",
+      "scope": "Capture inventory; not report contents.200 status does not establish PDF completeness.",
+      "primary_source": false,
+      "representation": "Original CDX API JSON",
+      "admitted": false
+    },
+    {
+      "url": "https://emnslovenia.si/wp-json/wp/v2/search?search=visa&per_page=100",
+      "path": "data/eu_data/SI/round2/SI-EMN-api-search-visa.json",
+      "sha256": "c49b7d98b42a7182832308f542d8582475549f1c11a8fdc31d8110fc8fdbd21b",
+      "title": "EMNSlovenia WordPress API search-visa",
+      "locator": "Returnedsearch/mediaitems; boundedkeywordquery",
+      "scope": "New public API archive-recovery attempt. No2011VisaPolicyasMigrationChannel national report in returneditems; newer2019liberalisation study not substituted.",
+      "primary_source": true,
+      "representation": "OriginalAPIJSON",
+      "admitted": false
+    },
+    {
+      "url": "https://emnslovenia.si/wp-json/wp/v2/search?search=vizum&per_page=100",
+      "path": "data/eu_data/SI/round2/SI-EMN-api-search-vizum.json",
+      "sha256": "4e3a0c8794cdaea8102e843f9463a1ff8af8e3ba1aa6ecfa3ccf5f9fc6989580",
+      "title": "EMNSlovenia WordPress API search-vizum",
+      "locator": "Returnedsearch/mediaitems; boundedkeywordquery",
+      "scope": "New public API archive-recovery attempt. No2011VisaPolicyasMigrationChannel national report in returneditems; newer2019liberalisation study not substituted.",
+      "primary_source": true,
+      "representation": "OriginalAPIJSON",
+      "admitted": false
+    },
+    {
+      "url": "https://emnslovenia.si/wp-json/wp/v2/media?search=visa&per_page=100",
+      "path": "data/eu_data/SI/round2/SI-EMN-api-media-visa.json",
+      "sha256": "26b6904e481ac6065a61c4b38b2c605d783a2709f784f0591e89aa65ef3c8b6e",
+      "title": "EMNSlovenia WordPress API media-visa",
+      "locator": "Returnedsearch/mediaitems; boundedkeywordquery",
+      "scope": "New public API archive-recovery attempt. No2011VisaPolicyasMigrationChannel national report in returneditems; newer2019liberalisation study not substituted.",
+      "primary_source": true,
+      "representation": "OriginalAPIJSON",
+      "admitted": false
+    },
+    {
+      "url": "https://emnslovenia.si/wp-json/wp/v2/media?search=2011&per_page=100",
+      "path": "data/eu_data/SI/round2/SI-EMN-api-media-2011.json",
+      "sha256": "a7eb5e037e2de51e8c4a8f2b5bf5d9aa58c8d5d33f5066ba8fcf26da9528b3b2",
+      "title": "EMNSlovenia WordPress API media-2011",
+      "locator": "Returnedsearch/mediaitems; boundedkeywordquery",
+      "scope": "New public API archive-recovery attempt. No2011VisaPolicyasMigrationChannel national report in returneditems; newer2019liberalisation study not substituted.",
+      "primary_source": true,
+      "representation": "OriginalAPIJSON",
+      "admitted": false
+    },
+    {
+      "url": "https://web.archive.org/web/20190923135131id_/https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf",
+      "path": "data/eu_data/SI/round2/SI-EMN-national-2011-archive.headers.txt",
+      "sha256": "9d4ea22a1a828e672e273785efe34c5ec74e5feb02b1b12145d57fe638b29bd8",
+      "title": "Headers of truncated Slovenian national EMN report archive capture",
+      "locator": "Content-Length1048576; Warning299 contenttruncatedbylength; x-archive-orig-x-crawler-content-length",
+      "scope": "Documents archive incompleteness. Not numerical visa evidence.",
+      "primary_source": false,
+      "representation": "Original HTTP HEAD response headers",
+      "admitted": false
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "rejected_candidates": [
+    {
+      "source_url": "https://n1info.si/novice/slovenija/slovenija-rusom-izdaja-vse-manj-vizumov/",
+      "source_file": "data/eu_data/SI/round2/SI-STA-N1-2025-secondary.web-extract.txt",
+      "source_sha256": "7abaf1a530df1356b889b9abb2233aad3626dee92e649426d87f1c6c7f226dd2",
+      "locator": "Article body2017,2019,2023andJan–Oct2025",
+      "candidate": "2017:12298;2019:11435;2023:2890;Jan–Oct2025:2932, visas issued to Russian citizens according toMZEZ as reported bySTA/N1",
+      "reason": "Citizenship explicit in the secondary report, but underlying issuing-authority answer/table not recovered and visa types not separated. No observations/contextual observations admitted.2024 not inferred by subtracting62."
+    },
+    {
+      "source_url": "https://www.gov.si/assets/ministrstva/MZEZ/Dokumenti/javne-objave/letna-porocila/PorociloMZZ_2017.pdf",
+      "source_file": "data/eu_data/SI/round2/SI-MZZ-report-2017.pdf",
+      "source_sha256": "316effa293689ab61faa17da575e7b564ce3752ef17473212d7fbd6a4acb676a",
+      "locator": "p101",
+      "candidate": "C30457;D954, all citizenships2017",
+      "reason": "Visa type explicit, citizenship absent; total cannot be assigned toRUS."
+    },
+    {
+      "source_url": "https://podatki.gov.si/api/3/action/package_search?q=vizum&rows=100",
+      "source_file": "data/eu_data/SI/round2/SI-OPSI-api-vizum.json",
+      "source_sha256": "f39475b5038b885244a4a799692d3ae41cef5853d0bcf34396c262d3c4beaa78",
+      "locator": "result.results[0].resources[0]",
+      "reason": "Publicly readable metadata has only documentation resource and no active datastore. No statistical API data exposed by this record."
+    },
+    {
+      "source_url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf",
+      "download_url": "https://web.archive.org/web/20190923135131id_/https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf",
+      "source_file": "data/eu_data/SI/round2/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf.partial",
+      "reason": "Incomplete archived PDF (1MiB), noEOF. pypdf/pdfminer cannot parse intact file; attempted recovery does not restore valid readable text. Original report contents not declared checked."
+    }
+  ],
+  "checked_searches": [
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.ip-rs.si \"vizum\" \"statistični\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.podatki.gov.si \"vizum\" \"državljanstvo\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vizumov\" \"ruskih državljanov\" \"2022\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vizumov\" \"Ruska federacija\" \"število\" ministrstvo",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vizumov\" \"12.298\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vizumov\" \"2.932\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vizumov\" \"11.435\" site.gov.si",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vizumov\" \"ruskih\" site.dz-rs.si",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vizumi\" \"statistika\" site.ip-rs.si",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Rusom\" \"vizumov\" site.gov.si",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"vizumi\" site.pxweb.stat.si",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "official CKAN API via curl",
+      "query": "https://podatki.gov.si/api/3/action/package_search?q=vizum&rows=100",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run / archived EC catalogue / Wayback CDX",
+      "query": "\"SI\" \"Visa Policy as Migration Channel\" national report",
+      "outcome": "Exact national report located; archive copy truncated. GR accessible indexed text separately checked; SI contents remain unverified."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run / archived EC catalogue / Wayback CDX",
+      "query": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf",
+      "outcome": "Exact national report located; archive copy truncated. GR accessible indexed text separately checked; SI contents remain unverified."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run / archived EC catalogue / Wayback CDX",
+      "query": "http://ec.europa.eu/dgs/home-affairs/what-we-do/networks/european_migration_network/reports/studies/results/visa-policy/index_en.htm",
+      "outcome": "Exact national report located; archive copy truncated. GR accessible indexed text separately checked; SI contents remain unverified."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "OfficialEMNSloveniaWordPressAPI",
+      "query": "https://emnslovenia.si/wp-json/wp/v2/search?search=visa&per_page=100",
+      "outcome": "No desired2011nationalreport in returnedboundedqueryitems."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "OfficialEMNSloveniaWordPressAPI",
+      "query": "https://emnslovenia.si/wp-json/wp/v2/search?search=vizum&per_page=100",
+      "outcome": "No desired2011nationalreport in returnedboundedqueryitems."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "OfficialEMNSloveniaWordPressAPI",
+      "query": "https://emnslovenia.si/wp-json/wp/v2/media?search=visa&per_page=100",
+      "outcome": "No desired2011nationalreport in returnedboundedqueryitems."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "OfficialEMNSloveniaWordPressAPI",
+      "query": "https://emnslovenia.si/wp-json/wp/v2/media?search=2011&per_page=100",
+      "outcome": "No desired2011nationalreport in returnedboundedqueryitems."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2009,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2010,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2011,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2012,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2013,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2014,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2015,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2016,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2017,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2018,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2019,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2020,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2021,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2022,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2023,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2024,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    },
+    {
+      "country": "SI",
+      "citizenship": "RUS",
+      "year": 2025,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary RUS×short-stay count in fresh OPSI API/FOI-catalogue/selected2017-report checks. New STA trail requires original ministry response and type definitions."
+    }
+  ],
+  "concrete_next_paths": [
+    {
+      "path": "MZEZ official public-information officer and Vizis/VizisNG aggregate reports",
+      "basis_url": "https://www.gov.si/zbirke/katalogi-informacij-javnega-znacaja/?org=3745",
+      "action_needed": "Seek original MZEZ10-year citizenship table supplied toSTA for13Nov2025 story, then verify C/D/LTV and outcomes/calendar-year coverage. No request sent."
+    },
+    {
+      "path": "OPSI recorde073288c-948f-4ce0-b8c6-abfab89499fd",
+      "basis_url": "https://podatki.gov.si/api/3/action/package_search?q=vizum&rows=100",
+      "action_needed": "Metadata confirms visa register groups but no downloadable statistical resource. A disclosable aggregate can be requested with citizenshipRUS×type×year×outcome; no API value inferred."
+    },
+    {
+      "path": "Exact SlovenianEMN2011national report source now identified",
+      "basis_url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf",
+      "action_needed": "Recover completePDF corresponding tosi_20120117_visapolicyasmigrationchannel_en_final_en.pdf; 2019archive truncation prevents judging nationality tables. No request sent."
+    }
+  ],
+  "handling_rules": [
+    "No zero assigned from a missing row or policy restriction.",
+    "Consular location and residence are not citizenship.",
+    "Refusals not calculated by subtracting issued visas from applications.",
+    "D visas, residence permits and border refusals do not replace C outcomes."
+  ],
+  "letters_sent": false,
+  "archive_catalogue_provenance": {
+    "url": "https://web.archive.org/web/20140118042140id_/http://ec.europa.eu/dgs/home-affairs/what-we-do/networks/european_migration_network/reports/studies/results/visa-policy/index_en.htm",
+    "path": "data/eu_data/HU/round2/HU-round2-emn-visa-catalog-2014.html",
+    "sha256": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+    "locator": "national reportlinksGRandSI; do not duplicate shared raw"
+  },
+  "download_failures": [
+    {
+      "url": "https://home-affairs.ec.europa.eu/system/files/2020-09/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf",
+      "status": "DirectHTTP403; web inaccessible; archivedcopytruncatedbylength."
+    }
+  ]
+}

@@ -18,5 +18,25 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# macOS
+# Локальные кэши и временные файлы
 .DS_Store
+tmp/
+node_modules/
+data/eu_data/**/*.pdf
+data/eu_data/**/*.xls
+data/eu_data/**/*.xlsx
+data/eu_data/**/*.xlsm
+data/eu_data/**/*.html
+data/eu_data/_responses/
+data/eu_data/**/*.partial
+data/eu_data/**/*.download-empty
+data/eu_data/**/*.headers.txt
+data/eu_data/**/*_headers.txt
+
+# Воспроизводимые промежуточные выгрузки и ZIP-дубли графиков
+data/processed/eu/comprehensive/export_payload.json
+data/processed/eu/comprehensive/ec_consulates.json
+data/processed/eu/comprehensive/ec_border.json
+data/processed/eu/comprehensive/national_context.json
+data/processed/eu/comprehensive/validation.json
+data/processed/eu/**/country_trend_charts_2009_2025.zip

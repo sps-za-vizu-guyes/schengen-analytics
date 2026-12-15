@@ -1,0 +1,253 @@
+{
+  "country": "LI",
+  "checked_at": "2026-10-27",
+  "status": "no_new_eligible_citizenship_short_stay_counts",
+  "sources": [
+    {
+      "source_id": "LI-EXP-visa-representation-policy",
+      "url": "https://www.llv.li/de/privatpersonen/migration-und-integration/einwanderung/visum",
+      "path": null,
+      "sha256": null,
+      "scope": "visa_representation_and_decision_authority",
+      "methodology": "Official page readable via web tool27Oct2026. Under Visumspflicht für die Einreise nach Liechtenstein: applications lodged at Swiss representation at residence location; decisions partlySwissauthorities, partlyAPA. Explicit table lists locations represented by Austria/Hungary/Lithuania instead. No nationality/year/count statistics on page. Direct raw download after network escalation returned403, so no successful HTML raw-file hash is asserted.",
+      "access_status": "web_readable_curl_HTTP403",
+      "source_locator": "heading Visumspflicht für die Einreise nach Liechtenstein; representation exceptions table",
+      "checked_at": "2026-10-27"
+    },
+    {
+      "source_id": "LI-01",
+      "url": "https://www.llv.li/en/national-administration/migration-and-passport-office/visa",
+      "path": "data/eu_data/_responses/LI-01.html",
+      "sha256": "e0490a1f1268e38881064dd234f9a2400079ef008a88a2b68e43f2d1537aeecb",
+      "scope": "unavailable_http_challenge",
+      "methodology": "Older English URL has only saved403challenge; this does not establish zero visas. New German policy URL is separately readable via web tool.",
+      "retrieved_at": "existing_archive"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "gaps_2009_2025": [
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    },
+    {
+      "country": "LI",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "status": "no_new_verified_short_stay_count",
+      "reason": "No destination-specific citizenship series established; Swiss/other representation and divided decision authority require explicit coverage."
+    }
+  ],
+  "checked_searches": [
+    {
+      "kind": "inherited_parent_research_summary",
+      "query": null,
+      "checked_at": "2026-10-27",
+      "outcome": "Parent researcher found new official German Visum URL after older endpoint challenge. Follow-up read full substantive visa section through web tool; curl raw download403."
+    }
+  ],
+  "next_action": "APA plus representing-state/Swiss aggregates: destination Liechtenstein x RUS citizenship x C/LTV x calendar year x outcome, with issuer/decider/representation coverage and historical changes.",
+  "research_note": "docs/research/eu_expansion_liechtenstein.md",
+  "verification": {
+    "eligible_count": 0,
+    "all_saved_source_hashes_verified": true,
+    "missing_not_zero": true,
+    "shared_manifests_edited": false,
+    "raw_files_modified": false,
+    "refusals_inferred_by_subtraction": false
+  }
+}

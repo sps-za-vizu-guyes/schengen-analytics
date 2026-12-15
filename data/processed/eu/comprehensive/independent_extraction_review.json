@@ -1,0 +1,688 @@
+{
+  "review_type": "independent_read_only_source_and_aggregation_review",
+  "reviewed_files": [
+    {
+      "path": "data/processed/eu/comprehensive/ec_consulates.json",
+      "sha256": "48db118eb6346afa201589bac95b142d06d77235def616f600e93e7f618bc252"
+    },
+    {
+      "path": "data/processed/eu/comprehensive/national_context.json",
+      "sha256": "8749ae62b7a426579c6d2c6dee94d96593fd75ebf57aacc797a528e22247d201"
+    }
+  ],
+  "checks": [
+    {
+      "check": "all_observation_source_sha256_match",
+      "passed": true,
+      "details": {
+        "unique_source_files": 41,
+        "failures": []
+      }
+    },
+    {
+      "check": "all_direct_spreadsheet_observations_match_local_cells",
+      "passed": true,
+      "details": {
+        "cells_checked": 13093,
+        "failures": []
+      }
+    },
+    {
+      "check": "ec_consulates_record_ids_unique",
+      "passed": true,
+      "details": 12385
+    },
+    {
+      "check": "ec_consulates_population_dimensions_consistent",
+      "passed": true,
+      "details": {
+        "application_location": 12385
+      }
+    },
+    {
+      "check": "national_context_record_ids_unique",
+      "passed": true,
+      "details": 813
+    },
+    {
+      "check": "national_context_population_dimensions_consistent",
+      "passed": true,
+      "details": {
+        "citizenship": 51,
+        "all_nationalities": 712,
+        "application_location": 47,
+        "ambiguous_population": 3
+      }
+    },
+    {
+      "check": "ec_russia_is_application_geography_only",
+      "passed": true,
+      "details": {
+        "observations": 12385
+      }
+    },
+    {
+      "check": "ec_ratios_remain_source_fractions",
+      "passed": true,
+      "details": {
+        "ratio_observations": 3067,
+        "ratio_count_aggregates": 0
+      }
+    },
+    {
+      "check": "all_derived_ec_totals_preserve_scope_and_missingness",
+      "passed": true,
+      "details": {
+        "aggregates_checked": 5674,
+        "failures": []
+      }
+    },
+    {
+      "check": "bg_ro_2024_national_and_schengen_periods_separate",
+      "passed": true,
+      "details": [
+        [
+          "BG",
+          "national_non_schengen",
+          "2024-01-01",
+          "2024-03-31",
+          false
+        ],
+        [
+          "BG",
+          "schengen",
+          "2024-04-01",
+          "2024-12-31",
+          false
+        ],
+        [
+          "RO",
+          "national_non_schengen",
+          "2024-01-01",
+          "2024-03-31",
+          false
+        ],
+        [
+          "RO",
+          "schengen",
+          "2024-04-01",
+          "2024-12-31",
+          false
+        ]
+      ]
+    },
+    {
+      "check": "published_ec_reconciliation_mismatches_preserved",
+      "passed": true,
+      "details": [
+        {
+          "year": 2013,
+          "check": "detail_sum_against_published_russia_total",
+          "metric_normalized": "applications",
+          "visa_scope": "C_uniform",
+          "published_value": 6995141,
+          "observed_detail_sum": 6995221,
+          "missing_detail_cells": 0,
+          "difference": 80,
+          "status": "source_mismatch",
+          "source_sheet": "Totals by third country ",
+          "source_cell": "B136",
+          "notes_ru": "Контроль суммы известных значений; совпадение не превращает пустые клетки в ноль."
+        },
+        {
+          "year": 2013,
+          "check": "detail_sum_against_published_russia_total",
+          "metric_normalized": "not_issued",
+          "visa_scope": "C_uniform",
+          "published_value": 70434,
+          "observed_detail_sum": 70435,
+          "missing_detail_cells": 0,
+          "difference": 1,
+          "status": "source_mismatch",
+          "source_sheet": "Totals by third country ",
+          "source_cell": "E136",
+          "notes_ru": "Контроль суммы известных значений; совпадение не превращает пустые клетки в ноль."
+        }
+      ]
+    },
+    {
+      "check": "national_context_excluded_from_strict_short_stay_totals",
+      "passed": true,
+      "details": 813
+    },
+    {
+      "check": "fr_circulation_not_relabelled_as_mev",
+      "passed": true,
+      "details": {
+        "circulation_observations": 96
+      }
+    },
+    {
+      "check": "fr_categories_and_totals_marked_non_additive",
+      "passed": true,
+      "details": 708
+    },
+    {
+      "check": "fr_repeated_whole_visa_totals_not_reimported_from_cs_ls",
+      "passed": true,
+      "details": "CS row 17 total is excluded; Général retains the whole short-stay total. LS hierarchical subtotals remain explicitly non-additive."
+    },
+    {
+      "check": "sampled_pdf_russian_citizenship_and_scope",
+      "passed": true,
+      "details": [
+        {
+          "source_file": "data/eu_data/EE/expansion/EE-visa-policy-2011.pdf",
+          "source_page": 34,
+          "checked": "2009/2010 KOKKU totals 74882/90588 issued,75612/91634 applied,717/1009 refused; C is not the same column.",
+          "passed": true
+        },
+        {
+          "source_file": "data/eu_data/yearbook2023.pdf",
+          "source_page": 35,
+          "checked": "Russia citizenship, Schengen2195 vs national446; national context uses446.",
+          "passed": true
+        },
+        {
+          "source_file": "data/eu_data/yearbook2023.pdf",
+          "source_page": 37,
+          "checked": "Simplified transit Russian citizens 2019/2020 FTD16146/1765, FRTD225909/79665; distinct from C.",
+          "passed": true
+        },
+        {
+          "source_file": "data/eu_data/yearbook2025.pdf",
+          "source_page": 27,
+          "checked": "FTD/FRTD issuance and refusals 2021–2025 are explicit Russian-citizen transit documents, excluded from strictC.",
+          "passed": true
+        },
+        {
+          "source_file": "data/eu_data/PT/expansion/ine_demographic_statistics_2016.pdf",
+          "source_page": 136,
+          "checked": "Federação Russa nationality row237 total=164 temporary stay+73 residence; retained as long-stay context.",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "severity": "information",
+      "check": "bg_ro_period_boundary_publication_convention",
+      "details": "Consular workbook literally says after 31/03/2024; extraction uses 2024-04-01, while legal Schengen issuance began 31 March. This is documented publication labeling; preserve period_evidence and avoid claiming exact legal-day coverage."
+    },
+    {
+      "severity": "source_warning",
+      "check": "ec_2013_source_disagreement",
+      "details": [
+        {
+          "year": 2013,
+          "check": "detail_sum_against_published_russia_total",
+          "metric_normalized": "applications",
+          "visa_scope": "C_uniform",
+          "published_value": 6995141,
+          "observed_detail_sum": 6995221,
+          "missing_detail_cells": 0,
+          "difference": 80,
+          "status": "source_mismatch",
+          "source_sheet": "Totals by third country ",
+          "source_cell": "B136",
+          "notes_ru": "Контроль суммы известных значений; совпадение не превращает пустые клетки в ноль."
+        },
+        {
+          "year": 2013,
+          "check": "detail_sum_against_published_russia_total",
+          "metric_normalized": "not_issued",
+          "visa_scope": "C_uniform",
+          "published_value": 70434,
+          "observed_detail_sum": 70435,
+          "missing_detail_cells": 0,
+          "difference": 1,
+          "status": "source_mismatch",
+          "source_sheet": "Totals by third country ",
+          "source_cell": "E136",
+          "notes_ru": "Контроль суммы известных значений; совпадение не превращает пустые клетки в ноль."
+        }
+      ]
+    }
+  ],
+  "sample_cells": [
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2009.xlsm",
+      "source_sheet": "Visa Statistics 2009",
+      "source_cell": "E1745",
+      "value": 0,
+      "record_id": "ec-consulates-2009-baa897a12c-E1745"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2009.xlsm",
+      "source_sheet": "Visa Statistics 2009",
+      "source_cell": "F1745",
+      "value": 2,
+      "record_id": "ec-consulates-2009-baa897a12c-F1745"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2009.xlsm",
+      "source_sheet": "Visa Statistics 2009",
+      "source_cell": "G1745",
+      "value": 832,
+      "record_id": "ec-consulates-2009-baa897a12c-G1745"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2010.xlsm",
+      "source_sheet": "SCHENGEN",
+      "source_cell": "D68",
+      "value": 0,
+      "record_id": "ec-consulates-2010-abd8c1e5a9-D68"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2010.xlsm",
+      "source_sheet": "SCHENGEN",
+      "source_cell": "E68",
+      "value": 0,
+      "record_id": "ec-consulates-2010-abd8c1e5a9-E68"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2010.xlsm",
+      "source_sheet": "SCHENGEN",
+      "source_cell": "F68",
+      "value": 3,
+      "record_id": "ec-consulates-2010-abd8c1e5a9-F68"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2011.xlsx",
+      "source_sheet": "SCHENGEN",
+      "source_cell": "E143",
+      "value": 2,
+      "record_id": "ec-consulates-2011-abd8c1e5a9-E143"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2011.xlsx",
+      "source_sheet": "SCHENGEN",
+      "source_cell": "G143",
+      "value": 2,
+      "record_id": "ec-consulates-2011-abd8c1e5a9-G143"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2011.xlsx",
+      "source_sheet": "SCHENGEN",
+      "source_cell": "I143",
+      "value": 22430,
+      "record_id": "ec-consulates-2011-abd8c1e5a9-I143"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2012.xlsx",
+      "source_sheet": "Sheet1",
+      "source_cell": "E1397",
+      "value": 0,
+      "record_id": "ec-consulates-2012-c24aa53414-E1397"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2012.xlsx",
+      "source_sheet": "Sheet1",
+      "source_cell": "F1397",
+      "value": 0,
+      "record_id": "ec-consulates-2012-c24aa53414-F1397"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2012.xlsx",
+      "source_sheet": "Sheet1",
+      "source_cell": "G1397",
+      "value": 0,
+      "record_id": "ec-consulates-2012-c24aa53414-G1397"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2013.xlsx",
+      "source_sheet": "Complete data",
+      "source_cell": "D2",
+      "value": 1,
+      "record_id": "ec-consulates-2013-f9f57c9b39-D2"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2013.xlsx",
+      "source_sheet": "Complete data",
+      "source_cell": "E2",
+      "value": 1,
+      "record_id": "ec-consulates-2013-f9f57c9b39-E2"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2013.xlsx",
+      "source_sheet": "Complete data",
+      "source_cell": "H2",
+      "value": 0,
+      "record_id": "ec-consulates-2013-f9f57c9b39-H2"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2014.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "I2",
+      "value": 914314,
+      "record_id": "ec-consulates-2014-13042c291b-I2"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2014.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "J2",
+      "value": 908145,
+      "record_id": "ec-consulates-2014-13042c291b-J2"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2014.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "K2",
+      "value": 895849,
+      "record_id": "ec-consulates-2014-13042c291b-K2"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2015.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "D55",
+      "value": 4,
+      "record_id": "ec-consulates-2015-13042c291b-D55"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2015.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "E55",
+      "value": 4,
+      "record_id": "ec-consulates-2015-13042c291b-E55"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2015.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "F55",
+      "value": 4,
+      "record_id": "ec-consulates-2015-13042c291b-F55"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2016.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "I41",
+      "value": 38617,
+      "record_id": "ec-consulates-2016-13042c291b-I41"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2016.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "J41",
+      "value": 38243,
+      "record_id": "ec-consulates-2016-13042c291b-J41"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2016.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "K41",
+      "value": 38130,
+      "record_id": "ec-consulates-2016-13042c291b-K41"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2017.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "D42",
+      "value": 7,
+      "record_id": "ec-consulates-2017-13042c291b-D42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2017.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "E42",
+      "value": 6,
+      "record_id": "ec-consulates-2017-13042c291b-E42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2017.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "F42",
+      "value": 5,
+      "record_id": "ec-consulates-2017-13042c291b-F42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2018.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "D42",
+      "value": 1,
+      "record_id": "ec-consulates-2018-13042c291b-D42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2018.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "E42",
+      "value": 1,
+      "record_id": "ec-consulates-2018-13042c291b-E42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2018.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "F42",
+      "value": 1,
+      "record_id": "ec-consulates-2018-13042c291b-F42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2019.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "D42",
+      "value": 4,
+      "record_id": "ec-consulates-2019-13042c291b-D42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2019.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "E42",
+      "value": 4,
+      "record_id": "ec-consulates-2019-13042c291b-E42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2019.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "F42",
+      "value": 0,
+      "record_id": "ec-consulates-2019-13042c291b-F42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2020.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "D42",
+      "value": 2,
+      "record_id": "ec-consulates-2020-13042c291b-D42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2020.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "E42",
+      "value": 2,
+      "record_id": "ec-consulates-2020-13042c291b-E42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2020.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "H42",
+      "value": 0,
+      "record_id": "ec-consulates-2020-13042c291b-H42"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2021.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "D43",
+      "value": 1,
+      "record_id": "ec-consulates-2021-13042c291b-D43"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2021.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "E43",
+      "value": 1,
+      "record_id": "ec-consulates-2021-13042c291b-E43"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2021.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "H43",
+      "value": 0,
+      "record_id": "ec-consulates-2021-13042c291b-H43"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2022.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "I44",
+      "value": 13292,
+      "record_id": "ec-consulates-2022-13042c291b-I44"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2022.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "J44",
+      "value": 9523,
+      "record_id": "ec-consulates-2022-13042c291b-J44"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2022.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "K44",
+      "value": 6348,
+      "record_id": "ec-consulates-2022-13042c291b-K44"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2023.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "I44",
+      "value": 6092,
+      "record_id": "ec-consulates-2023-13042c291b-I44"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2023.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "J44",
+      "value": 3738,
+      "record_id": "ec-consulates-2023-13042c291b-J44"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2023.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "K44",
+      "value": 1244,
+      "record_id": "ec-consulates-2023-13042c291b-K44"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2024.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "D47",
+      "value": 0,
+      "record_id": "ec-consulates-2024-13042c291b-D47"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2024.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "E47",
+      "value": 0,
+      "record_id": "ec-consulates-2024-13042c291b-E47"
+    },
+    {
+      "source_file": "data/eu_data/EU/archive/consulates/EU-consulates-2024.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "F47",
+      "value": 0,
+      "record_id": "ec-consulates-2024-13042c291b-F47"
+    },
+    {
+      "source_file": "data/eu_data/EU/EU-02.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "D43",
+      "value": 0,
+      "record_id": "ec-consulates-2025-13042c291b-D43"
+    },
+    {
+      "source_file": "data/eu_data/EU/EU-02.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "E43",
+      "value": 0,
+      "record_id": "ec-consulates-2025-13042c291b-E43"
+    },
+    {
+      "source_file": "data/eu_data/EU/EU-02.xlsx",
+      "source_sheet": "Data for consulates",
+      "source_cell": "F43",
+      "value": 0,
+      "record_id": "ec-consulates-2025-13042c291b-F43"
+    },
+    {
+      "source_file": "data/eu_data/La délivrance de visas aux étrangers au 30 juin 2026.xlsx",
+      "source_sheet": "Général",
+      "source_cell": "C3",
+      "value": 2106777,
+      "record_id": "national_ctx_0fa6a1874b0cf6917fe4"
+    },
+    {
+      "source_file": "data/eu_data/La délivrance de visas aux étrangers au 30 juin 2026.xlsx",
+      "source_sheet": "Général",
+      "source_cell": "C4",
+      "value": 224575,
+      "record_id": "national_ctx_5de5c22c823e2627a709"
+    },
+    {
+      "source_file": "data/eu_data/La délivrance de visas aux étrangers au 30 juin 2026.xlsx",
+      "source_sheet": "Général",
+      "source_cell": "C8",
+      "value": 1842874,
+      "record_id": "national_ctx_c70912e1c8ede437ca12"
+    }
+  ],
+  "existing_ec_validation_summary": {
+    "unique_record_ids": true,
+    "all_source_sha256_match": true,
+    "every_sheet_row_accounted_for": true,
+    "unmapped_russian_rows": 0,
+    "source_total_mismatches": 2,
+    "numeric_observations": 12385,
+    "missing_observations": 4216,
+    "literal_zeros": 1094,
+    "derived_issuer_aggregates": 5674
+  },
+  "existing_national_validation": {
+    "observations": 813,
+    "existing_exclusion_mapping": 165,
+    "by_country": {
+      "EE": 6,
+      "FR": 708,
+      "GR": 9,
+      "IS": 4,
+      "IT": 37,
+      "LI": 2,
+      "LT": 34,
+      "LU": 2,
+      "PT": 3,
+      "RO": 6,
+      "SI": 2
+    },
+    "by_population_basis": {
+      "citizenship": 51,
+      "all_nationalities": 712,
+      "application_location": 47,
+      "ambiguous_population": 3
+    },
+    "exclusion_statuses": {
+      "subset": 114,
+      "context": 16,
+      "preferred": 16,
+      "superseded": 19
+    },
+    "source_files": 24,
+    "network_requests": 0,
+    "all_values_numeric": true,
+    "all_record_ids_unique": true
+  },
+  "limitations_ru": [
+    "Это независимая проверка извлечённых показателей; не повторное извлечение всех отсутствующих национальных данных.",
+    "Все прямые табличные ячейки и все source hashes проверены; PDF проверены выборочно по извлечённому тексту.",
+    "LU2024 график на странице25 не содержит текстовых чисел; значение1378 визуально повторно не проверялось.",
+    "Иерархические французские subtotal остаются контекстом/подкатегориями и требуют фильтра not_additive_to_other_scopes при агрегировании."
+  ],
+  "summary": {
+    "checks": 16,
+    "passed": 16,
+    "failed": 0,
+    "critical_issues": 0,
+    "source_warnings": 1,
+    "files_modified": [
+      "data/processed/eu/comprehensive/independent_extraction_review.json"
+    ]
+  }
+}

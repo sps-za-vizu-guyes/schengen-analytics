@@ -1,0 +1,1131 @@
+{
+  "reviewed_at": "2026-10-27T14:20:46.878847+00:00",
+  "workspace": "/Users/neverexz/Desktop/schengen-analytics",
+  "reviewer": "round2_independent_review",
+  "status": "complete_with_limits",
+  "checks": [
+    {
+      "name": "research_json_inventory",
+      "status": "pass",
+      "detail": {
+        "found": [
+          "EU",
+          "GR",
+          "HR",
+          "HU",
+          "IS",
+          "IT",
+          "LI",
+          "LU",
+          "LV",
+          "MT",
+          "PT",
+          "SE",
+          "SI"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "name": "declared_source_sha256",
+      "status": "pass",
+      "detail": {
+        "verified_entries": 58,
+        "failures": [],
+        "explicitly_unsaved_entries": [
+          {
+            "country": "HU",
+            "url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/hu_visa_policy_as_migration_channel_en.pdf",
+            "access_status": "not_retrieved"
+          }
+        ]
+      },
+      "verified": [
+        {
+          "country": "EU",
+          "path": "data/eu_data/EU/round2/EU-Schengen-Barometer-2026-register.html",
+          "expected": "b2b262b466c48f51ddf87b259452a059db71a53f1ded9124c6efd515dde35b76",
+          "actual": "b2b262b466c48f51ddf87b259452a059db71a53f1ded9124c6efd515dde35b76",
+          "exists": true
+        },
+        {
+          "country": "EU",
+          "path": "data/eu_data/EU/round2/EU-Schengen-Barometer-2025-register.html",
+          "expected": "c1c50a4ec18acfbb11407a0c606dd239fab6dad8d0ca8c4242a2c8a3512647cd",
+          "actual": "c1c50a4ec18acfbb11407a0c606dd239fab6dad8d0ca8c4242a2c8a3512647cd",
+          "exists": true
+        },
+        {
+          "country": "EU",
+          "path": "data/eu_data/EU/round2/EU-Schengen-cycle.html",
+          "expected": "d983eef726d4333f3ac848297444ba8e737d93d23418d53767e2ddfc77332d9e",
+          "actual": "d983eef726d4333f3ac848297444ba8e737d93d23418d53767e2ddfc77332d9e",
+          "exists": true
+        },
+        {
+          "country": "EU",
+          "path": "data/eu_data/EU/round2/EU-joint-ministerial-letter-2026.pdf",
+          "expected": "091eea9b90a0f0e5469b8f64a69d74936a6ac6d5b2ba1979db007324f5b00c51",
+          "actual": "091eea9b90a0f0e5469b8f64a69d74936a6ac6d5b2ba1979db007324f5b00c51",
+          "exists": true
+        },
+        {
+          "country": "EU",
+          "path": "data/eu_data/EU/EU-02.xlsx",
+          "expected": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+          "actual": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+          "exists": true
+        },
+        {
+          "country": "GR",
+          "path": "data/eu_data/GR/round2/GR-parliament-20160509.web-extract.txt",
+          "expected": "ee61974d2ab70132a3ce3aea78432cd90b3e45e0ee13fef53c6fa010b2ff7633",
+          "actual": "ee61974d2ab70132a3ce3aea78432cd90b3e45e0ee13fef53c6fa010b2ff7633",
+          "exists": true
+        },
+        {
+          "country": "GR",
+          "path": "data/eu_data/GR/round2/GR-NVIS-request-form.web-extract.txt",
+          "expected": "88ed95665c56e381bbcfa2aa8f7e9c7e8073bd8b908390085f065a39e304efb4",
+          "actual": "88ed95665c56e381bbcfa2aa8f7e9c7e8073bd8b908390085f065a39e304efb4",
+          "exists": true
+        },
+        {
+          "country": "GR",
+          "path": "data/eu_data/GR/round2/GR-answer-5124-search-extract.txt",
+          "expected": "b91ab3378407139864204ea0f2bda96e7e051612f1cf7a6c24165ef2a5706da8",
+          "actual": "b91ab3378407139864204ea0f2bda96e7e051612f1cf7a6c24165ef2a5706da8",
+          "exists": true
+        },
+        {
+          "country": "GR",
+          "path": "data/eu_data/GR/round2/gr_20120319_visapolicy_en_version_en.pdf.partial",
+          "expected": "ff3adcf1fdaf552fc6da45f5dba1f95283dfcf406886ec0ce72ae0147e885f58",
+          "actual": "ff3adcf1fdaf552fc6da45f5dba1f95283dfcf406886ec0ce72ae0147e885f58",
+          "exists": true
+        },
+        {
+          "country": "GR",
+          "path": "data/eu_data/GR/round2/GR-EMN-national-2011-cdx.json",
+          "expected": "068156fdc2b84c52871a040ca807fe78b1f7817b939d4b349b8ae3a4468b6852",
+          "actual": "068156fdc2b84c52871a040ca807fe78b1f7817b939d4b349b8ae3a4468b6852",
+          "exists": true
+        },
+        {
+          "country": "GR",
+          "path": "data/eu_data/GR/round2/GR-EMN-national-2011-annex-II.web-extract.txt",
+          "expected": "1b4c3fa455f9fd670e1f23a9706158db0ae8a1b2b35b1229f592ad2710523fca",
+          "actual": "1b4c3fa455f9fd670e1f23a9706158db0ae8a1b2b35b1229f592ad2710523fca",
+          "exists": true
+        },
+        {
+          "country": "HR",
+          "path": "data/eu_data/HR/round2/HR-open-data-api-vize.json",
+          "expected": "738654d8c33ae92e6df319bed521133a597cf0d7fe623d051935d512b25fdd51",
+          "actual": "738654d8c33ae92e6df319bed521133a597cf0d7fe623d051935d512b25fdd51",
+          "exists": true
+        },
+        {
+          "country": "HR",
+          "path": "data/eu_data/HR/round2/HR-open-data-api-visa.json",
+          "expected": "b69b77483c863163c82af12a308152c8aa5173db4bfef85dcb8925906c09f72f",
+          "actual": "b69b77483c863163c82af12a308152c8aa5173db4bfef85dcb8925906c09f72f",
+          "exists": true
+        },
+        {
+          "country": "HR",
+          "path": "data/eu_data/HR/round2/HR-UNODC-statistics-guidelines-2010.pdf",
+          "expected": "800ca6268f4bda6aa87b9bb2c7d447ac611bb5417e5c3aba1eb5e27d6de4db58",
+          "actual": "800ca6268f4bda6aa87b9bb2c7d447ac611bb5417e5c3aba1eb5e27d6de4db58",
+          "exists": true
+        },
+        {
+          "country": "HR",
+          "path": "data/eu_data/HR/round2/HR-visa-regime-2013.html",
+          "expected": "ff7093a291e88e28ff93edb21869791f5b44c693ec0e1ff80e70b4aabdfb932e",
+          "actual": "ff7093a291e88e28ff93edb21869791f5b44c693ec0e1ff80e70b4aabdfb932e",
+          "exists": true
+        },
+        {
+          "country": "HU",
+          "path": "data/eu_data/HU/round2/HU-round2-oif-impresszum.html",
+          "expected": "8a70415a82b35f4062a4d8330d9cb5d6f08f51ead3f8a441482c38791a621c0a",
+          "actual": "8a70415a82b35f4062a4d8330d9cb5d6f08f51ead3f8a441482c38791a621c0a",
+          "exists": true
+        },
+        {
+          "country": "HU",
+          "path": "data/eu_data/HU/round2/HU-round2-oif-szmsz.html",
+          "expected": "c098a455f02461dcfe232bbe6ea66573a7cd6287b80e8c989f3c27b0d3c6b319",
+          "actual": "c098a455f02461dcfe232bbe6ea66573a7cd6287b80e8c989f3c27b0d3c6b319",
+          "exists": true
+        },
+        {
+          "country": "HU",
+          "path": "data/eu_data/HU/round2/HU-round2-kimittud-bah.html",
+          "expected": "a24a148b121196eecc85508731d8730b8e72459af343e597de41194af813e8b8",
+          "actual": "a24a148b121196eecc85508731d8730b8e72459af343e597de41194af813e8b8",
+          "exists": true
+        },
+        {
+          "country": "HU",
+          "path": "data/eu_data/HU/round2/HU-round2-kimittud-bah-p2.html",
+          "expected": "bca52797dfd2281d8d006f24a762ccebdd2577111d8f86a1dbf8f10b6f2e1663",
+          "actual": "bca52797dfd2281d8d006f24a762ccebdd2577111d8f86a1dbf8f10b6f2e1663",
+          "exists": true
+        },
+        {
+          "country": "HU",
+          "path": "data/eu_data/HU/round2/HU-round2-foi-migration-strategy.html",
+          "expected": "61d0c73e4b731d0d691b493e8bed0b89b253198aea071eb864c7d08c025dfeed",
+          "actual": "61d0c73e4b731d0d691b493e8bed0b89b253198aea071eb864c7d08c025dfeed",
+          "exists": true
+        },
+        {
+          "country": "HU",
+          "path": "data/eu_data/HU/round2/HU-round2-emn-visa-catalog-2014.html",
+          "expected": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+          "actual": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+          "exists": true
+        },
+        {
+          "country": "HU",
+          "path": "data/eu_data/HU/round2/HU-round2-emn-visa2011-cdx-sites.json",
+          "expected": "36aee7cee9a3733b070fd1cc473c92bee1c01bbd617578579403424899be0e85",
+          "actual": "36aee7cee9a3733b070fd1cc473c92bee1c01bbd617578579403424899be0e85",
+          "exists": true
+        },
+        {
+          "country": "IS",
+          "path": "data/eu_data/IS/round2/IS-parliament-questions-2025.web-extract.txt",
+          "expected": "860e9bf27ee1851b149554b56aff4882df2559fd753c29f34267afa69d55e95f",
+          "actual": "860e9bf27ee1851b149554b56aff4882df2559fd753c29f34267afa69d55e95f",
+          "exists": true
+        },
+        {
+          "country": "IS",
+          "path": "data/eu_data/IS/round2/IS-MFA-report-2022.web-extract.txt",
+          "expected": "c1ad0c5150296be43909445ec297ed86ec5fcb65fef2a31bbf06baf94e6c8a61",
+          "actual": "c1ad0c5150296be43909445ec297ed86ec5fcb65fef2a31bbf06baf94e6c8a61",
+          "exists": true
+        },
+        {
+          "country": "IT",
+          "path": "data/eu_data/IT/round2/IT-register-foia-2025.pdf",
+          "expected": "f1dd2271755de6370468644d6bc7012d2e8c01f64c64d4b9ab917caaf0c955ed",
+          "actual": "f1dd2271755de6370468644d6bc7012d2e8c01f64c64d4b9ab917caaf0c955ed",
+          "exists": true
+        },
+        {
+          "country": "IT",
+          "path": "data/eu_data/IT/round2/IT-emn-visa-policy-2012.pdf",
+          "expected": "89e9a841d762f4855ddf04ecb019f595f45eeef1f75943f3bcfcd00083773d7a",
+          "actual": "89e9a841d762f4855ddf04ecb019f595f45eeef1f75943f3bcfcd00083773d7a",
+          "exists": true
+        },
+        {
+          "country": "IT",
+          "path": "data/eu_data/IT/round2/IT-emn-students-2013.pdf",
+          "expected": "f6fa87999ddba342f7aeddd5695c34544789fb811392062e9250183f8b9479df",
+          "actual": "f6fa87999ddba342f7aeddd5695c34544789fb811392062e9250183f8b9479df",
+          "exists": true
+        },
+        {
+          "country": "IT",
+          "path": "data/eu_data/IT/round2/IT-parliament-web-audit.json",
+          "expected": "36175d3b666eb7c772165fe1ecd5b8e1b3a7bc0321da4020b0966210a742efcc",
+          "actual": "36175d3b666eb7c772165fe1ecd5b8e1b3a7bc0321da4020b0966210a742efcc",
+          "exists": true
+        },
+        {
+          "country": "IT",
+          "path": "data/eu_data/IT/round2/IT-official-EMN-web-audit.json",
+          "expected": "d4ac09f52c287e0cabd613da3eeb620d7ada31d02f58bde8152d63dc4fba4256",
+          "actual": "d4ac09f52c287e0cabd613da3eeb620d7ada31d02f58bde8152d63dc4fba4256",
+          "exists": true
+        },
+        {
+          "country": "IT",
+          "path": "data/eu_data/HU/round2/HU-round2-emn-visa-catalog-2014.html",
+          "expected": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+          "actual": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+          "exists": true
+        },
+        {
+          "country": "LI",
+          "path": "data/eu_data/LI/round2/LI-round2-2025-visa-web-extract.json",
+          "expected": "57c0cd644e5033785d15b3eea0c552e3aa97dd251ee9e46963789435092924a8",
+          "actual": "57c0cd644e5033785d15b3eea0c552e3aa97dd251ee9e46963789435092924a8",
+          "exists": true
+        },
+        {
+          "country": "LU",
+          "path": "data/eu_data/LU/round2/LU-emn-visa-policy-2011.pdf",
+          "expected": "17d738765a107c896d2849d3f8364275d50e2beea60bb05a95e25efc4ccb88ab",
+          "actual": "17d738765a107c896d2849d3f8364275d50e2beea60bb05a95e25efc4ccb88ab",
+          "exists": true
+        },
+        {
+          "country": "LU",
+          "path": "data/eu_data/LU/round2/LU-parliament-202209.pdf",
+          "expected": "59dc403304b6aeab21a13664d99ac13ccf0151603be678aadbb58b0ef8c95101",
+          "actual": "59dc403304b6aeab21a13664d99ac13ccf0151603be678aadbb58b0ef8c95101",
+          "exists": true
+        },
+        {
+          "country": "LV",
+          "path": "data/eu_data/LV/round2/LV-round2-emn-visa2011.pdf",
+          "expected": "ffb8f1969e02fc68d91f1d5ad668b203c4d71cf3de3a3e52e4c0cf3feb2af852",
+          "actual": "ffb8f1969e02fc68d91f1d5ad668b203c4d71cf3de3a3e52e4c0cf3feb2af852",
+          "exists": true
+        },
+        {
+          "country": "LV",
+          "path": "data/eu_data/LV/round2/LV-round2-pmlp-2021-2024-citizenship-extract.json",
+          "expected": "6ac194e7b234e28474f28d32419e765051025bc800c3361b673ff26b2efd9453",
+          "actual": "6ac194e7b234e28474f28d32419e765051025bc800c3361b673ff26b2efd9453",
+          "exists": true
+        },
+        {
+          "country": "LV",
+          "path": "data/eu_data/LV/round2/LV-root-2023-official-search-evidence.json",
+          "expected": "bf7f6ed50d21756af81da67a9ba16def90988fa78d2a8ca43bb22d8b33a4c591",
+          "actual": "bf7f6ed50d21756af81da67a9ba16def90988fa78d2a8ca43bb22d8b33a4c591",
+          "exists": true
+        },
+        {
+          "country": "LV",
+          "path": "data/eu_data/LV/round2/LV-root-2024-official-web-evidence.json",
+          "expected": "3549b713f08ea361ae08343cd024c1b92b8aa7d865a565ad488218790075a1f9",
+          "actual": "3549b713f08ea361ae08343cd024c1b92b8aa7d865a565ad488218790075a1f9",
+          "exists": true
+        },
+        {
+          "country": "LV",
+          "path": "data/eu_data/LV/round2/LV-round2-pmlp-2021-2024-citizenship-extract.json",
+          "expected": "6ac194e7b234e28474f28d32419e765051025bc800c3361b673ff26b2efd9453",
+          "actual": "6ac194e7b234e28474f28d32419e765051025bc800c3361b673ff26b2efd9453",
+          "exists": true
+        },
+        {
+          "country": "MT",
+          "path": "data/eu_data/MT/round2/MT-web-and-download-audit.json",
+          "expected": "44631c31f153614d2007994b5094295acf0051e56c7593cf7fc51a2f8fd70e2b",
+          "actual": "44631c31f153614d2007994b5094295acf0051e56c7593cf7fc51a2f8fd70e2b",
+          "exists": true
+        },
+        {
+          "country": "MT",
+          "path": "data/eu_data/MT/round2/MT-pfc-publications.html",
+          "expected": "4768455eeb19097d8ddb340fb1817e616b0818192e0b9261b303245c336c97e0",
+          "actual": "4768455eeb19097d8ddb340fb1817e616b0818192e0b9261b303245c336c97e0",
+          "exists": true
+        },
+        {
+          "country": "MT",
+          "path": "data/eu_data/HU/round2/HU-round2-emn-visa-catalog-2014.html",
+          "expected": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+          "actual": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+          "exists": true
+        },
+        {
+          "country": "PT",
+          "path": "data/eu_data/PT/round2/PT-web-and-download-audit.json",
+          "expected": "24d41e7609dfc1ecb7689d86cf8f81517aaa561b10ff3234fb91747577edc1af",
+          "actual": "24d41e7609dfc1ecb7689d86cf8f81517aaa561b10ff3234fb91747577edc1af",
+          "exists": true
+        },
+        {
+          "country": "SE",
+          "path": "data/eu_data/SE/round2/SE-round2-emn-visa2011.pdf",
+          "expected": "642c2abd37260d55ecad79eb6764c477b83cf99e9eec17e5e665c90bdced14bd",
+          "actual": "642c2abd37260d55ecad79eb6764c477b83cf99e9eec17e5e665c90bdced14bd",
+          "exists": true
+        },
+        {
+          "country": "SE",
+          "path": "data/eu_data/SE/round2/SE-round2-emn-studies.html",
+          "expected": "36f26bffb1548995f0896747bfedf623934ada2030ee5e641b763d95a4bc6a93",
+          "actual": "36f26bffb1548995f0896747bfedf623934ada2030ee5e641b763d95a4bc6a93",
+          "exists": true
+        },
+        {
+          "country": "SE",
+          "path": "data/eu_data/SE/round2/SE-round2-budget-2012.html",
+          "expected": "a2a027764e4670452a24cac9e4c81f213b22651721cd81e171a85b9b43acc7b1",
+          "actual": "a2a027764e4670452a24cac9e4c81f213b22651721cd81e171a85b9b43acc7b1",
+          "exists": true
+        },
+        {
+          "country": "SE",
+          "path": "data/eu_data/SE/round2/SE-round2-emn-visa2011-cdx-sites.json",
+          "expected": "6cee4b8ddb041e433e1284c20fee53c4941cab6177c8e750ab91ebcb056839ba",
+          "actual": "6cee4b8ddb041e433e1284c20fee53c4941cab6177c8e750ab91ebcb056839ba",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-OPSI-api-vizum.json",
+          "expected": "f39475b5038b885244a4a799692d3ae41cef5853d0bcf34396c262d3c4beaa78",
+          "actual": "f39475b5038b885244a4a799692d3ae41cef5853d0bcf34396c262d3c4beaa78",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-MZEZ-public-information-catalog.html",
+          "expected": "aa218c7e8e0e19d90fc99ed72045e8b73d893265fe64b9ab1f19ab32b5a983f6",
+          "actual": "aa218c7e8e0e19d90fc99ed72045e8b73d893265fe64b9ab1f19ab32b5a983f6",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-MZZ-report-2017.pdf",
+          "expected": "316effa293689ab61faa17da575e7b564ce3752ef17473212d7fbd6a4acb676a",
+          "actual": "316effa293689ab61faa17da575e7b564ce3752ef17473212d7fbd6a4acb676a",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/expansion/mzez_report_archive.html",
+          "expected": "bc559a8185ae3b9d4811f678a60d0d18fcd7a53d0e6c5f23ae1b1282d892b702",
+          "actual": "bc559a8185ae3b9d4811f678a60d0d18fcd7a53d0e6c5f23ae1b1282d892b702",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-STA-N1-2025-secondary.web-extract.txt",
+          "expected": "7abaf1a530df1356b889b9abb2233aad3626dee92e649426d87f1c6c7f226dd2",
+          "actual": "7abaf1a530df1356b889b9abb2233aad3626dee92e649426d87f1c6c7f226dd2",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/si_20120117_visapolicyasmigrationchannel_en_final_en.pdf.partial",
+          "expected": "2271f8edeab998340e462e8fe704d49238d52aa74629a41c8cfcbc04206b92bc",
+          "actual": "2271f8edeab998340e462e8fe704d49238d52aa74629a41c8cfcbc04206b92bc",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-EMN-national-2011-cdx.json",
+          "expected": "07cb467423f8369758b17a059ca00dbafd42e445e354d27428c7cf824030d38a",
+          "actual": "07cb467423f8369758b17a059ca00dbafd42e445e354d27428c7cf824030d38a",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-EMN-api-search-visa.json",
+          "expected": "c49b7d98b42a7182832308f542d8582475549f1c11a8fdc31d8110fc8fdbd21b",
+          "actual": "c49b7d98b42a7182832308f542d8582475549f1c11a8fdc31d8110fc8fdbd21b",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-EMN-api-search-vizum.json",
+          "expected": "4e3a0c8794cdaea8102e843f9463a1ff8af8e3ba1aa6ecfa3ccf5f9fc6989580",
+          "actual": "4e3a0c8794cdaea8102e843f9463a1ff8af8e3ba1aa6ecfa3ccf5f9fc6989580",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-EMN-api-media-visa.json",
+          "expected": "26b6904e481ac6065a61c4b38b2c605d783a2709f784f0591e89aa65ef3c8b6e",
+          "actual": "26b6904e481ac6065a61c4b38b2c605d783a2709f784f0591e89aa65ef3c8b6e",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-EMN-api-media-2011.json",
+          "expected": "a7eb5e037e2de51e8c4a8f2b5bf5d9aa58c8d5d33f5066ba8fcf26da9528b3b2",
+          "actual": "a7eb5e037e2de51e8c4a8f2b5bf5d9aa58c8d5d33f5066ba8fcf26da9528b3b2",
+          "exists": true
+        },
+        {
+          "country": "SI",
+          "path": "data/eu_data/SI/round2/SI-EMN-national-2011-archive.headers.txt",
+          "expected": "9d4ea22a1a828e672e273785efe34c5ec74e5feb02b1b12145d57fe638b29bd8",
+          "actual": "9d4ea22a1a828e672e273785efe34c5ec74e5feb02b1b12145d57fe638b29bd8",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "name": "observation_source_linkage",
+      "status": "pass",
+      "detail": []
+    },
+    {
+      "name": "new_canonical_short_stay_observations",
+      "status": "pass",
+      "detail": {
+        "count": 0,
+        "rows": []
+      }
+    },
+    {
+      "name": "context_inventory",
+      "status": "inspected",
+      "detail": {
+        "count": 10,
+        "rows": [
+          {
+            "country": "LU",
+            "citizenship": null,
+            "year": 2010,
+            "metric": "applications",
+            "value": 5511,
+            "scope": "all_visa_types_C_D_DplusC_unsplit"
+          },
+          {
+            "country": "LU",
+            "citizenship": null,
+            "year": 2010,
+            "metric": "visas_issued",
+            "value": 5354,
+            "scope": "all_visa_types_C_D_DplusC_unsplit"
+          },
+          {
+            "country": "LU",
+            "citizenship": null,
+            "year": 2010,
+            "metric": "refusals",
+            "value": 62,
+            "scope": "all_visa_types_C_D_DplusC_unsplit"
+          },
+          {
+            "country": "SCHENGEN",
+            "citizenship": "RUS",
+            "year": 2025,
+            "metric": "issued",
+            "value": 477878,
+            "scope": "Schengen_tourist_visas_as_reported"
+          },
+          {
+            "country": "LV",
+            "citizenship": "RUS",
+            "year": 2009,
+            "metric": "issued",
+            "value": 700,
+            "scope": "national long-stay visas (D), not Schengen C"
+          },
+          {
+            "country": "LV",
+            "citizenship": "RUS",
+            "year": 2010,
+            "metric": "issued",
+            "value": 811,
+            "scope": "national long-stay visas (D), not Schengen C"
+          },
+          {
+            "country": "LV",
+            "citizenship": "RUS",
+            "year": 2021,
+            "metric": "issued",
+            "value": 142,
+            "scope": "all PMLP-issued visa types; Russia C/D not separated"
+          },
+          {
+            "country": "LV",
+            "citizenship": "RUS",
+            "year": 2022,
+            "metric": "issued",
+            "value": 888,
+            "scope": "all PMLP-issued visa types; Russia C/D not separated"
+          },
+          {
+            "country": "LV",
+            "citizenship": "RUS",
+            "year": 2023,
+            "metric": "issued",
+            "value": 391,
+            "scope": "all PMLP-issued visa types; Russia C/D not separated"
+          },
+          {
+            "country": "LV",
+            "citizenship": "RUS",
+            "year": 2024,
+            "metric": "issued",
+            "value": 112,
+            "scope": "all PMLP-issued visa types; Russia C/D not separated"
+          }
+        ]
+      }
+    },
+    {
+      "name": "LU_primary_numbers_and_population",
+      "status": "pass",
+      "detail": "Independent complete-page PDF text inspection of physical pages 95,111,131,132,133 and image inspection of 132. Page 133 directly publishes 2010 applications 5511, issued/approved 5354, refusals 62. Table 14 heading on 131 says par emplacement;132 labels same block MOSCOW. Keeping citizenship=null/source_label=RUS avoids treating mission geography as a verified citizenship split.",
+      "source": "data/eu_data/LU/round2/LU-emn-visa-policy-2011.pdf",
+      "pages": [
+        95,
+        111,
+        131,
+        132,
+        133
+      ],
+      "values": {
+        "applications": 5511,
+        "issued": 5354,
+        "refusals": 62
+      }
+    },
+    {
+      "name": "IT_VN_candidates",
+      "status": "pass",
+      "detail": "Independent page 40 text and image inspect confirms Russia 757(2009),873(2010),1069(2011) in national study visas. These are not C. No direct citizenship definition for this VI 2013 table was established; excluding from citizenship observations is conservative.",
+      "source": "data/eu_data/IT/round2/IT-emn-students-2013.pdf",
+      "page": 40,
+      "values": {
+        "2009": 757,
+        "2010": 873,
+        "2011": 1069
+      }
+    },
+    {
+      "name": "IT_geographic_methodology_disclaimer",
+      "status": "pass",
+      "detail": "Read entire relevant Italian physicalp 92 and targeted official EC ENphysicalp 73 web parser lines 3068–3071. The disclaimer says nationality is unavailable applicant citizenship and means consular-country sums. It directly describes the IV 2012 table, without proving VI 2013 uses the same population.",
+      "sources": [
+        "data/eu_data/IT/round2/IT-emn-visa-policy-2012.pdf",
+        "https://home-affairs.ec.europa.eu/system/files/2020-09/it_20120113_visa_policy_as_migration_channel_en_version_final_en.pdf"
+      ],
+      "pages": [
+        92,
+        73
+      ]
+    },
+    {
+      "name": "IT_FOIA_register",
+      "status": "pass",
+      "detail": "Physicalp 2 row 20 is a request received 03.03.2025, accepted 31.03.2025, titled Statistiche visti rete MAECI 2024. No numeric released attachment in that row; request register must not be promoted to visa statistics.",
+      "source": "data/eu_data/IT/round2/IT-register-foia-2025.pdf",
+      "page": 2
+    },
+    {
+      "name": "EU_tourism_aggregate",
+      "status": "pass",
+      "detail": "Independent physicalp 2 read confirms 477878 Schengen visas issued to Russian citizens for tourism purposes in 2025. Valid context only for SCHENGEN aggregate tourism, not any issuing country or total all-purpose C.",
+      "source": "data/eu_data/EU/round2/EU-joint-ministerial-letter-2026.pdf",
+      "page": 2,
+      "value": 477878
+    },
+    {
+      "name": "LV_PMLP_2021",
+      "status": "pass",
+      "detail": "Independent exact-URL official PDF text read of physicalp 12(parserP 11 lines 589–591):2021 total 939=921 D+18 C; Russia citizenship 142 in the same annual visa paragraph. No RUS C/Dsplit.",
+      "url": "https://www.pmlp.gov.lv/lv/media/8885/download?attachment=",
+      "page": 12,
+      "value": 142
+    },
+    {
+      "name": "LV_PMLP_2022",
+      "status": "pass",
+      "detail": "Independent exact-URL official PDF physicalp 15(parserP 14 lines 788–796):2022 Russia 888 citizens under issued visas. Paragraph includes Ukrainian long-stay issuances; no RUS C/Dsplit.",
+      "url": "https://www.pmlp.gov.lv/lv/media/10395/download?attachment=",
+      "page": 15,
+      "value": 888
+    },
+    {
+      "name": "LV_PMLP_2023",
+      "status": "pass_with_representation_limit",
+      "detail": "Read saved full web tool result in LV-root-2023-official-search-evidence.json: exact official-PDF indexed result includes section Izsniegtas vīzas, explicitly 2023 issued 2835 total and Russia 391 citizens. Direct PDF open independently timed out both with and without attachment; no page number independently established. Honest indexed-PDF context is supportable with section/paragraph locator.",
+      "source": "data/eu_data/LV/round2/LV-root-2023-official-search-evidence.json",
+      "url": "https://www.pmlp.gov.lv/lv/media/12045/download?attachment=",
+      "value": 391
+    },
+    {
+      "name": "LV_PMLP_2024",
+      "status": "pass",
+      "detail": "Independent exact-URL official PDF physicalp 14(parserP 13 lines 581–587):2024 issued 2790 total, Russia 112 citizens. No RUS C/Dsplit. Initial local web-extract was a timeout; later independent web retrieval succeeded.",
+      "url": "https://www.pmlp.gov.lv/lv/media/13949/download?attachment=",
+      "page": 14,
+      "value": 112
+    },
+    {
+      "name": "LV_EMN_D_candidates",
+      "status": "pass",
+      "detail": "Independent original-PDF physical pages 60–61: Table 2, issued national visas by citizenship, gives Russia 700 for 2009 and 811 for 2010. National D context, not C; retained as the two extra LV contextual rows.",
+      "source": "data/eu_data/LV/round2/LV-round2-emn-visa2011.pdf",
+      "pages": [
+        60,
+        61
+      ],
+      "values": {
+        "2009": 700,
+        "2010": 811
+      }
+    },
+    {
+      "name": "SE_EMN_missing_appendix",
+      "status": "pass",
+      "detail": "Independently opened the 41-page archived original PDF, checked physical pages 7, 38, 40–41 and confirmed attachment list is empty. Section 6 on physical page 38 directs statistics to Appendix 1; the PDF ends with references. No statement that the unavailable appendix itself lacks data.",
+      "source": "data/eu_data/SE/round2/SE-round2-emn-visa2011.pdf",
+      "pages": [
+        7,
+        38,
+        40,
+        41
+      ],
+      "attachments": []
+    },
+    {
+      "name": "HR_2010_internal_statistics",
+      "status": "pass",
+      "detail": "Read entire physicalp 17 of UNODC assessment. Detailed visa statistics annual/internal at MVPEI/MUP, recommendation 50 asks for citizenship/type/outcome indicators. Supports a historical request path, not numbers or present-day access.",
+      "source": "data/eu_data/HR/round2/HR-UNODC-statistics-guidelines-2010.pdf",
+      "page": 17
+    },
+    {
+      "name": "HR_2013_non_schengen_geography",
+      "status": "pass",
+      "detail": "Read saved official HTML relevant paragraphs:24057 visas 01 Apr–18 Junand 6436 in 10–18 Junare for Moscow embassy; source explicitly says Croatia cannot issue Schengen visas then. Excluded as citizenship RUS×Schengen C.",
+      "source": "data/eu_data/HR/round2/HR-visa-regime-2013.html"
+    },
+    {
+      "name": "SI_2017_all_citizenship_C_D",
+      "status": "pass",
+      "detail": "Read full physicalpp 100–101:2017 issuedC 30457 andD 954 are consular activity all-citizenship totals. VizisNGsystem narrative on 100 provides a follow-up route but no RUS count.",
+      "source": "data/eu_data/SI/round2/SI-MZZ-report-2017.pdf",
+      "pages": [
+        100,
+        101
+      ]
+    },
+    {
+      "name": "SI_OPSI_metadata_only",
+      "status": "pass",
+      "detail": "Independently inspected saved API response:success true/count 2; relevant evidenca-o-vizumih isopen=false,bulk_download=false, declared largely/non-public dataset and one HTML documentation resource datastore_active=false. API record accessRights/public must not be read as public microdata/statistical release.",
+      "source": "data/eu_data/SI/round2/SI-OPSI-api-vizum.json"
+    },
+    {
+      "name": "assembled_csv_inventory",
+      "status": "inspected",
+      "detail": [
+        {
+          "path": "data/processed/eu/remaining12_round2/remaining12_ru_contextual_observations.csv",
+          "rows": 10,
+          "columns": [
+            "context_observation_id",
+            "issuer_country",
+            "country_name_ru",
+            "citizenship",
+            "source_population_label",
+            "citizenship_scope_status",
+            "year",
+            "period_start",
+            "period_end",
+            "full_year",
+            "visa_scope",
+            "metric",
+            "metric_original",
+            "value",
+            "unit",
+            "unit_original",
+            "precision",
+            "coverage_type",
+            "purpose_original",
+            "is_partial_period",
+            "short_stay_analysis_eligible",
+            "has_population_definition_ambiguity",
+            "includes_extensions",
+            "source_id",
+            "source_url",
+            "source_file",
+            "source_content_format",
+            "source_sheet",
+            "source_cell",
+            "source_page",
+            "source_locator",
+            "source_citizenship_locator",
+            "source_sha256",
+            "notes_ru",
+            "exclusion_reason_ru",
+            "collection_batch"
+          ],
+          "sha256": "6e0715915eb58b1dbffa68bef15fec4946ef91ee94636aaf85d42e0800f58006"
+        },
+        {
+          "path": "data/processed/eu/remaining12_round2/remaining12_ru_coverage_2009_2025.csv",
+          "rows": 612,
+          "columns": [
+            "issuer_country",
+            "country_name_ru",
+            "citizenship",
+            "year",
+            "metric",
+            "target_period_start",
+            "target_period_end",
+            "short_stay_value",
+            "availability_status",
+            "regime_context",
+            "context_observation_ids",
+            "context_values_not_short_stay",
+            "note_ru",
+            "research_file",
+            "research_note"
+          ],
+          "sha256": "98fe3e96e8a48fc5c66d009fcba9f6ee5ff005f0c170c7f55ec2681e7a749eec"
+        },
+        {
+          "path": "data/processed/eu/remaining12_round2/remaining12_ru_short_stay_additions.csv",
+          "rows": 0,
+          "columns": [
+            "analysis_row_id",
+            "analysis_series_id",
+            "input_record_id",
+            "input_csv_record_number",
+            "input_row_sha256",
+            "metric_normalized",
+            "metric_kind",
+            "period_type",
+            "is_partial_period",
+            "has_limited_coverage",
+            "coverage_limitation_reasons",
+            "is_geographically_restricted",
+            "is_border_only",
+            "has_population_condition",
+            "is_first_instance_only",
+            "has_representation_exclusions",
+            "has_source_conflict",
+            "source_conflict_scope",
+            "has_observation_value_conflict",
+            "is_provisional",
+            "has_scope_definition_caveat",
+            "scope_regime",
+            "preferred_report_year",
+            "selection_reason",
+            "selection_note_ru",
+            "analysis_quality_flags",
+            "policy_version",
+            "issuer_country",
+            "citizenship",
+            "year",
+            "period_start",
+            "period_end",
+            "full_year",
+            "visa_category_original",
+            "visa_scope",
+            "metric",
+            "metric_family",
+            "metric_original",
+            "value",
+            "value_original",
+            "unit",
+            "precision",
+            "coverage_type",
+            "observation_scope",
+            "coverage_bucket",
+            "granularity",
+            "application_country",
+            "consulate",
+            "purpose_original",
+            "source_id",
+            "source_id_original",
+            "source_url",
+            "source_file",
+            "source_sheet",
+            "source_cell",
+            "source_page",
+            "source_locator",
+            "source_citizenship_locator",
+            "source_sha256",
+            "quality_flags",
+            "notes_ru",
+            "verification_method",
+            "analysis_note",
+            "analysed_at",
+            "is_pre_schengen_national",
+            "is_expansion_observation",
+            "source_content_format",
+            "collection_batch"
+          ],
+          "sha256": "35f3cc58e83d23d7e4e805538ee9b5de89c654557ecbf2d97cafb778acea43eb"
+        },
+        {
+          "path": "data/processed/eu/remaining12_round2/remaining12_sources.csv",
+          "rows": 59,
+          "columns": [
+            "source_id",
+            "issuer_country",
+            "title",
+            "source_url",
+            "source_file",
+            "source_sha256",
+            "source_content_format",
+            "local_content_status",
+            "locator",
+            "scope",
+            "research_file"
+          ],
+          "sha256": "2f935b9d3095a4ec54cf6ba1806ac92b9d2a8182ecd293e576bd1f0041966e90"
+        }
+      ]
+    },
+    {
+      "name": "collection_metadata_present",
+      "status": "pass",
+      "detail": {
+        "path": "data/processed/eu/remaining12_round2/collection.metadata.json",
+        "counts": {
+          "countries_researched": 12,
+          "new_short_stay_observations": 0,
+          "contextual_observations": 10,
+          "contextual_country_observations": 9,
+          "contextual_explicit_citizenship": 7,
+          "contextual_citizenship_unestablished": 3,
+          "contextual_by_country": {
+            "LU": 3,
+            "LV": 6,
+            "SCHENGEN": 1
+          },
+          "source_entries": 59,
+          "saved_source_entries": 58,
+          "distinct_saved_source_files": 55,
+          "coverage_cells": 612,
+          "short_stay_observed_cells": 0
+        }
+      }
+    },
+    {
+      "name": "output_metadata_row_column_hash_agreement",
+      "status": "pass",
+      "detail": {
+        "outputs_checked": 4,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "assembled_sources",
+      "status": "pass",
+      "detail": {
+        "entries": 59,
+        "unique_ids": 59,
+        "saved_entries": 58,
+        "distinct_saved_files": 55,
+        "unsaved_entries": [
+          {
+            "source_id": "R2-HU-008",
+            "issuer_country": "HU",
+            "title": "Visa Policy as Migration Channel, Hungary, 2011",
+            "source_url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/hu_visa_policy_as_migration_channel_en.pdf",
+            "source_file": "",
+            "source_sha256": "",
+            "source_content_format": "",
+            "local_content_status": "not_obtained",
+            "locator": "",
+            "scope": "Exact report identified; original and old dgs URL returned404, archived301 target not recovered.",
+            "research_file": "data/eu_data/round2_research/HU.json"
+          }
+        ],
+        "hash_failures": []
+      }
+    },
+    {
+      "name": "assembled_contexts_values_population_periods_sources",
+      "status": "pass",
+      "detail": {
+        "expected_values": [
+          [
+            [
+              "LU",
+              2010,
+              "applications"
+            ],
+            5511
+          ],
+          [
+            [
+              "LU",
+              2010,
+              "visas_issued"
+            ],
+            5354
+          ],
+          [
+            [
+              "LU",
+              2010,
+              "refusals"
+            ],
+            62
+          ],
+          [
+            [
+              "LV",
+              2009,
+              "visas_issued"
+            ],
+            700
+          ],
+          [
+            [
+              "LV",
+              2010,
+              "visas_issued"
+            ],
+            811
+          ],
+          [
+            [
+              "LV",
+              2021,
+              "visas_issued"
+            ],
+            142
+          ],
+          [
+            [
+              "LV",
+              2022,
+              "visas_issued"
+            ],
+            888
+          ],
+          [
+            [
+              "LV",
+              2023,
+              "visas_issued"
+            ],
+            391
+          ],
+          [
+            [
+              "LV",
+              2024,
+              "visas_issued"
+            ],
+            112
+          ],
+          [
+            [
+              "SCHENGEN",
+              2025,
+              "visas_issued"
+            ],
+            477878
+          ]
+        ],
+        "actual_values": [
+          [
+            [
+              "LU",
+              2010,
+              "applications"
+            ],
+            5511
+          ],
+          [
+            [
+              "LU",
+              2010,
+              "refusals"
+            ],
+            62
+          ],
+          [
+            [
+              "LU",
+              2010,
+              "visas_issued"
+            ],
+            5354
+          ],
+          [
+            [
+              "LV",
+              2009,
+              "visas_issued"
+            ],
+            700
+          ],
+          [
+            [
+              "LV",
+              2010,
+              "visas_issued"
+            ],
+            811
+          ],
+          [
+            [
+              "LV",
+              2021,
+              "visas_issued"
+            ],
+            142
+          ],
+          [
+            [
+              "LV",
+              2022,
+              "visas_issued"
+            ],
+            888
+          ],
+          [
+            [
+              "LV",
+              2023,
+              "visas_issued"
+            ],
+            391
+          ],
+          [
+            [
+              "LV",
+              2024,
+              "visas_issued"
+            ],
+            112
+          ],
+          [
+            [
+              "SCHENGEN",
+              2025,
+              "visas_issued"
+            ],
+            477878
+          ]
+        ],
+        "errors": [],
+        "all_short_stay_ineligible": true
+      }
+    },
+    {
+      "name": "C_additions_and_gap_grid",
+      "status": "pass",
+      "detail": {
+        "new_C_rows": 0,
+        "coverage_rows": 612,
+        "unique_coverage_keys": 612,
+        "expected_coverage_keys": 612,
+        "errors": [],
+        "availability_statuses": {
+          "no_verified_short_stay_observation": 592,
+          "context_population_ambiguous": 3,
+          "context_other_scope_only": 6,
+          "candidate_document_not_obtained": 11
+        },
+        "all_missing_values_blank": true
+      }
+    },
+    {
+      "name": "baseline_unchanged",
+      "status": "pass",
+      "detail": {
+        "path": "data/processed/eu/analysis_ready_observations_expanded.csv",
+        "rows": 599,
+        "sha256": "9568c0433cb9d8ac25355ed74270217f4362470329f56a80347bdb91eada0792"
+      }
+    }
+  ],
+  "issues": [],
+  "limits": [
+    "Audit scope is existing new evidence, not an exhaustive new global source search. Targeted web calls were limited to exact known official Italy/LV PDF URLs.",
+    "Some inputs are explicitly saved web excerpts, search excerpts, access audits or truncated archived PDF payloads rather than complete original documents; hashes verify the saved representation only.",
+    "No claim of global dataset absence is made. No missing row or policy restriction is converted to zero.",
+    "No repository files edited. Review script/report and two page-render images live under /private/tmp.",
+    "Poppler rendering needed a writable /private/tmp fontconfig cache for LU. ITp40andLUp132were then visually inspected."
+  ]
+}

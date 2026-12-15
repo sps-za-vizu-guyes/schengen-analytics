@@ -1,0 +1,43 @@
+{
+  "verified_at": "2026-10-27T12:00:34.980168Z",
+  "result": "pass",
+  "retained_rows": 586,
+  "excluded_rows": 165,
+  "all_input_rows_accounted": 751,
+  "source_files_sha256_verified": 37,
+  "all_original_source_fields_preserved": true,
+  "country_csvs_unchanged": true,
+  "input_csv_unchanged": true,
+  "unique_dimension_keys": true,
+  "all_replacement_links_valid": true,
+  "flag_counts": {
+    "is_partial_period": 319,
+    "has_limited_coverage": 521,
+    "is_geographically_restricted": 473,
+    "is_border_only": 1,
+    "has_population_condition": 1,
+    "is_first_instance_only": 8,
+    "has_representation_exclusions": 38,
+    "has_source_conflict": 2,
+    "has_observation_value_conflict": 1,
+    "is_provisional": 2
+  },
+  "AT_published_zeros_preserved": 185,
+  "no_values_imputed_or_recalculated": true,
+  "artifact_workbook_roundtrip_verified": true,
+  "independent_payload_review": "pass",
+  "outputs": [
+    {
+      "path": "data/processed/eu/analysis_ready_observations.csv",
+      "rows": 586,
+      "columns": 64,
+      "sha256": "2da4c83c771f84e4410d9850e744aefa1ddf8457854def1adf7c58bba62a46dd"
+    },
+    {
+      "path": "data/processed/eu/analysis_exclusions.csv",
+      "rows": 165,
+      "columns": 47,
+      "sha256": "3ad0aedcab9b5d30c852c92d65d13f4149cf964fe9fd6ce0e53fd9b47a77a34f"
+    }
+  ]
+}

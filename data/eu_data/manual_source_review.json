@@ -1,0 +1,145 @@
+{
+  "reviewed_at": "2026-10-27T10:11:27+00:00",
+  "manual_files": 15,
+  "duplicate_manual_files": 2,
+  "distinct_new_manual_contents": 13,
+  "original_source_ids_addressed_by_manual_contents": [
+    "EU-03",
+    "EU-04",
+    "FR-01",
+    "LT-02",
+    "PT-01",
+    "ES-05"
+  ],
+  "original_source_ids_without_requested_page_or_file": [
+    "FR-02",
+    "LT-01",
+    "LI-01"
+  ],
+  "france": {
+    "conclusion": "One exact joint Russian nationality × short-stay issuance observation is available: 2025=169061 (2025 PDF p3). The four supplied France sources do not provide a full joint 2009–2025 series or Russian CS applications/refusals/MEV.",
+    "xlsx2024": {
+      "years": "Général C2:R2=2009–2024(p); CS B2:Q2=2009–2024(p); Nationalités years B5:AF5 at 3-column intervals=2014–2024(p)",
+      "applications_all_types_all_nationalities": "Général C3:R3; labels A3; scope A11",
+      "refusals_all_types_all_nationalities": "Général C4:R4; label A4; scope A11",
+      "cs_issuance_all_nationalities": "Général C5:R5; CS B17:Q17; label CS A17; scope CS A20",
+      "mev_issuance_all_nationalities": "CS B18:Q18; label A18=dont visas de circulation",
+      "russian_issuance_all_types": {
+        "2014": {
+          "cell": "Nationalités B8",
+          "value": 312375
+        },
+        "2015": {
+          "cell": "Nationalités E9",
+          "value": 181621
+        },
+        "2016": {
+          "cell": "Nationalités H10",
+          "value": 174116
+        },
+        "2017": {
+          "cell": "Nationalités K9",
+          "value": 263018
+        },
+        "2018": {
+          "cell": "Nationalités N7",
+          "value": 373051
+        },
+        "2019": {
+          "cell": "Nationalités Q7",
+          "value": 487123
+        },
+        "2020": {
+          "cell": "Nationalités T7",
+          "value": 78827
+        },
+        "2021": {
+          "cell": "Nationalités W20",
+          "value": 12504
+        },
+        "2022": {
+          "cell": "Nationalités Z13",
+          "value": 68746
+        },
+        "2023": {
+          "cell": "Nationalités AC11",
+          "value": 116401
+        },
+        "2024_p": {
+          "cell": "Nationalités AF12",
+          "value": 141458
+        }
+      },
+      "sources": "SDV – DSED, Général A10/CS A19/Nationalités A22; no URLs or external hyperlinks"
+    },
+    "xlsx2026": {
+      "years": "Général C2:S2=2009–2025; CS B2:R2=2009–2025; Nationalités B5:AF5=2014–2024 plus B26=2025; no observed 2026 data",
+      "applications_all_types_all_nationalities": "Général C3:S3; S3=3524108",
+      "refusals_all_types_all_nationalities": "Général C4:S4; S4=541984",
+      "cs_issuance_all_nationalities": "Général C5:S5; S5=2666182; CS B17:R17",
+      "mev_issuance_all_nationalities": "CS B18:R18; R18=1012580",
+      "russian_issuance_all_types": "Nationalités AF12=141448 for 2024 (header AF5); B32=172927 for 2025 (label A32=RUSSE, header B26)",
+      "sources": "SDV – DSED, Général A10/CS A19/Nationalités A43; no URLs or external hyperlinks"
+    },
+    "caution": "All types Russian totals cannot be substituted for CS. Do not derive exact CS from rounded long stay shares; transit exists. France court séjour is essentially Schengen with overseas exceptions. Publication year 2026 is not observation year.",
+    "official_links_embedded": [
+      {
+        "file": "2024 PDF",
+        "page": 6,
+        "url": "https://www.immigration.interieur.gouv.fr",
+        "context": "volet Études et statistiques"
+      },
+      {
+        "file": "2025 PDF",
+        "page": 10,
+        "url": "https://immigration.interieur.gouv.fr",
+        "context": "all studies, chart data and tables"
+      }
+    ]
+  },
+  "lithuania_portugal": {
+    "russian_schengen_issuance": {
+      "2023": 2195,
+      "2024": 2034,
+      "2025": 1727
+    },
+    "important_scope": "Lithuanian 2023-2025 table 6.7 uses citizenship and Schengen/National types. No Russian citizenship-specific C/Schengen applications, refusals or MEV found. Schengen label is not explicitly broken into C vs A. Do not convert national D applications into C applications.",
+    "additional_years": "Lithuania aggregate visa type histories cover 2011-2015 and 2019-2025 across these PDFs; citizenship visa counts cover each edition year (2023,2024,2025). Earlier/missing years need other editions.",
+    "official_archive_or_table_links_in_annotations": []
+  },
+  "lithuania_2024_quality_flag": {
+    "file": "MM 2024 EN.pdf",
+    "table_6_4": {
+      "schengen": 28410,
+      "national": 2251
+    },
+    "table_6_7": {
+      "schengen": 28814,
+      "national": 2206
+    },
+    "russian_row": {
+      "schengen": 2034,
+      "national": 111
+    },
+    "status": "source_internal_discrepancy_preserved_not_corrected"
+  },
+  "portugal_next_source": {
+    "file": "Relatório_atividades_2023_DGACCP_12_04_2024.pdf",
+    "page": 38,
+    "title": "relatório estatístico anual de Vistos",
+    "reported_submission_date": "2024-02-15",
+    "reason": "Activity report confirms a separate annual visa statistical report; citizenship breakdown not yet obtained"
+  },
+  "spain_new_files": {
+    "legacy_2009_file": "Visados_RD_2009.xls",
+    "legacy_2009_status": "All9worksheets parsed; RUS Estancia aggregate284448 confirmed, uniform/LTV split not published",
+    "methodology_pdf": "visados_metodologia.pdf",
+    "methodology_evidence": "es_methodology_check.json"
+  },
+  "spain_extraction": {
+    "csv_file": "data/processed/eu/spain_ru_uniform_ltv_2009_2025.csv",
+    "observed_values": 32,
+    "missing_rows_2009": 2,
+    "legacy_aggregate_not_substituted": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "retrieved_at": "2026-10-27",
+  "kind": "official_indexed_web_evidence_not_downloaded_html",
+  "url": "https://aic.camera.it/aic/scheda.html?core=aic&leg=19&numero=4%2F03323&ramo=SENATO",
+  "locator": "Atto Senato4-03323, question paragraphs then Risposta, signed Maria Tripodi16.09.2026",
+  "finding": "Web-open exposed the question and government response. All annual counts occur in the question; the government response supplies no RUS visa counts and does not validate the statistics. Direct curl download returned403 after escalation.",
+  "short_quote": "Risposta scritta pubblicata nel fascicolo n. 153."
+}

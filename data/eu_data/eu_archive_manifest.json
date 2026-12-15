@@ -1,0 +1,1571 @@
+{
+  "parent_source_id": "EU-01",
+  "parent_page": "EU/EU-01.html",
+  "scope": "30 linked annual consular/border tables for 2009–2025 plus the quality metadata PDF; 2025 consulates reuses EU-02",
+  "sources": [
+    {
+      "source_id": "EU-consulates-2025",
+      "parent_source_id": "EU-01",
+      "year": 2025,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2025",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/56816949-e59f-442b-9091-5d03360bf860_en",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:37+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/EU-02.xlsx",
+      "sha256": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+      "bytes": 512813,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/56816949-e59f-442b-9091-5d03360bf860_en",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:37+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "reuses_source_id": "EU-02",
+      "technical_validation": {
+        "sha256": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+        "bytes": 512813,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas issued consulates + BCP",
+          "Totals - third country",
+          "ATVs totals",
+          "Cyprus"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2025",
+      "parent_source_id": "EU-01",
+      "year": 2025,
+      "series": "border",
+      "title": "European Commission visa statistics border 2025",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/bf4ae08e-4a30-4ce2-a9a0-e07f15d072b8_en",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:24+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2025.xlsx",
+      "sha256": "d2ec3f629e8fecbe207868b5eac1a6f615cf5df9bf995ed7ce2e88a836e28883",
+      "bytes": 66911,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/bf4ae08e-4a30-4ce2-a9a0-e07f15d072b8_en",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:24+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "d2ec3f629e8fecbe207868b5eac1a6f615cf5df9bf995ed7ce2e88a836e28883",
+        "bytes": 66911,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Ressources"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2024",
+      "parent_source_id": "EU-01",
+      "year": 2024,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2024",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/6552447c-1d75-4f7c-bed6-1bd17a5d59f8_en?filename=2024-schengen-visa-statistics-consulates_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:24+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2024.xlsx",
+      "sha256": "b7f1acd7889abbbb1d018708c50af5f8636a5fd877d45ded38f8880af51f07ba",
+      "bytes": 558784,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/6552447c-1d75-4f7c-bed6-1bd17a5d59f8_en?filename=2024-schengen-visa-statistics-consulates_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:24+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "b7f1acd7889abbbb1d018708c50af5f8636a5fd877d45ded38f8880af51f07ba",
+        "bytes": 558784,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas issued consulates + BCP",
+          "Totals - third country",
+          "ATVs totals",
+          "BG, CY, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2024",
+      "parent_source_id": "EU-01",
+      "year": 2024,
+      "series": "border",
+      "title": "European Commission visa statistics border 2024",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/fc78a491-3d9e-4a58-be90-0a2a9be6547c_en?filename=2024-schengen-visa-statistics-border-control-posts_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:24+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2024.xlsx",
+      "sha256": "c4706f2436392b46b12f1422802687f18f93d8a0da3419ddbc9b0d3b41a36abd",
+      "bytes": 73670,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/fc78a491-3d9e-4a58-be90-0a2a9be6547c_en?filename=2024-schengen-visa-statistics-border-control-posts_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:24+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "c4706f2436392b46b12f1422802687f18f93d8a0da3419ddbc9b0d3b41a36abd",
+        "bytes": 73670,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Ressources"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2023",
+      "parent_source_id": "EU-01",
+      "year": 2023,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2023",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/87716634-be5e-4920-9358-495a95429759_en?filename=2023-schengen-visa-statistics-consulates_en.xlsx.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:24+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2023.xlsx",
+      "sha256": "2d3e98dd8fa0a158eedc89a4eeca8af3d4bfc65d999d94bc47e0b7766c45d721",
+      "bytes": 558365,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/87716634-be5e-4920-9358-495a95429759_en?filename=2023-schengen-visa-statistics-consulates_en.xlsx.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:24+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "2d3e98dd8fa0a158eedc89a4eeca8af3d4bfc65d999d94bc47e0b7766c45d721",
+        "bytes": 558365,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, CY, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2023",
+      "parent_source_id": "EU-01",
+      "year": 2023,
+      "series": "border",
+      "title": "European Commission visa statistics border 2023",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/6badd50c-895f-4bfc-aac8-5a8e32a800b6_en?filename=2023-schengen-visa-statistics-border-control-posts_en.xlsx.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:24+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2023.xlsx",
+      "sha256": "77fd9e2c91b8a53149fcdde9d63ae00acd6eeec43dbbd638e2c632972147b821",
+      "bytes": 52164,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/6badd50c-895f-4bfc-aac8-5a8e32a800b6_en?filename=2023-schengen-visa-statistics-border-control-posts_en.xlsx.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:24+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "77fd9e2c91b8a53149fcdde9d63ae00acd6eeec43dbbd638e2c632972147b821",
+        "bytes": 52164,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2022",
+      "parent_source_id": "EU-01",
+      "year": 2022,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2022",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/9c7b5dab-dde0-43dc-aa7e-71f653c3e4ca_en?filename=Visa%20statistics%20for%20consulates%20in%202022_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:26+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2022.xlsx",
+      "sha256": "1397febf8dcd009afe87a39677e55afd4576508c5b8921523f209d4f7f2a7bf6",
+      "bytes": 595468,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/9c7b5dab-dde0-43dc-aa7e-71f653c3e4ca_en?filename=Visa%20statistics%20for%20consulates%20in%202022_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:26+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "1397febf8dcd009afe87a39677e55afd4576508c5b8921523f209d4f7f2a7bf6",
+        "bytes": 595468,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, CY, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2022",
+      "parent_source_id": "EU-01",
+      "year": 2022,
+      "series": "border",
+      "title": "European Commission visa statistics border 2022",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/eb5f7dce-76dd-4183-8b3e-3f563529aafb_en?filename=2022-border%20control%20posts-schengen-visa-stats_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:27+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2022.xlsx",
+      "sha256": "d40514ec22b1ef7f136916ce6c787b5701e30f17797e15fa53392b7be7c45f68",
+      "bytes": 53105,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/eb5f7dce-76dd-4183-8b3e-3f563529aafb_en?filename=2022-border%20control%20posts-schengen-visa-stats_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:27+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "d40514ec22b1ef7f136916ce6c787b5701e30f17797e15fa53392b7be7c45f68",
+        "bytes": 53105,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2021",
+      "parent_source_id": "EU-01",
+      "year": 2021,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2021",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/b4177e6c-90d3-4590-bca4-97c255542ae2_en?filename=2021-consulates-schengen-visa-stats.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:29+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2021.xlsx",
+      "sha256": "dc46684fca2c2c8c306ba530eea264f792bafde8217b923431ada6831cd3d1f6",
+      "bytes": 546189,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/b4177e6c-90d3-4590-bca4-97c255542ae2_en?filename=2021-consulates-schengen-visa-stats.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:29+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "dc46684fca2c2c8c306ba530eea264f792bafde8217b923431ada6831cd3d1f6",
+        "bytes": 546189,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, CY, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2021",
+      "parent_source_id": "EU-01",
+      "year": 2021,
+      "series": "border",
+      "title": "European Commission visa statistics border 2021",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/71a7aa14-b3d0-411a-9fb6-a431f6f536d8_en?filename=Visa%20statistics%20issued%20in%202021%20at%20external%20border%20crossing%20points_0.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:30+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2021.xlsx",
+      "sha256": "5e9a789b473b9971f11a614057350fb953786d75e6678f1aa5b0ba301a9af6bf",
+      "bytes": 47372,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/71a7aa14-b3d0-411a-9fb6-a431f6f536d8_en?filename=Visa%20statistics%20issued%20in%202021%20at%20external%20border%20crossing%20points_0.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:30+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "5e9a789b473b9971f11a614057350fb953786d75e6678f1aa5b0ba301a9af6bf",
+        "bytes": 47372,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2020",
+      "parent_source_id": "EU-01",
+      "year": 2020,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2020",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/f9e61412-73b6-4415-a350-ab53e0300573_en?filename=Visa-statistics-for-consulates-2020_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:32+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2020.xlsx",
+      "sha256": "699a25d04b1f485acec475d8880a8d3af1e59967e47838143966710d670b16e1",
+      "bytes": 538349,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/f9e61412-73b6-4415-a350-ab53e0300573_en?filename=Visa-statistics-for-consulates-2020_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:32+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "699a25d04b1f485acec475d8880a8d3af1e59967e47838143966710d670b16e1",
+        "bytes": 538349,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, CY, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2020",
+      "parent_source_id": "EU-01",
+      "year": 2020,
+      "series": "border",
+      "title": "European Commission visa statistics border 2020",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/5fa66987-536a-4f21-95d9-c50900bc69aa_en?filename=visa_statistics_issued_in_2020_at_external_border_crossing_points.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:33+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2020.xlsx",
+      "sha256": "be3a61a5ad5fe315df2c5738cad872cc2ca6503e1513efa39a5850f1b1e5ae22",
+      "bytes": 43809,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/5fa66987-536a-4f21-95d9-c50900bc69aa_en?filename=visa_statistics_issued_in_2020_at_external_border_crossing_points.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:33+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "be3a61a5ad5fe315df2c5738cad872cc2ca6503e1513efa39a5850f1b1e5ae22",
+        "bytes": 43809,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2019",
+      "parent_source_id": "EU-01",
+      "year": 2019,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2019",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/f2681462-3c3d-487e-9627-9386e353396c_en?filename=2019-consulates-schengen-visa-stats.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:34+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2019.xlsx",
+      "sha256": "e39786cff570b45582137d42e2a3d1f9fb5bbf880365711ecd1b19128002cfb2",
+      "bytes": 604009,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/f2681462-3c3d-487e-9627-9386e353396c_en?filename=2019-consulates-schengen-visa-stats.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:34+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "e39786cff570b45582137d42e2a3d1f9fb5bbf880365711ecd1b19128002cfb2",
+        "bytes": 604009,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, CY, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2019",
+      "parent_source_id": "EU-01",
+      "year": 2019,
+      "series": "border",
+      "title": "European Commission visa statistics border 2019",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/47d8020c-fe45-4536-b5d7-ef58169fe860_en?filename=2019-bcps-schengen-visa-stats.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:36+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2019.xlsx",
+      "sha256": "32af38056cb5ec17a55fbf23dbbc331c9506e513507f5a2893b19409cfcf5d4a",
+      "bytes": 43666,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/47d8020c-fe45-4536-b5d7-ef58169fe860_en?filename=2019-bcps-schengen-visa-stats.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:36+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "32af38056cb5ec17a55fbf23dbbc331c9506e513507f5a2893b19409cfcf5d4a",
+        "bytes": 43666,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2018",
+      "parent_source_id": "EU-01",
+      "year": 2018,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2018",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/d93dde94-f916-48d9-94ea-621e8a8f8bf2_en?filename=2018-consulates-schengen-visa-stats.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:37+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2018.xlsx",
+      "sha256": "353789aea045317529c0208d0eecbde00ae1cf92a41533cc92d2aefa90470bcf",
+      "bytes": 735003,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/d93dde94-f916-48d9-94ea-621e8a8f8bf2_en?filename=2018-consulates-schengen-visa-stats.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:37+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "353789aea045317529c0208d0eecbde00ae1cf92a41533cc92d2aefa90470bcf",
+        "bytes": 735003,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2018",
+      "parent_source_id": "EU-01",
+      "year": 2018,
+      "series": "border",
+      "title": "European Commission visa statistics border 2018",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/8798be85-7b29-47d9-ba3f-0198df993632_en?filename=2018-bcps-schengen-visa-stats.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:39+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2018.xlsx",
+      "sha256": "ed5128cc3fac62f1dded0b713b4fd7b63cb3a4faaaba637c70ef3bc25cd5ee32",
+      "bytes": 46710,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/8798be85-7b29-47d9-ba3f-0198df993632_en?filename=2018-bcps-schengen-visa-stats.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:39+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "ed5128cc3fac62f1dded0b713b4fd7b63cb3a4faaaba637c70ef3bc25cd5ee32",
+        "bytes": 46710,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2017",
+      "parent_source_id": "EU-01",
+      "year": 2017,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2017",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/498283c4-ed72-4a71-9ba6-5b726df1ee6c_en?filename=Visa-statistics-for-consulates-2017_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:40+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2017.xlsx",
+      "sha256": "ac7479cafd46b90205381a33811682e040ae57583f55d540c47d46d3d86390da",
+      "bytes": 638640,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/498283c4-ed72-4a71-9ba6-5b726df1ee6c_en?filename=Visa-statistics-for-consulates-2017_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:40+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "ac7479cafd46b90205381a33811682e040ae57583f55d540c47d46d3d86390da",
+        "bytes": 638640,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2017",
+      "parent_source_id": "EU-01",
+      "year": 2017,
+      "series": "border",
+      "title": "European Commission visa statistics border 2017",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/f7cadf24-19ac-459b-b279-b38aa23f6ebb_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2017_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:42+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2017.xlsx",
+      "sha256": "ff8bdb1759fcdb050b9cc7bc15033094609b8d3f0249bec53c141ad2052a496f",
+      "bytes": 55591,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/f7cadf24-19ac-459b-b279-b38aa23f6ebb_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2017_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:42+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "ff8bdb1759fcdb050b9cc7bc15033094609b8d3f0249bec53c141ad2052a496f",
+        "bytes": 55591,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2016",
+      "parent_source_id": "EU-01",
+      "year": 2016,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2016",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/1e25985b-8303-4ee5-a77e-188c9a562a47_en?filename=Visa-statistics-for-consulates-2016_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:43+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2016.xlsx",
+      "sha256": "37c164d2a1006f88b8faa164c199789c84a46c90a67f727dc7bbae2e7628f7cd",
+      "bytes": 648416,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/1e25985b-8303-4ee5-a77e-188c9a562a47_en?filename=Visa-statistics-for-consulates-2016_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:43+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "37c164d2a1006f88b8faa164c199789c84a46c90a67f727dc7bbae2e7628f7cd",
+        "bytes": 648416,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2016",
+      "parent_source_id": "EU-01",
+      "year": 2016,
+      "series": "border",
+      "title": "European Commission visa statistics border 2016",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/d473b4d1-b605-41f3-9171-aa27d81a400a_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2016_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:44+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2016.xlsx",
+      "sha256": "74620fb4581320bf8adc0a5090ce6da455968bbcef300ffc9d577f65c240afa6",
+      "bytes": 53214,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/d473b4d1-b605-41f3-9171-aa27d81a400a_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2016_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:44+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "74620fb4581320bf8adc0a5090ce6da455968bbcef300ffc9d577f65c240afa6",
+        "bytes": 53214,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2015",
+      "parent_source_id": "EU-01",
+      "year": 2015,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2015",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/806041fd-6870-43ac-a2a9-beac23c4f84b_en?filename=Visa-statistics-for-consulates-2015_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:46+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2015.xlsx",
+      "sha256": "a1f378f35184948f29618238cbf2bbcd378e27042f28c31dd30e1f0141f15f3c",
+      "bytes": 652823,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/806041fd-6870-43ac-a2a9-beac23c4f84b_en?filename=Visa-statistics-for-consulates-2015_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:46+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "a1f378f35184948f29618238cbf2bbcd378e27042f28c31dd30e1f0141f15f3c",
+        "bytes": 652823,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2015",
+      "parent_source_id": "EU-01",
+      "year": 2015,
+      "series": "border",
+      "title": "European Commission visa statistics border 2015",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/b5fad743-2da6-4461-9193-7762de83709c_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2015_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:48+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2015.xlsx",
+      "sha256": "88fb1c78772f72115eeb6e5aa7dc01e897cea46ccdb7c1eb3f6312e971e516f0",
+      "bytes": 53843,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/b5fad743-2da6-4461-9193-7762de83709c_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2015_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:48+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "88fb1c78772f72115eeb6e5aa7dc01e897cea46ccdb7c1eb3f6312e971e516f0",
+        "bytes": 53843,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2014",
+      "parent_source_id": "EU-01",
+      "year": 2014,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2014",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/a1620905-cb84-4de0-abd0-0e9358c45a4e_en?filename=Visa-statistics-for-consulates-2014_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:49+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2014.xlsx",
+      "sha256": "bd244066ac7cde6e5059a44f4f8343ab3fbc2c6507b70c11bfc85e1603f20389",
+      "bytes": 641593,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/a1620905-cb84-4de0-abd0-0e9358c45a4e_en?filename=Visa-statistics-for-consulates-2014_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:49+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "bd244066ac7cde6e5059a44f4f8343ab3fbc2c6507b70c11bfc85e1603f20389",
+        "bytes": 641593,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas isued consulates + BCP",
+          "Totals - third country ",
+          "ATV totals",
+          "BG, HR, RO"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2014",
+      "parent_source_id": "EU-01",
+      "year": 2014,
+      "series": "border",
+      "title": "European Commission visa statistics border 2014",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/20e32ada-ff92-4970-b380-b583e4eb5e51_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2014_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:51+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2014.xlsx",
+      "sha256": "1349e0f0a41ae3c77a27aaefc37ef20611be084a914e4e3131f31546e2f91c6d",
+      "bytes": 1052268,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/20e32ada-ff92-4970-b380-b583e4eb5e51_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2014_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:51+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "1349e0f0a41ae3c77a27aaefc37ef20611be084a914e4e3131f31546e2f91c6d",
+        "bytes": 1052268,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2013",
+      "parent_source_id": "EU-01",
+      "year": 2013,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2013",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/5b8c80eb-fca7-4e16-8859-a5a9172556c4_en?filename=Visa-statistics-for-consulates-2013_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:52+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2013.xlsx",
+      "sha256": "d02bd08b02854c66923e0915381f641b3e3c272c74e33295816ac3a24ab3458b",
+      "bytes": 588125,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/5b8c80eb-fca7-4e16-8859-a5a9172556c4_en?filename=Visa-statistics-for-consulates-2013_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:52+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "d02bd08b02854c66923e0915381f641b3e3c272c74e33295816ac3a24ab3458b",
+        "bytes": 588125,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Complete data",
+          "Totals by Schengen State",
+          "Totals by third country "
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-border-2013",
+      "parent_source_id": "EU-01",
+      "year": 2013,
+      "series": "border",
+      "title": "European Commission visa statistics border 2013",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/d6797871-a9ff-4e26-81a5-382a0246c4e6_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2013_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/border",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:53+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/border/EU-border-2013.xlsx",
+      "sha256": "e84843ecb3042e22c024fda37aeb48614a8b57fb839b7d3f9c78f2929d7036ce",
+      "bytes": 57196,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/d6797871-a9ff-4e26-81a5-382a0246c4e6_en?filename=Visa-statistics-issued-at-external-border-crossing-points-2013_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:53+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "e84843ecb3042e22c024fda37aeb48614a8b57fb839b7d3f9c78f2929d7036ce",
+        "bytes": 57196,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Full data",
+          "Summary by Schengen State",
+          "Sheet3",
+          "Sheet1"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2012",
+      "parent_source_id": "EU-01",
+      "year": 2012,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2012",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/46a6e761-ff2a-44de-a2c6-3ad5273a3ca9_en?filename=Visa-statistics-for-consulates-2012_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:55+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2012.xlsx",
+      "sha256": "98851e287d8494e3e52a6ef1a82b4c4258fd6a346f52a72104e36ac57618691f",
+      "bytes": 416766,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/46a6e761-ff2a-44de-a2c6-3ad5273a3ca9_en?filename=Visa-statistics-for-consulates-2012_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:55+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "98851e287d8494e3e52a6ef1a82b4c4258fd6a346f52a72104e36ac57618691f",
+        "bytes": 416766,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Sheet1",
+          "Sheet2",
+          "Sheet3"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2011",
+      "parent_source_id": "EU-01",
+      "year": 2011,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2011",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/e12e676d-fcfd-48ad-a6f2-7f79d8a12b93_en?filename=Visa-statistics-for-consulates-2011_en.xlsx",
+      "expected_format": "xlsx",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:57+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2011.xlsx",
+      "sha256": "fb1995111665bb53d56a8e57b1cc4444b10d11c9a7a3b5e58922dfcfbf12f41b",
+      "bytes": 435273,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/e12e676d-fcfd-48ad-a6f2-7f79d8a12b93_en?filename=Visa-statistics-for-consulates-2011_en.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:57+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "fb1995111665bb53d56a8e57b1cc4444b10d11c9a7a3b5e58922dfcfbf12f41b",
+        "bytes": 435273,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "SCHENGEN",
+          "NON SCHENGEN"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2010",
+      "parent_source_id": "EU-01",
+      "year": 2010,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2010",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/be2ec52e-9a9b-4953-a891-175f90068cf4_en?filename=Visa-statistics-for-consulates-2010_en.xlsm",
+      "expected_format": "xlsm",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:58+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2010.xlsm",
+      "sha256": "0541a62fd646f3a2589db0cf7a995376f236e40c2d987fc77d6370b2960d279c",
+      "bytes": 466519,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/be2ec52e-9a9b-4953-a891-175f90068cf4_en?filename=Visa-statistics-for-consulates-2010_en.xlsm",
+      "content_type": "application/vnd.ms-excel.sheet.macroenabled.12",
+      "format": "xlsm",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:58+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "0541a62fd646f3a2589db0cf7a995376f236e40c2d987fc77d6370b2960d279c",
+        "bytes": 466519,
+        "format": "xlsm",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "SCHENGEN",
+          "NON SCHENGEN"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-consulates-2009",
+      "parent_source_id": "EU-01",
+      "year": 2009,
+      "series": "consulates",
+      "title": "European Commission visa statistics consulates 2009",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/ffff2c15-88f3-4f3f-8450-bf11dead32c8_en?filename=Visa-statistics-for-consulates-2009_en.xlsm",
+      "expected_format": "xlsm",
+      "subdirectory": "EU/archive/consulates",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:24:59+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/consulates/EU-consulates-2009.xlsm",
+      "sha256": "79b2bfad3f8223fb4e0e79ae6cddc9ced8d30ed3e11bb702f542a4bf506adb1f",
+      "bytes": 487432,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/ffff2c15-88f3-4f3f-8450-bf11dead32c8_en?filename=Visa-statistics-for-consulates-2009_en.xlsm",
+      "content_type": "application/vnd.ms-excel.sheet.macroenabled.12",
+      "format": "xlsm",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:24:59+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "79b2bfad3f8223fb4e0e79ae6cddc9ced8d30ed3e11bb702f542a4bf506adb1f",
+        "bytes": 487432,
+        "format": "xlsm",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Visa Statistics 2009"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-quality-metadata",
+      "parent_source_id": "EU-01",
+      "title": "European Commission visa statistics quality and metadata reporting",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/b4626219-fa37-4650-8216-0c2bda466c74_en?filename=visa_statistics_-_quality_and_metadata_reporting.pdf",
+      "expected_format": "pdf",
+      "subdirectory": "EU/archive",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:25:01+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/archive/EU-quality-metadata.pdf",
+      "sha256": "c7ed1334e42764314c934488995a08e79e8b4c35220fc0c6555dccbe1568fb41",
+      "bytes": 453498,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/b4626219-fa37-4650-8216-0c2bda466c74_en?filename=visa_statistics_-_quality_and_metadata_reporting.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:25:01+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "c7ed1334e42764314c934488995a08e79e8b4c35220fc0c6555dccbe1568fb41",
+        "bytes": 453498,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 2
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    }
+  ],
+  "updated_at": "2026-10-27T11:26:01+00:00",
+  "integrity_verified_at": "2026-10-27T10:12:27+00:00"
+}

@@ -1,0 +1,474 @@
+{
+  "country": "GR",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "round": 2,
+  "status": "No new admissible citizenship RUS × short-stay observations in bounded round-2 checks. This is not a finding that underlying registers lack such records.",
+  "sources": [
+    {
+      "url": "https://www.hellenicparliament.gr/UserFiles/a08fc2dd-61a9-4a83-b09a-09f4c564609d/es20160509.pdf",
+      "path": "data/eu_data/GR/round2/GR-parliament-20160509.web-extract.txt",
+      "sha256": "ee61974d2ab70132a3ce3aea78432cd90b3e45e0ee13fef53c6fa010b2ff7633",
+      "title": "Greek Parliament 9 May 2016, question 834/26-4-2016 and MFA response",
+      "locator": "PDF pp41–42, printed pp9704–9705; web lines969–1114",
+      "scope": "New parliamentary reply about processing in Russia. A question mentions 10,000 pending applications; the minister mentions 20 visas not issued on time. Neither is a period flow of applications or a refusal count, and the count population is not expressly citizenship RUS.",
+      "primary_source": true,
+      "representation": "exact web.run text excerpt; original PDF download blocked",
+      "admitted": false
+    },
+    {
+      "url": "https://www.mfa.gr/images/docs/schengen/VIS_aitisi_prosvasis_request_for_info.pdf",
+      "path": "data/eu_data/GR/round2/GR-NVIS-request-form.web-extract.txt",
+      "sha256": "88ed95665c56e381bbcfa2aa8f7e9c7e8073bd8b908390085f065a39e304efb4",
+      "title": "MFA Greece: Request for information in Greek N.VIS",
+      "locator": "PDF pp1–3; form heading and addressee C4 Directorate; nationality field p1",
+      "scope": "Identifies record controller and a personal-data access procedure. The form asks about the applicant’s own records, not public statistical aggregates. No statistical outcomes.",
+      "primary_source": true,
+      "representation": "exact web.run text excerpt; original PDF download blocked",
+      "admitted": false
+    },
+    {
+      "url": "https://www.hellenicparliament.gr/UserFiles/67715b2c-ec81-4f0c-ad6a-476a34d732bd/9587054.pdf",
+      "path": "data/eu_data/GR/round2/GR-answer-5124-search-extract.txt",
+      "sha256": "b91ab3378407139864204ea0f2bda96e7e051612f1cf7a6c24165ef2a5706da8",
+      "title": "MFA reply 7550/ΑΣ22597 to parliamentary question5124, 16 May2016",
+      "locator": "Search-indexed first-page text only; original3-page PDF and screenshot retrieval blocked",
+      "scope": "New original MFA reply identified via Parliament. Accessible text concerns staffing and VIS capacity, not numerical annual RUS outcomes; later pages were not successfully inspected.",
+      "primary_source": true,
+      "representation": "exact web.run search result excerpt; partial text only",
+      "admitted": false
+    },
+    {
+      "url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/gr_20120319_visapolicy_en_version_en.pdf",
+      "download_url": "https://web.archive.org/web/20190923132418id_/https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/gr_20120319_visapolicy_en_version_en.pdf",
+      "path": "data/eu_data/GR/round2/gr_20120319_visapolicy_en_version_en.pdf.partial",
+      "sha256": "ff3adcf1fdaf552fc6da45f5dba1f95283dfcf406886ec0ce72ae0147e885f58",
+      "title": "GR national EMN2011 Visa Policy as Migration Channel report, archived truncated response",
+      "locator": "Archived capture2019-09-23; first1048576bytes only; EOF absent",
+      "scope": "Original official report located via archived2014 EC catalogue. Archived payload is truncated by length and cannot be treated as a complete or successfully text-inspected PDF. No figures extracted from this partial file.",
+      "primary_source": true,
+      "representation": "Incomplete archived official PDF bytes, not an intact PDF",
+      "admitted": false,
+      "bytes_complete": false
+    },
+    {
+      "url": "https://web.archive.org/cdx/search/cdx?url=https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/gr_20120319_visapolicy_en_version_en.pdf&output=json&collapse=digest",
+      "path": "data/eu_data/GR/round2/GR-EMN-national-2011-cdx.json",
+      "sha256": "068156fdc2b84c52871a040ca807fe78b1f7817b939d4b349b8ae3a4468b6852",
+      "title": "Wayback CDX inventory of exact official EMN report URL",
+      "locator": "JSON recordtimestamp20190923,mimetypeapplication/pdf,status200",
+      "scope": "Capture inventory; not report contents.200 status does not establish PDF completeness.",
+      "primary_source": false,
+      "representation": "Original CDX API JSON",
+      "admitted": false
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/system/files/2020-09/gr_20120319_visapolicy_en_version_en.pdf",
+      "path": "data/eu_data/GR/round2/GR-EMN-national-2011-annex-II.web-extract.txt",
+      "sha256": "1b4c3fa455f9fd670e1f23a9706158db0ae8a1b2b35b1229f592ad2710523fca",
+      "title": "Visa Policy as Migration Channel in Greece, national EMN report2011/2012",
+      "locator": "§4.1pp35–36;§6p39;AnnexIIpp45–51;AnnexIIIp61 onwards",
+      "scope": "Russian-citizen case study directs toAnnexII; visa tables labelledStatisticsRussia listMoscow/Novorossiysk/StPetersburg and retain EC consular template. Adjacent table explicitlyRussian citizens is arrests/residence, not visa outcomes. No number admitted as citizenshipRUS.",
+      "primary_source": true,
+      "representation": "Exact web.run textual excerpt; original downloadHTTP403",
+      "admitted": false
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "rejected_candidates": [
+    {
+      "source_url": "https://www.hellenicparliament.gr/UserFiles/a08fc2dd-61a9-4a83-b09a-09f4c564609d/es20160509.pdf",
+      "source_file": "data/eu_data/GR/round2/GR-parliament-20160509.web-extract.txt",
+      "source_sha256": "ee61974d2ab70132a3ce3aea78432cd90b3e45e0ee13fef53c6fa010b2ff7633",
+      "locator": "PDF p41/printed9704",
+      "candidate": "10,000 backlog in question;20 delayed visas in minister reply",
+      "reason": "Backlog and late completion are not annual applications/refusals. Exact citizenship and count period not established."
+    },
+    {
+      "source_url": "https://www.mfa.gr/images/docs/schengen/VIS_aitisi_prosvasis_request_for_info.pdf",
+      "reason": "Individual GDPR/VIS access form; does not release anonymised national statistics or supply a number."
+    },
+    {
+      "source_url": "https://www.hellenicparliament.gr/UserFiles/67715b2c-ec81-4f0c-ad6a-476a34d732bd/9587054.pdf",
+      "reason": "Partial searchable first page only; no data count in accessible portion; no claim about unread later pages."
+    },
+    {
+      "source_url": "https://www.hellenicparliament.gr/UserFiles/a08fc2dd-61a9-4a83-b09a-09f4c564609d/es20160527.pdf",
+      "locator": "PDF p2/printed10559, question901/24-5-2016",
+      "reason": "Official record states the question on Russian tourist visas was not discussed because the minister was unavailable; no response to extract."
+    },
+    {
+      "source_url": "https://www.europarl.europa.eu/doceo/document/P-10-2026-002150-ASW_EN.html",
+      "reason": "New EP written-question route discovered; attempted answer URL could not be fetched. No number inferred."
+    },
+    {
+      "source_url": "https://home-affairs.ec.europa.eu/system/files/2020-09/gr_20120319_visapolicy_en_version_en.pdf",
+      "source_file": "data/eu_data/GR/round2/GR-EMN-national-2011-annex-II.web-extract.txt",
+      "source_sha256": "1b4c3fa455f9fd670e1f23a9706158db0ae8a1b2b35b1229f592ad2710523fca",
+      "locator": "AnnexII,pp45–50,StatisticsRussia,VISASISSUED2002–2010",
+      "reason": "Report narrative concernsRussian citizens but table dimensions are consular posts, matching EC administrative template. A case study heading alone cannot establish citizenship of all counted applicants. Published2009/10C geography not relabelled asRUS; A/B/C refused not split toC. Adjacent explicit-citizenship data concerns arrests/resident stocks and is out of scope."
+    }
+  ],
+  "checked_searches": [
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr θεωρήσεων Ρώσων 2022 2023 ερώτηση",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.asktheeu.org Greece visa nationality Russian",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.gov.gr visa nationality θεωρήσεις",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Γενικό Προξενείο\" \"Μόσχα\" \"2023\" \"θεωρήσεων\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.asktheeu.org \"visa statistics\" \"Greece\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεις\" \"Ρώσους\" \"απάντηση\" Βουλή",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visa\" \"freedom of information\" Russian",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Ελλάδα\" \"θεωρήσεων\" \"ανά υπηκοότητα\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Ελλάδα\" \"θεωρήσεις\" \"ανοικτά δεδομένα\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρώσους\" \"θεωρήσεων\" \"2014\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεων\" \"834\" \"2016\" mfa",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Γιατί έκλεισε το Γενικό Προξενείο\" απάντηση",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visa statistics\" \"citizenship\" site.asktheeu.org/request",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεων\" \"Ρώσους\" site.hellenicparliament.gr/UserFiles -es20130603 -es20160509 -2002 -2014",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"9587054.pdf\" \"θεωρήσεις\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"5124\" \"θεωρήσεων\" \"2016\"",
+      "outcome": "Checked in round 2; no admissible Russian-citizenship short-stay outcome added. See rejected_candidates and sources for bounded findings."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run / archived EC catalogue / Wayback CDX",
+      "query": "\"GR\" \"Visa Policy as Migration Channel\" national report",
+      "outcome": "Exact national report located; archive copy truncated. GR accessible indexed text separately checked; SI contents remain unverified."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run / archived EC catalogue / Wayback CDX",
+      "query": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/gr_20120319_visapolicy_en_version_en.pdf",
+      "outcome": "Exact national report located; archive copy truncated. GR accessible indexed text separately checked; SI contents remain unverified."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run / archived EC catalogue / Wayback CDX",
+      "query": "http://ec.europa.eu/dgs/home-affairs/what-we-do/networks/european_migration_network/reports/studies/results/visa-policy/index_en.htm",
+      "outcome": "Exact national report located; archive copy truncated. GR accessible indexed text separately checked; SI contents remain unverified."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2009,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2010,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2011,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2012,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2013,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2014,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2015,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2016,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2017,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2018,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2019,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2020,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2021,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2022,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2023,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2024,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    },
+    {
+      "country": "GR",
+      "citizenship": "RUS",
+      "year": 2025,
+      "visa_scope": "Schengen C; LTV and A separable",
+      "metrics": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "reason": "No new primary issuing-authority count with explicit Russian citizenship and admissible visa/outcome/period boundaries in the fresh parliamentary/NVIS/FOI checks."
+    }
+  ],
+  "concrete_next_paths": [
+    {
+      "path": "MFA C4 Directorate / Greek N.VIS aggregate statistical extract",
+      "basis_url": "https://www.mfa.gr/images/docs/schengen/VIS_aitisi_prosvasis_request_for_info.pdf",
+      "action_needed": "A separate public-statistics request, not the individual GDPR form, for citizenship RUS × C/LTV/A/D × application/decision calendar year × outcome; historical snapshots may be required. No request sent."
+    },
+    {
+      "path": "Parliamentary question5124/2016, reply7550/ΑΣ22597, pages2–3",
+      "basis_url": "https://www.hellenicparliament.gr/UserFiles/67715b2c-ec81-4f0c-ad6a-476a34d732bd/9587054.pdf",
+      "action_needed": "Recover original scan and inspect the inaccessible pages; source currently only partially checked."
+    }
+  ],
+  "handling_rules": [
+    "No zero assigned from a missing row or policy restriction.",
+    "Consular location and residence are not citizenship.",
+    "Refusals not calculated by subtracting issued visas from applications.",
+    "D visas, residence permits and border refusals do not replace C outcomes."
+  ],
+  "letters_sent": false,
+  "download_failures": [
+    {
+      "url": "https://www.mfa.gr/images/docs/schengen/VIS_aitisi_prosvasis_request_for_info.pdf",
+      "status": "curl HTTP403 also after require_escalated retry; web extraction available"
+    },
+    {
+      "url": "https://www.hellenicparliament.gr/UserFiles/67715b2c-ec81-4f0c-ad6a-476a34d732bd/9587054.pdf",
+      "status": "curl HTTP403; web screenshot cache miss; search-indexed first page only"
+    },
+    {
+      "url": "https://home-affairs.ec.europa.eu/system/files/2020-09/gr_20120319_visapolicy_en_version_en.pdf",
+      "status": "HTTP403 on direct download including require_escalated; web indexed text available. Archived copy has warning299 content truncated by length and missingEOF."
+    }
+  ],
+  "archive_catalogue_provenance": {
+    "url": "https://web.archive.org/web/20140118042140id_/http://ec.europa.eu/dgs/home-affairs/what-we-do/networks/european_migration_network/reports/studies/results/visa-policy/index_en.htm",
+    "path": "data/eu_data/HU/round2/HU-round2-emn-visa-catalog-2014.html",
+    "sha256": "7216e7a2a7150279dc653cd12653f9258be473651b00f999ed2ad01c8a900b9e",
+    "locator": "national reportlinksGRandSI; do not duplicate shared raw"
+  }
+}

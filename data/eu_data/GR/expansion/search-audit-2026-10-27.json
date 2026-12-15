@@ -1,0 +1,541 @@
+{
+  "checked_at": "2026-10-27",
+  "checked_searches": [
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr θεωρήσεις Ρώσους 2024 στατιστικά",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.statistics.gr θεωρήσεις ρωσική υπηκοότητα visa",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr θεωρήσεις Ρώσων υπηκόων",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Russian citizens\" \"visas\" \"2017\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους\" \"θεωρήσεις\" \"2014\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"россиянам\" \"виз\" \"2019\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"θεωρήσεων\" \"στατιστικά\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr Russia visas issued statistics Greece consulate 2023 2024",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσία\" \"αριθμός\" \"θεωρήσεων\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρώσους\" \"βίζας\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρωσία\" \"θεωρήσεων\" \"2016\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους\" \"εξέδωσε\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους πολίτες\" \"θεωρήσεων\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρώσων\" \"θεωρήσεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.statistics.gr \"θεωρήσεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.gov.gr \"θεωρήσεων\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"visas\" \"statistics\" \"Russian\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσία\" \"Στατιστικά στοιχεία\" \"θεωρήσεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσία\" \"θεωρήσεων\" \"2017\" \"πολίτες\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσικής\" \"υπηκόους\" \"θεωρήσεις\" \"αριθμός\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"Ρώσοι\" \"βίζες\" \"2023\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"εθνικές θεωρήσεις\" \"Ρωσία\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.migration.gov.gr \"θεωρήσεις\" \"Ρωσία\" στατιστικά",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Russia\" \"visas issued\" \"nationality\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "Greece national visas statistics nationality Russian citizens 2024 Ministry Foreign Affairs",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visas\" \"citizenship\" \"statistics\" ministry",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεις\" \"υπηκοότητα\" \"στατιστικά\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεων\" \"Ρωσία\" \"απορρίψεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεις\" \"ανά ιθαγένεια\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"θεωρήσεις\" \"Ρώσους\" site.gov.gr",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους\" \"χιλιάδες\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Russian\" \"visas\" \"issued\" \"2015\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Россия\" \"выдано\" \"виз\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.migration.gov.gr \"Ρωσία\" \"ψηφιακ\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.gr/russia/ru \"виз\" \"тысяч\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.gr/russia \"visas\" \"citizens\" \"issued\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.gr \"Ρώσους υπηκόους\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site:mfa.gr \"Ρωσία\" \"θεωρήσεων\" \"2019\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"θεωρήσεων\" \"Ρωσικής\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.hellenicparliament.gr \"θεωρήσεις\" \"υπηκοότητα\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.synigoros.gr \"βίζες\" \"Ρώσους\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"θεωρήσεων\" \"υπηκοότητα\" \"στατισ\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Schengen Barometer\" \"Greece\" \"Russian\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.consilium.europa.eu \"Greece\" \"Russian\" \"visas\" \"2025\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.consilium.europa.eu \"visa\" \"Russian nationals\" \"Greece\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.gv.at \"visas issued to Russian\" \"Greece\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "Greece \"Visa Policy as Migration Channel\" \"Russian\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"Visa Policy\" \"2011\" EMN report nationality",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.migration.gov.gr \"Visa Policy\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visas\" \"Russia\" \"nationality\" \"2009\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"Visa Policy as Migration Channel\" pdf",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"GREECE\" \"VISA POLICY AS MIGRATION CHANNEL\" national",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"el\" \"visa\" \"2011\" \"emn\" \"national\" Greece",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.emn.at \"Greece\" \"visa\" \"2011\" national",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"visa policy\" \"greece\" \"national report\" \"2011\" pdf",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"visa policy as migration\" \"el_\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.emn.ie \"greece\" \"visa policy\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.eulisa.europa.eu VIS statistics nationality Greece Russian 2024",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.eulisa.europa.eu \"visas\" \"nationality\" \"Greece\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"VIS\" \"Russian Federation\" \"Greece\" \"2023\" statistics",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.consilium.europa.eu \"barometer\" \"2025\" \"visa\" \"Russian\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visa policy\" \"EMN NCP\" \"statistics\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Greece\" \"visa policy\" \"2011\" \"report\" Russia statistics",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"Visa Policy\" \"Greek\" \"EMN\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"el 2011\" \"visa\" \"migration\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "\"2018\" \"0077\" \"nationality of the applicants\" visa pdf",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.parlament.gv.at \"official visa statistics\" \"nationality\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.data.consilium.europa.eu \"official visa statistics\" \"nationality\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρωσ\" \"Στατιστικό Προϊόν\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους πολίτες\" \"θεωρήσεις\" \"2013\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσους πολίτες\" \"θεωρήσεις\" \"2017\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσων πολιτών\" \"θεωρήσεις\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"Ρώσων υπηκόων\" \"θεωρήσεων\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"581.984\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"581984\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"143.221\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    },
+    {
+      "date": "2026-10-27",
+      "engine": "web.run",
+      "query": "site.mfa.gr \"РФ\" \"виз\" \"2012\"",
+      "outcome": "No admissible Greek issuing-authority × Russian-citizenship count found; candidate sources and exclusions recorded separately."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "url": "https://home-affairs.ec.europa.eu/document/download/fa86c20b-e978-4083-b000-11f2bacf5202_en?filename=2024_EMN-ESTAT_EL_countryfactsheet.pdf",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "values": [
+        172870,
+        61840,
+        54289,
+        59703
+      ],
+      "metric": "issued",
+      "reason": "Explicit consulate-country geography, not citizenship. Values retained only in exclusion audit, not observations.",
+      "source_id": "GR-EXP-01",
+      "page": 17
+    },
+    {
+      "url": "https://www.hellenicparliament.gr/UserFiles/a08fc2dd-61a9-4a83-b09a-09f4c564609d/es20130603.pdf",
+      "year": 2012,
+      "metric": "issued",
+      "values": [
+        581984,
+        34090,
+        41142
+      ],
+      "reason": "Official parliamentary transcript identifies consulates Moscow, Novorossiysk and Saint Petersburg; no citizenship restriction attached to the counts. Direct PDF fetch returned HTTP 403; web search excerpt inspected."
+    },
+    {
+      "url": "https://www.mfa.gr/russia/presveia/news/to-geniko-proxeneio-moskhas-einai-se-these-na-ekdidei-kai-na-paradidei-stous-rosous-touristes-perissoteres-theoreseis-eisodou-apo-oses-zetountai-moskha-31052016.html",
+      "year": 2016,
+      "period": "May",
+      "metric": "issued",
+      "value": 85000,
+      "precision": "more_than",
+      "reason": "Three consulates located in Russia; surrounding reference to Russian tourists does not redefine the counted population as citizenship.",
+      "source_id": "GR-EXP-06"
+    },
+    {
+      "url": "https://www.europarl.europa.eu/doceo/document/CRE-10-2024-09-18_PT.html",
+      "year": 2023,
+      "metric": "issued",
+      "value": 54289,
+      "reason": "Speech calls this Russian citizens, but number equals the official EC consulate-country figure. Parliamentary speech is not issuing-authority citizenship table; excluded."
+    },
+    {
+      "url": "https://www.government.se/statements/2026/06/joint-ministerial-statement-on-proposing-new-measures-to-limit-eu-tourist-visas-for-russian-citizens/",
+      "year": 2025,
+      "metric": "issued",
+      "value": 477878,
+      "reason": "Official statement cites Russian-citizenship tourism total across Schengen, not Greek country-specific amount. Underlying Schengen Barometer country table not located publicly; no Greek number inferred."
+    }
+  ],
+  "download_failures": [
+    {
+      "url": "https://www.mfa.gr/statistika/",
+      "status": "HTTP 403",
+      "workaround": "web textual extraction preserved, not original HTML"
+    },
+    {
+      "url": "https://www.hellenicparliament.gr/UserFiles/a08fc2dd-61a9-4a83-b09a-09f4c564609d/es20130603.pdf",
+      "status": "HTTP 403",
+      "workaround": "web search extraction inspected"
+    },
+    {
+      "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=SWD%3A2018%3A0077%3AFIN%3AEN%3APDF",
+      "status": "empty response, 0 bytes",
+      "path": "data/eu_data/GR/expansion/EU-SWD-2018-77-visa-metadata.download-empty",
+      "workaround": "valid official Parliament mirror downloaded and verified"
+    }
+  ]
+}

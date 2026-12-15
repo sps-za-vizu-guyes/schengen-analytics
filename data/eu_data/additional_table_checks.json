@@ -1,0 +1,248 @@
+{
+  "scope": "Read-only local table verification; no network; original files unchanged",
+  "checks": [
+    {
+      "source_id": "PL-citizenship-2021-H1",
+      "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/PL/additional/PL-citizenship-2021-H1.xlsx",
+      "period": "2021-01-01/2021-06-30",
+      "period_evidence": "wizy - obywatelstwo!A2 = w I połowie 2021 r.",
+      "metric": "issued visas (Liczba wydanych wiz)",
+      "metric_evidence": "wizy - obywatelstwo!A1",
+      "sheet": "wizy - obywatelstwo",
+      "nationality_cell": "A103",
+      "nationality_label": "ROSJA",
+      "c_header_cell": "C4",
+      "c_header": "C",
+      "c_value_cell": "C103",
+      "c_value": 3683,
+      "other_values": {
+        "A": "B103=0",
+        "D": "D103=9193",
+        "all": "E103=12876"
+      },
+      "applications": false,
+      "refusals": false,
+      "mev": false
+    },
+    {
+      "source_id": "PL-citizenship-2023-H1",
+      "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/PL/additional/PL-citizenship-2023-H1.xlsx",
+      "period": "2023-01-01/2023-06-30",
+      "period_evidence": "Arkusz1!A1 (I półroczu 2023 r.) and B3 = 2023 (do 30.06)",
+      "metric": "issued visas (Liczba wydanych wiz)",
+      "metric_evidence": "Arkusz1!A1",
+      "sheet": "Arkusz1",
+      "nationality_cell": "A112",
+      "nationality_label": "ROSJA",
+      "c_header_cell": "C4",
+      "c_header": "C",
+      "c_value_cell": "C112",
+      "c_value": 251,
+      "other_values": {
+        "A": "B112=0",
+        "D": "D112=2111",
+        "all": "E112=2362"
+      },
+      "applications": false,
+      "refusals": false,
+      "mev": false
+    },
+    {
+      "source_id": "PL-citizenship-2024-H1",
+      "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/PL/additional/PL-citizenship-2024-H1.xlsx",
+      "period": "2024-01-01/2024-06-30",
+      "period_evidence": "Arkusz1!A1 = Lista udzielonych pozytywnych wiz ACD z podziałem na obywatelstwa w I półroczu 2024",
+      "metric": "positive visas (heading); dataset describes positive visa decisions",
+      "metric_evidence": "Arkusz1!A1",
+      "sheet": "Arkusz1",
+      "nationality_cell": "A108",
+      "nationality_label": "ROSJA",
+      "c_header_cell": "C2",
+      "c_header": "C  ",
+      "c_value_cell": "C108",
+      "c_value": 156,
+      "other_values": {
+        "A": "B108 blank, not explicitly zero",
+        "D": "D108=1199",
+        "all": "E108=1355"
+      },
+      "extra_sheets": "Arkusz2 and Arkusz3 are empty (no values)",
+      "applications": false,
+      "refusals": false,
+      "mev": false
+    },
+    {
+      "source_id": "PL-citizenship-2024-H2",
+      "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/PL/additional/PL-citizenship-2024-H2.xlsx",
+      "period": "2024-07-01/2024-12-31",
+      "period_evidence": "pozytywne decyzje wizowe_ta (2!A1 = pozytywne decyzje wizowe w okresie 01.07.2024-31.12.2024",
+      "metric": "positive visa decisions, by citizenship",
+      "metric_evidence": "sheet A1 positive decisions and country names in column A; not applications by consulate",
+      "sheet": "pozytywne decyzje wizowe_ta (2",
+      "nationality_cell": "A108",
+      "nationality_label": "ROSJA",
+      "c_header_cell": "C1",
+      "c_header": "C",
+      "c_value_cell": "C108",
+      "c_value": 188,
+      "other_values": {
+        "A": "B108=0",
+        "D": "D108=1341",
+        "all": "E108=1529"
+      },
+      "catalogue_conflict": "API resource title incorrectly describes applications by consular post; workbook heading/content supports positive decisions by citizenship, matching dataset title and filename",
+      "applications": false,
+      "refusals": false,
+      "mev": false
+    },
+    {
+      "source_id": "SK-yearbook-2023",
+      "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/SK/additional/SK-yearbook-2023.xlsx",
+      "period": "full years 2022 and 2023",
+      "period_evidence": "LM_3_VIZA!A1/A2=2022; I1/I2=2023",
+      "metric": "applications and issued visas at Slovak diplomatic missions, by citizenship and visa type",
+      "sheet": "LM_3_VIZA",
+      "c_definition_evidence": "POJMY!A24 defines schengenské vízum typu C (jednotné vízum), planned stay <=90 days in 180",
+      "observations": [
+        {
+          "year": 2022,
+          "nationality_cell": "A5",
+          "nationality_label": "Rusko",
+          "application_header": "C3=Žiadosti o udelenie víz; C4=Víza typu C",
+          "applications_cell": "C5",
+          "applications": 1442,
+          "issuance_header": "F3=Udelené víza; F4=Víza typu C",
+          "issued_cell": "F5",
+          "issued": 1378
+        },
+        {
+          "year": 2023,
+          "nationality_cell": "I8",
+          "nationality_label": "Rusko",
+          "application_header": "K3=Žiadosti o udelenie víz; K4=Víza typu C",
+          "applications_cell": "K8",
+          "applications": 697,
+          "issuance_header": "N3=Udelené víza; N4=Víza typu C",
+          "issued_cell": "N8",
+          "issued": 666
+        }
+      ],
+      "source_evidence": "LM_3_VIZA!A108 = Zdroj: NVIS MZVaEZ SR",
+      "refusals": false,
+      "mev": false,
+      "caution": "LM_3.4_VIZA_NESUHLASNE is negative central visa authority opinions based on SIS entry ban, not a visa refusal table; no Russian row there. Do not infer refusals as applications minus issued."
+    },
+    {
+      "source_id": "SK-yearbook-2021",
+      "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/SK/additional/SK-yearbook-2021.pdf",
+      "period": "full years 2020 and 2021",
+      "metric": "applications and issued visas at Slovak diplomatic missions, by citizenship and visa type",
+      "visual_verified": true,
+      "observations": [
+        {
+          "year": 2021,
+          "page": 20,
+          "printed_page": 20,
+          "table": "Žiadosti o udelenie víz a udelené víza ... za obdobie roka 2021 – TOP20",
+          "row": "first data row, Rusko",
+          "applications_C": 1106,
+          "issued_C": 1081,
+          "applications_D": 1496,
+          "issued_D": 1228,
+          "applications_all": 2602,
+          "issued_all": 2309
+        },
+        {
+          "year": 2020,
+          "page": 21,
+          "printed_page": 21,
+          "table": "same table for year 2020",
+          "row": "Rusko",
+          "applications_C": 1972,
+          "issued_C": 1957,
+          "applications_D": 791,
+          "issued_D": 714,
+          "applications_all": 2763,
+          "issued_all": 2671
+        }
+      ],
+      "headers": [
+        "Štátna príslušnosť",
+        "Žiadosti o udelenie víz / Víza typu C, Víza typu D",
+        "Udelené víza / Víza typu C, Víza typu D"
+      ],
+      "source": "NVIS MZVaEZ SR",
+      "refusals": false,
+      "mev": false,
+      "detail_evidence": {
+        "source_id": "SK-yearbook-2021",
+        "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/SK/additional/SK-yearbook-2021.pdf",
+        "page_count": 104,
+        "visual_verification": true,
+        "evidence": [
+          {
+            "page": 20,
+            "printed_page": 20,
+            "heading": "1.3 Víza — Žiadosti o udelenie víz a udelené víza podľa typu víz na Zastupiteľských úradoch SR podľa štátnej príslušnosti za obdobie roka 2021 – TOP 20",
+            "period": "2021 full year",
+            "row": "Rusko",
+            "columns": {
+              "applications_total": 2602,
+              "applications_C": 1106,
+              "applications_D": 1496,
+              "issued_total": 2309,
+              "issued_C": 1081,
+              "issued_D": 1228
+            },
+            "scope": "Slovak diplomatic missions, nationality, TOP 20 plus others",
+            "source": "NVIS MZVaEZ SR"
+          },
+          {
+            "page": 21,
+            "printed_page": 21,
+            "heading": "Žiadosti o udelenie víz a udelené víza podľa typu víz na Zastupiteľských úradoch SR podľa štátnej príslušnosti za obdobie roka 2020 – TOP 20",
+            "period": "2020 full year",
+            "row": "Rusko",
+            "columns": {
+              "applications_total": 2763,
+              "applications_C": 1972,
+              "applications_D": 791,
+              "issued_total": 2671,
+              "issued_C": 1957,
+              "issued_D": 714
+            },
+            "source": "NVIS MZVaEZ SR"
+          },
+          {
+            "page": 5,
+            "heading": "DEFINÍCIE POUŽITÝCH POJMOV",
+            "finding": "schengenské vízum typu C includes uniform and limited territorial validity; up to 90 days in any 180-day period; D national long stay"
+          },
+          {
+            "page": 22,
+            "finding": "Additional central visa authority national visas only; Rusko applications/issued: 2020 2/2, 2021 6/6; exclude from C"
+          },
+          {
+            "page": 23,
+            "finding": "Negative security opinions by nationality are not visa refusals; Russia not shown separately."
+          }
+        ],
+        "refusals_or_MEV_by_Russian_C": "Not present in relevant visa section pages20–23. Do not calculate refusals as applications minus issued."
+      },
+      "c_definition_evidence": "PDF p5 defines C as Schengen, including uniform and LTV; distinguish from uniform-only EU metrics"
+    }
+  ],
+  "derived_observation": {
+    "country": "Poland",
+    "nationality": "Russia",
+    "year": 2024,
+    "visa_type": "C",
+    "metric": "positive visa decisions (H1 heading positive visas, H2 heading positive decisions)",
+    "value": 344,
+    "calculation": "156 + 188",
+    "source_cells": [
+      "PL-citizenship-2024-H1.xlsx / Arkusz1!C108",
+      "PL-citizenship-2024-H2.xlsx / pozytywne decyzje wizowe_ta (2!C108"
+    ]
+  }
+}

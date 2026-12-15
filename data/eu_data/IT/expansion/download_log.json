@@ -1,0 +1,118 @@
+[
+  {
+    "edition_label": 2025,
+    "url": "https://www.esteri.it/wp-content/uploads/2026/08/ANNUARIO_STATISTICO_2025.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2025.pdf",
+    "sha256": "019f861c0619f31dfafedc3ee9b57deb54cc4dffa04116ad25b1a9a2e6aba00a",
+    "bytes": 2682297,
+    "pdf": true
+  },
+  {
+    "edition_label": 2024,
+    "url": "https://www.esteri.it/wp-content/uploads/2024/12/ANNUARIO_STATISTICO_2024_integrale_WEB.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2024.pdf",
+    "sha256": "1d0619f2e8c3e585242c85d3849aa23bec2da92bc9e05e494a8326c255993750",
+    "bytes": 2306417,
+    "pdf": true
+  },
+  {
+    "edition_label": 2023,
+    "url": "https://www.esteri.it/wp-content/uploads/2024/02/annuario_statistico__web_28022024.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2023.pdf",
+    "sha256": "1f6feaefc733a55fdd5221f9aed033a0c85dd8cf233000f6e3d616291e40495d",
+    "bytes": 3363579,
+    "pdf": true
+  },
+  {
+    "edition_label": 2022,
+    "url": "https://www.esteri.it/wp-content/uploads/2023/05/annuario_statistico_2022_WEB_psw16052023.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2022.pdf",
+    "sha256": "b4e0b3c88b70a3b615fdb5b0523f980372562425bfbc167dccb34e14561a667c",
+    "bytes": 1687093,
+    "pdf": true
+  },
+  {
+    "edition_label": 2021,
+    "url": "https://www.esteri.it/wp-content/uploads/2021/11/annuario_statistico_2021_WEB_04112021.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2021.pdf",
+    "sha256": "ec4aa6a9a0b5c2375d952511ccf903f350ca759fd40246f49e0f4f8c5303d570",
+    "bytes": 1646161,
+    "pdf": true
+  },
+  {
+    "edition_label": 2020,
+    "url": "https://www.esteri.it/mae/resource/doc/2021/05/annuario_statistico_2020_04052021_web.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2020.pdf",
+    "sha256": "d909db1b171857f89572551901fded61b4226eea224a3c0087bf6c31dea357a7",
+    "bytes": 1750489,
+    "pdf": true
+  },
+  {
+    "edition_label": 2019,
+    "url": "https://www.esteri.it/mae/resource/doc/2019/07/annuario_statistico_2019_web.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2019.pdf",
+    "sha256": "739d2fe4add33bc9934b4fb779efd0b30681efe010670e4a492797c490cdeb27",
+    "bytes": 3185569,
+    "pdf": true
+  },
+  {
+    "edition_label": 2018,
+    "url": "https://www.esteri.it/mae/resource/doc/2018/10/annuario_statistico_2018_WEB_pass.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2018.pdf",
+    "sha256": "c339b834e9b77cb0d632666a73a8a4b74f60614a2de5b0de381eb2c881873831",
+    "bytes": 3008692,
+    "pdf": true
+  },
+  {
+    "edition_label": 2017,
+    "url": "https://www.esteri.it/mae/resource/pubblicazioni/2017/07/annuario_statistico_2017_web3.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2017.pdf",
+    "sha256": "2141118454a3d070dcd9991c8cfa9c36252202ba3b3600b0da0c0ba535a5f808",
+    "bytes": 2088237,
+    "pdf": true
+  },
+  {
+    "edition_label": 2016,
+    "url": "https://www.esteri.it/mae/resource/doc/2016/07/annuario_statistico2016_r_070716.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "edition_label": 2015,
+    "url": "https://www.esteri.it/mae/resource/doc/2016/04/annuario_statistico_2015_interattivo_aprile2016.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2015.pdf",
+    "sha256": "327d65330728546db09deb660939a471f10961b5332e0a2e17ebd71fced1bb44",
+    "bytes": 4951068,
+    "pdf": true
+  },
+  {
+    "edition_label": 2014,
+    "url": "https://www.esteri.it/mae/resource/doc/2015/06/annuario_statistico_2014_-_rev5_4_giugno_2015_web.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "edition_label": 2013,
+    "url": "https://www.esteri.it/MAE/Pubblicazioni/AnnuarioStatistico/2013_Annuario_statistico.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "edition_label": 2012,
+    "url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2012_capitolo2.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "edition_label": 2011,
+    "url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2011_capitolo_secondo_def.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2011.pdf",
+    "sha256": "e354940d177a8cdaab894a795de1759908a9295b7573f26412b82e8eabc8d298",
+    "bytes": 445522,
+    "pdf": true
+  },
+  {
+    "edition_label": 2010,
+    "url": "https://www.esteri.it/mae/Pubblicazioni/AnnuarioStatistico/2010_capitolo_secondo.pdf",
+    "path": "/Users/neverexz/Desktop/schengen-analytics/data/eu_data/IT/expansion/maeci_annuario_2010.pdf",
+    "sha256": "66de9665c6bec678b9e0117d38336eb7f0dd24355fcc7e3e59ebea0f38f21787",
+    "bytes": 430209,
+    "pdf": true
+  }
+]

@@ -1,0 +1,302 @@
+{
+  "country": "HR",
+  "checked_at": "2026-10-27",
+  "status": "no_new_eligible_citizenship_short_stay_counts",
+  "sources": [
+    {
+      "source_id": "HR-EXP-mvep_visa_catalog",
+      "url": "https://mvep.gov.hr/informacije-za-gradjane-244593/konzularne-informacije-22730/vize-22733/22733",
+      "path": "data/eu_data/HR/expansion/mvep_visa_catalog.html",
+      "sha256": "b60059b48deeaaa0cea8d833b8b4f7f4a8e514bb3b5c7902564c4b2c99bc3ef6",
+      "scope": "visa_rules_catalog",
+      "methodology": "MVEPvisa navigation includes procedures,VIS,appeals,forms and extensions; no statistical nationality table in checked DOM.",
+      "locator": null,
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "source_id": "HR-EXP-emn_croatia_factsheet_2023",
+      "url": "https://home-affairs.ec.europa.eu/document/download/2257a1fc-3568-44fd-9722-7d8f2d4abca2_en",
+      "path": "data/eu_data/HR/expansion/emn_croatia_factsheet_2023.pdf",
+      "sha256": "c761a715b9742af76587f0f31fb73938e518bcef7abf3d4d4fbb20bab40bbe58",
+      "scope": "consulate_country_geography",
+      "methodology": "DGHOME/EMNfactsheetp15 explicitly warns consulate country may differ from citizenship. Russia2021=29763 and2022=3508 are consulate-country visas;2020–22 exclude borderissuance and arepreSchengen.2023isuniformSchengen. NotassignedRUS.",
+      "locator": "p15 Borders,SchengenandVisas",
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "source_id": "HR-01",
+      "url": "https://mup.gov.hr/gradjani-281562/moji-dokumenti-281563/stranci-333/statistika-169019/169019",
+      "path": "data/eu_data/HR/HR-01.html",
+      "sha256": "f8f82f0debc358d9b2ed2593b443b600a1d54601076f8d62c86e438f7b753213",
+      "scope": "previously_audited_context",
+      "methodology": "MUPcatalog is stay/workpermits, not visa citizenship statistics; older2013–2020 permit materials also excluded.",
+      "retrieved_at": "existing_archive"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [],
+  "gaps_2009_2025": [
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    },
+    {
+      "country": "HR",
+      "citizenship": "RUS",
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "refusals",
+        "visas_issued_full_calendar_year"
+      ],
+      "status": "no_eligible_count_found",
+      "schengen_regime": "see_national_methodology",
+      "notes": "Missing is not zero;C/D/LTVregimesmustremainseparate."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "\"vize\" \"ruski\" \"statistika\" site:mvep.gov.hr",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "\"vize\" \"statistika\" \"Ruska\" MVEP",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "site:mvep.gov.hr statistika vize2025rusija; \"viza\" \"statistički\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "site:mvep.gov.hr \"viza\" \"ruskih\" \"izdano\"",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "\"viza\" \"ruskim državljanima\" site:sabor.hr",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    },
+    {
+      "query": "Croatia MinistryForeignAffairsannualreportvisastatisticsnationalityRussia",
+      "checked_at": "2026-10-27",
+      "outcome": "Результат и ограничения описаны в sources и исследовательской записке; это ограниченный целевой поиск, без утверждения, что данных нигде не существует."
+    }
+  ],
+  "next_action": "Нужны данные визового подразделения MVEP по гражданству РФ: национальные краткосрочные C до 2023 отдельно от Schengen C с 2023; заявления, выдачи, отказы, LTV, пограничные выдачи и представительство. Статистика MUP по проживанию и работе имеет другой предмет.",
+  "research_note": "docs/research/eu_expansion_croatia.md",
+  "verification": {
+    "raw_sha256_verified": true,
+    "eligible_count": 0,
+    "refusals_inferred_by_subtraction": false,
+    "shared_manifests_edited": false,
+    "citizenship_never_inferred_from_consulate_country": true
+  }
+}

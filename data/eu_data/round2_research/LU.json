@@ -1,0 +1,343 @@
+{
+  "country": "LU",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "status": "Three source-claimed Russian2010all-type counts retained as ambiguous context; citizenship unestablished because underlying table is by mission. No new short-stay observation.",
+  "sources": [
+    {
+      "url": "https://emnluxembourg.uni.lu/wp-content/uploads/sites/225/2015/08/EMN-NCP-LU-La-politique-des-visas-comme-canal-migratoire.pdf",
+      "path": "data/eu_data/LU/round2/LU-emn-visa-policy-2011.pdf",
+      "sha256": "17d738765a107c896d2849d3f8364275d50e2beea60bb05a95e25efc4ccb88ab",
+      "title": "EMN NCP Luxembourg, La politique des visas comme canal migratoire2011",
+      "scope": "Case-study prose expressly calls2010totals Russian citizens, but underlying Table14is by mission location. Retained as contextual source claim with internal geography/citizenship warning; no C count admitted.",
+      "methodology": "Case-study prose expressly calls2010totals Russian citizens, but underlying Table14is by mission location. Retained as contextual source claim with internal geography/citizenship warning; no C count admitted.",
+      "locator": "PDF pp95,111,131–133; Table14on p132",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "downloaded_primary_pdf"
+    },
+    {
+      "url": "https://wdocs-pub.chd.lu/docs/exped/0136/140/273401.pdf",
+      "path": "data/eu_data/LU/round2/LU-parliament-202209.pdf",
+      "sha256": "59dc403304b6aeab21a13664d99ac13ccf0151603be678aadbb58b0ef8c95101",
+      "title": "Chambre des députés, Commission des Affaires étrangères, procès-verbal2022",
+      "scope": "Minister discusses fall in Russian visas since2019and policy; no exact RUS numeric count in relevant discussion.",
+      "methodology": "Minister discusses fall in Russian visas since2019and policy; no exact RUS numeric count in relevant discussion.",
+      "locator": "PDF pp2–4",
+      "admitted": false,
+      "retrieved_at": "2026-10-27",
+      "evidence_kind": "downloaded_primary_pdf"
+    }
+  ],
+  "observations": [],
+  "contextual_observations": [
+    {
+      "country": "LU",
+      "citizenship": null,
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_C_D_DplusC_unsplit",
+      "metric": "applications",
+      "value": 5511,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "source_claimed_citizenship_at_luxembourg_consulate_in_Russia_with_geographic_conflict",
+      "source_url": "https://emnluxembourg.uni.lu/wp-content/uploads/sites/225/2015/08/EMN-NCP-LU-La-politique-des-visas-comme-canal-migratoire.pdf",
+      "source_file": "data/eu_data/LU/round2/LU-emn-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 133,
+      "source_locator": "Paragraph beginning En2010, le nombre total de visas demandés par des citoyens russes; corroborating narrative p111; Table14p132",
+      "source_sha256": "17d738765a107c896d2849d3f8364275d50e2beea60bb05a95e25efc4ccb88ab",
+      "notes": "Narrative explicitly identifies citoyens russes; underlying table is by emplacement/Moscow with same5511total. Citizenship filtering not independently established, so contextual/source-claim only. C/D/D+C not separated by nationality. Refusals62are directly published, not applications minus issues.",
+      "source_label": "RUS",
+      "population_status": "source_claim_citizenship_unestablished",
+      "citizenship_confirmed": false
+    },
+    {
+      "country": "LU",
+      "citizenship": null,
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_C_D_DplusC_unsplit",
+      "metric": "visas_issued",
+      "value": 5354,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "source_claimed_citizenship_at_luxembourg_consulate_in_Russia_with_geographic_conflict",
+      "source_url": "https://emnluxembourg.uni.lu/wp-content/uploads/sites/225/2015/08/EMN-NCP-LU-La-politique-des-visas-comme-canal-migratoire.pdf",
+      "source_file": "data/eu_data/LU/round2/LU-emn-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 133,
+      "source_locator": "Paragraph beginning En2010, le nombre total de visas demandés par des citoyens russes; corroborating narrative p111; Table14p132",
+      "source_sha256": "17d738765a107c896d2849d3f8364275d50e2beea60bb05a95e25efc4ccb88ab",
+      "notes": "Narrative explicitly identifies citoyens russes; underlying table is by emplacement/Moscow with same5511total. Citizenship filtering not independently established, so contextual/source-claim only. C/D/D+C not separated by nationality. Refusals62are directly published, not applications minus issues.",
+      "source_label": "RUS",
+      "population_status": "source_claim_citizenship_unestablished",
+      "citizenship_confirmed": false
+    },
+    {
+      "country": "LU",
+      "citizenship": null,
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "all_visa_types_C_D_DplusC_unsplit",
+      "metric": "refusals",
+      "value": 62,
+      "unit": "count",
+      "precision": "published_integer",
+      "coverage_type": "source_claimed_citizenship_at_luxembourg_consulate_in_Russia_with_geographic_conflict",
+      "source_url": "https://emnluxembourg.uni.lu/wp-content/uploads/sites/225/2015/08/EMN-NCP-LU-La-politique-des-visas-comme-canal-migratoire.pdf",
+      "source_file": "data/eu_data/LU/round2/LU-emn-visa-policy-2011.pdf",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 133,
+      "source_locator": "Paragraph beginning En2010, le nombre total de visas demandés par des citoyens russes; corroborating narrative p111; Table14p132",
+      "source_sha256": "17d738765a107c896d2849d3f8364275d50e2beea60bb05a95e25efc4ccb88ab",
+      "notes": "Narrative explicitly identifies citoyens russes; underlying table is by emplacement/Moscow with same5511total. Citizenship filtering not independently established, so contextual/source-claim only. C/D/D+C not separated by nationality. Refusals62are directly published, not applications minus issues.",
+      "source_label": "RUS",
+      "population_status": "source_claim_citizenship_unestablished",
+      "citizenship_confirmed": false
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "url": "https://emnluxembourg.uni.lu/wp-content/uploads/sites/225/2015/08/EMN-NCP-LU-La-politique-des-visas-comme-canal-migratoire.pdf",
+      "candidate": "2010C, C1, C2, C3, C5 rows and D/D+C rows in Table14",
+      "reason": "Table is explicitly par emplacement and Moscow, no citizenship dimension. Narrative total calling applicants Russian cannot establish a nationality split for each row. Do not subtract D/D+Cfrom total to produce RUS C."
+    },
+    {
+      "url": "https://wdocs-pub.chd.lu/docs/exped/0136/140/273401.pdf",
+      "candidate": "Ministerial parliamentary2022discussion of Russian short-stay visas",
+      "reason": "Directional fall since2019only, no exact applications/issues/refusals for Russians."
+    },
+    {
+      "url": "https://data.public.lu/fr/organizations/ministere-des-affaires-etrangeres-et-europeennes-de-la-defense-de-la-cooperation-et-du-commerce-exterieur/",
+      "candidate": "Open data ministry organization catalog",
+      "reason": "Search exposes visa-requirement country list, temporary protection, annual reports; no identified RUS x C statistical dataset. Scoped search only, not a claim of global absence."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "site.chd.lu visas \"russes\" \"court\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New parliamentary/EMN path: located2022commission minutes and2011EMN study. Minutes contain policy but no numeric RUS count; study narrative supplies contextual2010counts with geographic conflict."
+    },
+    {
+      "query": "site.chd.lu \"visas\" \"Russie\" \"délivrés\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New parliamentary/EMN path: located2022commission minutes and2011EMN study. Minutes contain policy but no numeric RUS count; study narrative supplies contextual2010counts with geographic conflict."
+    },
+    {
+      "query": "Luxembourg \"question parlementaire\" \"visas\" \"russes\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New parliamentary/EMN path: located2022commission minutes and2011EMN study. Minutes contain policy but no numeric RUS count; study narrative supplies contextual2010counts with geographic conflict."
+    },
+    {
+      "query": "Luxembourg \"visas\" \"russes\" \"nombre\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New parliamentary/EMN path: located2022commission minutes and2011EMN study. Minutes contain policy but no numeric RUS count; study narrative supplies contextual2010counts with geographic conflict."
+    },
+    {
+      "query": "site.data.public.lu visas nationalité",
+      "checked_at": "2026-10-27",
+      "outcome": "New open-data catalog search: no admissible citizenship x short-stay count identified. No global absence assertion."
+    },
+    {
+      "query": "site.data.public.lu \"visa\" \"statistiques\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New open-data catalog search: no admissible citizenship x short-stay count identified. No global absence assertion."
+    },
+    {
+      "query": "site.gouvernement.lu \"visas\" \"nationalité russe\"",
+      "checked_at": "2026-10-27",
+      "outcome": "New open-data catalog search: no admissible citizenship x short-stay count identified. No global absence assertion."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "year": 2009,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2010,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2011,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2012,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2013,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2014,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2015,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2016,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2017,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2018,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2019,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2020,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2021,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2022,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2023,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2024,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    },
+    {
+      "year": 2025,
+      "metrics_missing": [
+        "applications",
+        "visas_issued",
+        "refusals"
+      ],
+      "visa_scope": "RUS x short_stay_C_or_explicit_short_stay_LTV",
+      "reason": "No jointly verified citizenship and short-stay count from the sources checked in this round; missing is not zero."
+    }
+  ],
+  "research_note": "docs/research/eu_round2_luxembourg.md",
+  "verification": {
+    "eligible_count": 0,
+    "shared_manifests_edited": false,
+    "refusals_inferred_by_subtraction": false,
+    "raw_existing_files_modified": false,
+    "new_paths_only_under_country_round2": true,
+    "contextual_count": 3,
+    "all_saved_source_hashes_verified": true
+  }
+}

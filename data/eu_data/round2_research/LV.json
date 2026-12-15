@@ -1,0 +1,299 @@
+{
+  "country": "LV",
+  "citizenship": "RUS",
+  "researched_at": "2026-10-27",
+  "observations": [],
+  "contextual_observations": [
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2009,
+      "period": "2009-01-01/2009-12-31",
+      "full_year": true,
+      "visa_scope": "national long-stay visas (D), not Schengen C",
+      "metric": "issued",
+      "value": 700,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "PMLP_national_visas_by_citizenship",
+      "source_url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/lv_20120111_visa_policy_in_latvia_as_a_migration_channel_final_en.pdf",
+      "source_file": "data/eu_data/LV/round2/LV-round2-emn-visa2011.pdf",
+      "source_sha256": "ffb8f1969e02fc68d91f1d5ad668b203c4d71cf3de3a3e52e4c0cf3feb2af852",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 60,
+      "source_locator": "Annex2 Table2;year2009;citizenship Russia;Number700",
+      "source_representation": "original_pdf",
+      "citizenship_evidence": "Table title expressly by citizenship, row Russia",
+      "visa_category_evidence": "Annex 2 Table 2 explicitly national visas; section 6 refers to long-stay visas. Excludes C.",
+      "caveat": "Separate national-visa channel, all issuing bodies as reported; not added to PMLP agency totals."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2010,
+      "period": "2010-01-01/2010-12-31",
+      "full_year": true,
+      "visa_scope": "national long-stay visas (D), not Schengen C",
+      "metric": "issued",
+      "value": 811,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "PMLP_national_visas_by_citizenship",
+      "source_url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/lv_20120111_visa_policy_in_latvia_as_a_migration_channel_final_en.pdf",
+      "source_file": "data/eu_data/LV/round2/LV-round2-emn-visa2011.pdf",
+      "source_sha256": "ffb8f1969e02fc68d91f1d5ad668b203c4d71cf3de3a3e52e4c0cf3feb2af852",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 61,
+      "source_locator": "Annex2 Table2 continuation;year2010;citizenship Russia;Number811",
+      "source_representation": "original_pdf",
+      "citizenship_evidence": "Table title expressly by citizenship, row Russia",
+      "visa_category_evidence": "Annex 2 Table 2 explicitly national visas; section 6 refers to long-stay visas. Excludes C.",
+      "caveat": "Separate national-visa channel, all issuing bodies as reported; not added to PMLP agency totals."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2021,
+      "period": "2021-01-01/2021-12-31",
+      "full_year": true,
+      "visa_scope": "all PMLP-issued visa types; Russia C/D not separated",
+      "metric": "issued",
+      "value": 142,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "PMLP_issued_visas_by_citizenship_agency_only",
+      "source_url": "https://www.pmlp.gov.lv/lv/media/8885/download?attachment=",
+      "source_file": "data/eu_data/LV/round2/LV-round2-pmlp-2021-2024-citizenship-extract.json",
+      "source_sha256": "6ac194e7b234e28474f28d32419e765051025bc800c3361b673ff26b2efd9453",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 12,
+      "source_locator": "Izsniegtas vīzas; Krievijas Federācijas(142)...pilsoņiem;webline591",
+      "source_representation": "official_pdf_web_text_extract",
+      "citizenship_evidence": "Visa issuance paragraph expressly names Krievijas (Federācijas) ... pilsoņiem (citizens)",
+      "visa_category_evidence": "Published visa total by citizenship does not separate C/D for Russia; no C count inferred.",
+      "caveat": "Agency-only issuance total. Inclusion of extensions not established in this paragraph; does not supply consular national total or C count."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2022,
+      "period": "2022-01-01/2022-12-31",
+      "full_year": true,
+      "visa_scope": "all PMLP-issued visa types; Russia C/D not separated",
+      "metric": "issued",
+      "value": 888,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "PMLP_issued_visas_by_citizenship_agency_only",
+      "source_url": "https://www.pmlp.gov.lv/lv/media/10395/download?attachment=",
+      "source_file": "data/eu_data/LV/round2/LV-round2-pmlp-2021-2024-citizenship-extract.json",
+      "source_sha256": "6ac194e7b234e28474f28d32419e765051025bc800c3361b673ff26b2efd9453",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 15,
+      "source_locator": "Izsniegtas vīzas; Krievijas(888)...pilsoņiem;web lines788–796",
+      "source_representation": "official_pdf_web_text_extract",
+      "citizenship_evidence": "Visa issuance paragraph expressly names Krievijas (Federācijas) ... pilsoņiem (citizens)",
+      "visa_category_evidence": "Published visa total by citizenship does not separate C/D for Russia; no C count inferred.",
+      "caveat": "Agency-only issuance total. Includes long-stay programme elsewhere in overall agency total; Russian C share and extension treatment not established."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2023,
+      "period": "2023-01-01/2023-12-31",
+      "full_year": true,
+      "visa_scope": "all PMLP-issued visa types; Russia C/D not separated",
+      "metric": "issued",
+      "value": 391,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "PMLP_issued_visas_by_citizenship_agency_only",
+      "source_url": "https://www.pmlp.gov.lv/lv/media/12045/download?attachment=",
+      "source_file": "data/eu_data/LV/round2/LV-root-2023-official-search-evidence.json",
+      "source_sha256": "bf7f6ed50d21756af81da67a9ba16def90988fa78d2a8ca43bb22d8b33a4c591",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": null,
+      "source_locator": "Izsniegtas vīzas paragraph;2023;Krievijas(391)...pilsoņiem;exact official indexed excerpt",
+      "source_representation": "official_pdf_search_index_extract",
+      "citizenship_evidence": "Visa issuance paragraph expressly names Krievijas (Federācijas) ... pilsoņiem (citizens)",
+      "visa_category_evidence": "Published visa total by citizenship does not separate C/D for Russia; no C count inferred.",
+      "caveat": "Only official PDF search-index excerpt retained; full document unavailable and page unknown. Agency-only; extension inclusion not established."
+    },
+    {
+      "country": "LV",
+      "citizenship": "RUS",
+      "year": 2024,
+      "period": "2024-01-01/2024-12-31",
+      "full_year": true,
+      "visa_scope": "all PMLP-issued visa types; Russia C/D not separated",
+      "metric": "issued",
+      "value": 112,
+      "unit": "visas",
+      "precision": "exact_integer",
+      "coverage_type": "PMLP_issued_visas_by_citizenship_agency_only",
+      "source_url": "https://www.pmlp.gov.lv/lv/media/13949/download?attachment=",
+      "source_file": "data/eu_data/LV/round2/LV-root-2024-official-web-evidence.json",
+      "source_sha256": "3549b713f08ea361ae08343cd024c1b92b8aa7d865a565ad488218790075a1f9",
+      "source_sheet": null,
+      "source_cell": null,
+      "source_page": 14,
+      "source_locator": "Izsniegtas vīzas;Krievijas Federācijas(112)...pilsoņiem;P13lines581–587",
+      "source_representation": "official_pdf_web_text_extract",
+      "citizenship_evidence": "Visa issuance paragraph expressly names Krievijas (Federācijas) ... pilsoņiem (citizens)",
+      "visa_category_evidence": "Published visa total by citizenship does not separate C/D for Russia; no C count inferred.",
+      "caveat": "Agency-only issuance total, partly repeated employment visas. Russia C/D and inclusion of extensions not established."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "LV-R2-EMN-national",
+      "url": "https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/lv_20120111_visa_policy_in_latvia_as_a_migration_channel_final_en.pdf",
+      "path": "data/eu_data/LV/round2/LV-round2-emn-visa2011.pdf",
+      "sha256": "ffb8f1969e02fc68d91f1d5ad668b203c4d71cf3de3a3e52e4c0cf3feb2af852",
+      "title": "Visa Policy in Latvia as a Migration Channel, national report,11January2012",
+      "scope": "Annex2 Table2 explicitly national visas by citizenship. C table4 is by consular post and cannot establish RUS.",
+      "locator": "PDF pp60–61 Table2; pp63–65 Table4; §6 pp48–49",
+      "archive_url": "https://web.archive.org/web/20201001204302id_/https://ec.europa.eu/home-affairs/sites/homeaffairs/files/what-we-do/networks/european_migration_network/reports/docs/emn-studies/migration-channel/lv_20120111_visa_policy_in_latvia_as_a_migration_channel_final_en.pdf",
+      "representation": "archived_original_pdf"
+    },
+    {
+      "source_id": "LV-R2-PMLP2021-22",
+      "url": "https://www.pmlp.gov.lv/lv/media/8885/download?attachment=",
+      "path": "data/eu_data/LV/round2/LV-round2-pmlp-2021-2024-citizenship-extract.json",
+      "sha256": "6ac194e7b234e28474f28d32419e765051025bc800c3361b673ff26b2efd9453",
+      "title": "PMLP2021/2022 official PDF web extracts",
+      "scope": "Saved direct web PDF find excerpts contain142 and888 in visa-issuance citizenship paragraphs. Original PDFs timed out both normal and escalated curl.",
+      "locator": "2021 PDFp12 line591;2022 PDFp15 lines788–796",
+      "representation": "official_pdf_web_text_extract",
+      "additional_url": "https://www.pmlp.gov.lv/lv/media/10395/download?attachment="
+    },
+    {
+      "source_id": "LV-R2-PMLP2023",
+      "url": "https://www.pmlp.gov.lv/lv/media/12045/download?attachment=",
+      "path": "data/eu_data/LV/round2/LV-root-2023-official-search-evidence.json",
+      "sha256": "bf7f6ed50d21756af81da67a9ba16def90988fa78d2a8ca43bb22d8b33a4c591",
+      "title": "PMLP2023 official PDF indexed excerpt",
+      "scope": "Official PDF search-index excerpt contains391 Russian-citizen visa issuances; fullopen/curl unavailable. Page not established.",
+      "locator": "Izsniegtas vīzas paragraph;2023; Krievijas(391)...pilsoņiem",
+      "representation": "official_pdf_search_index_extract",
+      "access_status": "search_extract_verified_full_pdf_unavailable"
+    },
+    {
+      "source_id": "LV-R2-PMLP2024",
+      "url": "https://www.pmlp.gov.lv/lv/media/13949/download?attachment=",
+      "path": "data/eu_data/LV/round2/LV-root-2024-official-web-evidence.json",
+      "sha256": "3549b713f08ea361ae08343cd024c1b92b8aa7d865a565ad488218790075a1f9",
+      "title": "PMLP2024 official PDF web evidence",
+      "scope": "Direct official PDF web excerpt contains112 visa issuances to Russian Federation citizens; C/D not separated for citizenship.",
+      "locator": "PDFp14(P13),lines581–587; Izsniegtas vīzas",
+      "representation": "official_pdf_web_text_extract"
+    },
+    {
+      "source_id": "LV-R2-PMLP2021-22",
+      "url": "https://www.pmlp.gov.lv/lv/media/10395/download?attachment=",
+      "path": "data/eu_data/LV/round2/LV-round2-pmlp-2021-2024-citizenship-extract.json",
+      "sha256": "6ac194e7b234e28474f28d32419e765051025bc800c3361b673ff26b2efd9453",
+      "title": "PMLP public report2022, shared exact official-PDF web extraction",
+      "scope": "PMLP visa issuance channel, Russian citizenship explicit; C/D not separated for Russia. Shared evidence file also contains2021.",
+      "locator": "Physical PDF p15, Izsniegtas vīzas, lines788-796; Russian citizens888",
+      "representation": "official_pdf_web_text_extract",
+      "additional_url": "https://www.pmlp.gov.lv/lv/media/10395/download?attachment="
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "source_id": "LV-R2-EMN-national",
+      "locator": "Annex2 Table4 PDFpp63–65",
+      "reason": "Exact short-stayC figures are grouped by consular post and purpose, not citizenship; Moscow/Pskov/etc not RUS."
+    },
+    {
+      "source_id": "LV-R2-PMLP2023",
+      "reason": "391 retained only as mixed-visa context from indexed official PDF; no page/C-specific verification."
+    },
+    {
+      "url": "https://pik-imigracija.saeima.lv/wp-content/uploads/2026/02/PIK_MI_27_01_2026_stenogr.pdf",
+      "reason": "Indexed parliamentary hearing concerns totals, employment/student visas and other nationalities; full download timed out including escalated retry; no RUS C value."
+    },
+    {
+      "source_file": "data/eu_data/LV/round2/LV-round2-pmlp-2023-web-extract.json",
+      "reason": "Timeout artifact retained as failed retrieval, not numerical evidence."
+    },
+    {
+      "source_file": "data/eu_data/LV/round2/LV-round2-pmlp-2024-web-extract.json",
+      "reason": "Timeout artifact retained as failed retrieval, not numerical evidence."
+    },
+    {
+      "source_file": "data/eu_data/LV/round2/LV-round2-pmlp-2023-2024-search-extract.json",
+      "reason": "Empty search artifact retained, not numerical evidence. Root supplied separately verified source snapshots above."
+    }
+  ],
+  "checked_searches": [
+    {
+      "query": "Krievijas pilsoņiem C vīzas; PMLP annual reports2021–2024",
+      "checked_at": "2026-10-27",
+      "outcome": "Found exact citizenship issue counts; stored six context values with category and representation flags."
+    },
+    {
+      "query": "Saeima immigration inquiry27Jan2026 consular statistics and attachments",
+      "checked_at": "2026-10-27",
+      "outcome": "Hearing indexed, full downloads timed out; no verified RUS C observation."
+    },
+    {
+      "query": "Visa Policy in Latvia as a Migration Channel; exact nationalreport filename",
+      "checked_at": "2026-10-27",
+      "outcome": "Recovered71-page archived original; national-D Table2 citizenship; C Table4 only geography."
+    },
+    {
+      "query": "PMLP officialPDF fetch2021–2024",
+      "checked_at": "2026-10-27",
+      "outcome": "Normal and escalated curl timed out. Direct web extracts available2021,2022,2024;2023 only official indexed excerpt. Failed snapshots kept explicitly."
+    }
+  ],
+  "remaining_gaps": [
+    {
+      "years": [
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "citizenship": "RUS",
+      "visa_scope": "Schengen C (short-stay)",
+      "metrics_missing": [
+        "applications",
+        "issued",
+        "refused"
+      ],
+      "status": "not_verified_not_zero"
+    }
+  ],
+  "verification": {
+    "shared_manifests_edited": false,
+    "prior_raw_files_modified": false,
+    "refusals_inferred_by_subtraction": false,
+    "requests_sent": false,
+    "eligible_count": 0,
+    "context_count": 6
+  },
+  "status": "Six exact RUS context-only visa issuance values; no new eligible RUS short-stay C count.",
+  "next_action": "MFA/NVIS citizenship×C tabulation remains necessary. Keep D2009–2010 and PMLP agency-only mixed2021–2024 outside strictC and do not sum channels.",
+  "research_note": "docs/research/eu_round2_latvia.md"
+}

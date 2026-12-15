@@ -1,0 +1,47 @@
+{
+  "result": "pass",
+  "verified_at": "2026-10-27T13:14:03.209290+00:00",
+  "new_observations": 13,
+  "full_year_observations": 11,
+  "partial_observations": 2,
+  "only_visas_issued_newly_observed": true,
+  "no_applications_or_refusals_imputed": true,
+  "matrix_rows": 765,
+  "unique_country_year_metric_keys": 765,
+  "annual_values": 11,
+  "partial_only_cells": 2,
+  "empty_annual_values": 754,
+  "expanded_rows": 599,
+  "expanded_countries": 17,
+  "baseline_586_rows_all_64_columns_unchanged": true,
+  "prior_csv_hashes_unchanged": true,
+  "source_entries": 96,
+  "saved_entries_sha256_verified": 92,
+  "distinct_saved_source_files": 88,
+  "source_pages_and_original_numbers_reviewed": true,
+  "pre_Schengen_RO_separate": true,
+  "BG_category_definition_caveat_explicit": true,
+  "independent_payload_review": "55 checks; no errors; BG caveat recommendation applied and rechecked here",
+  "csv_artifact_roundtrip": "pass",
+  "outputs": [
+    {
+      "path": "data/processed/eu/remaining_15_ru_verified_observations.csv",
+      "rows": 13,
+      "columns": 68,
+      "sha256": "a6e6c039861970daa063f6920a6a3b976246cbcc332e041252908b26261402a8"
+    },
+    {
+      "path": "data/processed/eu/remaining_15_ru_coverage_2009_2025.csv",
+      "rows": 765,
+      "columns": 20,
+      "sha256": "2b0fc21f2e4925a968bab42045b94dbe55b241c95d4f26d8fb763e0c293b4f0c"
+    },
+    {
+      "path": "data/processed/eu/analysis_ready_observations_expanded.csv",
+      "rows": 599,
+      "columns": 68,
+      "sha256": "9568c0433cb9d8ac25355ed74270217f4362470329f56a80347bdb91eada0792"
+    }
+  ],
+  "report_sha256": "ebcf54cf3640991ea84662dd27659771a877fe22897faa89c762430c02a83b76"
+}

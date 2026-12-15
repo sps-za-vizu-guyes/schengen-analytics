@@ -1,0 +1,2685 @@
+
+--- PDF PAGE 1 ---
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+VISA POLICY IN LATVIA AS A MIGRATION 
+CHANNEL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Riga, October 2011 
+
+--- PDF PAGE 2 ---
+ 2
+Pursuant to Council Decision No. 2008/381/EC 
+of 14 May 2008, the European Migration 
+Network was established, its objective shall be to 
+meet the information needs of Community 
+institutions and of Member States’ authorities and 
+institutions, by providing up-to-date, objective, 
+reliable and comparable information on migration 
+and asylum, with a view to supporting 
+policymaking in the European Union in these 
+areas. The European Migration Network also 
+serves to provide the general public with 
+information on these subjects. 
+ 
+The Network is composed by the European 
+Commission and the contact  points designated by 
+the Member States. Each contact point establishes 
+a national migration network. 
+ 
+The contact point of each state prepares research 
+work, whose topics have been set in the 
+respective annual progra mme of activities. The 
+topics of research work are related to the area of 
+migration of third-country nationals.  
+ 
+The Latvian Contact Point of the European 
+Migration Network is the Office of Citizenship 
+and Migration Affairs. 
+ 
+Contacts: 
+Čiekurkalna 1.line 1, b-3,  
+Riga, Latvia, LV-1026 
+Phone: +371 67219492 
+Fax: +371 67219431 
+E-mail: emn@pmlp.gov.lv
+Web: www.emn.lv
+ 
+Author of the Study: 
+Kristīne B ērziņa, Expert of the Latvian Contact 
+Point of the European Migration Network 
+ 
+Reviewers: 
+Ilze Briede, Head of the Migration Division of the 
+Office of Citizenship and Migration Affairs 
+Jānis Caune, First Secret ary of the Consular 
+Legal Division of the Consular Department of the 
+Ministry of Foreign Affairs 
+Daina Rozenberga, Deputy Head of the Migration 
+Division of the Office of Citizenship and 
+Migration Affairs, expert in visa matters 
+Dace Vinovska, Deputy Head of the Schengen 
+Division of the Consular Department of the 
+Ministry of Foreign Affairs 
+
+--- PDF PAGE 3 ---
+ 3
+CONTENTS 
+SUMMARY............................................................................................................................... 4 
+1. INTRODUCTION................................................................................................................ 5 
+1.1. METHODOLOGY AND DEFINITIONS ................................................................................... 5 
+2. POLICY AND LEGAL FRAMEWORK FOR THE GRANTING OF VISA................ 6 
+2.1. NATIONAL POLICY AND LEGISLATIVE FRAMEWORK.......................................................... 6 
+2.2. AGREEMENTS WITH THIRD COUNTRIES ........................................................................... 10 
+2.3. CHANGES TO VISA POLICY AND LEGISLATION WITHIN CONTEXT OF A COMMON EUROPEAN 
+UNION DIMENSION AND RELATING TO NATIONAL VISAS ........................................................ 12 
+3. PRACTICAL IMPLEMENTATION AND ORGANISATION .................................... 14 
+3.1. GENERAL PROCEDURE FOLLOWED IN THE STAGES OF THE VISA PROCEDURE .................. 14 
+3.2. VISA ISSUANCE FOR THE PURPOSE OF LEGAL IMMIGRATION ........................................... 19 
+3.2.1. National visa practices for admission of third-country nationals.......................... 19 
+3.2.2. Challenges and success factors for facilitating legal immigration........................ 21 
+3.3. VISA PROCEDURES FOR THE PURPOSE OF PREVENTING IRREGULAR MIGRATION .............. 24 
+3.3.1. Prevention of irregular migration during visa issuing and monitoring process ... 24 
+3.3.2. Prevention of irregular migration through other measures during visa issuing ... 27 
+3.3.3. Challenges and success factors for preventing irregular migration...................... 31 
+4. CO-OPERATION WITH THIRD COUNTRIES: BELARUS AND TURKEY .......... 34 
+4.1. BELARUS ........................................................................................................................ 34 
+4.2. TURKEY.......................................................................................................................... 40 
+5. EFFECTS OF THE EUROPEAN UNION POLICY AND LEGISLATION ON THE 
+NATIONAL LEVEL.............................................................................................................. 44 
+6. STATISTICAL DATA AND EMPIRICAL EVIDENCE............................................... 48 
+7. CONCLUSIONS................................................................................................................. 49 
+8. LIST OF USED SOURCES............................................................................................... 52 
+ANNEX NO. 1......................................................................................................................... 55 
+ANNEX NO. 2......................................................................................................................... 59 
+ 
+ 
+
+--- PDF PAGE 4 ---
+ 4
+SUMMARY 
+ 
+The objective of the study Visa Policy in Latvia as a Migration Channel  is to analyse 
+the potential influence of visa  policy on the overall manage ment of migration policy both 
+through facilitating legal and preventing illegal migration. 
+The introduction of the study discloses the tasks, specifies the study object, provides 
+an overview of the applied methods, used defini tions, information sources, as well as states 
+the institutions that have provide d the required information within the scope of issues of their 
+competence. 
+The second section covers the political and legal fr amework of visa policy. In general 
+the Latvian visa policy is ba sed on the overall European Union visa policy for issuing both 
+short-stay and long-stay visas. Therefore th e norms of the European Union have been 
+introduced in the laws and regulations governi ng the visa policy in Latvia, and the main 
+stages of the introduction procedure may be specified. The conclusion of bilateral cooperation 
+agreements with third countries  that would significantly facili tate legal migration is an 
+important aspect for implementation of visa policy. 
+The third section  sets out the general visa pro cedure by the document submission, 
+assessment, person entry and residence stages . The best practices are stressed and certain 
+significant aspects to be considered are specifie d in the activities of institutions involved in 
+visa issuance procedures facilitating legal and preventing illegal migration. 
+In the fourth section cooperation with third countries – Belarus and Turkey is looked 
+at in the form of two small studies. Belarus is  one of the countries, where not only the largest 
+amount of legal migrants comes from, but also the largest number of illegal immigrants, as 
+well as it has common border and historical links  with Latvia. Turkey, in its turn, is an 
+important cooperation partner not only in the area of economics, but also politically. Latvia 
+supports the accession of Turkey to the European Union. 
+The fifth section analyses the effects of the Europ ean Union policy and legislation on 
+the national level. 
+The statistical data summarised in the sixth section demonstrate the intensity of visa 
+issuance procedure and its influence on the trends of legal and illegal immigration. 
+The seventh section summarised the conclusions of the study process.  
+ 
+
+--- PDF PAGE 5 ---
+ 5
+1. INTRODUCTION 
+ 
+The objective of the study Visa Policy in Latvia as a Migration Channel  is to analyse 
+the potential influence of visa  policy on the overall manage ment of migration policy both 
+through facilitating legal and preventing illegal migration. 
+The task of the study is to outline the poli tical and legal framework for granting visas 
+to facilitate legal migration and prevent illegal migration, to analyse the influence of the 
+European Union regulatory enactments on the na tional regulatory enactm ents, to provide an 
+overview of the main stages of the procedure fo r granting visas – filing of application, review 
+of documents and entry and residence of a person  in the country, to analyse the influence of 
+the common European Union policy on national visa  policy, procedures and practice, as well 
+as to provide and analyse the available statistical data. 
+The object of the study is a third-country national 1 intending to travel and stay in 
+Latvia or any other Member State of the Scheng en Agreement or in several Member States of 
+the Schengen Agreement by requesting a visa.  
+The target audience of the study is the government authorities involved in the 
+migration policy and visa policy developmen t, implementation and control processes, 
+representatives of non-governmental organisations and academic environment, as well as 
+other interested parties. 
+ 
+1.1. Methodology and Definitions 
+ 
+The developed study is significant due to the fact that it provides the wider public with 
+an overview of the policy implemented by the Eu ropean Union in the area of visas, on the 
+national level specifies the regul atory enactments governing the area of visas, the procedure 
+for granting visas, practical activities of involved authorities in prevention of illegal 
+migration.  
+Experts from the Office of Citizenship and Migration Affairs supervised by the 
+Ministry of Interior and from the Consular De partment of the Ministry of Foreign Affairs 
+were involved in the study. The required information on the prevention of irregular migration, 
+the procedures performed on the border crossing places and the respective statistical data was 
+obtained from the State Border Guard supervised by the Ministry of Interior. 
+                                                 
+1 Taking into account that in Latvian normative acts the term “foreigner” is used, which also regarding to the 
+definition related to citizens of the European Union Member States, in that study term “foreigner” is related only 
+to third-country nationals. 
+
+--- PDF PAGE 6 ---
+ 6
+The study uses information that can be found on the external web sites of the 
+aforementioned institutions, as well as in the database of valid regulatory enactments. All the 
+source units used in the study have been included in the list of used sources. 
+It was not possible to fully incorporate the st atistical data required in the specification. 
+Practically no statistics on visas up to 2004 have been gathered at all – all the data 
+summarised by 2004 are located in the “old” Visa Information System and obtaining it from 
+the system is difficult.  
+All the statistical data included in the study have been coordinated with the experts of 
+the area of visas in Latvia and summarised in Annex No. 2 hereto. 
+All the terms and definitions used in the st udy comply with the requirements of the 
+European Union and national legislation. 
+ 
+2. POLICY AND LEGAL FRAMEWORK FOR THE 
+GRANTING OF VISA 
+2.1. National policy and legislative framework 
+ 
+In general aspects the Latvian visa polic y is based on the common European Union 
+visa policy – visas that are valid for short-stay entry to the territory of Latvia or Latvia and 
+one or several or all the Member States of the Schengen Agreement are granted in accordance 
+with the provisions of the European Union and the Schengen Agreement. The basic principles 
+for granting Latvian national visas are also prescribed in the European Union legislation. 
+Introduction of the Latvian legislation governing visa policy is comprised of three main 
+stages: 
+– preparation for accession to the European Union; 
+– preparation for accession to the Schengen Agreement; 
+– preparation for introduction of Regulation No 810/2009 of the European 
+Parliament and of the Council of 13 July  2009 establishing a Co mmunity Code on 
+Visas
+2 (hereinafter - the Visa Code).  
+One more important stage within the area of development of regulatory enactments 
+was preparation for introduction of the Visa In formation System (hereinafter - the VIS) 
+                                                 
+2 Regulation  No.810/2009 of the European Parliament and of the Council of 13 July 2009 establishing a 
+Community Code on Visas (Visa Code). – Official Journal, L 243/1, 15.09.2009 – [applicable as from 
+05.04.2010] 
+
+--- PDF PAGE 7 ---
+ 7
+regulation3 and commencement of the European Uni on VIS operation planned for 11 October 
+2011. 
+No other visa policy is carried out within the area of granting vi sas in Latvia after 
+adoption of the Visa Code. This Regulation es tablishes the procedures and conditions for 
+issuing visas for transit through or intended residence in the te rritory of the Member States 
+not exceeding three months in any six-month period to those third-country nationals who 
+must be in possession of a visa when crossing  the external borders of the Member States 
+pursuant to Council Regulation  No. 539/2001 4. That regulation is directly applicable to all 
+the Member States. 
+The procedures for the entry, residence, tran sit, exit and detent ion of third-country 
+nationals, as well as the procedures by which third-country nationals are kept under temporary 
+custody in the Republic of Latvia  and returned from it in orde r to ensure the implementation 
+of migration policy conforming with the norms of international law and the State interests of 
+Latvia are determined by the Immigration Law 5 and the respective Cabinet regulations. 
+Pursuant to Article 10 of the Immigration Law, having regard to the purpose of entry, the 
+following may be issued to a third-country national: 
+1) an uniform visa; 
+2) a visa with limited territorial validity; 
+3) an airport transit visa; 
+4) a long-stay visa. 
+The aforementioned visas may be intended for single, double or multiple entries. A 
+long-stay visa shall be issued in accord ance with the procedure specified in the 
+Immigration Law6, but the other visas shall be issu ed in accordance with the procedure 
+prescribed by the Visa Code.  
+The period of stay in the Republic of Latvia provided for in a long-stay visa may 
+exceed 90 days within six months from the date of first entry, if it complies with the norms of 
+international law, the State interests of Latvia, or if it is related to force majeure or reasons of 
+                                                 
+3 Regulation  No. 81/2009 of the European Parliament and of the Council of 14 January 2009 amending 
+Regulation No. 562/2006 as regards the use of the Visa Information System (VIS) under the Schengen Borders 
+Code. – Official Journal, L 35/56, 04.02.2009 
+4 Council Regulation  No. 539/2001 of 15 March 2001 listing the third countries whose nationals must be in 
+possession of visas when crossing the external borders and those whose nationals are exempt from that 
+requirement. – Official Journal, L 81, 21.03.2001 
+5 Immigration Law. – The Messenger, No.169, 20.11.2002. – [effective as from 01.05.2003] 
+6 The basic regulations, pursuant to which the long-stay visas are issued, have been specified in Regulation  No. 
+265/2010 of the European Parliament and of the Council of 25 March 2010 amending the Convention 
+Implementing the Schengen Agreement and Regulation No. 562/2006 as regards movement of persons with a 
+long-stay visa. Published in: Official Journal, L 85/1, 31.03.2010 
+
+--- PDF PAGE 8 ---
+ 8
+a humanitarian nature.7 A long-stay visa with a period of stay up to 15 days is issued also to 
+the third-country nationals for entry aimed at obtaining residence permit – based on the 
+decision on granting a residence permit adopted by the Office of  Citizenship and Migration 
+Affairs. 
+Pursuant to Cabinet Regulation No. 373 of 30 August 2011 on Visa Regulations 8 
+(hereinafter - the Visa Regulations), the visas are issued by:  
+• officials of diplomatic and consular re presentations of the Republic of Latvia 
+abroad (hereinafter - the representations);9  
+• officials of the Office of Citizenship and Migration Affairs;10 
+• officials of the Consular Department of the Ministry of Foreign Affairs;11 
+• officials of the State Border Guard at the specified border crossing points12. 
+Only the officials of the Office of Citizensh ip and Migration Affairs and the Consular 
+Department of the Ministry of Foreign Affairs ar e entitled to extend a visa according to their 
+competence.  
+ 
+Within the context of the common European  Union visa policy the legislative acts 
+introduced in Latvia are closely related to the vi sion of the State with respect to facilitation of 
+legal migration. The migration system in Latvia is  considered to be libe ral also in relation to 
+the current visa system, e.g. preferential issuing of visas for employment.  
+Pursuant to the valid regulatory enactme nts, a work permit complying with the 
+validity of the visa is issued to a third-country national whose employment in Latvia is related 
+to short-stay or irregular residence (not exceeding 90 days wi thin six months from the date of 
+first entry). If an employer, based on a signed employment or service contract, invites a third-
+country national for employment, an invitatio n approved by the Office of Citizenship and 
+Migration Affairs shall be a mandatory 13 precondition for receipt of visa. In such case the 
+invitation serves also as a part of the la bour market test, becau se when approving the 
+invitation checks are made if employer has regi stered free vacancy in the State Employment 
+                                                 
+7 Pursuant to Article 11 (2) of the Immigration Law. Article 12 of the Immigration Law sets out conditions for 
+requesting visas. 
+8 Published in: The Latvian Herald, No.144, 13.09.2011 – [effective as from 14.09.2011] 
+9 Visas of all types and categories, including visas marked “Diplomatic visa” and “Service visa”. 
+10 All types of unified visas, visas with limited territorial validity and long-stay visas. Administration official 
+visas marked “Diplomatic visa” or “Service visa” issued solely at the request of the Consular Department of the 
+Ministry of Foreign Affairs. 
+11 All types of unified visas, visas with limited territorial validity and long-stay visas marked “Diplomatic visa” 
+or “Service visa”. 
+12 Single entry unified visas and visas with limited territorial validity (maximum period of validity – 15 days). 
+State border guard official visas marked “Diplomatic visa” or “Service visa” issued solely at the request of the 
+Consular Department of the Ministry of Foreign Affairs.
+13 Pursuant to Article 12.1(3) of the Immigration Law. 
+
+--- PDF PAGE 9 ---
+ 9
+Agency one month before, thus providing a possibility for citizens from the Member States of 
+the European Union and for usual residents to apply for a job. Article 11 of Cabinet 
+Regulation No. 553 of 21 June 2010 on Regulations regarding work permits for third-country 
+nationals14 (hereinafter - the Work Permit Regulati ons) specifies the ca tegories of persons 
+entitled to request a work permit for the valid ity period of visa without registering free 
+vacancy in the State Employment Agency. On 26 July 2011 the Cabinet made amendments 15 
+to the Work Permit Regulations. The amendments prescribe for more simplified procedure for 
+receipt of work permit by the third-country nationals performing commercial activities in 
+Latvia, stating that the right for employment of such third-country nationals is certified by the 
+entry “Business” in the residence permit or visa , and that they shall not acquire a separate 
+work permit for each type of commercial activ ity or participation in several commercial 
+companies. 
+The Work Permit Regulations prescribe a po ssibility for a third-country national, 
+whose employment is related to residence in the Republic of Latvia which exceeds 90 days 
+within six months, counting from the day of firs t entry, and he or she has been issued a long-
+stay visa, to obtain a work permit in accordance with the validity period of the visa, if the 
+Head of the Office of Citizenship Migration Affairs or one of its authorised officials has taken 
+a decision thereon, if it conforms to the internati onal liabilities or the St ate interests of Latvia 
+or is related to force majeure or reasons of humanitarian nature.
+16  
+As concerns to the possibility to enter a nd stay in Latvia in relation to acquiring 
+education, it should be noted that the position of the State is to issue a short-stay visa to a 
+third-country national in case wh en obtaining education (e.g. inte rnship, different courses) is 
+related to short stay – not exceeding 90 days within six months, counting from the day of first 
+entry, but in case of long-term education (e.g. studies at a higher education establishment) – a 
+temporary residence permit.   
+It should be noted that visas related to education, family reunification and 
+humanitarian reasons are used only in particular cases. 
+The Latvian representations do not specially emphasize the principle “ every facility 
+for obtaining the requisite visa ” to those third-country nati onals who are admitted in 
+accordance with the directives on legal migration valid in the European Union, e.g. according 
+to Council Directive 2009/50/EC of 25 May 2009 on the conditions of entry and residence of 
+                                                 
+14 Published in: The Latvian Herald, No.100, 28.06.2010 – [effective as from 01.07.2010] 
+15 Cabinet Regulation No. 582 of 26 July 2011 on Amendments to Cabinet Regulation No. 553, adopted 21 June 
+2010, “Regulations regarding work permits for third-country nationals. – The Latvian Herald, No.117, 
+28.07.2011 – [effective as from 29.07.2011]
+16 Pursuant to Article 10 of the Work Permit Regulations. 
+
+--- PDF PAGE 10 ---
+ 10
+third-country nationals for the purposes of highly qualified employment 17 etc. The Latvian 
+representations in such cases issue long-stay visas based on the decisions of the Office of 
+Citizenship and Migration Affa irs on issuing a residence pe rmit. Therefore the adopted 
+decision is considered and the documents required for granting visa are requested, i.e. the 
+regular visa procedures are applied. However, it may be consider that the visa in such case is a 
+formal document for the third-country national to be able to enter the country with an aim to 
+receive the residence permit. 
+Cabinet Regulation No. 554 of 21 June 2010 on Regulation regarding states for the 
+citizens of which in issuing a visa or a resi dence permit an additional assessment shall be 
+performed18 specify the states upon whose citizens an  additional assessment is performed 
+when requesting a visa or a residence permit. The state security establishments, e.g. the 
+Constitution Protection Bureau and the Security Police, are engaged in the additional 
+inspection procedures. The inspections are performed in accordance with Cabinet Regulation 
+No. 365 of 26 May 2008 on Procedures by which an  assessment of accessible information is 
+performed in reviewing the documents of a third-country national requesting a visa or 
+residence permit 19. Thus irregular migration from the co untries that create high risk of 
+irregular migration is prevented.  
+Cooperation with third countries is important in prevention of irregular migration, thus 
+the signed bilateral and multilateral inter-count ry agreements both form a legal basis and 
+ensure successful cooperation with third countries. 
+ 
+2.2. Agreements with third countries 
+ 
+At the end of 1990’s and after the year  2000 Latvia signed several agreements 20 with 
+third countries regarding different visa re quest preferences and abolishment of visa 
+requirement for certain groups of persons, mainly aimed at facilitating legal immigration:   
+1) on abolishment of visa conditions for holders of ci tizenship passports (Andorra, 
+Argentina, Iceland, Japan, Monaco, Panama, San Marino, Uruguay, etc.); 
+2) on abolishment of visa conditions for hol ders of diplomatic, service, special or 
+official passports (Argentina, Macedonia, Georgia, Israel, Mexico, Chile, Croatia, Peru, 
+Venezuela).   
+                                                 
+17 Published in: Official Journal, L 155/17, 18.06.2009 
+18 Published in: The Latvian Herald, No.100, 28.06.2010 – [effective as from 29.06.2010]
+19 Published in: The Latvian Herald, No.83, 29.05.2008 – [effective as from 30.05.2008]
+20 All signed bilateral agreements with third countries prescribing for visa privileges of different kinds are 
+summarised in Annex No. 1.  
+
+--- PDF PAGE 11 ---
+ 11
+One of the reasons for signing agreements on visa request pref erences with many 
+countries of South America is the existence of Latvian communities there, since during World 
+War II many Latvians went to those countries as  refugees, which means also closer mutual 
+heritage ties. Therefore there is also good diplomatic relationship with those countries.  
+The agreement made with Turkey 21 prescribes for visa-free travelling procedure for 
+the citizens of Latvia entering Turkey for a period of stay not exceeding 30 days. The 
+agreement prescribes for visa-free travelling procedure without limita tion of the period for 
+stay up to 90 days within six months period fo r the holders of Latvian diplomatic and service 
+passports, holders of the Turkish diplomatic, service and special passports, as well as visa 
+procedure preferences are prescribed for the Tu rkish entrepreneurs, tr uck drivers – issuing a 
+visa within two business da ys, and the students of the European Union Education 
+Programmes – based on the letter of the educational establishment of the Republic of Latvia. 
+The agreement made with New Zealand on the working holiday scheme prescribes for 
+issuing a short-stay visa for a period up to one year to Latvian citizens and issuing a residence 
+permit for citizens of New Zealand up to 6 months to persons aged 18 to 30. The purpose of 
+the agreement is to facilita te mobility and exchange of young people, cooperation and 
+partnership between Latvia and New Zealand, as well as to deve lop the possibilities for the 
+young people of both countries to study, work (up to 90 days during the entire period of stay, 
+the work shall be casual) or acquire prac tical experience and im prove knowledge of the 
+official language and culture of the other party. The agreement prescribes for simplification of 
+administrative procedures for the young citizens to be able to stay in the other country.  
+It is important to mention that agreements on facilitation of visa procedures with the 
+neighbouring countries – Russia and Belarus, as  well as agreements with the Ukraine and 
+Armenia have been signed. Due to the historic situation (former USSR 22 countries) the 
+majority of immigrants come from those countr ies – not only the ones  who legally stay in 
+Latvia, but also the ones that most often breach  the entry and residence regulations. Thus, the 
+signed agreements both faci litate the legal and concurrently to some extent also prevent the 
+irregular migration.  
+The signed bilateral agreements with the Ukraine, Armenia and Belarus on mutual 
+travel of citizens prescribe the procedure for entry and stay of holders of citizen passports in 
+the country of the other party to the agreemen t. Concurrently the agreements contain norms 
+prescribing for certain visa r eceipt preferences for the holders  of citizenship passports, e.g. 
+                                                 
+21 For more detailed information on the measures taken with respect to visas with Turkey please refer to 
+Section 4.2. 
+22 USSR – the Union of Soviet Socialist Republics, a superpower existing from 1921 until 1991. In 1940 Latvia 
+was incorporated into the USSR. 
+
+--- PDF PAGE 12 ---
+ 12
+there is a list of documents that might be used for replacement of an invitation for receipt of 
+visa, or a list of categories of persons receiving free visas. It should be concurrently stated that 
+as from the treaties among the European Uni on, Russia and the Ukraine coming into effect, 
+the visa issuance preferences specified in the European Union treaties are applied. 
+On 2 June 1993 the agreement regarding regulation of migration processes and 
+protection of rights of migrants was made between  Latvia and Russia. It is applicable to the 
+persons resettling from Latvia to Russia a nd from Russia to Latvia. The purpose of the 
+agreement is to promote and facilitate migra tion of repatriates to the country of their 
+citizenship or ethnic origin. Instead of a visa  the migrants receive a permit for migration 
+granted by the country of entry according to the international legislation and the valid national 
+regulatory enactments. 
+ 
+2.3. Changes to visa policy and legislation within context of a 
+common European Union dimension and relating to national visas 
+ 
+Significant changes to legislation were carried out in 2007 when Latvia was preparing 
+to become a Member State of the Schengen Agreement 23. It was necessary to make the 
+respective amendments to the Immigration Law fo r Latvia to be able to comply with the 
+Schengen acquis requirements. Thus, on 20 December, 2007 law Amendments to the 
+Immigration Law24 included the main legal norms with respect to free movement within the 
+Schengen area and issuing Schengen visas, and new conditions for entry with a particular visa 
+were determined. The law determines the types of visa s and the procedure for issuing them 
+after accession of Latvia to the Schengen Agr eement (e.g., the term “visa” was revised, the 
+conditions for issuing Latvian national and Sc hengen visas were separated and new visa 
+category (D+C visa) was introduced); it prescrib es that the invitation approved by the Office 
+of Citizenship and Migration Affairs is not th e main document for requ esting a visa, but one 
+of the possibilities for the person to prove the pu rpose of his/her entry and stay and the place 
+of residence in the Republic of Latvia; it exte nds the range of persons, who do not require an 
+invitation for requesting a visa attributing such provision also to the spouses of Latvians and 
+citizens of Latvia and their or their spouses’ underage children. As from  the law coming into 
+effect the notion of Schengen visa was introdu ced in the regulatory enactments of Latvia.  In 
+order to be able to make an agreement with other Member States of the Schengen Agreement 
+                                                 
+23 Latvia became a Member State of the Schengen Agreement on 21 December 2007. 
+24 Published in: The Latvian Herald, No.4, 09.01.2008 – [effective as from 23.01.2008] 
+
+--- PDF PAGE 13 ---
+ 13
+on representation in issuing Schengen visas and thus creating broader possibilities for third-
+country nationals to obtain visas for travelli ng to Latvia the respective authorisation was 
+incorporated in the law. For the Latvian visa is suance to be adjusted to the Schengen visa 
+regulations amendments were also made to Ar ticle 16 and Article 17 of the Immigration Law 
+with respect to criteria for refusal of visa and revocation and annulment of an issued visa. One 
+of the examples is the mandator ily introduced requirement that a ll visa applications shall be 
+verified in the Schengen Information System (SIS), and if it is established that a third-country 
+national has been prohibited to enter the Schengen territory, no visa (also national) should be 
+issued or the already issued visa should be annulled.  
+During preparation for introduction of th e Visa Code, on 22 April 2010 amendments 
+to the Immigration Law were  made 25 – the visa categories were adjusted (excluded B visa 
+and D+C visa), the procedure for extending a Sc hengen visa was introduced, a new type of 
+documents – a written request was introduced (s imilar to the one specified in the European 
+Union and several third-country treaties on prefer ential issuing of visa s) in addition to the 
+invitation as one of the possible source documen ts for requesting a visa. Those amendments, 
+inter alia, specify the reasons for refusal an d cancellation of approv al for invitation and 
+written request, as well as determine the procedure for contestation of the agreement on 
+refusal of invitation – the decisi on may be referred to the Head of the Office of Citizenship 
+and Migration Affairs, whose decision, in its turn, may not be appealed. This norm was 
+introduced based on the legal norms incorpor ated in the Visa Code prescribing the 
+contestation mechanism in case of visa refusals, since the invitation is a component of the visa 
+issuance procedure in cases when it is used for requesting a visa. In line with the Visa Code 
+coming into effect amendments to the respective Cabinet regulation were required as well – 
+new Visa Regulations26 (hereinafter - the Visa Regulations) were adopted.  
+The procedure for approval of invitations and drawing up of written requests, as well 
+as the scope of information to be included in the state information system – invitation registry, 
+and the procedure for its use is prescribed  by Cabinet Regulation No. 552 of 21 June 2010 on 
+Procedure for approval of invitations and drawing up of written requests27. 
+ Administration of invitations is performed electronically and the Invitation Registry is 
+available to all the diplomatic and consular representations abroad.  
+In order to comply with the provisions of Article 58(5) of the Visa Code stating that 
+the Member States shall introduce contestati on and appeal of the decision on refusal, 
+                                                 
+25 Law of 22 April 2010 on Amendments to the Immigration Law. – The Latvian Herald, No.74, 12.05.2010 – 
+[effective as from 01.07.2010] 
+26 Cabinet Regulation No. 958 of 12 October 2010 on Visa Regulations. – The Latvian Herald, No.164, 
+15.10.2010 – [lost effect as from 14.09.2011] 
+27 Published in: The Latvian Herald, No.100, 28.06.2010 – [effective as from 01.07.2010] 
+
+--- PDF PAGE 14 ---
+ 14
+revocation and annulment of visas as from 5 April 2011, amendments 28 to Article 17 of the 
+Immigration Law were made; the procedure for c ontestation of decisions on refusal to issue 
+short-stay visa was determined. It should be mentioned that a decision regarding the refusal to 
+issue a national visa, a decision regarding the annulment or revocation of a national visa shall 
+not be subject to challenge or appeal.   
+Introduction of the Visa Code and compliance with the requiremen ts thereof did not 
+cause circumstances resulting in the necessity  to amend the legal regulation for issuing 
+national visas. However, material changes w ith respect to issuing national visas were 
+required, since concurrently with the Vi sa Code coming into effect, Regulation 
+No. 265/201029, came into effect specifying the basic criteria for issuing national visas – 
+maximum period of validity is one year (the  Latvian legislation permitted the period of 
+validity of five years), mandatory  verifications in the Schengen  Information System prior to 
+issuing a visa for the person to be able to move within the Schengen area for up to three 
+months within a period of  six months, the requirements prescribed in the Visa Code shall be 
+complied with when filling in the visa stickers. 
+ 
+3. PRACTICAL IMPLEMENTATION AND ORGANISATION  
+3.1. General procedure followed in the stages of the visa 
+procedure 
+ 
+The main posed criterion for a person reques ting a visa, including a long-stay visa, is 
+the ability to comply with th e requirements determined in the regulatory enactments with 
+respect to submission of the set visa applica tion, the ability to prove by the submitted visa 
+application documents the purpose of entry and the availability of financial resources for 
+covering the travel and residence expenses. Another very important criterion is that the person 
+requesting a visa may not be a person, whose da ta have been registered in the Schengen 
+Information System with the purpose to refuse entry into the Schengen area. Those criteria 
+have been fixed both in the Visa Code and in the national regulatory enactments governing 
+the visa requesting and decision making procedures. 
+Application submission stage 
+                                                 
+28 Law of 26 May 2011 on Amendments to the Immigration Law. – The Latvian Herald, No.93, 15.06.2011 – 
+[effective as from 16.06.2011] 
+29 Regulation  No. 265/2010 of the European Parliament and of the Council of 25 March 2010 amending the 
+Convention Implementing the Schengen Agreement and Regulation  No. 562/2006 as regards movement of 
+persons with a long-stay visa. - Official Journal, L 85/1, 31.03.2010 
+
+--- PDF PAGE 15 ---
+ 15
+An overview on the types of visas issued  in Latvia, the regulatory enactments 
+governing the procedure for granting visas and the responsible author ities is set out in 
+Section 2.1 hereof. 
+It should be reminded that airport trans it visas, uniform visa s and the visas with 
+limited territorial validity or the Schengen Visas are issued in accordance with the 
+requirements of the Visa Code. 
+Long-stay visas are issued in the following cases:  
+• a third-country national has received the decision of the Office of Citizenship 
+and Migration Affairs on issuing a reside nce permit or a visa  is required for 
+entry to Latvia for submission the documents necessary to receive the 
+residence permit (e.g., in case of studies at the higher education establishments 
+of Latvia, etc.) – visas are issued by the representations; 
+• a third-country national has submitted a document proving that the 
+aforementioned person inte nds to submit documents in the Republic of Latvia 
+for accreditation in the diplomatic or consular representation of the respective 
+country – the Consular Department of th e Ministry of Forei gn Affairs issues a 
+long-stay visa to the person with a note “Diplomatic visa” or “Service visa”; 
+• in cases when a third-count ry national has justified r eason for obtaining a visa 
+according to the international legislation of  the interests of the State of Latvia, 
+or based on the force majeure or humanitarian considerations – visas are issued 
+by the representations, as well as th e Office of Citizenship and Migration 
+Affairs. 
+When filing a long-stay visa application to  the Latvian representation, the deadlines 
+for filing the visa application specified in Paragr aphs 1, 2 and 3 of Article 9 of the Visa Code 
+shall be complied with. 
+Pursuant to the provisions of the Visa Regulations, when requesting a long-stay visa, 
+the following documents shall be submitted: 
+1) a valid travel document  whose period of valid ity exceeds the period of validity of the 
+requested visa by at least three months and wher e there are at least two free pages for affixing 
+visas;  
+2) a visa application form: 
+▪ a special form meant for requesting a long-st ay visa shall be filled in, which like the 
+Schengen visa application form shall be signed by the visa applicant in person; 
+
+--- PDF PAGE 16 ---
+ 16
+3) a photo;30  
+4) a valid health insurance policy  guaranteeing coverage of expenses related to health care 
+during the anticipated period of stay within th e Republic of Latvia, including repatriation of 
+the third-country national to his/her country of origin in case of severe illness or death; 
+5) a document justifying the purpose of entry and stay  or an invitation prepared and approved 
+by the Office of Citizenship and Migration Affairs; 
+6) a document justifying the place of stay in Latvia; 
+7) a document proving that the visa applicant has the necessary financial means for stay in the 
+Republic of Latvia; 
+8) a payment document attesting the payment of the State fee: 
+ ▪ third-country nationals of certain categories 31 are exempt from the payment of the 
+State fee; 
+9) a document justifying the necessity to receive a visa in accordance with international legal 
+provisions or national interest s of Latvia, or related to force majeure  or humanitarian 
+considerations. 
+When filing the documents for requesting a visa the original documents or notary 
+certified copies thereof shall be submitted. U pon filing notary certified copies of documents 
+the original documents shall be presented. 
+It should be mentioned that a visa, includ ing a long-stay visa, is  issued to a third-
+country national who has not reached 18 years of age and who travel s independently or 
+together with another person who is responsib le for him or her, if a notary certified 
+permission of a parent or a guardian for the trav el of the child to the Republic of Latvia has 
+been submitted. A notary certification is not requested if a parent or a guardian submits the 
+permission to the diplomatic or consular representation or the Office of Citizenship and 
+Migration Affairs in person in the presence of an official. 
+Documents for requesting a long-stay visa may be submitted also by an authorised 
+person, and a notary certified power of attorney shall be submitted to the diplomatic or 
+consular representation or the Office of Citizenship and Migration Affairs or such 
+authorisation shall be prepared  at the presence of a consular official at the moment the 
+documents for receipt of residence permit are submitted to the representation. 
+Document verification and assessment stage 
+                                                 
+30 Produced in accordance with the requirements set out in Article 13.4(2) of the Visa Code. 
+31 Those categories are mentioned in the Article 10 of the Cabinet Regulations No.571 of 21 June 2010 on 
+Regulations regarding state fee for ex amination of the documents necessary for the requesting a visa, residence 
+permit or the status of a long-term resident of the European Community in the Republic of Latvia and the 
+services related thereto. Published in: The Latvian Herald, No.101, 29.06.2010. – [effective as from 01.07.2010] 
+
+--- PDF PAGE 17 ---
+ 17
+During the document review and assessmen t procedure the officials of both the 
+representations and the Office of  Citizenship and Migration Affairs are entitled, if necessary, 
+to carry out negotiations with the visa applic ant, including the long-stay visa, and his/her 
+inviter, to request additional documents and explanations proving the purpose for entry and 
+stay and the genuineness of the information provi ded by the applicant, as well as to verify the 
+information provided by the applic ant in order to adopt a decision  on issuing a visa or refusal 
+to issue a visa. With respect to the applic ations of nationals of particular countries 32 a 
+verification – the visa applications are reviewed by the Constitution Protection Bureau and the 
+Security Police – is performed in addition to the aforementioned verifications. Moreover, it 
+shall be mentioned that the data of the visa applicant is verified in a set of information 
+systems, e.g. the Schengen Information System, the national information systems.  
+Based on the submitted documents, as well as the information obtained from 
+additional verifications and interviews with the visa applicant, the official, when adopting a 
+decision on issuing a visa, specifies the validity of the visa to be issued and the permitted 
+period of stay in the Republic of Latvia.  
+Currently the competent authorities of Latvia do not issue visas containing 
+fingerprints; however, it is planned to introduce su ch in the nearest future. Issuing such visas 
+would facilitate prevention of irregular immigration. As from 11 October 2011 the embassy of 
+Latvia in Egypt will participate in the roll-out stage of the first VIS. As from that moment the 
+fingerprints (10 fingers) of the visa applicants will be taken in the embassy, and that 
+information will be input in the Central VIS available to all the Member States of the 
+Schengen Agreement. Thus, in case of doubt about  the identity of a visa holder the Member 
+States using the information included in the information system will be able to verify whether 
+the biometrical data complies by using the prints of 1, 2 or 4 fingers.  
+With respect to the aforementioned it may be concluded that unified criteria have been 
+followed during the long-stay visa application a cceptance and review stages at the diplomatic 
+and consular representations, a nd the visa applicants shall fo llow the same requirements that 
+are posed during the Schengen visa applicatio n review and decision making procedure in 
+accordance with the requirements of the Visa C ode. Therefore there is basis for considering 
+that upon receipt of a lo ng-stay visa for entry to Latvia a third-country national has complied 
+with all the main criteria and requirements posed for receipt of the Schengen visa, and may, if 
+necessary, fully use the long-stay visa as a uniform visa for entr y to the other Member States 
+of the Schengen Agreement. 
+                                                 
+32 Cabinet Regulation No. 554 of 21 June 2010 on Regulation regarding states for the citizens of which in issuing 
+a visa or a residence permit an additional assessment shall be performed.  
+
+--- PDF PAGE 18 ---
+ 18
+Entry, stay and exit 
+Entry, stay and exit of foreigners are controlled by the State Border Guard in 
+cooperation with other state author ities. During entry and exit of foreigners at the places for 
+crossing the state border the offi cials of the State Border Guar d, firstly, verify the compliance 
+with the term specified in the visa; secondly, the information on the mutual compliance of the 
+purposes for issue and use of the visa is veri fied in the National Visa Information system 
+(hereinafter - the NVIS).  Information on the foreigners who have entered the Republic of 
+Latvia with visas issued by the Latvian representations is obtained from the databases. 
+Pursuant to the Visa Regulations, the officials of the State Border Guard may annul or 
+revoke a visa not only at the places of border cr ossing, but also anywhere in the country. The 
+decision on annulment/revocation of a Schengen  visa is adopted in  accordance with the 
+requirements specified in Article 34 of the Visa Code. It should be mentioned that the 
+officials of the State Border Guard are entitled to annul or revoke not only the visas issued by 
+the Latvian representations, but also visas i ssued by other Member St ates of the Schengen 
+Agreement by notifying the Office of Citizenship and Migratio n Affairs thereon, which will 
+forward the information to the respective Member State. 
+Pursuant to the requirements of the Vi sa Code, upon annulment or revocation of a 
+Schengen visa a respective form is filled in, wh ich contains the procedure for contestation of 
+the decision in accordance with the provisions of the regulatory enactments of the Republic of 
+Latvia.  
+A foreigner is entitled to challenge the decision on annulment or revocation of a 
+Schengen visa prepared in accordance with the requirements of the Visa Code within a period 
+of 30 days as from the respective decision comi ng into effect. The foreigner may appeal the 
+decision on the contested administrative deed to the Administrativ e District Court. The court 
+ruling is final and may not be appealed. 
+The decision on annulment or revocation of a long-stay visa  may not be challenged or 
+appealed, as well as officials are not entitled to provide any clarifications on the grounds of 
+annulment or revocation. 
+The State Border Guard electronic information system (BGEIS) contains data on those 
+foreigners who have entered Latvia with the is sued visas. Considering the information on the 
+number of days of stay specifi ed in the NVIS the officials of the State Border Guard control 
+exit of foreigner from Latvia within the specified period in the BGEIS system. If it has been 
+established that a foreigner has not left the Re public of Latvia by the end of the validity of 
+visa, the information on the anticipated place of stay of the person in the Republic of Latvia is 
+clarified in the NVIS. After receipt of information the structural unit of the State Border 
+
+--- PDF PAGE 19 ---
+ 19
+Guard performing the immigration control and with in the territory of responsibility of which 
+the established place of stay of the foreigne r is located organises immigration control 
+activities.   
+If during his/her stay in the Republic of La tvia a foreigner has breached the procedure 
+for entry or stay of foreigners in the Republic of Latvia prescribed by the regulatory 
+enactments (exceeded the period of stay specified  in the visa), an exit order is served on 
+him/her. The exit order provides a possibility for the foreigner to leave the territory of Latvia 
+within a period of seven days as from the da te of receipt of the exit order. Upon making a 
+decision on issue of an exit order and having as sessed all the case circumstances an entry ban 
+for a period of up to three years may be determined.  
+In the event there is a possi bility that the foreigner might flee, there is basis for 
+considering that he/she will evade the return pr ocedures or disturb preparation thereof, the 
+official of the State Border Guard will be en titled to adopt a decision on retention of the 
+foreigner aimed at his/her forced return. In case  of forced return the entry ban for a period of 
+three years is determined. 
+It should be mentioned that lately considering the negative consequences of violations, 
+including the ban on en tering the entire Schengen area, fore igners tend to comply with the 
+period of entry specified in the visas. 
+ 
+3.2. Visa issuance for the purpose of legal immigration 
+3.2.1. National visa practices for admission of third-country nationals 
+ 
+A foreigner who intends to legally stay in Latvia with respect to studies, employment, 
+family reunification, etc. has to receive a resi dence permit. The Immigration Law prescribes 
+the cases when a foreigner is entitled to reque st a residence permit. It should be mentioned 
+that the migration system in Latvia is liberal and provides a lot of possibilities for a foreigner 
+to officially register his/her stay in the country. 
+Pursuant to the provisions of the Immi gration Law, a foreigner shall submit 
+documents for requesting a residence permit to the Latvian representation, which is located 
+outside the Member State of the Schengen Agr eement. If a foreigner has a valid residence 
+permit in any of the Member States of the Sche ngen Agreement, he/she is entitled to submit 
+the documents to the representation located in the Member State of the Schengen Agreement.  
+
+--- PDF PAGE 20 ---
+ 20
+Article 4 of Cabinet Regulation No. 564 of  21 June 2010 on Re gulation regarding 
+residence permits 33 specifies the categories of foreigners who reside in Latvia with a valid 
+Schengen visa and are entitled to submit the documents necessary for the request of a 
+residence permit to the Office of Citizenship and Migration Affairs (e.g., researchers, 
+composers, musicians, choreographers, sportsmen, minor children, repatriates, etc.).  
+The documents submitted to the representation for the request of a residence permit 
+are forwarded to the Office of Citizenship and Migration Affairs for adoption of a decision on 
+issuing a residence permit or refusal to issue a residence permit. If the Office of Citizenship 
+and Migration Affairs is adopted  the decision on issuing a resi dence permit, after submission 
+of all necessary documents to the representation a long-stay visa is issued to the foreigner (if 
+the foreigner at this moment does not have any valid visa issued by the other Member State or 
+could not use visa-free entry rights).  
+In order to receive a long-stay visa for entry to Latvia aimed at receipt of a residence 
+permit a foreigner shall submit the following documents: 
+1) a valid travel document,  the validity whereof exceeds the validity of the residence 
+permit specified in the aforementioned d ecision of the Office of Citizenship and 
+Migration Affairs by at least three months (if a temporary residence permit will be 
+issued) or the validity whereof is not le ss than one year (if a permanent residence 
+permit will be issued); 
+2) a visa application form; 
+3) a photo; 
+4) a valid health insurance policy; 
+5) a document proving the purpose for entry and stay  (usually the purpose is stated in 
+the decision of the Office of Citizenship and Migration Affairs). 
+In case of a positive decision on issuing a re sidence permit the person’s long-stay visa 
+application is pegged in the NVIS to the invitation initially approved by the Office of 
+Citizenship and Migration Affairs for that purpose.  
+After verification of all the submitted documents, based on the decision of the Office 
+of Citizenship and Migration A ffairs on issuing the residence pe rmit, the consular officials 
+issue a long-stay visa with a period of stay up to 15 days (a note For residence permit  is made 
+on the visa sticker).  
+Thus, save the cases when a foreigner is en titled to submit documents for receipt of a 
+residence permit to the Office of  Citizenship and Migration Affairs concurrently staying in 
+the country with a Schengen visa, the principle that the documents for request of a residence 
+                                                 
+33 Published in: The Latvian Herald, No.101, 29.06.2010 – [effective as from 01.07.2010] 
+
+--- PDF PAGE 21 ---
+ 21
+permit are reviewed in Latvia, while the documen ts for receipt of visa in relation to the 
+adopted decision on issuing a residence permit are reviewed by the representations is applied.   
+ 
+3.2.2. Challenges and success factors for facilitating legal immigration 
+ 
+Agreements 
+Signing of different bilateral and multilateral agreements with third countries, 
+especially the ones the largest number of immigrants is coming from, is a significant factor 
+for facilitation of successful le gal immigration. Existence of su ch agreements stimulates the 
+persons to register their entry and stay in a country legally, since the mutual agreement 
+prescribe different preferences for terms of entry and stay for the citizens of both parties.  
+The most significant factors facilitating legal immigration with respect to issuing visas 
+are the treaties of the European Union with Ru ssia, the Ukraine, Moldova, Georgia, Bosnia 
+and Herzegovina, Montenegro, Serbia, Alba nia and the Former Yugoslav Republic of 
+Macedonia.  
+The aforementioned treaties with third count ries on preferential issuing of visas 
+regulate the visa-free conditions for holders of diplomatic passports, the categories of persons 
+who might be granted multi-entry visas, the source documents to be submitted for certain 
+categories of persons, the reduced fee for review of visa application, as well as the categories 
+of persons exempt from a fee for review of visa application. As the result of correct 
+application of the preferences specified in the treaties approach to legal migration is facilitated 
+- the mutual contacts of people are promoted, as well as sustainable economic, culture and 
+science connections with third countries are fac ilitated. In particular, the application of the 
+prescribed preferences when assessing each particular situation individually, is an important 
+precondition for the application of preconditions not  to create risks of irregular immigration, 
+but only to facilitate legal immigration. 
+Representation in visa issuing 
+Making agreements with the Member States of the Schengen Agreement on 
+representation activities34 is an important factor.  The main  purpose of such an agreement is 
+facilitating legal entry from those countri es, where Latvia does not have its own 
+representation, but has political, economic, social  or humanitarian intere st to facilitate the 
+                                                 
+34 The obligation of the Member States of the Schengen Agreement to make such agreements has been 
+incorporated in Article 8(6) of the Visa Code. 
+
+--- PDF PAGE 22 ---
+ 22
+possibilities for receipt of visa by the respectiv e third-country nationals, who intend to travel 
+to Latvia. 
+As from the Visa Code coming into effect the number of representations representing 
+Latvia and issuing Schengen visas in the name of  Latvia has considerably increased, namely 
+from 20 representations in 2008 to 57 representations in 2011. 35 Considering the fact that the 
+main purpose of a visa representation is f acilitating legal immigration, the following main 
+aspects and differences in visa representation issues may be specified: 
+→ adoption of independent visa resolution, incl. on refusal to issue a visa (all the valid 
+representation agreements (save Germany representing Latvia and Latvia representing 
+Sweden) contain adoption of such resolutions); 
+→ consultation process on visa issuance (VISION consultations);  
+→ previously coordinated ac tivities on the possible consul ting mechanism in case of 
+doubt by adopting a visa resolution within the scope of representation. 
+ It should be stated that the agreement on representation with respect to issuing 
+Schengen visas has been one of th e main priorities of the Ministry of Foreign Affairs during 
+the recent years. Due to the signed agreemen t in the area of visa representation legal 
+immigration has been considerably facilitated and promoted, this fact is proven by an increase 
+in the number of visa applications accepted both by the Latvian representations and the 
+representations of other Member States of th e Schengen Agreement in the name of Latvia. 
+The objective of the Ministry of Foreign Affairs is to continue future negotiations with the 
+Member States of the Schengen Agreement on new representation options, thus increasing 
+and facilitating the legal immigration possibilities. 
+It should be mentioned though that the re presentation agreements do not provide for 
+issuing long-stay visas. Considering the fact th at Latvia has a comparatively small number of 
+representations abroad, obtaining lo ng-stay visas is considerably difficult, especially if such 
+are issued for receipt of the residence permit. For example, the citizen s of India intending to 
+receive a long-stay visa for entry to Latvia in case of receipt of residence permit have to go to 
+the nearest Latvian representati on, which, in its turn, is located  in China, although in India 
+Latvia has been represented in two places – New Dehli and Mumbai. 
+Other aspects for issuing visas 
+Outsourcing of different service providers  facilitates the procedures for receipt of 
+visas. Thus, since 2009 the Latvian representati ons in Russia and the Ukraine cooperate with 
+the courier mail company Pony Express with whose help visa application documents are 
+                                                 
+35 Information source: the Consular Department of the Ministry of Foreign Affairs. 
+
+--- PDF PAGE 23 ---
+ 23
+received from visa applicants in Russia a nd the Ukraine. In 2010 with the help of the 
+aforementioned company 12,804 visa applic ations were received (in 2009 – 2,782). 36 The 
+courier mail company is authorised to accept visa application documents from visa applicants, 
+to collect the State fees for review of application documents, as well as to deliver the accepted 
+visa documents to the respective representation a nd to deliver the passports back to the visa 
+applicants after adoption of the visa resolution.  
+Due to the above cooperation the legal immigr ation of Russian and Ukrainian citizens 
+is promoted and facilitated as follows:  
+▪ visa applicants from distan t regions of countries do not ha ve to appear in person at 
+the embassy/consulate for submission of documents;  
+▪ visa applicants do not have to wait in long queues at the embassy/consulate;  
+▪ the process for submission – accepting visa application documents is facilitated at 
+the embassy/consulate; 
+▪ due to the developed system the visa ap plicant is able to follow the progress of 
+his/her application up to the moment of adoption of the decision on issuing a visa. 
+Latvia is currently interested in engaging outsourcing service providers in those third 
+countries, where Latvia has only one representation, thus facilitating the possibility of the 
+citizens of the respective country to submit applications and promoting legal immigration.  
+One more factor facilitating legal immigra tion in the visa issuance procedure is 
+establishing functionally organised visa departments and work organisation in the 
+representations, as well as establishing a system fo r issue, acceptance and review of visa 
+application documents. It should be menti oned that the above conditions are significant 
+prerequisites for visa work irrespective of the nu mber of visa applications in the particular 
+representations. 
+Considering the seasonal nature of the incr ease in the number of visa applications, 
+those Latvian representations, where the increase in number of visa applications is significant, 
+especially in particular periods (e.g., in su mmer and winter), would be provided additional 
+work resources during those periods, namel y, experienced visa experts of the central 
+apparatus of the Ministry of Foreign Affairs, as well as technical personnel that might help 
+accepting and reviewing the visa application, as well as adopting decisions on issuing visas. 
+Thus, not only permanent work capacity of vi sa departments of repr esentations and their 
+ability to process and review the accepted visa  applications in good quality is ensured, but 
+also the possibility of visa applicants to receive visas and enter Latvia in the planned period of 
+time is ensured.  
+                                                 
+36 Information source: the Consular Department of the Ministry of Foreign Affairs. 
+
+--- PDF PAGE 24 ---
+ 24
+ 
+3.3. Visa procedures for the purpose of preventing irregular 
+migration 
+3.3.1. Prevention of irregular migration during visa issuing and monitoring 
+process   
+ 
+Application submission stage 
+In order to reduce the irregular immigrati on risks in the visa application acceptance 
+stage it is important to pay atte ntion to and to verify the rela tionship of the person with the 
+country of origin, as well as the genuineness of the purpose for entry declared by the visa 
+applicant.  
+For the consular official to be able to successfully verify the aforementioned, the 
+documents providing information on the actual pur pose of entry are requested as the evidence 
+proving the purpose. Depending on the purpose of  entry different documents might be 
+requested and submitted – an invitation approved by the Office of Citizenship and Migration 
+Affairs, an invitation letter of a private individual, the re servation confirmation of the 
+anticipated place of stay (guest house, hotel, et c.), receipts issued by accredited tourism 
+company, confirmation of transport reservation or tickets. The decision on what documents 
+are considered to be documents proving the purpo se in the respective country is made by the 
+Member States by developing uniform lists of re quested documents within the scope of local 
+Schengen cooperation. Thus, during the visa re quest stage it is important to follow the 
+developed and harmonised lists of requisite doc uments in order to propose and apply uniform 
+criteria to all visa applicants with respect to the documents to be submitted within the scope of 
+the uniform practice of Member State representations.  
+Document verification and assessment stage 
+In order to prevent the risk s of irregular immigration se veral inspections are made 
+during the procedure for review of visa app lication documents after input of the visa 
+application data into the NVIS. As the result of  the inspections it is established whether the 
+visa applicant has/has not been included in any list of persons whose entry into the territory of 
+the Republic of Latvia or the Member States of the Schengen Agreement is prohibited. 
+During verification of the submitted docum ents an official may establish that 
+additional information is required, or he/she is doubtful of the purpose of entry, status and 
+relationship with the country of origin declared by the visa applicant. In such case the missing 
+
+--- PDF PAGE 25 ---
+ 25
+information may be obtained by requesting submission of additional documents, carrying out 
+an interview, consulting with experts of other Member States or addressing the competent 
+authorities of the place of residence for confirmation of information. 
+The interview is an instrument of partic ular importance within the procedure for 
+review of visa application documents, as well as  in cases of requesting a visa extension while 
+the person stays in Latvia. The interviews are carried out by the consular officials in the 
+representations and the officials of the Office of Citizenship and Migration Affairs. During 
+the interview the main task of the official is to verify the genuineness of the information 
+provided by the visa applicant (as well as the inviter, if any), as well as to obtain additional 
+information proving the declared  purpose of entry complies with the statements in the 
+documents, or just the opposite – confirming the fact  that any doubt on the purpose of entry 
+has been justified. The interviews may be perf ormed by the consular official asking questions 
+to the visa applicant or by the visa applicant being requested to provide replies to written 
+questions in writing in the presen ce of the official. Sometimes the interview is carried out in 
+cooperation with the Office of Ci tizenship and Migration Affairs – concurrently with the visa 
+applicant and his/her inviter. 
+The consular official precisely fixes the facts and circumstances, established during 
+the interview, in the minutes as well as uses  them thereafter in cas es when a decision on 
+refusal to issue a visa is adopted and it is necessary to pr epare a substantiated decision on 
+refusal of visa. 
+If a visa applicant comes from a country, where an additional verification is performed 
+for its citizens according to the valid regulatory enactments when issuing a visa or residence 
+permit, the consular official will mandatorily  carry out an interview when accepting the visa 
+application documents.37 In such manner the potential irregular immigration and security risks 
+with respect to entry of the particular person in Latvia and the Schengen area are assessed.  
+In cases of doubt with respect to the genuineness of th e provided information on the 
+identity of the visa applicant a nd his/her relationship with the country of origin, the consular 
+official is obliged to verify the informati on by contacting the respec tive authorities of the 
+country of origin or by verifying that the information provided, e.g. on the marital status, 
+employment or place of employment complies w ith the information available in the official 
+registries.  
+                                                 
+37 Cabinet Regulation No. 554 of 21 June 2010 on Regulation regarding states for the citizens of which in issuing 
+a visa or a residence permit an additional assessment shall be performed. 
+
+--- PDF PAGE 26 ---
+ 26
+In addition to the aforementioned the consular official is entitled to request a reference 
+from the uniform visa applicant proving that  the aforementioned person has no criminal 
+record. 
+In cases when the travelling document of  a person contains a stamp of another 
+Schengen Member State pr oving that the person has applied fo r visa to the representation of 
+the respective Member State, but has not received  a visa, the consular official will contact the 
+consular official of the respective Member St ate to clarify the reasons for not granting the 
+visa, whether the visa applicant has been refused a visa or what have been the reasons for that.  
+If a visa applicant has a completely new travelling do cument without previous 
+travelling history, the consular official is obliged to try to cons ult the representatives of other 
+Schengen Member States to cl arify whether the respective person has not previously 
+addressed any of the representa tions to receive a uniform visa . Such a practice provides an 
+opportunity for additional inspections of the NVI S to clarify the visa history of a person, 
+which is a significant factor when adopting a decision on issuing a visa.  
+For the decisions of the consular officials on visa refusal cases to be justified and 
+legal, the Consular Department of the Ministry  of Foreign Affairs has developed a form for 
+provision of additional information on the circ umstances for adoption of a visa refusal 
+decision and substantiation thereof. The purpose for establishing thereof is to summarise the 
+facts and to substantiate the justification of a visa refusal decision in one document. It is 
+planned to append the aforementioned document after preparation thereof to the visa file. 
+Control measures during entry and stay in the territory of the country 
+Section 3.1 already discusse d the general activities for prevention of irregular 
+migration through visa control at the moment a foreigner crosses the external border.  
+During inspection of the travel ling documents of a foreigner at the places of crossing 
+the state border, the verificati on of visa is performed both vi sually and by using technical 
+means. During the border inspect ion using the information included in the NVIS the visa is 
+examined to compare the reason for issue with the purposes of use. After assessment of 
+different risk factors in case of necessity prof iling measures are performed (interviewing of 
+persons in order to clarify the actual purpose of entry, inspecti on of financial means for stay 
+necessary for the person and other measures).  During 24-hour period travelling documents of 
+approximately 4,00038 foreigners are reviewed.  
+During entry and exit visual inspection of th e date of issue and validity of visa is 
+performed, i.e. whether the foreigner, who has stayed in the Schengen Area, has not exceeded 
+the period specified in the visa. In such case the information specified on the visa sticker and 
+                                                 
+38 Data source: the State Border Guard. 
+
+--- PDF PAGE 27 ---
+ 27
+in the NVIS (with respect to the permitted length of  stay and number of entries) is compared 
+with the actual situation, which is calculat ed based on the chronolog ical stamps of border 
+guards.  
+In addition to the aforementioned, considering certain risk factors the border guards of 
+the structural units of Immigration Service of  the State Border Guard patrol within the 
+territory of the state by perf orming regular control activitie s on the motor roads near the 
+border. Preventive immigration c ontrol activities are regularly performed also, e.g. in guest 
+houses, places of recreation, store car parks and other public places. 
+The State Border Guard regularly cooperate s with other law enforcement authorities 
+and institutions through exchange of information within the area of irregular immigration and 
+employment, as well as organisation of joint control activities at different objects.  
+The fast notification (pre-emptive information) system practised in the State Border 
+Guard has a significant role. Warnings on the tr ends within the area of forged travelling 
+documents (including also stolen visa sticke r numbers and the most common visa forgery 
+both in Latvia and other countri es) are prepared based on the in formation received both from 
+the structural units of the State Border Gu ard and the foreign c ooperation partners. The 
+aforementioned information is de livered to the structural units  responsible for border guard 
+with the mediation of the territorial divisions of the State Border Guard.  
+The State Border Guard orders that are prepared at the beginning of each month on the 
+results of the border guarding and immigration control during the preceding month contain 
+indications of the irregu lar immigration trends, including the tr ends within the area of forged 
+visas and other forged documents. 
+ 
+3.3.2. Prevention of irregular migration through other measures during visa 
+issuing 
+ 
+A significant role in prevention of irregular migration is played by implementation of 
+measures ensuring the abilities of the personnel involved in visa issuance and control to 
+identify the categories of foreigners the permanen t relationship with their country of origin of 
+whom may not be observed, thus causing a significant risk of irregular immigration. 
+Personnel training on visa and immigration issues 
+The personnel of all the institutions involved in visa issuance procedure are regularly 
+trained on the current events within the area of visas – both the prac tical and theoretical 
+aspects thereof. 
+
+--- PDF PAGE 28 ---
+ 28
+In order to inform on the current developmen ts within the area of visas, improve the 
+efficiency of consular officials and their ab ility to establish the threats of irregular 
+immigration risk during the vi sa issuance procedure, the Mi nistry of Foreign Affairs in 
+cooperation with the European Union External Borders Fund regularly organises the training 
+of consular officials on visa i ssues. During the training the consul ar officials are informed on 
+the current developments in the visa and immigration area, as we ll as introduced to the best 
+practices in visa issuance and application of  irregular migration control mechanisms during 
+the visa issuance proced ure. The consular officials are gi ven the opportunity to discuss and 
+solve different practical tasks aimed at determining, fixing and verification of irregular 
+immigration risk features, and the purpose whereof is to look for solutions in more complex 
+cases. It should be mentioned that annual cons ular training provides a possibility for the 
+consular officials to meet colleagues of other migration and security services – the 
+representatives of the Office of Citizenship and Migration Affairs, the State Border Guard and 
+other institutions informing the consular o fficials on the current developments in their 
+respective areas and discussing the possibilities and procedures for app lication of irregular 
+immigration risk control mechanisms.  
+The State Border Guard personnel have re gular trainings in exposure of forged 
+documents (passports, visas, residence permits, driver’s licences, etc.). 
+In order to maintain adequate high qualification of personnel in the State Border 
+Guard within the area of recognition of document forgeries regular training is organised in the 
+State Border Guard College, its programmes cover issues on visa specimens, methodology for 
+detecting forged visa and use of technical means for detecti ng forgeries. The training is 
+organised on two levels, and in 2011 it is planne d to organise a total of eight Level 1 courses 
+and nine Level 2 courses for over 200 employees.39  
+In addition to the aforementioned training the State Border Guard College performs 
+regular personnel training in each territorial structural unit of the State Border Guard based on 
+the approved plan. After assessi ng the need, the training material s (as well as test questions) 
+contain issues on conditions for entry of citizen s of different countries, visa specimen, current 
+developments in visa issuance and annulment issues, as well as th e area of detecting 
+document forgery. 
+During the period from 1 J une 2010 until 30 June 2011 the Office of Citizenship and 
+Migration Affairs in cooperation with the Stat e Border Guard and the Ministry of Foreign 
+Affairs implemented the European External  Borders Fund 2009 programme project “The 
+development of national VIS providing its compliance with the final vers ion of the technical 
+                                                 
+39 Information source: the State Border Guard. 
+
+--- PDF PAGE 29 ---
+ 29
+documentation provided by the EC and ensuring th e necessary training for system users”. 
+Within the scope of the project the training of the employees of the Office of Citizenship and 
+Migration Affairs, the State Border Guard and the Ministry of Foreign Affairs was organised, 
+during which the personnel got theoretical and practical training on the issues of visa issuance 
+and registration in the NVIS.40
+Development of guidelines, manuals 
+In order to explain the valid regulatory enactments and to provide guidelines for 
+applying best practice in visa issuance the Cons ular Department of the Ministry of Foreign 
+Affairs has developed the Methodo logical Instructions setting out in a demonstrative manner 
+the guidelines to the consular officials for i ssues on uniform visa issuance in accordance with 
+the procedure prescribed in the Visa Code.  
+During the period from 1 Oct ober 2010 until 30 June 2011 the Office of Citizenship 
+and Migration Affairs carried out the Eur opean External Borders Fund 2009 programme 
+project “Development of the Visa Issuance Be st Practices Manual”. As the result of the 
+project an electronic tool or Manual was developed, which is a site containing training 
+materials. The site may be accessed solely by the us ers of the NVIS (the employees of the 
+State Border Guard, the Ministry of Forei gn Affairs and the Office of Citizenship and 
+Migration Affairs).  The purpose is to prevent the possibl e problems related to information 
+processing in the NVIS, as well as to facilitate, improve and provide information to the 
+current and future users of the NVIS, thus facilitating the visa application registration and visa 
+issuance procedures. 
+Information systems
+The existence and development of the info rmation systems is of great importance. 
+They contain the maximum required informa tion during the visa issuance and control 
+procedure, especially for prevention of irregular migration.  
+The Unified Migration Information System (UMIS), which is a state information 
+system including such significant subsystems as  the Population Register , invitation register, 
+entry prohibition register, etc., is widely used in visa issuance and cont rol in line with the 
+aforementioned NVIS and BGEIS systems. Sin ce the UMIS contains  restricted access 
+information it is available solely to the respective employees of the State Border Guard, the 
+Ministry of Foreign Affairs and the Office of Citizenship and Migration Affairs.  
+The irregular immigration register contains da ta on the foreigners detained or returned 
+in accordance with the procedure prescribed in the Immigration Law in order to ensure 
+                                                 
+40 Information source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 30 ---
+ 30
+effective identification of persons and prevent irregular immigration. 41 The register contains 
+information on the persons, the exit orders issued to them, decisions on forced return, 
+detention, enforcement of forced return. The register is kept by the State Border Guard.  
+It is essential to mention that there is a possibility to use the Schengen Information 
+System (SIS). All the Member States of the Schengen Agreement are obliged to verify all the 
+visa applications in the SIS prior to issui ng the Schengen visa and the national (long-stay) 
+visa. In the event it is established that an entry ban to the Schengen territory has been imposed 
+on a foreigner based on Article 96 of the Schengen Convention 42 a visa (including the 
+national visa) shall not be issued or the already issued visa shall be annulled.  
+Existence of “black lists”
+The Immigration Law contains legal norms which prescribe maintaining a list of 
+foreigners who are prohibited to enter the Re public of Latvia. The procedure according to 
+which the Office of Citizenship and Migration Affairs maintains and updates the information 
+on the list is prescribed by Cabinet Regulation No. 605 of 16 August 2005 on Procedures by 
+which the list of third-country nationals who are prohibited to enter the Republic of Latvia 
+shall be maintained and updated 43. The list includes the forei gners that have breached 
+conditions for entry and stay in Latvia , as well as the information on the personas non grata 
+in Latvia who cause or might cause a threat to the state. The persons of the above category are 
+included on the list for a defini te or indefinite period of ti me and the decision on them are 
+adopted based on the opinions rendered by the co mpetent state authorities (most often - the 
+Security Police, the Constitution Protection Bu reau). It should be mentioned that the 
+information is maintained in the register for an unlimited period of time and it is not deleted, 
+as well as it has been assigned the status of restricted access information. Existence of such 
+lists ensures not only efficient prevention of irregular migration risks, but also the state 
+security. 
+Local Schengen cooperation and expert examination of documents 
+The capacity of the Latvian consular offici als to establish the irregular immigration 
+risk threats and to timely prevent them has increased as from the accession to the Schengen 
+Agreement. It is possible due to the active local Schengen cooperati on in third countries, 
+within the scope of this cooperation inform ation on the most common forms of irregular 
+migration risk in the respective state is exchanged among the consular officials and experts in 
+                                                 
+41 Cabinet Regulation No. 502 of 7 July 2008 on Maintenance and utilization of the illegal immigration register. 
+– The Latvian Herald, No.106, 11.07.2008 – [effective as from 12.07.2008] 
+42 Convention implementing the Schengen Agreement of 14 June 1985 between the Governments of the States of 
+the Benelux Economic Union, the Federal Republic of Germany and the French Republic on the gradual 
+abolition of checks at their common borders. – Official Journal, L 239/19, 22.09.2000 
+43 Published in: The Latvian Herald, No.132, 23.08.2005 – [effective as from 24.08.2005] 
+
+--- PDF PAGE 31 ---
+ 31
+immigration issues of the Member States, as well as the experience, the expert examinations 
+and the practised issues of representatives of other Member States are followed.  
+Considering the fact that a significant elem ent within the area of control of irregular 
+immigration is the ability to perform expert ex amination of documents, the consular officials 
+cooperate both with the experts of immigration issues of their own c ountries and the experts 
+present at the country of origin of other Sche ngen Member States. Such cooperation is very 
+important in the so-called high irregular immi gration risk countries, as they ensure the 
+possibility to detect forged documents in time and prevent possible irregular immigration 
+risks. 
+ 
+3.3.3. Challenges and success factors for preventing irregular migration 
+ 
+Agreements 
+In order to reduce and prev ent irregular immi gration Latvia has signed bilateral 
+readmission agreement with the Ukraine, Croatia, Armenia, Uzbekistan and Georgia. 
+Pursuant to the bilateral agreements each party, at the request of the other party, 
+without delay and unnecessary formalities acce pts the person failing to comply with the 
+necessary conditions for entry or stay within the territory of th e other party, if  it has been 
+proven or there is adequate basis for considering that such person is a national of that party it 
+is being delivered to. Likewise the parties adm it also the third- country nationals and stateless 
+persons having a permit to stay in the territory of the parties, and the persons who after entry 
+to the territory of one of the parties have lost the citizensh ip of the other party without 
+acquiring the citizenship of any country. 
+Likewise Latvia has signed protocols in order to implement the readmission 
+agreements signed by the European Community with Russia and Moldova.   
+Latvia has not signed such visa preferen ce agreements that would concurrently 
+prescribe for readmission of irregular immigr ants. However, during negotiations on signature 
+of particular agreements, e.g., on abolition of visa conditions for holders of diplomatic 
+passports, Latvia has recurren tly offered signing such agreements together with the 
+readmission agreements. 
+Visa shopping 
+As from the moment of accession to the Schengen Agreement on 21 December 2007 
+the issue on the ability of Latvian representation s to apply uniform criteria to visa applicants 
+that would be equal to the requirements posed by the other Schengen Member States became 
+
+--- PDF PAGE 32 ---
+ 32
+topical. The new Member States of the Sche ngen Agreement in particular were the first 
+targets for the potential visa shoppers, whose pur pose was to find the consulates or embassies 
+of those Schengen Member States, where it woul d be easier to submit visa applications and 
+obtain Schengen visas. 
+Therefore the task of the Latvian represen tations was to gather information on the 
+practice of other Schengen Member States an d to follow the guidelines accepted within the 
+scope of local Schengen cooperation, the developed lists of visa application documents to be 
+requested, as well as to follow the instructions for consular officials issued by the Consular 
+Department of the Ministry of Foreign Affairs. 
+In order to prevent possibl e visa shopping cases the repr esentatives of the visa 
+departments of Latvian representations in th e countries of origin cooperated with the 
+representatives of other Schengen Member States, consulted on the instruments and 
+mechanisms used for detecting irregular immigration risks, as well as consulted their own and 
+other Member States’ immigration experts in  cases, when more extensive inspection of 
+travelling documents of third-country nationals  and other visa application documents was 
+required.  
+Also currently one of the visa work priori ties is to prevent pot ential visa shopping 
+cases, especially in the countries with high irregular immigration risk, where the possibility to 
+obtain a visa in a preferential manner is closely related to other irregular immigration risks. 
+Although the visa shopping trend is usually related to activit ies of the Member States 
+of the Schengen Agreement within the area of some third country, af ter analysis of the 
+situation from a broader perspective the signed agreements with other Schengen Member 
+States on visa issuance in the name of Latv ia may be mentioned as one of the important 
+factors for preventing visa shopping.  Such agreements decrease and eradicate situations when 
+a third-country national might submit a visa a pplication to the Latvian representation in 
+another country which has not had previous ex perience with the visa application documents 
+of the particular third-country nationals and for which it is hard to assess the possible irregular 
+immigration risks. 
+Representation in visa issuing  
+Due to the possibility to agree with other  Member States of the Schengen Agreement 
+on the representation in issuing visas in the places, where Latvia does not have its 
+representation, the possibilities of  third-country nationals to obtai n a visa for entry to Latvia 
+are promoted and facilitated. At the same time the representation is related also to ensuring 
+correct entry procedure, which reduces the nu mber of cases when the Schengen visas are 
+requested in any Schengen Member State repr esentation, thus hiding the actual purpose for 
+
+--- PDF PAGE 33 ---
+ 33
+entry to Latvia. Concurrently due to the agreemen ts within the area of visa representation the 
+potential irregular immigrati on risks are prevented, which are easier to establish when 
+working on site in the particular country an d knowing the specifics of that country. The 
+representation of the Member State reviewing the visa applica tions and adopting a decision in 
+the name of Latvia has a good knowledge of the documents to be submitted by the third-
+country nationals, the political, social and econo mic environment of the particular country, as 
+well as the existing immigration trends. Therefore the assessment of visa applications and the 
+possibilities for detecting and determining ir regular immigration ri sk are based on the 
+practical knowledge on the specifics of the particular third country, and the adopted decisions 
+might be more justified. 
+Other aspects for issuing visas  
+One of the most important factors for organisi ng work within the area of visa issuance 
+is a well-considered management of wo rk and distribution of functions  among the officials 
+and employees involved in acceptance, review of  visa applications, adoption of decision and 
+notification thereof to the visa applicant. In the countries with high irregular immigration risk 
+it is essential to ensure the distribution of work so that the visa department is available to the 
+visa applicant during the specified working hour s and the information provided by the visa 
+applicant might be listened to and fixed conc urrently decreasing the ability of the visa 
+applicant to reach and influence the official au thorised to adopt the decision on visa issuance 
+to a minimum during the period preferable to him/her.  
+The possibility to decrease or be  exempt from paying the State fee  is a considerable 
+factor and significant visa receipt preference, es pecially thinking of the facilitation of legal 
+immigration. In practice the consular officials may apply the preferences specified in the Visa 
+Code and the European Community and third country treaties and reduce the payment of State 
+fee or exempt it. Whereas with respect to the nationa ls of the countries characterised by high 
+risk of irregular immi gration reduction of the payment of State fee or exemption from 
+payment of a State fee is a factor of comparatively low importance as opposed to the financial 
+means paid for conclusion of fictitious transact ions (preparation of invi tation, registration of 
+marriage, etc.), document forgery, etc. In or der to prevent situations when due to the 
+preferential procedure for obtaini ng visas and reduced fee for re view of the visa application 
+documents the number of improper visa applicants increases, in the countries with high risk of 
+irregular immigration the aforementioned preferences and exemption from the fee are applied 
+solely in the cases prescribed in Article 16 of  the Visa Code and in accordance with the 
+decisions adopted within the scope of the loca l Schengen cooperation and in accordance with 
+the harmonised practice.  
+
+--- PDF PAGE 34 ---
+ 34
+4. CO-OPERATION WITH THIRD COUNTRIES: BELARUS 
+AND TURKEY 
+ 
+This section analyses the possible link between the visa policy and management and 
+control of migration flows thr ough facilitation of legal and prev ention of irregular migration 
+in the form of a short study on the two chosen  third countries. The choice of countries was 
+determined by the intensity of migration flow, existence of signed agreement and therefore 
+also cooperation in different areas, as well as the availability of statistical data. 
+ 
+4.1. Belarus 
+Belarus has been chosen as the country to be studied due to the fact that the common 
+history – being within the USSR until 1991 and the consequences thereof, the common land 
+border, which concurrently is also the external border of the European Union and the 
+Schengen area, as well as the complicated political situation in Belarus made it one of the 
+countries, from which one of the largest migrati on flows, both legal and irregular, originates 
+(for more details please refer to Annex No. 2, Tables 6-8). According to the number of issued 
+visas Belarus is “overtaken” only by Russia. Be larus is also the country the European Union 
+has commenced negotiations on pref erential visa agreements that  would facilitate the mutual 
+contacts of persons in future. 
+As already mentioned above, Latvia and Belarus were members of the USSR until 
+1991. As the result of the population transmigrati on policy carried out in the USSR currently 
+approximately 80,000 (see Table 4.1.1) people of Belarus nationality are staying in Latvia, 
+this figure does not exceed 4% of the total number of the resident population. The majority of 
+people of Belarus nationality residing in Latvia hold Latvian non-citizen status
+44. The number 
+of Belarus nationals is rather small, however, there is an obvious trend for gradual increase 
+thereof. 
+Table 4.1.1 
+Number of Belarus nationals, belarusians and total resident population  
+                                                 
+44 Pursuant to the law On the Status of those Former USSR Citizens who do not have the Citizenship of Latvia or 
+that of any Other State, Latvian non-citizens are such citizens of the former USSR who reside in the Republic of 
+Latvia as well as who are in temporary absence and their children who simultaneously comply with the 
+following conditions:  
+1) on 1 July 1992 they were registered in the territory of Latvia regardless of the status of the living space 
+indicated in the registration of residence, or up to 1 July 1992 their last registered place of residence was in the 
+Republic of Latvia, or it has been determined by a court judgment that they have resided in the territory of Latvia 
+for 10 consecutive years until the referred to date; 2) they are not citizens of Latvia; and 3) they are not and have 
+not been citizens of another state. 
+
+--- PDF PAGE 35 ---
+ 35
+at the beginning of the year, 2002-201145
+ 
+ Belarus nationals  Belarusians Total population  
+2002 1 131 93 583 2 345 768 
+2003 1 162 91 768 2 331 480 
+2004 1 459 89 984 2 319 203 
+2005 1 598 88 287 2 306 434 
+2006 1 674 86 658 2 294 590 
+2007 1 755 85 274 2 281 305 
+2008 1 769 83 520 2 270 894 
+2009 1 865 81 862 2 261 294 
+2010 1 904 80 259 2 248 374 
+2011 1 925 78 556 2 229 641 
+ 
+ 
+Considering the fact that some of the Bela rusians residing in Latvia stay near the 
+border of Belarus and their closes t relatives often reside on the other side of the border, on 
+23 August 2010 both countries signed the Agreement between the government of the Republic 
+of Latvia and the government of the Republic of Belarus on simplification of mutual travel for 
+the inhabitants of the borderland of the Republic of Latvia and the Republic of Belarus, which 
+prescribes for issuing simplified border cros sing and borderland traffic permissions to 
+borderland inhabitants, as well as the borderl and inhabitants carry ou t mutual cooperation 
+based on the basic principles of cross borde r cooperation. In September 2011, both countries 
+will hold a consultation on the aforementioned agreement coming into effect and application, 
+as well as making amendments to the 31 January 2008 Agreement between the government of 
+Latvia and the government of Belarus on mutual travel of citizens 46. Thus the mutual contacts 
+of persons will be facilitated.  
+Latvia and Belarus have developed good economic relationship that has been 
+developing for centuries. The geopolitical loca tion of both countries – intersection of main 
+transit routes serves as the basis for such re lationship. Historically the economic relationship 
+was facilitated by the waterway along the Dauga va River. During soviet times the economic 
+relationship strengthened even more, since the economic structure existing in the USSR 
+ensured close cooperation among the production companies. A new stage in the development 
+of economic relationship commenced as from establishment of mutual diplomatic relationship 
+after regaining independence. Cu rrently the bilateral economic relationship is developing in 
+three directions: foreign trade, cooperation in the area of investments and transit.  
+                                                 
+45 Data source: the Central Statistical Bureau. 
+46 Information on the signed bilateral agreements with Belarus is available in the Bilateral Agreement Database 
+on the web site of the Ministry of Foreign Affairs at www.mfa.gov.lv. 
+
+--- PDF PAGE 36 ---
+ 36
+After accession of Latvia to the European Union and NATO Latvia carries out its 
+foreign policy interests – security, stability and facilitating democr acy – in the Eastern 
+direction not only by bilateral re lationship, but also by active development of the European 
+Union Eastern Partnership Policy47, as well as by using the NATO  partnership instruments to 
+support stability and democracy in the neighbouring countries of  the European Union. Latvia 
+particularly supports f acilitating inhabitant contacts and m obility with Eastern partnership 
+countries, therefore successful progress of visa preferences and visa liberalisation agreements 
+in 2010 should be considered to be an achieveme nt. Visa preferences are especially important 
+for the inhabitants of Belarus.  
+Considering the interest of the Belarus nationals to enter Latvia and in order to 
+facilitate the possibilities for obtaining visas, La tvia has its representations in Belarus – the 
+embassy in Minsk and the consulate in Vitebsk. The embassy in Minsk is one of the busiest 
+Latvian representations abroad (see Annex No. 2, Tables 3-4).  
+As from 2004 the ratio of vi sas issued to the Belarus na tionals amount on average to 
+10—20% of the total number of issued visas (see Table 4.1.2).  In 2010 the quota of visas 
+issued to Belarus nationals considerably decreased, which fact may be explained by 
+deterioration of the political and economic situ ation in Belarus. The largest number of visas 
+was issued in 2006-2008, when the development of national economy of Latvia was observed, 
+which, in its turn, created a labour force demand. 
+As from 24 January, 2011, noticing the interest of Latvia to facilitate people to people 
+mutual contacts and accordingly promoting conso lidation of the civic society and democratic 
+institutions at the neighbourhood, Belarus na tionals who submit necessary documents for 
+requesting long-term visa in th e diplomatic and consular repr esentations of the Republic of 
+Latvia in the Republic of Belarus, are ex empted from payment of the State fee for 
+examination of the documents necessary for the requesting visa. The exemption is adjusted to 
+the Point 10.2. of the Cabinet Regulation No.57 1 of 21 June 2010 on Regulations regarding 
+the state fee for examination of the documents necessary for the requesting a visa, residence 
+permit or the status of a long-term resident of the European Community in the Republic of 
+Latvia and the services related thereto48. 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                 
+47 Eastern partnership countries – Armenia, Azerbaijan, Belarus, Georgia, Moldova and the Ukraine. 
+48 Published in: The Latvian Herald, No.101, 29.06.2010 – [effective as from 01.07.2010] 
+
+--- PDF PAGE 37 ---
+ 37
+Table 4.1.2 
+Total number of short-stay and long-stay visas  
+issued to Belarus nationals, 2004-201049
+ 
+ Short-
+stay Long-stay Total 
+Total 
+issued 
+visas 
+2004 14 665 141 15 500 91 251 
+2005 20 992 206 22 449 123 451 
+2006 28 273 321 30 382 150 602 
+2007 36 763 372 37 665 168 983 
+2008 24 829 441 25 395 135 103 
+2009 22 927 308 23 349 120 036 
+2010 23 382 301 23 699 218 682 
+ 
+Most often visas are issued with a purpose of  visiting relatives, fr iends, i.e. private 
+visit (see Table 4.1.3). Considering the well developed bilateral ec onomic cooperation with 
+Latvia visas with the purpose of engaging in commercial activity are often issued. 
+Table 4.1.3 
+Number of issued visas to Belarus nationals  
+by purpose of entry, 2004-201050
+ 
+ Tourism Commercial 
+activity 
+Private 
+visit Culture Sports 
+2004 893 601 6 172 56 1 826 
+2005 1 506 1 056 8 272 59 2 116 
+2006 3 615 1 250 13 150 105 2 579 
+2007 7 030 1 525 15 657 134 3 934 
+2008 1 256 1 628 9 605 70 3 644 
+2009 1 272 1 832 8 870 21 3 514 
+2010 1 632 2 636 9 407 217 2 917 
+ 
+It should be mentioned that the trends for issuing visas are closely tied also with 
+issuing residence permits. Thus, the largest numbe r of first time residence permits was issued 
+to Belarus nationals in 2006-2008 (see Table 4.1.4). Stay in Latvia is most often related to the 
+employment of persons and fam ily reunification. Belarus nationa ls choose working in Latvia 
+due to the fact that there is a possibility to earn a larger sa lary, there is no language barrier, 
+there is quite a large national diaspora in Latvia, as well as the climate is quite similar, etc. 
+ 
+ 
+ 
+ 
+ 
+                                                 
+49 Data source: the Office of Citizenship and Migration Affairs. 
+50 Data source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 38 ---
+ 38
+ 
+Table 4.1.4 
+First time residence permits issued to  
+Belarus nationals by purpose, 2004-201051
+ 
+ Studies Employment Family 
+reunification Other Total Total 
+issued 
+2004 - - - - 123 1 264 
+2005 - - - - 115 1 386 
+2006 11 8 111 1 191 1 751 
+2007 10 117 115 2 244 3 201 
+2008 26 119 214 75 434 7 706 
+2009 5 19 78 16 118 2 304 
+2010 9 40 49 13 111 2 329 
+ 
+The ratio of annulled and refused visas does not exceed 1% of the total number of 
+visas issued to the Belarus nationals (see Table 4.1.5). Since 2004 the number of annulled 
+visas has decreased considerably that may be explained by the fact that already prior to 
+accession of Latvia to the Schengen area in the annulled visa statistics were included visas 
+annulled in the Latvian representations also due to technical errors caused by incorrect 
+provision or recording of information. Curren tly revocation and annulment of visas is 
+performed in accordance with the Visa Code. Visas are annulled only in cases when after 
+issuing a visa it has been established that in time of visa issuing c onditions of visa issuing 
+were not fulfilled, especially if there is justif ied reason to consider that the visa has been 
+obtained in a fraudulent manner, which is quite  a rare occasion. In its part the separate 
+registration of the visas annulled due to technical errors are carried out.  
+Table 4.1.5 
+Number of refused, revoked and annulled visas, 2004-201052
+ 
+ Refused Revoked Annulled 
+2004 23 150 190 
+2005 139 466 165 
+2006 281 669 130 
+2007 376 517 125 
+2008 535 396 16 
+2009 268 256 14 
+2010 210 223 12 
+ 
+A comparatively large flow of irregular migration is coming from Belarus. The 
+Belarus nationals choose Latvia as the final destin ation of their irregular entry due to the fact 
+that they do not have a language barrier in Latvia and there is quite a large Belarus diaspora in 
+                                                 
+51 Data source: 2004-2007 the Office of Citizenship and Migration Affairs; 2008-2010 the Eurostat. 
+52 Data source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 39 ---
+ 39
+Latvia, the representatives whereof have esta blished companies and are indirectly supporting 
+employment of their nationals there. Likewise the Latvian historical aspects and the similar 
+climate of Belarus, as well as the common land border with Latvia play a significant role. The 
+flow of irregular migration is also influenced by the development of Belarus economy and the 
+politics carried out in the country (see Table 4.1.6). 
+Table 4.1.6 
+Number of entry refusals, number of persons apprehended  
+and forcibly returned, 2003-201053
+ 
+ Entry refusals Apprehensions Forcible returns 
+2003 104 34 27 
+2004 73 29 19 
+2005 101 9 9 
+2006 138 14 6 
+2007 258 10 12 
+2008 130 10 5 
+2009 75 5 15 
+2010 130 25 25 
+ 
+ 
+To promote development of the democratic pr ocesses in Belarus, mutual contacts of 
+persons and cooperation in various economic s ectors with neighbouring country of Latvia – 
+Belarus, various entry facilitati ons for Belarus nationals should be adjusted in the framework 
+of current legal regulation.  
+Especially positively are appreciated activities in the framework of the Eastern 
+partnership, as well as facilitations  in visa field currently defined or existent in practice, inter 
+alia, launched negotiations between the Eu ropean Union and Belarus on concluding 
+facilitation agreement on visa issuing for certa in categories of persons, which will promote 
+contacts between representatives of NGO’s, exchanges of pupils  and students groups, as well 
+as activities of youth sports and cultural contac ts and will improve cooperation in the field of 
+tourism, are supportable and maintainable. 
+For facilitation of mutual contacts of person cooperation it is necessary to start 
+application of signed agreement between Latvia and Belarus on simplification of mutual 
+travel for the inhabitants of the borderland.  
+ 
+ 
+ 
+ 
+                                                 
+53 Data source: 2003-2007 the State Border Guard; 2008-2010 the Eurostat (data rounded to the nearest 5). 
+
+--- PDF PAGE 40 ---
+ 40
+4.2. Turkey 
+Turkey was chosen as the country to be studied  due to the fact that  it is officially a 
+European Union candidate country, it has succe ssful cooperation with Latvia in different 
+areas, Latvia supports accession of Turkey to the European Union and previously Turkey 
+supported accession of Latvia to the NATO. In the area of visa issuance Turkey holds a stable 
+position among 10 countries whose nationals are issued visas most often.  
+ The relationship between Latvia and Turk ey is constructive and diverse, and a 
+positive trend is observed in its development. Latvia and Turkey have common foreign policy 
+interests in facilitating European security and stability. Cooperation of both countries within 
+NATO is successful. Latvia str ongly supports the European Union integration procedure of 
+Turkey and its accession to the European Union after compliance with all the European Union 
+membership criteria and successful completi on of the accession nego tiations. Turkey is a 
+strategically important partner of the European Union having large potential in guaranteeing 
+Europe’s energy interests, as well as in strengthening the overall economic and political 
+influence globally and especially in the neig hbouring regions of Europe. In recent years 
+Turkey has significantly promoted its foreign policy activities both in the neighbouring 
+regions (the Middle East, Caucasus and the Balkans) and in a wider political arena (Asia, 
+Africa and Russia). 
+Latvia is interested in esta blishing good bilateral relationshi p with the potential future 
+partners of the European Union. The priority is facilitating economic relations that still have 
+significant growth potential. In particular, the most active are the economic relations with 
+Turkey, where the sales turnover in recent ye ars amounted to EUR 40- 60 million. Latvia has 
+developed a legal framework for facilitating cooperation with Turkey: the conventions for 
+avoiding double taxation and prevention of tax ev asion have been signed and have come into 
+effect, the investment mutual f acilitation and protection agreemen ts are effective. More than 
+70 Turkish-Latvian joint ventures have been registered in Latvia.54
+A good political dialogue has developed between  Latvia and Turkey. The history of 
+diplomatic relationship between the coun tries started in 1925. Turkey has never 
+acknowledged the annexation and incorporation of Latvia into the USSR. The diplomatic 
+relationship between the count ries was resumed on 22 Octobe r 1992. During the recent years 
+several high level meetings have been carried out between both countries.  
+At the beginning of 2005 the Latvian emba ssy was opened in Anka ra, and at the end 
+of the same year – the Turkish embassy in Riga. In 2006 the agreement of abolishment of visa 
+                                                 
+54 Information source: the Ministry of Foreign Affairs. 
+
+--- PDF PAGE 41 ---
+ 41
+requirement for holders of diplomatic, service and special passports and preferential visa 
+procedures for holders of citizen passports was made. Thus, the citizens of Latvia are able to 
+enter the territory of Turkey without a visa and stay there for 30 days within a period of six 
+months. In such case the most popular purpose of entry is tour ism. Likewise the holders of 
+diplomatic, service and special passports of both countries may enter the respective country 
+without a visa and stay there for 90 days within a period of six months as from the date of first 
+entry.  
+Currently on the European Union level no visa preferences are planned with respect to 
+the Turkish nationals, since according to the opinion of Schengen Member States Turkey may 
+be characterised as country of rather high irregular immigrati on risk, especially the eastern 
+regions of Turkey, where the situation is unstabl e due to military conflicts and activities of 
+terrorist groups. In future the issue on abolis hment of visa requirement  for certain categories 
+of Turkish nationals might be considered on the European Union level by setting particular 
+criteria and requirements for Turkey. 
+The number of Turkish nationals permanently residing in Latvia is not large (see 
+Table 4.2.1), but there is a trend of gradual increase of that number. 
+Table 4.2.1 
+Number of Turkish nationals and total resident population  
+at the beginning of the year, 2002-201155
+ 
+ Turkish nationals  Total population  
+2002 16 2 345 768 
+2003 16 2 331 480 
+2004 27 2 319 203 
+2005 38 2 306 434 
+2006 44 2 294 590 
+2007 46 2 281 305 
+2008 58 2 270 894 
+2009 71 2 261 294 
+2010 87 2 248 374 
+2011 80 2 229 641 
+ 
+Although the total number of visas issued to Turkish nationals  is not large as 
+compared with the number of to tal visas issues, it is gradually  increasing as from 2009 (see 
+Table 4.2.2). Moreover, the number of issued short- stay visas is increasing, while the number 
+of long-stay visas continues decreasing. Issuing l ong-stay visas is related to issuing residence 
+permits. In the event a person ha s once received a long-stay vi sa for receipt of temporary 
+                                                 
+55 Data source: the Central Statistical Bureau. 
+
+--- PDF PAGE 42 ---
+ 42
+residence permit in Latvia the person continuing his/her stay in Latvia does not have to obtain 
+a long-stay visa for receipt of the next residence permit. 
+ The number of visas issued to Turkish na tionals significantly de creased in 2008 that 
+was explained by the fact that after accession of Latvia to the Schengen area a part of the 
+Turkish nationals having valid multi-entry Schengen visas issued by other Member States 
+started using such visas for entry to Latvia.  
+Table 4.2.2 
+Total number of short-stay and long-stay visas  
+issued to Turkish nationals, 2004-201056
+ 
+ 
+Short-stay Long-stay Total 
+Total 
+issued 
+visas 
+2004 475 12 504 91 251 
+2005 902 17 1 004 123 451 
+2006 1 699 49 1 879 150 602 
+2007 1 692 155 1 918 168 983 
+2008 982 102 1 101 135 103 
+2009 1 167 61 1 288 120 036 
+2010 1 797 40 1 848 218 682 
+ 
+In 2010 63% of the visas issued to Turkish nationals were issued with tourism as the 
+purpose of entry to Latvia (see Table 4.2.3). Co nsidering the successf ul cooperation of both 
+countries in the economic area, as well as the existence of mutual contacts of persons, 
+commercial activity, visiting relatives and friends are essential reasons for entry to Latvia. 
+ 
+Table 4.2.3 
+Number of issued visas by purpose of entry, 2004-201057
+ 
+ Tourism Commercial 
+activity 
+Private 
+visit Culture Sports 
+2004 49 98 105 - 83 
+2005 137 213 200 - 67 
+2006 551 295 251 - 89 
+2007 636 332 297 - 172 
+2008 389 125 194 - 71 
+2009 636 97 109 - 14 
+2010 1173 168 135 4 4 
+ 
+ 
+The situation with the residence permits i ssued to Turkish nationals is slightly 
+different, namely the number thereof has been gradually decrea sing since 2007 (see 
+                                                 
+56 Data source: the Office of Citizenship and Migration Affairs. 
+57 Data source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 43 ---
+ 43
+Table 4.2.4). It should be mentione d that the residence permits to  Turkish nationals are most 
+often issued with respect to studying, this fact may be explained by the successful cooperation 
+between Latvia and Turkey in the area of education, as well as the mutual contacts of 
+educational establishments developed within the cooperation. 
+Table 4.2.4 
+First time residence permits issued to  
+Turkish nationals, 2004-201058
+ 
+ Studies Employment Family 
+reunification Other Total Total 
+issued 
+2004 - - - - 16 1 264 
+2005 - - - - 14 1 386 
+2006 10 25 7 - 42 1 751 
+2007 27 55 17 - 99 3 201 
+2008 29 13 35 5 82 7 706 
+2009 29 6 14 3 52 2 304 
+2010 33 4 4 2 43 2 329 
+ 
+ 
+The number of refused visas to the Turkis h nationals has significantly decreased in 
+2010 as compared with 2008 and 2009 (see Table 4.2.5). That may be explained by the fact 
+that in 2010 the Latvian embassy in Turkey was actively involved in at tracting tourists from 
+Turkey by commencing the accreditation of the Turkish tourism agencies. Thus, many 
+tourism agencies started organising tourist group travels to Latvia, as well as to other 
+countries through Latvia. 
+Table 4.2.5 
+Number of refused, revoked and annulled visas, 2004-201059
+ 
+ Refused Revoked Annulled 
+2004 10 5 2 
+2005 23 0 9 
+2006 34 24 20 
+2007 39 4 17 
+2008 205 15 23 
+2009 206 1 10 
+2010 89 7 2 
+ 
+The flow of irregular migration is very  small (see Table 4.2.6) with a trend to 
+decrease. Most often the Turkish nationals try illegally crossing the external border of Latvia 
+in airports. Considering the above situati on no special measures are implemented for 
+prevention of irregular immigration of Turkish nationals except the standard procedures.  
+ 
+                                                 
+58 Data source: the Office of Citizenship and Migration Affairs. 
+59 Data source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 44 ---
+ 44
+Table 4.2.6 
+Number of entry refusals, number of persons apprehended and  
+forcibly returned, 2003-201060
+ 
+ Entry refusals Apprehensions Forcible Returns 
+2003 - 9 9 
+2004 20 - - 
+2005 12 - - 
+2006 12 1 - 
+2007 13 1 - 
+2008 50 5 5 
+2009 25 - 5 
+2010 20 - - 
+ 
+In order to continue curren t cooperation in various economic sectors and to promote 
+beginning of cooperation in new fields, as well as to improve mutual contacts of persons, it is 
+necessary to adapt current legal regulation effici ently, especially as regards to facilitation of 
+entry and visa issuing for Turkish nationals. 
+ 
+5. EFFECTS OF THE EUROPEAN UNION POLICY AND 
+LEGISLATION ON THE NATIONAL LEVEL 
+ 
+The accession of Latvia to th e Schengen Agreement has had the largest effect at the 
+national level ensuring free movement of person s within the Schengen area. Accession to the 
+Schengen Agreement has facilitated developmen t of tourism and movement of persons for 
+business purposes and has promoted personal contacts.  
+As concerns preventing irregular migration the benefit related to the accession of 
+Latvia to the Schengen area – the possibility to use the Schengen Information System (SIS) 
+has to be mentioned. A norm prescribing mandato ry requirement of verification of all visa 
+applications in the SIS was incorporated in the regulatory enactments of Latvia. 
+The requirement to verify each long-stay (national) visa application in the SIS 
+included in Regulation No. 265/2010 was appreciated by Latvia. St atistical data proves that 
+the illegal migration in Latvia has not significantly increased; it has even decreased. 
+Pursuant to the Prime Minister’s Order of 7 August 2002 No. 254 On establishment of 
+visa working group 61 a visa working group was established for permanent operation, whose 
+tasks included analysis of visa issuance pro cedures and trends, optimising and improvement 
+                                                 
+60 Data source: 2003-2007 the State Border Guard; 2008-2010 the Eurostat (data rounded to the nearest 5). 
+61 Published in: The Latvian Herald, No.144, 09.08.2002 – [effective as from 07.08.2002] 
+
+--- PDF PAGE 45 ---
+ 45
+of visa issuance and control, assessment of legislation and development of proposals for 
+necessary amendments within the area of legal and irregular migration. The visa working 
+group is comprised of the representatives of the Consular Department of the Ministry of 
+Foreign Affairs, the Office of Citizenship and Migration Affairs and the State Border Guard. 
+It should be mentioned that as from and as  the result of accession of Latvia to the 
+Schengen Agreement ensuring common approach has caused fragment ation of regulatory 
+enactments. A person intending to enter the Sc hengen area has to face a difficult procedure 
+for obtaining information. Prior to entry to the Member State of the Schengen Agreement a 
+person has to review not only the terms of the Visa Code, but also the national legislation of 
+the respective Member State specifying the pro cedure for receipt, issuing visas and entry 
+thereto. 
+With respect to the influence of the comm on European Union migration policy on the 
+visa policy in  Latvia it shall be mentioned th at visa policy is related to the development of 
+migration policy, in a way facilitating implementation of different aspects of migration policy. 
+For example, Recommendation 62 of the European Parliament and of the Council of to 
+facilitate the issue by the Member States of uniform short-stay visas for researchers from third 
+countries travelling within the Community for th e purpose of carrying out scientific research 
+is applied in practice. The Latvian representa tions do not specifically highlight the principle 
+of “every facility for obtaining the requisite vi sa” to those third-count ry nationals that are 
+accepted in accordance with the directives on legal migration valid in the European Union. 
+ 
+Other instruments: 
+► Treaties signed by the European Union with third countries on facilitation of 
+issuing visas to certain groups of persons63
+Signing of treaties required extensive information work both prior to the treaties 
+coming into effect and after. Special stress was on the fact that an invitation as one of the 
+source documents is not mandatory for requesting a visa (it is replaced by a written request 
+prepared according to a specifi c procedure). However, consider ing the fact that in case of 
+Latvia an invitation ensures faster and simp ler receipt of visas, many foreign inviters, 
+especially private individuals, still use it to in vite their relatives. The inviter does not have to 
+take care of the delivery of the invitation to th e invited person (after approval of the invitation 
+it is available on-line to all institutions issuin g visas), while the foreigners do not have to 
+                                                 
+62 Recommendation of the European Parliament and of the Council of 28 September 2005 to facilitate the issue 
+by the Member States of uniform short-stay visas for researchers from third countries travelling within the 
+Community for the purpose of carrying out scientific research. – Official Journal, L 289/23, 03.11.2005 
+63 At present the agreements have been made with Russia, Georgia, the Ukraine, Macedonia, Serbia, 
+Montenegro, Bosnia and Herzegovina, Albania and Moldova. 
+
+--- PDF PAGE 46 ---
+ 46
+prove to the institution issuing visas the availability of adequate financial means, since by 
+preparation of the invitation the inviter has undertaken to ensure the place of residence and the 
+financial resources for stay to the invited foreigner.  
+One more important reason in favour of the invitation is the fact that the inviter may 
+purchase in Latvia a travel insurance policy valid in the Member States of the Schengen 
+Agreement, and in such case the Office of C itizenship and Migration Affairs includes the 
+information on the existence of insurance policy in the database when registering the 
+invitation. Moreover Latvia consistently sup ports use of invitations, since the inviter 
+undertakes the obligations prescribed in Article 91 of the Immigration Law64.  
+Latvia has decided to use the source document specified in the treaties on preferential 
+issuing of visas signed with the European Union – the written request in practice also in other 
+visa request cases, and specified  uniform requirements and proce dure for preparation of that 
+document
+65.  
+► Amendments to Council Regulation No. 539/200166
+The aforementioned amendments have had no influence/effect or repercussions on the 
+regulatory enactments of Latvia nor on their pr actical application. Th e abolition of visa 
+requirement for Taiwan nationals facilitating entry of tourist groups to Latvia has been 
+particularly positive. 
+► Visa Information System (VIS) 
+Intensive preparation for implementation of the VIS Regulation and commencement 
+of the European Union VIS operations pla nned for 11 October 2011 is carried out – the 
+activities within the area of information technologies are pe rformed in accordance with the 
+instructions and schedule developed by the European Commission, personnel training on 
+taking fingerprints and input of data into the VIS has already been carried out, the necessary 
+technical equipment has been purchased for the Latvian embassy in Egypt that will participate 
+in the first VIS roll-out stage, as well as the necessary base of regulatory enactments has been 
+developed – the necessary norms have been included in new Cabinet Regulations - Cabinet 
+Regulation No. 676 of 30 August 2011 on Visa Regulations.  
+► The Visa Code and the Common Consular Instruction67
+                                                 
+64 Article 91 of the Immigration Law prescribes that an inviter shall take responsibility for the compliance of the 
+purpose of entry and residence of the invited foreigner with the purpose specified in the documents submitted for 
+requesting a residence permit, for his or her exit from th e State on the specified time, as well as, if necessary, 
+shall ensure the covering of expenditure related to the health care, residing in the Republic of Latvia and return 
+to the country of residence of the foreigner. 
+65 The invitation has to be prepared in accordance with Cabinet Regulation No. 552 of 21 June 2010 on 
+Procedures for approval of invitations and drawing up of written requests. 
+66 Council Regulation No. 539/2001 of 15 March 2001 listing the third countries whose nationals must be in 
+possession of visas when crossing the external borders and those whose nationals are exempt from that 
+requirement. 
+
+--- PDF PAGE 47 ---
+ 47
+With the Immigration Law coming into effect on 1 May 2003 and development of the 
+subordinate Cabinet regulations the Latvian national legislation compliant with the European 
+Union legislation was fully introduced in respect of visa issuance in Latvia, including the 
+norms of the Common Consular In struction and the criteria for review of visa applications 
+being taken over by the Latvian national legislation. 
+During preparation for intr oduction of the Visa Code on 5 April 2010 a package of 
+preparatory work for development of regulator y enactments was performed – amendments to 
+the Immigration Law were prepared, new Cabine t Regulations subordina te to the law were 
+developed and the current regu lations were amended related to issuing both the Schengen 
+visas and Latvian long-stay (national) visas, personnel training has been carried out, as well as 
+activities for information of public have been performed.  Changes to the NVIS, e.g., with 
+respect to the reasons for refusa l of visas, were required in line with the introduction of the 
+Visa Code. 
+The additional amendments 68 to the Immigration Law was developed in order to 
+introduce in the Visa Code determined that since 5 April, 2011 any decision on refusal of 
+issuing visa, as well as decisi on on revocation or annulment of visa could be challenged and 
+appealed. 
+► Regulation No. 265/201069
+Regulation No. 265/2010 came into effect conc urrently with the Visa Code – on 
+5 April 2010, and the requisite changes to the national regulatory enactments were made 
+concurrently. As from the intr oduction of the regulati on the most important changes relate to 
+the validity of long-stay visa s – the regulation permits the ma ximum validity of one year as 
+compared with the previous maximum validity of  five years. In order to comply with the 
+provision of the regulation on the validity of a long-stay visa, Article 63 of Cabinet 
+Regulation No. 958 of 12 Oct ober 2010 on Visa Regulations 70 prescribes that previously 
+issued long-stay visas for a longer period shall be valid only until 5 April 2011. 
+ 
+In relation to the discussions in public and in political circles on the current and future 
+visa policy with respect to the visa dialogues commenced by the European Union with third 
+countries it should be mentioned that overa ll commencement of such dialogues is positive – 
+                                                                                                                                                         
+67 Common consular instructions on visas for the diplomatic missions and consular posts. – Official Journal, C 
+326, 22.12.2005 
+68 Law of 26 May, 2011 Amendments to the Immigration Law. – The Latvian Herald, No.93, 15.06.2011. – 
+[effective as from 16.06.2011] 
+69 Regulation  No. 265/2010 of the European Parliament and of the Council of 25 March 2010 amending the 
+Convention Implementing the Schengen Agreement and Regulation  No. 562/2006 as regards movement of 
+persons with a long-stay visa.  
+70 Lost effect as from 14.09.2011. 
+
+--- PDF PAGE 48 ---
+ 48
+after the execution of stated demands and that question is defined as long-term priority. The 
+most incisive, especially in the political en vironment, are treated the dialogue on introduction 
+of a visa-free conditions commenced by the European Union with Russia. Taking into account 
+historical events and the consequences caused by them it is to a large extent an issue of 
+political will and determination for Latvia.  
+As regards to visa facilitation agreements it should be noted that Latvia has expressed 
+support for amendments in the European Un ion agreements with Russia, Ukraine and 
+Moldova, as well as conceptual support to commence negotiations with Belarus on signing a 
+visa facilitation agreement. Particularly it s hould be highlighted that  such agreement with 
+Belarus in the future will promote mutual cont acts of persons. On the same time it should be 
+mentioned that Latvia considers that the visa f acilitation agreement could not be in force until 
+the readmission agreement will be signed. Similarly the political statements on possibilities to 
+commence negotiations on signing visa facilitation agreements with Armenia and Azerbaijan 
+are sounded – the pre-negotiations are starte d and are prepared mandate projects of 
+negotiations. It should be highlighted that such  agreements will promote mutual contacts of 
+persons, as well as cooperation in various fields of economics. 
+ 
+6. STATISTICAL DATA AND EMPIRICAL EVIDENCE 
+ 
+After review of the statistical  data on the issued visas, re sidence permits and the data 
+characterising irregular migra tion (see Annex No. 2), it may be concluded that the accession 
+of Latvia to the Schengen area and the global economic downturn at the end of 2008 have had 
+the largest influence. Likewise the area of visa s is closely related to the areas of legal and 
+irregular migration. 
+Thus, after the accession of Latvia to th e Schengen area the total number of issued 
+visas has decreased by 20%, if comparing 2007  with 2008 – many people entered Latvia with 
+visas issued by other Member States of the Sc hengen Agreement, and th e flow of irregular 
+migration increased with the purpose of r eaching Scandinavian and Western European 
+countries by crossing the territory  of Latvia (see Tables 1, 7, 8). As the result of the rapid 
+downturn of economic development commenced at the end of 2008, in its turn, the number of 
+issued residence permits has rapidly decreased (see Table 5) – the total number of first-time 
+residence permits issued in Latvia has decr eased to a third, if data of 2008 and 2009 are 
+compared. 
+
+--- PDF PAGE 49 ---
+ 49
+In 2010 the irregular migration flow and total number of first-time residence permits 
+has not increased that might be explained by the consequences of economic downturn - 
+decrease in places of employme nt and salary, remuneration, as well as limitation of social 
+guarantees. Whereas the number of issued visa s has almost doubled, this fact indicates the 
+high interest of third-country nationals in entering and short-stay in Latvia. 
+Long-stay visas are most often issued to  the citizens of Russia, the Ukraine and 
+Belarus, which form the majority of the le gal migration flow (see Tables 2 and 6). The 
+aforementioned trends may be observed also w ith respect to the data  on issued long-stay 
+visas, namely, during the period when a demand for foreign labour force arise due to the rapid 
+growth of the national economy of Latvia (up to 2009) a large number of long-stay visas for 
+receipt of residence permits was issued to the citizens of Moldova who entered Latvia for the 
+purpose of employment, while in  2009 the number of long-sta y visas issued to Moldova 
+nationals has decreased to a tenth compared with 2008. 
+The largest number of visas is issued in the Latvian representations in Russia, Belarus 
+and the Ukraine (see Tables 3 and 4). The busiest Latvian embassy in the area of visa issuance 
+is the embassy in Moscow.  
+The Schengen visas are most often requested  and issued due to the intent of the 
+persons to visit friends or re latives, for tourism travels a nd for commercial activity purposes 
+(see Table 4).  
+It should be pointed out th at the flow of i rregular migration is rather small. 
+Considering the fact that the largest flow of not  only legal, but also irregular migration comes 
+from Russia, Belarus and the Ukraine, the nation als of those countries are the ones that most 
+often receive refusals to enter the country due to  the lack of a valid visa or residence permit 
+(see Table 8). It should be mentioned that also  citizens of Uzbekista n, Tajikistan, India and 
+Israel are not able to present a valid visa or residence permit, as well as more often those are 
+also people whose nationality is unknown. 
+ 
+7. CONCLUSIONS 
+ 
+The visa and migration policy are mutually  closely related, and both of them in 
+general aspects are based on the common policy carried out in the European Union. In case of 
+Latvia both policies were materially influen ced by the accession of La tvia to the Schengen 
+Agreement, the economic development downturn commenced in 2008 its consequences were 
+
+--- PDF PAGE 50 ---
+ 50
+clearly observed in the statisti cs for 2009, as well as the regu latory enactments governing the 
+migration and visa policy adopted on the European Union level. 
+Signing of different bilateral and multilateral agreements with third countries, 
+especially the ones the largest number of immigrants come from , is a significant factor for 
+facilitating successful legal migration and the respective prevention of irregular migration.  
+Significant factors facilitating legal migration: 
+→ closure of agreements on representation activities with the Member States of the 
+Schengen Agreement.  The main purpose of such agreements is facilitation of legal 
+entry from those countries, where Latvia do es not have its own representation, but has 
+political, economic, social or humanitarian in terest to facilitate the possibilities for 
+receipt of visa by the respective third-country nations, who intend to travel to Latvia; 
+→ establishment of functionally reasonable visa departments and organisation of work 
+in the representations, as well as establishment of an efficient system for submission, 
+acceptance and review of visa application documents; 
+→ engagement of outsourcing service provider s in those third countries, where Latvia 
+has only one representation, thus  facilitating the possibility of the nationals of the 
+respective country to submit visa applications; 
+ → development of guidelines and manuals aimed at clarification of the valid 
+regulatory enactments, providing  instruction on application of best practices in visa 
+issuance, facilitating data processing in the information systems. 
+ 
+A significant role in prevention of irregular migration is played by implementation of 
+measures ensuring the abilities of the personnel involved in visa issuance and control to 
+identify the categories of foreigners the permanen t relationship with their country of origin of 
+whom may not be observed, thus causing a significant risk of irregular immigration. 
+Significant factors preventing of irregular migration: 
+→ existence and development of informati on systems. They gather the maximum 
+information required during the visa issuance and control procedure;  
+→ regular personnel training on identification of irregular migrants and existence of 
+handbooks, guidelines, recommendations and instructions; 
+→ active local Schengen coope ration in third countries, w ithin the scope of this 
+cooperation the information on the most comm on forms of irregular migration risk in 
+the respective state is exchanged among the consular officials and experts in 
+immigration issues of the Member States , as well as the experience, the expert 
+
+--- PDF PAGE 51 ---
+ 51
+examinations and the practised issues of representatives of other Member States are 
+followed; 
+→ the possibility to perform expert examin ation of documents in cooperation with 
+both the experts of migration issues of their own country and experts located in the 
+country of origin of other Schengen Member States. Such cooperation is very 
+important in the so-called high irregular immi gration risk countries, as they ensure the 
+possibility to detect forged documents in time and prevent the possible irregular 
+immigration risks. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PDF PAGE 52 ---
+ 52
+8. LIST OF USED SOURCES 
+ 
+1. Recommendation of the European Parliame nt and of the Council of 28 September 
+2005 to facilitate the issue by the Member States of uniform short-stay visas for 
+researchers from third countries travelli ng within the Community for the purpose of 
+carrying out scientific research. – Official Journal, L 289/23, 03.11.2005 
+2. Regulation No.81/2009 of the European Parlia ment and of the Council of 14 January 
+2009 amending Regulation No.562/2006 as regard s the use of the Visa Information 
+System (VIS) under the Schengen Borders Code. – Official Journal, L 35/56, 
+04.02.2009 
+3. Regulation No.810/2009 of the European Par liament and of the Council of 13 July 
+2009 establishing a Community Code on Visas (Visa Code). – Official Journal, 
+L 243/1, 15.09.2009 - [applicable as from 05.04.2010] 
+4. Regulation No.265/2010 of the European Parliament and of the Council of 25 March 
+2010 amending the Convention Implemen ting the Schengen Agreement and 
+Regulation No.562/2006 as regards movement of persons with a long-stay visa. – 
+Official Journal, L 85/1, 31.03.2010 
+5. Immigration Law. – The Messenger, No.169, 20.11.2002. – [effective as from 
+01.05.2003] 
+6. Convention implementing the Schengen Ag reement of 14 June 1985 between the 
+Governments of the States of the Benelux Economic Union, the Federal Republic of 
+Germany and the French Republic on the gradual abolition of checks at their common 
+borders. – Official Journal, L 239/19, 22.09.2000 
+7. Common consular instructions on visas fo r the diplomatic missions and consular 
+posts. – Official Journal, C 326, 22.12.2005 
+8. Cabinet Regulation No. 605 of 16 August 2005 on Procedures by which the list of 
+third-country nationals who are prohibited to enter the Republic of Latvia shall be 
+maintained and updated. – The Latvian Herald, No. 132, 23.08.2005 – [effective as 
+from 24.08.2005] 
+9. Cabinet Regulation No.365 of 26 May 2008 on Pr ocedures by which an assessment of 
+accessible information is performed in revi ewing the documents of a third-country 
+national requesting a visa or residenc e permit. – The Latvian Herald, No.83, 
+29.05.2008 – [effective as from 30.05.2008] 
+
+--- PDF PAGE 53 ---
+ 53
+10. Cabinet Regulation No.502 of 7 July 2008 on Maintenance and utilization of the 
+illegal immigration register. – The La tvian Herald, No.106, 11.07.2008 – [effective as 
+from 12.07.2008] 
+11. Cabinet Regulation No.552 of 21 June 2010 on Pr ocedures for approval of invitations 
+and drawing up of written requests.  – The Latvian Herald, No.100, 28.06.2010 – 
+[effective as from 01.07.2010] 
+12. Cabinet Regulation No. 553 of 21 June 2010 on  Regulations regarding work permits 
+for third-country nationals. – The La tvian Herald, No.100, 28.06.2010 – [effective as 
+from 01.07.2010] 
+13. Cabinet Regulation No.554 of 21 June 2010 on Regulation regarding states for the 
+citizens of which in issuing a visa or a residence permit an additional assessment shall 
+be performed. – The Latvian Heral d, No.100, 28.06.2010 – [effective as from 
+29.06.2010] 
+14. Cabinet Regulation No.564 of 21 June 2010 on Regulations regarding residence 
+permits. – The Latvian Herald, No. 101, 29.06.2010 – [effective as from 01.07.2010] 
+15. Cabinet Regulations No.571 of 21 June 2010 on Regulations regarding the state fee 
+for examination of the documents necessary for the requesting a visa, residence permit 
+or the status of long-term resident of the European Community in the Republic of 
+Latvia and the services  related thereto. – The Latvian Herald, No.101, 29.06.2010 – 
+[effective as from 01.07.2010] 
+16. Cabinet Regulation No.958 of 12 October 2010 on Visa Regulati ons. – The Latvian 
+Herald, No.164, 15.10.2010 – [lost effect as from 14.09.2011] 
+17.  Cabinet Regulation No. 582 of 26 July 2011 on Amendments to Cabinet Regulation 
+No. 553 of 21 June 2010 on Regulations rega rding work permits for third-country 
+nationals. – The Latvian Herald, No.117, 28.07.2011 – [effective as from 29.07.2011] 
+18. Cabinet Regulation No. 676 of 30 August 2011 on Visa Regulations. – The Latvian 
+Herald, No.144, 13.09.2011 – [effective as from 14.09.2011] 
+19. Agreement between the Governments of the States of the Benelux Economic Union, 
+the Federal Republic of Germany and the Fren ch Republic on the gradual abolition of 
+checks at their common borders. – Official Journal, L 239, 22.09.2000 
+20. Council Regulation  No.539/2001 of 15 March 2001 listing the third countries whose 
+nationals must be in possession of visas wh en crossing the external borders and those 
+whose nationals are exempt from that requirement. – Official Journal, L 81, 
+21.03.2001 
+
+--- PDF PAGE 54 ---
+ 54
+21. Council Directive 2009/50/EC of 25 May 2009 on the conditions of entry and 
+residence of third-country nationals for the purposes of highly qualified employment. 
+– Official Journal, L 155/17, 18.06.2009 
+22. Law of 20 December 2007 on Amendments to the Immigration Law. – The Latvian 
+Herald, No.4, 09.01.2008 – [effective as from 23.01.2008] 
+23. Law of 22 April 2010 on Amendments to the Immigration Law. – The Latvian Herald, 
+No. 74, 12.05.2010 – [effective as from 01.07.2010] 
+24. Law of 26 May 2011 on Amendments to the Immigration Law. – The Latvian Herald, 
+No. 93, 15.06.2011 – [effective as from 16.06.2011] 
+
+--- PDF PAGE 55 ---
+ 55
+ANNEX No. 1 
+ 
+Bilateral Agreements: 
+1. International document signe d on 2 June 1993 Agreement between the government of the 
+Republic of Latvia and the government of th e Russian Federation re garding regulation of 
+migration processes and protection of rights of migrants. – The Latvian Herald, No. 144, 
+10.12.1994. 
+2. International document signed on 1 March 1996 Agreement between the government of the 
+Republic of Latvia and the government of the State of Israel on waivi ng visa requirement for 
+the holders of diplomatic or service passports. – The Latvian Herald, No. 122, 16.08.1995. 
+3. International document signed on 18 April 1997 Agreement between the government of the 
+Republic of Latvia and the government of the Republic of Iceland concerning abolition of 
+visa conditions. – The Latvian Herald, No. 122, 20.05.1997 
+4. International document signed on 24 July 1997 Agreement be tween the government of the 
+Republic of Latvia and the government of Ukraine on mutual travel of citizens. – The Latvian 
+Herald, No. 136, 15.05.1998. 
+5. International document signed on 11 February 1998 Agreement between the government of 
+the Republic of Latvia and the government of the Republic of Croatia on mutual abolishing of 
+visa requirements for holders of  diplomatic and service passpor ts. – The Latvian Herald, No. 
+21, 07.02.2001 
+6. International document signed on 13 March 1998 Agreement between the Republic of 
+Latvia and the Principality of  Andorra on mutual abolishmen t of visa requirements. – The 
+Latvian Herald, No. 136, 15.05.1998 
+7. International document signed on 21 Sept ember 1998 Agreement between the government 
+of the Republic of Latvia and the governme nt of the Republic of  Croatia on mutual 
+abolishment of visa requirements. – The Latvian Herald, No. 367, 11.12.1998 
+8. International document signed on 16 February 2000 Agreement between the government of 
+the Republic of Latvia and the government of Japan on mutual abolishment of visa 
+requirements. – The Latvian Herald, No. 102, 21.03.2000 
+9. International document signe d on 3 May 2000 Agreement between the government of the 
+Republic of Latvia and the government of the St ate of Israel concerni ng abolition of visa 
+conditions for holders of regular national passports. – The Latvian Herald, No. 43, 16.03.2001 
+
+--- PDF PAGE 56 ---
+ 56
+10. International document signed on 7 Septem ber 2001 Agreement betw een the government 
+of the Republic of Latvia a nd the government of the Principa lity of Monaco on mutual 
+abolishment of visa requirements. – The Latvian Herald, No. 30, 22.02.2002  
+11. International document signed on 13 June 2002 Agreement between the government of 
+the Republic of Latvia and the government of the United Mexican States  on the abolition of 
+visa for holders of diplomatic and service Latv ian passports and for holders of diplomatic and 
+official Mexican passports. – The Latvian Herald, No. 90, 14.06.2002 
+12. International document signed on 26 June 2002 Agreement between the government of 
+the Republic of Latvia and the government of the Republic of Armenia on mutual travel of 
+citizens. – The Latvian Herald, No. 71, 14.05.2003 
+13. International document signed on 14 September 2002 Agreement between the government 
+of the Republic of Latvia and the government  of the Hong Kong Special Administrative 
+Region of the People Republic of China concerning mutual abolition of visa conditions. – The 
+Latvian Herald, No. 146, 10.10.2002 
+14. International document signed on 22 May 2003  Agreement between the government of 
+the Republic of Latvia and the government of the Republic of Korea concerning abolition of 
+visa conditions. – The Latvian Herald, No. 84, 05.06.2003 
+15. International document signed on 7 July 2003 Agreement between the government of the 
+Republic of Latvia and the government of the Bolivarian Republic of Venezuela on 
+abolishing of visas for holders of diplomatic, official and service passports. – The Latvian 
+Herald, No. 125, 12.09.2003 
+16. International document signed on 18 August 200 3 Agreement between the government of 
+the Republic of Latvia and the government of the Oriental Republic of Uruguay on mutual 
+abolishment of visa requirements. – The Latvian Herald, No. 125, 12.09.2003 
+17. International document signed on 25 September 2003 Agreement between the government 
+of the Republic of Latvia and the government of the Republic of Costa Rica on mutual 
+abolishment of visa requirements. – The Latvian Herald, No. 142, 14.10.2003 
+18. International document signed on 5 December 2003 Agreement between the government 
+of the Republic of Latvia and the governme nt of the Argentina Republic on suppression of 
+visas in ordinary passports. – The Latvian Herald, No. 4, 09.01.2004 
+19. International document signed on 5 December 2003 Agreement between the government 
+of the Republic of Latvia and the government of the Argentina Republic on visa requirement 
+
+--- PDF PAGE 57 ---
+ 57
+suppression for holders of diplomatic and offici al or service passports. – The Latvian Herald, 
+No. 4, 09.01.2004 
+20. International document signed on 6 April 2004 Agreement between the government of the 
+Republic of Latvia and the government of the Republic of Panama on mutual abolishment of 
+visa requirements. – The Latvian Herald, No. 101, 29.06.2004 
+21. International document signed on 15 April 2004 Agreement between the government of 
+the Republic of Latvia and the government of the Macau Special Administrative Region of 
+the People Republic of China concerning mutual abolition of visa c onditions. – The Latvian 
+Herald, No. 101, 29.06.2004 
+22. International document signed on 21 April 2004 Agreement between the government of 
+the Republic of Latvia and the government of the Republic of San Marino on mutual 
+abolishment of visa requirements. – The Latvian Herald, No. 194, 07.12.2004 
+23. International document signed on 26 June 2006 Agreement between the government of 
+the Republic of Latvia and the government of the Republic of Turkey on exemption of the 
+visa requirement for holders of diplomatic, special and service passports and the facilitation of 
+visa procedures for holders of ordinary passports. – The Latvian Herald, No. 194, 06.12.2006 
+24. International document signed on 4 October 2006 Agreement between the government of 
+Republic of Latvia and the government of the Former Yugoslav Republic of Macedonia on 
+exemption of the visa requirements for holders of diplomatic passports. – The Latvian Herald, 
+No. 49, 22.03.2007 
+25. International document signed on 19 April 2007 Agreement between the government of 
+the Republic of Latvia and the government of  the Republic of Peru on waiver of visa 
+requirements for holders of diplomatic, specia l and service passports. – The Latvian Herald, 
+No. 111, 11.07.2007 
+26. International document signed on 10 September 2008 Agreement between the government 
+of the Republic of Latvia and the government of New Zealand on working holiday scheme. – 
+The Latvian Herald, No. 200, 23.12.2008 
+27. International document signed on 31 January 2008 Agreement between the government of 
+the Republic of Latvia and the government of the Republic of Belarus on mutual travel of 
+citizens. – The Latvian Herald, No. 41, 13.03.2008 
+28. International document signed on 12 Februa ry 2009 Agreement betw een the government 
+of the Republic of Latvia and the government of Georgia on exemption from the visa 
+
+--- PDF PAGE 58 ---
+ 58
+requirement for holders of diplomatic and se rvice passports. – The Latvian Herald, No. 1, 
+06.01.2009 
+29. International document signed on 2 Septem ber 2010 Agreement betw een the government 
+of the Republic of Latvia an d the government of Republic of  Chile on exemption of visa 
+requirements for holders of diplomatic, official and service passports (not effective, approved 
+by the Cabinet on 24.08.2010). 
+ 
+Readmission Agreements: 
+30. International document signed on 24 July 1997 Agreement between the government of the 
+Republic of Latvia and the government of the Ukraine on admission and transfer of persons. – 
+The Latvian Herald, No. 136, 15.05.1998 
+31. International document signed on 25 November 1997 Agreement between the government 
+of the Republic of Latvia a nd the government of the Republic  of Croatia on the Readmission 
+of Persons (not published).  
+32. International document signed on 24 July 1997 Agreement between the government of the 
+Republic of Latvia and the government of the Republic of Armenia on admission and transfer 
+of persons. – The Latvian Herald, No. 71, 14.05.2003 
+33. International document signed on 7 April 2004 Agreement between the government of the 
+Republic of Latvia and the government of the Republic of Uzbekistan on the readmission of 
+persons residing illegally. – The Latvian Herald, No. 101, 29.06.2004 
+34. International document signed on 13 November 2008 Agreement between the government 
+of the Republic of Latvia and the government of Georgia on the readmission of persons, who 
+do not fulfil conditions for entry or residence in the territory of the other state. – The Latvian 
+Herald, No. 185, 27.11.2008 
+
+--- PDF PAGE 59 ---
+ANNEX No. 2 
+Table 1 
+Total number of issued, applied and rejected visas by category, 
+2004-201071
+ 
+ Total A Total C Total D 
+Total 
+issued 
+2004 Issued  0 89 826 1 425 91 251
+Applied 0 91 369 1 429 92 798
+Rejected 0 1 422 3 1 425
+2005 Issued  0 121 349 2 102 123 451
+Applied   0 124 030 19 124 049
+Rejected 0 2 585 2 121 4 706
+2006 Issued  16 148 089 2 497 150 602
+Applied 16 150 984 2 523 153 523
+Rejected 0 2 755 16 2 771
+2007 Issued  1 164 974 4 008 168 983
+Applied 1 169 114 4 046 173 161
+Rejected   0 3 490 31 6 521
+2008 Issued  0 131 547 3 556 135 103
+Applied 1 137 159 3 629 140 789
+Rejected 0 4 912 63 4 975
+2009 Issued  0 117 919 2 117 120 036
+Applied 0 120 625 2 159 122 784
+Rejected   0 2 114 38 2 152
+                                                 
+71 Data source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 60 ---
+ 60
+2010 Issued  1 215 157 3 524 218 682
+Applied 1 220 998 3 580 224 579
+Rejected 0 2 635 27 2 662
+ 
+ 
+Table 2 
+Number of issued national visas by citizenship, 2004-201072
+ Citizenship      Number  Citizenship Number  Citizenship Number
+2004 Russia  636 2005 Russia  1 005 2006 Russia 988
+ Ukraine   141  Ukraine   286  Ukraine 344
+ Belarus   141  Belarus   206  Belarus 321
+ Kazakhstan   46  Kazakhstan   43  Moldova   147
+ China   27  China   40  Azerbaijan   60
+ Armenia   21  Armenia   38  China   50
+ India   20  Uzbekistan   34  Kazakhstan   42
+ Uzbekistan   20  Azerbaijan   33  Armenia   34
+ Azerbaijan   17  India   29  Georgia   31
+ Sri Lanka   16  Georgia   24  India   23
+2007 Russia    1 178 2008 Russia 920 2009 Russia 700
+ Ukraine   693  Ukraine   834  Ukraine 369
+ Moldova   560  Belarus   441  Belarus 308
+ Belarus   372  Moldova   351  Turkey   61
+ Uzbekistan   256  Georgia   104  Georgia   53
+ Turkey   155  Turkey   102  Azerbaijan   50
+ Georgia   112  Azerbaijan   94  China   47
+ Armenia   99  China   64  Uzbekistan   41
+ Kazakhstan   59  Kazakhstan   25  Moldova   38
+                                                 
+72 Data source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 61 ---
+ 61
+ China   53  India   19  Kazakhstan   28
+2010 Russia 811
+ Belarus   301
+ Ukraine 295
+ Uzbekistan   66
+ Kazakhstan   54
+ Georgia   51
+ China   40
+ Turkey   40
+ Azerbaijan   39
+ Moldova   28
+ 
+ 
+Table 3 
+Number of issued national visas by consular post, 2004-201073
+ 
+ Consular post Number  Consular post Number  Consular post Number
+2004 Russia, Moscow   409 2005 Russia, Moscow   639 2006 Russia, Moscow   606
+ Ukraine   139  Ukraine   304  Ukraine   450
+ 
+Russia, 
+Sanktpeterburg   76  
+Russia, 
+Sanktpeterburg 
+  153  Belarus, Minsk   213
+ Belarus, Minsk   75  Belarus, Minsk   119  Russia, Sanktpeterburg   135
+ Russia, Pskov   70  Russia, Pskov   112  Russia, Pskov   105
+ Belarus, Vitebsk   52  Belarus, Vitebsk   50  Belarus, Vitebsk   90
+ Uzbekistan   18  Uzbekistan   32  Uzbekistan   77
+ UK, London   15  China   22  Turkey   49
+ China   5  Turkey   11  China   32
+                                                 
+73 Data source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 62 ---
+ 62
+ USA   2  UK, London   11  UK, London   23
+2007 Ukraine  1 192 2008 Ukraine  1 175 2009 Ukraine   403
+ Russia, Moscow   653  Russia, Moscow   486  Russia, Moscow   349
+ Belarus, Minsk   264  Belarus, Minsk   208  Belarus, Vitebsk   150
+ Uzbekistan   254  Belarus, Vitebsk   203  Belarus, Minsk   111
+ 
+Russia, 
+Sanktpeterburg   190  Uzbekistan   169  Russia, Sanktpeterburg   99
+ Georgia   168  China   149  Turkey   66
+ Turkey   167  
+Russia, 
+Sanktpeterburg 
+  128  Georgia   61
+ Russia, Pskov   123  Georgia   116  China   38
+ Belarus, Vitebsk   86  Russia, Pskov   105  Uzbekistan   37
+ China   71  Turkey   83  Azerbaijan   34
+2010 Russia, Moscow   388
+ Ukraine   315
+ Belarus, Vitebsk   147
+ 
+Russia, 
+Sanktpeterburg   109
+ Belarus, Minsk   105
+ Uzbekistan   70
+ Georgia   52
+ Turkey   47
+ Kazahstan   45
+ Russia, Pskov   30
+ 
+ 
+ 
+ 
+ 
+
+--- PDF PAGE 63 ---
+ 63
+ 
+ 
+Table 4 
+Number of issued short-stay (C visas) by reason and consular post, 
+2004-201074
+ 
+Consular post Tourism Business 
+Visiting 
+family / 
+friends 
+Cultural   Sports Official Medical 
+reasons Transit Airport 
+transit 
+Other 
+reasons
+ 
+2004 Russia, Moscow 7 914 2 517 19 882 81 4 935 0 0 2   0 1 926
+ 
+Russia, 
+Sanktpeterburg 2 274 688 10 390 58 1 611   0   0 4   0 382
+ Belarus, Minsk 804 536 4 410 52 1 662   0   0   0   0  2 325
+ Ukraine 329 646 4 208 97 905   0   0   0   0 452
+ Belarus, Vitebsk 112 76 2 388 5 378   0   0 1   0 982
+ Russia, Pskov 248 196 2 880 0 107   0   0   0   0 117
+ Uzbekistan 29 102 128 12 41   0   0   0   0 115
+ China 2 54 9   0 103   0   0   0   0 127
+ UK, London 30 58 160   1 11   0   0   0   0 18
+ U  S A 91 6 1 2 2 11 5 0 0 0 01 8              
+2005 Russia, Moscow 9 926 4 181 24 847 151 5 874   0   0 7   0 2 358
+ 
+Russia, 
+Sanktpeterburg 
+2 983 1 171 13 026 34 1 846   0   0 8   0 802
+ Belarus, Minsk 1 358 929 5 985 55 1 990   0   0   0   0 3 185
+ Ukraine 690 1 255 6 523 75 1 453   0   0 1   0 799
+ Belarus, Vitebsk 161 146 2 971 6 417   0   0   0   0 1 912
+ Russia, Pskov 448 322 3 651   0 402   0   0   0   0 227
+ Uzbekistan 43 193 190 8 76   0   0   0   0 144
+ UK, London 163 120 281 1 39   0 0   0   0 31
+ Turkey 63 125 112   0 53   0   0   0   0 65
+                                                 
+74 Data source: the Office of Citizenship and Migration Affairs. 
+
+--- PDF PAGE 64 ---
+ 64
+ C h  i n a 07 91 6 07 6 0 0 0 09 9            
+2006 Russia, Moscow 13 361 4 224 27 350 112 6 689   0   0 11   0 3 213
+ 
+Russia, 
+Sanktpeterburg 4 196 1 139 14 260 82 2 755   0   0 6   0 844
+ Belarus, Minsk 3 203 1 100 9 067 104 2 090   0   0   0   0 2 486
+ Ukraine 1 399 1 351 7 980 92 1 481   0   0   0   0 967
+ Belarus, Vitebsk 416 163 4 971 4 515   0   0   0   0 983
+ Russia, Pskov 678 353 3 938 5 833   0   0   0   0 283
+ Turkey 501 272 216   0 86   0   0   0   0 311
+ Kazakhstan 51 82 209   0 93   0   0   0   0 245
+ UK, London 136 126 380   0 54   0   0   1   0 44
+ Georgia 51 40 233   0 94   0   0   0   0 190
+2007 Russia, Moscow 13 211 3 551 27 968 66 7 123 95   0 1   0 3 870
+ Belarus, Minsk 6 447 1 322 10 800 134 3 095   6 10   0   0 3 705
+ 
+Russia, 
+Sanktpeterburg 
+4 858 1 040 14 720 49 2 887 3   0 7   0 1 014
+ Ukraine 1 547 1 230 7 805 115 1 690 2   0 2   0 977
+ Belarus, Vitebsk 649 197 5 683 4 867   0   0   0   0 2 062
+ Russia, Pskov 731 390 4 448   0 892   0   0   0   0 591
+ 
+Russia, 
+Kaliningrad 376 291 3 653   0 245   0   0 4   0 316
+ Turkey 543 308 269   0 164   0   0   1   0 177
+ Georgia 85 118 432   0 257 1   0   0   0 395
+ Kazakhstan 36 116 273   0 199   0   0   0   0 131
+2008 Russia, Moscow 12 656 2 922 25 717 72 6 721 182   0   0   0 2 357
+ 
+Russia, 
+Sanktpeterburg 2 795 727 12 338 42 1 667 1 2 4   0 641
+ Belarus, Minsk 1 027 1 430 6 776 72 2 848 18 6   4   0 3 662
+ Ukraine 806 982 5 753 56 1 357 68 4   0   0 648
+
+--- PDF PAGE 65 ---
+ 65
+ Russia, Pskov 573 467 4 001   0 612 16   0   0   0 293
+ Belarus, Vitebsk 223 201 3 513 4 868   0   0   0   0 2 001
+ 
+Russia, 
+Kaliningrad 929 369 3 503   0 250   4 2   0   0 204
+ Georgia 178 144 618   0 396 184   0   0   0 369
+ Azerbaijan 163 109 292   0 136 75   0   0   0 104
+ Uzbekistan 175 240 290   0 50 17   0   1   0 161
+2009 Russia, Moscow 14 376 2 980 23 365 28 5 377 148 1 9   0 1 836
+ 
+Russia, 
+Sanktpeterburg 
+2 243 580 9 802 11 1 473 5   1   1   0 383
+ Belarus, Minsk 990 1 630 6 172 18 2 431   62   0   0   0 2 823
+ Ukraine 891 941 4 636 22 1 115 50   0   0   0 408
+ Belarus, Vitebsk 283 232 3 320   4 1 205 2   0   0   0 2 386
+ Russia, Pskov 359 303 2 970   2 490 15   0   0   0 180
+ 
+Russia, 
+Kaliningrad 
+889 312 2 948   2 304   0 3   0   0 144
+ Georgia 95 67 393   0 559 134 6   0   0 844
+ Azerbaijan 261 261 286 8 199 43   0   0   0 118
+ Turkey 758 99 112 0 18   0   0   0   0 102
+2010 Russia, Moscow 24 041 4 237 24 673 1 160 4 463 96 1 95 2 3 915
+ Belarus, Minsk 1 160 2 393 6 674 181 2 192 104   0 28   0 2 496
+ 
+Russia, 
+Sanktpeterburg 
+2 479   587 9 560 320 1 073 1 1 617   0 634
+ Ukraine 1 177 1 032 4 377 73 781 31   0 31   0 838
+ Belarus, Vitebsk 513 301 3 293 40 785 0 2 8   0 1 591
+ 
+Russia, 
+Kaliningrad 
+1 127 490 3 061 44 488   0 14 521   0 161
+ Russia, Pskov 605   286  2 527   204   306   9   0   29   0   362
+ Azerbaijan 534   300   311   38   240   75   6   2   0   58
+ Georgia 88   60   434   127   297   73   2   9   0   757
+
+--- PDF PAGE 66 ---
+ 66
+ Turkey 1 162   199   129   4   5   14   0   0   0   166
+ 
+ 
+Table 5 
+Total number of issued first time residence permits by reason, 
+2001-201075
+ 
+ Education Employment Family 
+reunification Other  Total
+2001 - - - - 3 135*
+2002 - - - - 3 063*
+2003 - - - - 2 775*
+2004 132 380 437 315 1 264
+2005 115 457 700 114 1 386
+2006 161 729 746 115 1 751
+2007 221 1 958 901 121 3 201
+2008 346 1 823 2 464 3 073 7 706
+2009 212 464 759 869 2 304
+2010 296 397 776 860 2 329
+* - data included also EU, EEA and EFTA countries 
+ 
+ 
+Table 6 
+Number of first time issued residence permits by reason and citizenship,  
+2006-201076
+ 
+  Citizenship Education Employment Family Other 
+reasons Total
+                                                 
+75 Data source: 2001-2007 the Office of Citizenship and Migration Affairs.; 2008-2010 the Eurostat. 
+76 Data source: 2004-2007 the Office of Citizenship and Migration Affairs.; 2008-2010 the Eurostat. 
+
+--- PDF PAGE 67 ---
+ 67
+2004 Russia - - - - 511
+ Ukraine - - - - 169
+ USA - - - - 126
+ Belarus - - - - 123
+ Uzbekistan -- - 1 8-
+2005 Russia - - - - 570
+ Ukraine - - - - 237
+ USA - - - - 128
+ Belarus - - - - 115
+ Uzbekistan -- - 1 6-
+ Moldova -- - 1 0-
+2006 Russia 22 192 349 15 578
+ Ukraine 7 104 129 1 241
+ Belarus 11 8 111 1 191
+ USA 23 69 25 60 177
+ Moldova 0 111 12 4 123
+ Uzbekistan 65 2 9 6 70
+ Israel 51 4 3 3 5 31
+ China 91 9 0 2 80
+ Thailand 14 7 1 0 22
+ India 01 9 2 2 10
+2007 Russia 23 283 414 7 727
+ Ukraine 2 471 174 1 648
+ Moldova 4 487 20 3 514
+ Belarus 10 117 115 2 244
+ Uzbekistan 11 179 8 0 198
+ USA 12 75 13 51 151
+ Georgia 53 32 13 1 99
+
+--- PDF PAGE 68 ---
+ 68
+ Turkey 27 55 17 0 99
+ Armenia 07 7 7 8 51
+ Israel 43 3 3 4 7 32
+2008 Russia 25 186 765 1 943 2 919
+ 
+Recognised non-
+citizens 0 1 762 756 1 519
+ Ukraine 7 643 320 97 1 067
+ Belarus 26 119 214 75 434
+ Moldova 1 335 42 8 386
+ United States 9 40 43 95 187
+ Uzbekistan 28 125 14 3 170
+ Georgia 78 30 24 1 133
+ Turkey 29 13 35 5 82
+ Israel 11 5 5 8 8 17
+2009 
+Recognised non-
+citizens 
+1 0 4 648 653
+ Russia 17 99 350 83 549
+ Ukraine 10 188 159 21 378
+ Belarus 5 19 78 16 118
+ USA 52 0 2 1 9 549
+ Georgia 31 5 17 6 59
+ Turkey 29 6 14 3 52
+ Moldova 21 1 1 8 3 54
+ Norway 27 7 0 0 34
+ Israel 1 1 3 3 18 9
+2010 Russia 21 129 421 154 725
+ 
+Recognised non-
+citizens 
+0 0 0 524 524
+ Ukraine 19 116 103 29 267
+
+--- PDF PAGE 69 ---
+ 69
+ USA 5 26 35 58 124
+ Belarus 9 40 49 13 111
+ Georgia 39 11 16 6 72
+ Uzbekistan 27 9 13 8 57
+ Kazakhstan 25 3 20 6 54
+ Turkey 33 4 4 2 43
+ Israel 0 2 2 3 12 7
+ 
+ 
+ 
+Table 7 
+Number of persons apprehended in the territory of Latvia by citizenship, 2003-201077
+ 
+ Citizenship    Number  Citizenship Number  Citizenship Number  Citizenship Number
+2003 Lithuania   301 2004 Russia   120 2005 Russia   93 2006 Russia   84
+ Russia   119  Lithuania   69  Ukraine   50  Moldova   40
+ Ukraine   44  Ukraine   64  Stateless   30  Ukraine   36
+ Belarus   34  Stateless   46  Moldova   27  Stateless   27
+ Estonia   24  Belarus   29  Lithuania   21  Belarus   14
+ Pakistan   10  Armenia   11  Estonia   11  Azerbaijan   7
+ Turkey   9  Moldova   10  Belarus   9  Israel   7
+ Germany   8  Estonia   10  Armenia   8  Georgia   6
+ Israel   6  Georgia   9  Azerbaijan   8  Armenia   4
+ Azerbaijan   5  Azerbaijan   4  Somalia   7  Afghanistan   3
+2007 Moldova   67 2008 Russia   70 2009 Russia   55 2010 Russia   55
+ Russia   66  Ukraine   35  Moldova   45  Belarus   25
+ Ukraine   45  Moldova   30  Afghanistan   20  Kazakhstan   15
+                                                 
+77 Data source: 2003-2007 the State Border Guard; 2008-2010 the Eurostat (data are rounded to the nearest 5). 
+
+--- PDF PAGE 70 ---
+ 70
+ Georgia   15  Uzbekistan   25  Ukraine   15  Stateless   15
+ Belarus   10  Unknown   25  Ghana   10  Ukraine   10
+ Bangladesh   8  Bangladesh   15  Kazakhstan   10  Uzbekistan   10
+ Armenia   7  Georgia   15  Unknown   10  Afghanistan   10
+ Stateless   6  Belarus   10  Belarus   5  Nigeria   5
+ Azerbaijan   4  Armenia   10  Kyrgyzstan   5  Kyrgyzstan   5
+ Kazakhstan   4  Syria   10  China   5  Tajikistan   5
+ 
+ 
+ Table 8 
+Number of refusals due to the absence of a valid visa or residence permit by citizenship, 2008-201078
+ 
+ Citizenship Number  Citizenship Number  Citizenship Number
+2008 Russia   355 2009 Russia 220 2010 Russia 215
+ Belarus   130  Belarus 70  Belarus 120
+ Ukraine   80  Ukraine 25  Kazakhstan 50
+ Turkey   45  Kazakhstan 20  Unknown 30
+ India   30  Israel 20  Ukraine 20
+ Stateless   25  Turkey 15  India 15
+ Moldova   20  Kyrgyzstan 15  Israel 10
+ Kyrgyzstan   20  Unknown 15  Turkey 10
+ Uzbekistan   15  Tajikistan 10  Kyrgyzstan 10
+ Azerbaijan   15  Uzbekistan 10  Tajikistan 5
+                                                 
+78 Data source: the Eurostat (data are rounded to the nearest 5). 
+
+--- PDF PAGE 71 ---
+ 

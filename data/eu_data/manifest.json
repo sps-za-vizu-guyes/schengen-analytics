@@ -1,0 +1,3363 @@
+{
+  "source_document": "schengen_visas_russian_citizens_sources_2009_2025.docx",
+  "scope": "75 exact URLs in section 6; archive pages are saved as pages, not crawled recursively",
+  "sources": [
+    {
+      "source_id": "EU-01",
+      "title": "Еврокомиссия. Архив консульской и пограничной статистики с 2009 по 2025 год",
+      "source_url": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/short-stay-visas-issued-schengen-countries_en",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:37+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "EU/EU-01.html",
+      "sha256": "c906621cd8f862ffe819cc52baa721338091e0495a5492525b1ba6e394c5f67f",
+      "bytes": 306068,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/short-stay-visas-issued-schengen-countries_en",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:17:32+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:19:37+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "c906621cd8f862ffe819cc52baa721338091e0495a5492525b1ba6e394c5f67f",
+        "bytes": 306068,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Short-stay visas issued by Schengen countries - Migration and Home Affairs"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "related_manual_source_ids": [
+        "MANUAL-EU-border-2025"
+      ],
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-02",
+      "title": "Еврокомиссия. Консульская статистика за 2025 год XLSX",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/56816949-e59f-442b-9091-5d03360bf860_en",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:37+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EU/EU-02.xlsx",
+      "sha256": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+      "bytes": 512813,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/56816949-e59f-442b-9091-5d03360bf860_en",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:37+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "d1c134ab23ee0d25a03e8be00e05757b49412ec05114e80b5fec5a2afff4bbbf",
+        "bytes": 512813,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Description",
+          "Data for consulates",
+          "Totals - Schengen State",
+          "Schengen totals - applications",
+          "Schengen totals - visas issued",
+          "Visas issued consulates + BCP",
+          "Totals - third country",
+          "ATVs totals",
+          "Cyprus"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "related_manual_source_ids": [
+        "MANUAL-EU-consulates-2025"
+      ],
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-03",
+      "title": "Совет ЕС. Состав и развитие Шенгенской зоны",
+      "source_url": "https://www.consilium.europa.eu/en/policies/schengen-area/",
+      "status": "available_manual_snapshot",
+      "retrieved_at": null,
+      "attempts": 1,
+      "error": "",
+      "local_path": "The Schengen area explained - Consilium.pdf",
+      "sha256": "f597ecaa3020453d3ae48f6a8ec16198514f1cfd08a785a537c5ce64776a923f",
+      "bytes": 420243,
+      "http_status": null,
+      "final_url": null,
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:37+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        },
+        {
+          "imported_at": "2026-10-27T09:54:28+00:00",
+          "status": "available_manual_snapshot",
+          "acquisition_method": "user_supplied",
+          "manual_source_id": "MANUAL-EU-03-print"
+        }
+      ],
+      "related_manual_source_ids": [
+        "MANUAL-EU-03-print"
+      ],
+      "last_automated_response_path": "_responses/EU-03.html",
+      "last_automated_http_status": 403,
+      "last_automated_attempt_at": "2026-10-27T08:19:37+00:00",
+      "acquisition_method": "user_supplied",
+      "manual_source_ids": [
+        "MANUAL-EU-03-print"
+      ],
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "technical_validation": {
+        "sha256": "f597ecaa3020453d3ae48f6a8ec16198514f1cfd08a785a537c5ce64776a923f",
+        "bytes": 420243,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 9
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "limited_content_review",
+      "content_type_source": "local_file_signature",
+      "original_webpage_saved": false,
+      "snapshot_kind": "browser_printed_pdf",
+      "printed_page_snapshot_available": true,
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-04",
+      "title": "Совет ЕС. Перечень стран и схема шенгенской визы",
+      "source_url": "https://www.consilium.europa.eu/en/infographics/schengen-visa/",
+      "status": "available_manual_snapshot",
+      "retrieved_at": null,
+      "attempts": 1,
+      "error": "",
+      "local_path": "The Schengen visa - Consilium.pdf",
+      "sha256": "e02df1922d9863da55cdd004f1886fdda06f4c53fe833c310db75cdaccfc7c48",
+      "bytes": 164346,
+      "http_status": null,
+      "final_url": null,
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:37+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        },
+        {
+          "imported_at": "2026-10-27T09:54:28+00:00",
+          "status": "available_manual_snapshot",
+          "acquisition_method": "user_supplied",
+          "manual_source_id": "MANUAL-EU-04-print"
+        }
+      ],
+      "related_manual_source_ids": [
+        "MANUAL-EU-04-print"
+      ],
+      "last_automated_response_path": "_responses/EU-04.html",
+      "last_automated_http_status": 403,
+      "last_automated_attempt_at": "2026-10-27T08:19:37+00:00",
+      "acquisition_method": "user_supplied",
+      "manual_source_ids": [
+        "MANUAL-EU-04-print"
+      ],
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "technical_validation": {
+        "sha256": "e02df1922d9863da55cdd004f1886fdda06f4c53fe833c310db75cdaccfc7c48",
+        "bytes": 164346,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 3
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "limited_content_review",
+      "content_type_source": "local_file_signature",
+      "original_webpage_saved": false,
+      "snapshot_kind": "browser_printed_pdf",
+      "printed_page_snapshot_available": true,
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EU-05",
+      "title": "Евростат и EMN. Обзор миграции с пояснением о гражданстве и стране консульства PDF",
+      "source_url": "https://ec.europa.eu/eurostat/documents/7870049/21850209/KS-01-25-008-EN-N.pdf/945ba93a-6689-101a-8cea-df2b320c6bf3?t=1752050518841&version=2.0",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:14+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "EU/EU-05.pdf",
+      "sha256": "df014f9e6b84657d4c15d2e39a31e9fc2d84aef534969e89d0f870e40ca89795",
+      "bytes": 1639435,
+      "http_status": 200,
+      "final_url": "https://ec.europa.eu/eurostat/documents/7870049/21850209/KS-01-25-008-EN-N.pdf/945ba93a-6689-101a-8cea-df2b320c6bf3?t=1752050518841&version=2.0",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:37+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:14+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "df014f9e6b84657d4c15d2e39a31e9fc2d84aef534969e89d0f870e40ca89795",
+        "bytes": 1639435,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 50
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "BE-01",
+      "title": "Office des étrangers. Раздел Visa Rapports с ежегодниками и приложениями",
+      "source_url": "https://dofi.ibz.be/fr/chiffres/acces-et-sejour/visa/rapports",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:38+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "BE/BE-01.html",
+      "sha256": "e71e6cbc0ee77b638162f1498c8156e70dfb707ecd8dd51ef91bfade0c54eb16",
+      "bytes": 29254,
+      "http_status": 200,
+      "final_url": "https://dofi.ibz.be/fr/chiffres/acces-et-sejour/visa/rapports",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:38+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "e71e6cbc0ee77b638162f1498c8156e70dfb707ecd8dd51ef91bfade0c54eb16",
+        "bytes": 29254,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Rapports | IBZ"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "BE-02",
+      "title": "Office des étrangers. Заявления с 2016 по сентябрь 2026 года XLSX",
+      "source_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20demandes-aanvragen_2016-202609_aangepaste%20versie_1.xlsx",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:38+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "BE/BE-02.xlsx",
+      "sha256": "9f72c24239f62899b62804ddb644decedefef54e99f663234dd34e4ce9754a14",
+      "bytes": 1004256,
+      "http_status": 200,
+      "final_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20demandes-aanvragen_2016-202609_aangepaste%20versie_1.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:38+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "9f72c24239f62899b62804ddb644decedefef54e99f663234dd34e4ce9754a14",
+        "bytes": 1004256,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Nat_2016-2026",
+          "C_Nat_2016-2026",
+          "D_Nat_2016-2026",
+          "Nat-Mot_2016-2026",
+          "C_Nat-Mot_2016-2026",
+          "D_Nat-Mot_2016-2026"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_C_2016_2025_extracted_and_verified",
+      "extracted_observations": 10,
+      "extraction_outputs": [
+        "data/processed/eu/belgium_ru_2016_2025.csv"
+      ],
+      "extraction_verified_at": "2026-10-27T10:32:46+00:00",
+      "data_validation_notes": "Only RU citizenship, C_Nat_2016-2026 sheet, 2016–2025 full years; D and 2026 not extracted",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 10,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "BE-03",
+      "title": "Office des étrangers. Положительные решения с 2016 по сентябрь 2026 года XLSX",
+      "source_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20d%C3%A9cisions%20POS%20beslissingen_2016-202609_aangepaste%20versie_0.xlsx",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:38+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "BE/BE-03.xlsx",
+      "sha256": "284c05548e6d77d6c1e4994ef690b56d3b0515f262c144a2d99b6dccf259dd3c",
+      "bytes": 942640,
+      "http_status": 200,
+      "final_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20d%C3%A9cisions%20POS%20beslissingen_2016-202609_aangepaste%20versie_0.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:38+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "284c05548e6d77d6c1e4994ef690b56d3b0515f262c144a2d99b6dccf259dd3c",
+        "bytes": 942640,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Nat_2016-2026",
+          "C_Nat_2016-2026",
+          "D_Nat_2016-2026",
+          "Nat-Mot_2016-2026",
+          "C_Nat-Mot_2016-2026",
+          "D_Nat-Mot_2016-2026"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_C_2016_2025_extracted_and_verified",
+      "extracted_observations": 10,
+      "extraction_outputs": [
+        "data/processed/eu/belgium_ru_2016_2025.csv"
+      ],
+      "extraction_verified_at": "2026-10-27T10:32:46+00:00",
+      "data_validation_notes": "Only RU citizenship, C_Nat_2016-2026 sheet, 2016–2025 full years; D and 2026 not extracted",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 10,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "BE-04",
+      "title": "Office des étrangers. Отрицательные решения с 2016 по сентябрь 2026 года XLSX",
+      "source_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20d%C3%A9cisions%20NEG%20beslissingen_2016-202609_aangepaste%20versie_0.xlsx",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:39+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "BE/BE-04.xlsx",
+      "sha256": "0ef02017e23d74b623f3832a0a4301a67cc765c7111f2a09676157a129c0fbc1",
+      "bytes": 694771,
+      "http_status": 200,
+      "final_url": "https://dofi.ibz.be/sites/default/files/2026-10/_Annexe%20VISA%20d%C3%A9cisions%20NEG%20beslissingen_2016-202609_aangepaste%20versie_0.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:39+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "0ef02017e23d74b623f3832a0a4301a67cc765c7111f2a09676157a129c0fbc1",
+        "bytes": 694771,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Nat_2016-2026",
+          "C_Nat_2016-2026",
+          "D_Nat_2016-2026",
+          "Nat-Mot_2016-2026",
+          "C_Nat-Mot_2016-2026",
+          "D_Nat-Mot_2016-2026"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_C_2016_2025_extracted_and_verified",
+      "extracted_observations": 10,
+      "extraction_outputs": [
+        "data/processed/eu/belgium_ru_2016_2025.csv"
+      ],
+      "extraction_verified_at": "2026-10-27T10:32:46+00:00",
+      "data_validation_notes": "Only RU citizenship, C_Nat_2016-2026 sheet, 2016–2025 full years; D and 2026 not extracted",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 10,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "BE-05",
+      "title": "Office des étrangers. Консолидированный отчёт за 2025 год PDF",
+      "source_url": "https://dofi.ibz.be/sites/default/files/2026-09/STAT_VISAS_FR_2025-12V2consolid%C3%A9e.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:42+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "BE/BE-05.pdf",
+      "sha256": "51564e11807d0aa3ef3beaa0bc8397bb70b5a51047a797012f94861c14d87c76",
+      "bytes": 1418930,
+      "http_status": 200,
+      "final_url": "https://dofi.ibz.be/sites/default/files/2026-09/STAT_VISAS_FR_2025-12V2consolid%C3%A9e.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:42+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "51564e11807d0aa3ef3beaa0bc8397bb70b5a51047a797012f94861c14d87c76",
+        "bytes": 1418930,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 54
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "ES-01",
+      "title": "OPI. Каталог статистики Visados и архив до 2010 года",
+      "source_url": "https://inclusion.gob.es/en/web/opi/estadisticas/catalogo/visados",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:43+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "ES/ES-01.html",
+      "sha256": "aac483e09dc9bbf76b4f42fdbed3ec246b273a19f7498f5fba8717ef3b56fe5a",
+      "bytes": 338891,
+      "http_status": 200,
+      "final_url": "https://inclusion.gob.es/en/web/opi/estadisticas/catalogo/visados",
+      "content_type": "text/html;charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:43+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "aac483e09dc9bbf76b4f42fdbed3ec246b273a19f7498f5fba8717ef3b56fe5a",
+        "bytes": 338891,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Visados expedidos en oficinas consulares - Permanent Immigration Observatory - Ministerio de InclusiÃ³n, Seguridad Social y Migraciones"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "ES-02",
+      "title": "OPI. Краткосрочные визы по гражданству типу визы и полу",
+      "source_url": "https://expinterweb.inclusion.gob.es/jaxiPx/Tabla.htm?L=0&file=VI_CO_NAC_SX_TI.px&path=/visados/l0/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:44+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "ES/ES-02.html",
+      "sha256": "231a8d941678a4c319527e358f6c9c34e2fff1ddc0a0060c23928b9dc2a5adb7",
+      "bytes": 46850,
+      "http_status": 200,
+      "final_url": "https://expinterweb.inclusion.gob.es/jaxiPx/Tabla.htm?L=0&file=VI_CO_NAC_SX_TI.px&path=/visados/l0/",
+      "content_type": "text/html;charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:44+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "231a8d941678a4c319527e358f6c9c34e2fff1ddc0a0060c23928b9dc2a5adb7",
+        "bytes": 46850,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Visados de estancia de corta duraciÃ³n expedidos en oficinas consulares por paÃ­s de nacionalidad, tipo de visado y sexo"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "ES-03",
+      "title": "OPI. Экспорт таблицы в XLS XLSX CSV и PC Axis",
+      "source_url": "https://expinterweb.inclusion.gob.es/jaxiPx/dlgExport.htm?file=VI_CO_NAC_SX_TI.px&path=/visados/l0/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:44+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "ES/ES-03.html",
+      "sha256": "fef0449ca6f7b580f5d5d8daa9eed4007e9788e86bfef9107db12ad8bd628f9b",
+      "bytes": 14722,
+      "http_status": 200,
+      "final_url": "https://expinterweb.inclusion.gob.es/jaxiPx/dlgExport.htm?file=VI_CO_NAC_SX_TI.px&path=/visados/l0/",
+      "content_type": "text/html; utf-8=;charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:44+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "fef0449ca6f7b580f5d5d8daa9eed4007e9788e86bfef9107db12ad8bd628f9b",
+        "bytes": 14722,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Descarga ficheros de la tabla Visados de estancia de corta duración expedidos en oficinas consulares por país de nacionalidad, tipo de visado y sexo"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "download_notes": "Export interface saved as HTML; the linked complete XLSX is registered in es_exports_manifest.json.",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "ES-04",
+      "title": "OPI. Аналитический отчёт за 2025 год PDF",
+      "source_url": "https://inclusion.gob.es/documents/3976286/3995073/visados_nota.pdf/d2167bf5-877c-a206-e92a-b9e7dd384b5e?t=1779953233922",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:46+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "ES/ES-04.pdf",
+      "sha256": "204ba4f8416b19d5753846c7bf044cd18f720ef0a097da9c502b30cee2d9ce74",
+      "bytes": 363763,
+      "http_status": 200,
+      "final_url": "https://inclusion.gob.es/documents/3976286/3995073/visados_nota.pdf/d2167bf5-877c-a206-e92a-b9e7dd384b5e?t=1779953233922",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:46+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "204ba4f8416b19d5753846c7bf044cd18f720ef0a097da9c502b30cee2d9ce74",
+        "bytes": 363763,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 20
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "partial_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "ES-05",
+      "title": "OPI. Методология статистики выданных виз",
+      "source_url": "https://www.inclusion.gob.es/web/opi/estadisticas/catalogo/visados?tab=metodologia",
+      "status": "content_available_manual",
+      "retrieved_at": null,
+      "attempts": 1,
+      "error": "",
+      "local_path": "visados_metodologia.pdf",
+      "sha256": "2e93c18674dfd7348f391301e26b9f4567284f555cccfd977f5b5154c6014b87",
+      "bytes": 231099,
+      "http_status": null,
+      "final_url": null,
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:46+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        },
+        {
+          "imported_at": "2026-10-27T10:11:27+00:00",
+          "status": "content_available_manual",
+          "acquisition_method": "user_supplied",
+          "manual_source_id": "MANUAL-ES-methodology"
+        }
+      ],
+      "last_automated_response_path": "_responses/ES-05.html",
+      "last_automated_http_status": 403,
+      "last_automated_attempt_at": "2026-10-27T08:19:46+00:00",
+      "acquisition_method": "user_supplied",
+      "manual_source_ids": [
+        "MANUAL-ES-methodology"
+      ],
+      "imported_at": "2026-10-27T10:11:27+00:00",
+      "technical_validation": {
+        "sha256": "2e93c18674dfd7348f391301e26b9f4567284f555cccfd977f5b5154c6014b87",
+        "bytes": 231099,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 11
+      },
+      "data_validation_status": "methodology_reviewed",
+      "content_type_source": "local_file_signature",
+      "original_webpage_saved": false,
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "ES-06",
+      "title": "OPI. Каталог интерактивных таблиц",
+      "source_url": "https://expinterweb.inclusion.gob.es/dynPx/inebase/index.htm?apdes=1&file=pcaxis&path=/visados/&type=pcaxis",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:46+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "ES/ES-06.html",
+      "sha256": "5a49906d1b6b4f9e63a1b51b7ab81bc7cd3d7a3933443cc4878eaba50abf082d",
+      "bytes": 23464,
+      "http_status": 200,
+      "final_url": "https://expinterweb.inclusion.gob.es/dynPx/inebase/index.htm?apdes=1&file=pcaxis&path=/visados/&type=pcaxis",
+      "content_type": "text/html;charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:46+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "5a49906d1b6b4f9e63a1b51b7ab81bc7cd3d7a3933443cc4878eaba50abf082d",
+        "bytes": 23464,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Observatorio Permanente de la InmigraciÃ³n. (OPI)"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "FR-01",
+      "title": "МВД Франции DGEF. Выдача виз иностранцам в 2025 году",
+      "source_url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/delivrance-de-visas-aux-etrangers-en-2025-dynamique-touristique-et-etudiante.html",
+      "status": "content_available_manual",
+      "retrieved_at": null,
+      "attempts": 1,
+      "error": "",
+      "local_path": "EM 2026 -145 La délivrance de visas aux étrangers en 2025.pdf",
+      "sha256": "6589bd1fb55677587c1f3a8dae49d785743c9613f198d8b1da0afdb9a6467479",
+      "bytes": 2999378,
+      "http_status": null,
+      "final_url": null,
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:46+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        },
+        {
+          "imported_at": "2026-10-27T09:54:28+00:00",
+          "status": "content_available_manual",
+          "acquisition_method": "user_supplied",
+          "manual_source_id": "MANUAL-FR-2025-report"
+        }
+      ],
+      "related_manual_source_ids": [
+        "MANUAL-FR-2025-report",
+        "MANUAL-FR-2025-tables"
+      ],
+      "last_automated_response_path": "_responses/FR-01.html",
+      "last_automated_http_status": 403,
+      "last_automated_attempt_at": "2026-10-27T08:19:46+00:00",
+      "acquisition_method": "user_supplied",
+      "manual_source_ids": [
+        "MANUAL-FR-2025-report"
+      ],
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "technical_validation": {
+        "sha256": "6589bd1fb55677587c1f3a8dae49d785743c9613f198d8b1da0afdb9a6467479",
+        "bytes": 2999378,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 10
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "limited_content_review",
+      "content_type_source": "local_file_signature",
+      "original_webpage_saved": false,
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 2,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "FR-02",
+      "title": "МВД Франции DGEF. Раздел статистики выдачи виз за предыдущие годы",
+      "source_url": "https://www.immigration.interieur.gouv.fr/publications/les-chiffres-de-l-immigration-en-France/les-visas",
+      "status": "http_error",
+      "retrieved_at": "2026-10-27T08:19:47+00:00",
+      "attempts": 1,
+      "error": "HTTP 403",
+      "local_path": "_responses/FR-02.html",
+      "sha256": "929f0346b859fcfa72db9a33b1571d767336292482d3c59be3fa75d9ec2d4998",
+      "bytes": 5727,
+      "http_status": 403,
+      "final_url": "https://www.immigration.interieur.gouv.fr/publications/les-chiffres-de-l-immigration-en-France/les-visas",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:47+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        }
+      ],
+      "related_manual_source_ids": [
+        "MANUAL-FR-2024-report",
+        "MANUAL-FR-2024-tables"
+      ],
+      "analysis_status": "unavailable_http_error",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "NO-01",
+      "title": "UDI. Положительные решения первой инстанции по гражданству за 2025 год",
+      "source_url": "https://www.udi.no/en/statistics-and-analysis/statistics/besoksvisum-innvilget-i-forste-instans-etter-statsborgerskap-2025/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:47+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "NO/NO-01.html",
+      "sha256": "9d27ea334eccf85f11829b76466bcac5aeab763d96e85cff589d7acdf077590d",
+      "bytes": 61540,
+      "http_status": 200,
+      "final_url": "https://www.udi.no/en/statistics-and-analysis/statistics/besoksvisum-innvilget-i-forste-instans-etter-statsborgerskap-2025/",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:47+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "9d27ea334eccf85f11829b76466bcac5aeab763d96e85cff589d7acdf077590d",
+        "bytes": 61540,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Besøksvisum innvilget i første instans etter statsborgerskap (2025) - UDI"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 2,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "NO-02",
+      "title": "UDI. Выданные гостевые визы по гражданству и месяцу за 2025 год",
+      "source_url": "https://www.udi.no/en/statistics-and-analysis/statistics/innvilgede-besoksvisum-etter-statsborgerskap-og-maned-2025/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:48+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "NO/NO-02.html",
+      "sha256": "bbab4e2967fe19b241aa1ade692e7471e0cd2fac4cd6a67b6f37d0345c96a560",
+      "bytes": 76735,
+      "http_status": 200,
+      "final_url": "https://www.udi.no/en/statistics-and-analysis/statistics/innvilgede-besoksvisum-etter-statsborgerskap-og-maned-2025/",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:48+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "bbab4e2967fe19b241aa1ade692e7471e0cd2fac4cd6a67b6f37d0345c96a560",
+        "bytes": 76735,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Innvilgede besøksvisum etter statsborgerskap og måned (2025) - UDI"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 13,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "NO-03",
+      "title": "UDI. Архив статистики виз",
+      "source_url": "https://www.udi.no/statistikk-og-analyse/statistikk/?filter=8&year=0",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:48+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "NO/NO-03.html",
+      "sha256": "75570c16063251398702140469748891b0f9b85bc2ed9c7c45d8fd2e262079e3",
+      "bytes": 54541,
+      "http_status": 200,
+      "final_url": "https://www.udi.no/statistikk-og-analyse/statistikk/?filter=8&year=0",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:48+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "75570c16063251398702140469748891b0f9b85bc2ed9c7c45d8fd2e262079e3",
+        "bytes": 54541,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Statistikk og analyse: Statistikk om innvandring - UDI"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "NO-04",
+      "title": "UDI. Годовой отчёт за 2009 год PDF",
+      "source_url": "https://www.udi.no/globalassets/global/aarsrapporter_i/aarsrapport-2009.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:48+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "NO/NO-04.pdf",
+      "sha256": "89302fca85884ec3b9b81fe2324bd7778e9ae13ce73c988f3dfab522ea42101c",
+      "bytes": 7596119,
+      "http_status": 200,
+      "final_url": "https://www.udi.no/globalassets/global/aarsrapporter_i/aarsrapport-2009.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:48+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "89302fca85884ec3b9b81fe2324bd7778e9ae13ce73c988f3dfab522ea42101c",
+        "bytes": 7596119,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 74
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 5,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "LT-01",
+      "title": "Департамент миграции Литвы. Архив Migration Yearbooks",
+      "source_url": "https://migracija.lrv.lt/en/statistics/migration-yearbooks/",
+      "status": "http_error",
+      "retrieved_at": "2026-10-27T08:19:49+00:00",
+      "attempts": 1,
+      "error": "HTTP 403",
+      "local_path": "_responses/LT-01.html",
+      "sha256": "aef77087042c3c5f84cab3c2b75ae617c04a3fdbcc515477c5eb87b8a553d71a",
+      "bytes": 5549,
+      "http_status": 403,
+      "final_url": "https://migracija.lrv.lt/en/statistics/migration-yearbooks/",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:49+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        }
+      ],
+      "related_manual_source_ids": [
+        "MANUAL-LT-yearbook-2024",
+        "MANUAL-LT-yearbook-2015",
+        "MANUAL-LT-yearbook-2023"
+      ],
+      "analysis_status": "unavailable_http_error",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "LT-02",
+      "title": "Департамент миграции Литвы. Migration Yearbook 2025 PDF",
+      "source_url": "https://migracija.lrv.lt/public/canonical/1775713190/1573/yearbook2025.pdf",
+      "status": "available_manual_file",
+      "retrieved_at": null,
+      "attempts": 1,
+      "error": "",
+      "local_path": "yearbook2025.pdf",
+      "sha256": "8adc8b491377f6e42f57efcee2b12c6e38edfa293d48a9e17234f598209f597d",
+      "bytes": 2723638,
+      "http_status": null,
+      "final_url": null,
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:49+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        },
+        {
+          "imported_at": "2026-10-27T09:54:28+00:00",
+          "status": "available_manual_file",
+          "acquisition_method": "user_supplied",
+          "manual_source_id": "MANUAL-LT-yearbook-2025"
+        }
+      ],
+      "related_manual_source_ids": [
+        "MANUAL-LT-yearbook-2025"
+      ],
+      "last_automated_response_path": "_responses/LT-02.html",
+      "last_automated_http_status": 403,
+      "last_automated_attempt_at": "2026-10-27T08:19:49+00:00",
+      "acquisition_method": "user_supplied",
+      "manual_source_ids": [
+        "MANUAL-LT-yearbook-2025"
+      ],
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "technical_validation": {
+        "sha256": "8adc8b491377f6e42f57efcee2b12c6e38edfa293d48a9e17234f598209f597d",
+        "bytes": 2723638,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 95
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "limited_content_review",
+      "content_type_source": "local_file_signature",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 1,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "PL-01",
+      "title": "МИД Польши. Каталог публикаций на портале dane gov pl",
+      "source_url": "https://dane.gov.pl/pl/institution/33%2Cministerstwo-spraw-zagranicznych",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:14+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "PL/PL-01.html",
+      "sha256": "c3b5448862e7393a15e09357caf74071ae273e170d389f2d60579e7a2d3bb1f6",
+      "bytes": 60165,
+      "http_status": 200,
+      "final_url": "https://dane.gov.pl/pl/institution/33%2Cministerstwo-spraw-zagranicznych",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:49+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:14+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "c3b5448862e7393a15e09357caf74071ae273e170d389f2d60579e7a2d3bb1f6",
+        "bytes": 60165,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Otwarte Dane"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "javascript_app_shell_only",
+      "download_notes": "Static SPA shell; catalogue or dataset contents are not embedded. See PL-07 for the downloaded API catalogue.",
+      "analysis_status": "app_shell_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "PL-02",
+      "title": "МИД Польши. Набор положительных визовых решений за II полугодие 2025 года",
+      "source_url": "https://dane.gov.pl/pl/dataset/24805%2Clista-udzielonych-pozytywnych-decyzji-wizowych-c-d",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:14+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "PL/PL-02.html",
+      "sha256": "c3b5448862e7393a15e09357caf74071ae273e170d389f2d60579e7a2d3bb1f6",
+      "bytes": 60165,
+      "http_status": 200,
+      "final_url": "https://dane.gov.pl/pl/dataset/24805%2Clista-udzielonych-pozytywnych-decyzji-wizowych-c-d",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:50+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:14+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "c3b5448862e7393a15e09357caf74071ae273e170d389f2d60579e7a2d3bb1f6",
+        "bytes": 60165,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Otwarte Dane"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "javascript_app_shell_only",
+      "download_notes": "Static SPA shell; catalogue or dataset contents are not embedded. See PL-07 for the downloaded API catalogue.",
+      "analysis_status": "app_shell_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "PL-03",
+      "title": "МИД Польши. Положительные решения по гражданству за I полугодие 2025 года XLSX",
+      "source_url": "https://api.dane.gov.pl/media/resources/20250819/Lista_udzielonych_pozytywnych_decyzji_wizowych_A_C_D_z_podzia%C5%82em_na_obywatelstwa_w_I_p%C3%B3%C5%82roczu_2025.xlsx",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:14+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "PL/PL-03.xlsx",
+      "sha256": "d5322a6f62f4ba83ddfaac89b83511e35a33e4c2273fadbbda801a674af5a57a",
+      "bytes": 14079,
+      "http_status": 200,
+      "final_url": "https://api.dane.gov.pl/media/resources/20250819/Lista_udzielonych_pozytywnych_decyzji_wizowych_A_C_D_z_podzia%C5%82em_na_obywatelstwa_w_I_p%C3%B3%C5%82roczu_2025.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:50+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:14+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "d5322a6f62f4ba83ddfaac89b83511e35a33e4c2273fadbbda801a674af5a57a",
+        "bytes": 14079,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "udzielenia_2025"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "partial_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 1,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "PL-04",
+      "title": "МИД Польши. Положительные решения по гражданству за II полугодие 2025 года XLSX",
+      "source_url": "https://api.dane.gov.pl/media/resources/20260127/Lista_udzielonych_pozytywnych_decyzji_wizowych_A_C_D_z_podzia%C5%82em_na_obywatelstwa_w_II_p%C3%B3%C5%82roczu_2025.xlsx",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:15+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "PL/PL-04.xlsx",
+      "sha256": "a4527db32e7da2fc2cec9c6b4738cc6449ce65fe915adbe2df4cdf3df7789b0e",
+      "bytes": 14896,
+      "http_status": 200,
+      "final_url": "https://api.dane.gov.pl/media/resources/20260127/Lista_udzielonych_pozytywnych_decyzji_wizowych_A_C_D_z_podzia%C5%82em_na_obywatelstwa_w_II_p%C3%B3%C5%82roczu_2025.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:51+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:15+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "a4527db32e7da2fc2cec9c6b4738cc6449ce65fe915adbe2df4cdf3df7789b0e",
+        "bytes": 14896,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "Arkusz1",
+          "Arkusz2",
+          "Arkusz3"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "partial_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 1,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "PL-05",
+      "title": "МИД Польши. Решения и заявления за I полугодие 2026 года XLSX",
+      "source_url": "https://api.dane.gov.pl/media/resources/20260731/Lista_udzielonych_pozytywnych_decyzji_wizowych_i_z%C5%82o%C5%BConych_wniosk%C3%B3w_w_kat._A_C_D_z_podzia%C5%82em_na_obywatelstwa_w_I_p%C3%B3%C5%82roczu_2026.xlsx",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:15+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "PL/PL-05.xlsx",
+      "sha256": "276720aec34e5952e851c6987e73a74572795a1718e6cea07c21dc8519ea72b2",
+      "bytes": 18478,
+      "http_status": 200,
+      "final_url": "https://api.dane.gov.pl/media/resources/20260731/Lista_udzielonych_pozytywnych_decyzji_wizowych_i_z%C5%82o%C5%BConych_wniosk%C3%B3w_w_kat._A_C_D_z_podzia%C5%82em_na_obywatelstwa_w_I_p%C3%B3%C5%82roczu_2026.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:51+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:15+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "276720aec34e5952e851c6987e73a74572795a1718e6cea07c21dc8519ea72b2",
+        "bytes": 18478,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "pozytywne decyzje_I_pol_2026",
+          "liczba złożonych wniosków wizow"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "wrong_metric_scope",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "PL-06",
+      "title": "МИД Польши. Положительные визовые решения по гражданству за 2021 и 2022 годы PDF",
+      "source_url": "https://www.gov.pl/attachment/06c2ab9f-fec3-42eb-959b-2b5e08577fe5",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:15+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "PL/PL-06.pdf",
+      "sha256": "694282290e1662e4be66cf9efc35c1cd9066baca3bae4d43c87f61e19978c325",
+      "bytes": 527040,
+      "http_status": 200,
+      "final_url": "https://www.gov.pl/attachment/06c2ab9f-fec3-42eb-959b-2b5e08577fe5",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:51+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:15+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "694282290e1662e4be66cf9efc35c1cd9066baca3bae4d43c87f61e19978c325",
+        "bytes": 527040,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 3
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 2,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "PL-07",
+      "title": "МИД Польши. API каталога наборов ведомства",
+      "source_url": "https://api.dane.gov.pl/1.4/institutions/33/datasets?per_page=100",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:17+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "PL/PL-07.json",
+      "sha256": "1d967312500a5d2cda07009d5d20fd8245e2bf8b95e02e18db9d1f009830b9da",
+      "bytes": 102995,
+      "http_status": 200,
+      "final_url": "https://api.dane.gov.pl/1.4/institutions/33/datasets?per_page=100",
+      "content_type": "application/vnd.api+json",
+      "format": "json",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:51+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:17+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "1d967312500a5d2cda07009d5d20fd8245e2bf8b95e02e18db9d1f009830b9da",
+        "bytes": 102995,
+        "format": "json",
+        "validation": "JSON parsed"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SK-01",
+      "title": "МВД Словакии. Страница статистики за 2025 год",
+      "source_url": "https://www.minv.sk/?rok-2025-2",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:52+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SK/SK-01.html",
+      "sha256": "ffa79cf3037803685b08f6764d2f1b4badff56418d6edf3668b6302a2f66a7dd",
+      "bytes": 101459,
+      "http_status": 200,
+      "final_url": "https://www.minv.sk/?rok-2025-2",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:52+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "ffa79cf3037803685b08f6764d2f1b4badff56418d6edf3668b6302a2f66a7dd",
+        "bytes": 101459,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Rok 2025, Ministerstvo vnútra Slovenskej republiky"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SK-02",
+      "title": "МВД Словакии. Ежегодник за 2025 год XLSX",
+      "source_url": "https://www.minv.sk/swift_data/source/policia/hranicna_a_cudzinecka_policia/rocenky/rok_2025/2025-rocenka-UHCP-SK.xlsx",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:53+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SK/SK-02.xlsx",
+      "sha256": "4f09af4837f91a54dd041269f906a0dc8e65fbf810d9b6260f33b04b5d4206a5",
+      "bytes": 1028052,
+      "http_status": 200,
+      "final_url": "https://www.minv.sk/swift_data/source/policia/hranicna_a_cudzinecka_policia/rocenky/rok_2025/2025-rocenka-UHCP-SK.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:53+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "4f09af4837f91a54dd041269f906a0dc8e65fbf810d9b6260f33b04b5d4206a5",
+        "bytes": 1028052,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "TITULNÁ STRÁNKA",
+          "OBSAH",
+          "SKRATKY",
+          "POJMY",
+          "LM_1_TOKY",
+          "LM_1.1_TOKY_HP",
+          "LM_2_POBYT",
+          "LM_2.1_POBYT_K_PRISLUSNOST",
+          "LM_2.2_POBYT_K_KRAJE",
+          "LM_2.3_POBYT_K_EU",
+          "LM_2.4_POBYT_K_UCEL",
+          "LM_2.5_POBYT_UDELENE",
+          "LM_2.6_POBYT_UDELENE_PRISLUSN",
+          "LM_2.7_POBYT_UDELENE_UCEL",
+          "LM_3_VIZA",
+          "LM_3.1_VIZA_NARODNE_OCVO",
+          "LM_3.2_VIZA_NARODNE_OCP PZ",
+          "LM_3.3_VIZA_PREVIERKY",
+          "LM_3.4_VIZA_NESUHLASNE",
+          "LM_3.5_VIZA_PREVIERKY_POZVANI",
+          "NM_4_PREHLAD",
+          "NM_4.1_PREHLAD_RHCP",
+          "NM_4.2_PREHLAD_PRISLUSNOST",
+          "NPŠH_5_PREHLAD",
+          "NPŠH_5.1_SPOSOB",
+          "NPŠH_5.2_UTVARY",
+          "NPŠH_5.3_MIMO HP",
+          "NPŠH_5.4_CEZ HP",
+          "NPŠH_5.5_PRISLUSNOST_VEK",
+          "NP_6_PREHLAD",
+          "NP_6.1_VNUTROZEMIE",
+          "NP_6.2_VNUTROZEMIE_USEK SH",
+          "NP_6.3_PRISLUSNOST_VEK",
+          "NP_6.4_OVERSTAYERS",
+          "NP_6.5_STM",
+          "NP_6.6_STM_VYVOJ_VEK",
+          "NP_6.7_STM_CIELOVE",
+          "NP_6.8_REALIZOVAL_RHCP",
+          "NP_6.9_REALIZOVAL_RHCP_PRISLU",
+          "NP_6.10_UTVARY",
+          "NP_6.11_UTVARY_RHCP BA",
+          "NP_6.12_UTVARY_RHCP BB",
+          "NP_6.13_UTVARY_RHCP PO",
+          "NP_6.14_UTVARY_RHCP SO",
+          "NPŠH_NP_7_MBS",
+          "AZYL_8_ZIADOSTI",
+          "AZYL_8.1_ZIADOSTI_NP_NPŠH",
+          "AZYL_8.2_ZIADOSTI_NP_NPŠH_POROV",
+          "DOKLADY_9_PREHLAD",
+          "DOKLADY_9.1_DRUH_DOKLADU",
+          "DOKLADY_9.2_DRUH_FALSOVANIA",
+          "DOKLADY_9.3_DRUH_PRISLUSNOST",
+          "DOKLADY_9.4_PECIATKY",
+          "OV_10_PREHLAD",
+          "OV_10.1_PRISLUSNOST_DOVODY",
+          "OV_10.2_PRISLUSNOST_POZEMNA",
+          "OV_10.3_PRISLUSNOST_VZDUSNA",
+          "PREVADZACI_11_PREHLAD",
+          "PREVADZACI_11.1_PREHLAD_TC",
+          "PREVADZACI_11.2_REALIZOVANE",
+          "PREVADZACI_11.3_PRISLUSNOST",
+          "PREVADZACI_11.4_OBCHODOVANIE ",
+          "NAVRATY_12_READMISIA",
+          "NAVRATY_12.1_READMISIA_ODOVZD",
+          "NAVRATY_12.2_READMISIA_PRIJATE",
+          "NAVRATY_12.3_DOBROVOLNE",
+          "NAVRATY_12.4_DUBLIN",
+          "NAVRATY_12.5_DUBLIN_PRIJATE",
+          "NAVRATY_12.6_DUBLIN_ODOVZDANE",
+          "UPZC_13_PRISLUSNOST_UMIESTNENÍ",
+          "UPZC_13.1_PRISLUSNOST_PREPUSTEN",
+          "VYHOSTENIE_14_VYDANE_PREHLAD",
+          "VYHOSTENIE_14.1_VYKONANE",
+          "VYHOSTENIE_14.2_VYKONANE_STAT",
+          "VYHOSTENIE_14.3_VYKONANE_DRUH",
+          "VYHOSTENIE_14.4_VYKONANIE_EU",
+          "PASOVANIE CIGARIET_15",
+          "POZITIVNE LUSTRACIE_16"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 4,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SK-03",
+      "title": "МВД Словакии. Ежегодник за 2024 год XLSX",
+      "source_url": "https://www.minv.sk/swift_data/source/policia/hranicna_a_cudzinecka_policia/rocenky/rok_2024/2024-rocenka-UHCP-SK.xlsx",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:53+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SK/SK-03.xlsx",
+      "sha256": "68de1568bae71e8dfe6e484236c8964bfc24b35081f495873405a3d62df0be8a",
+      "bytes": 1003595,
+      "http_status": 200,
+      "final_url": "https://www.minv.sk/swift_data/source/policia/hranicna_a_cudzinecka_policia/rocenky/rok_2024/2024-rocenka-UHCP-SK.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "format": "xlsx",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:53+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "68de1568bae71e8dfe6e484236c8964bfc24b35081f495873405a3d62df0be8a",
+        "bytes": 1003595,
+        "format": "xlsx",
+        "validation": "ZIP CRC and workbook XML",
+        "sheet_names": [
+          "TITULNÁ STRÁNKA",
+          "OBSAH",
+          "SKRATKY",
+          "POJMY",
+          "LM_1_TOKY",
+          "LM_1.1_TOKY_HP",
+          "LM_2_POBYT",
+          "LM_2.1_POBYT_K_PRISLUSNOST",
+          "LM_2.2_POBYT_K_KRAJE",
+          "LM_2.3_POBYT_K_EU",
+          "LM_2.4_POBYT_K_UCEL",
+          "LM_2.5_POBYT_UDELENE",
+          "LM_2.6_POBYT_UDELENE_PRISLUSN",
+          "LM_2.7_POBYT_UDELENE_UCEL",
+          "LM_3_VIZA",
+          "LM_3.1_VIZA_NARODNE_OCVO",
+          "LM_3.2_VIZA_NARODNE_OCP PZ",
+          "LM_3.3_VIZA_PREVIERKY",
+          "LM_3.4_VIZA_NESUHLASNE",
+          "LM_3.5_VIZA_PREVIERKY_POZVANI",
+          "NM_4_PREHLAD",
+          "NM_4.1_PREHLAD_RHCP",
+          "NM_4.2_PREHLAD_PRISLUSNOST",
+          "NPŠH_5_PREHLAD",
+          "NPŠH_5.1_SPOSOB",
+          "NPŠH_5.2_UTVARY",
+          "NPŠH_5.3_MIMO HP",
+          "NPŠH_5.4_CEZ HP",
+          "NPŠH_5.5_PRISLUSNOST_VEK",
+          "NP_6_PREHLAD",
+          "NP_6.1_VNUTROZEMIE",
+          "NP_6.2_VNUTROZEMIE_USEK SH",
+          "NP_6.3_PRISLUSNOST_VEK",
+          "NP_6.4_OVERSTAYERS",
+          "NP_6.5_STM",
+          "NP_6.6_STM_VYVOJ_VEK",
+          "NP_6.7_STM_CIELOVE",
+          "NP_6.8_REALIZOVAL_RHCP",
+          "NP_6.9_REALIZOVAL_RHCP_PRISLU",
+          "NP_6.10_UTVARY",
+          "NP_6.11_UTVARY_RHCP BA",
+          "NP_6.12_UTVARY_RHCP BB",
+          "NP_6.13_UTVARY_RHCP PO",
+          "NP_6.14_UTVARY_RHCP SO",
+          "NPŠH_NP_7_MBS",
+          "AZYL_8_ZIADOSTI",
+          "AZYL_8.1_ZIADOSTI_NP_NPŠH",
+          "AZYL_8.2_ZIADOSTI_NP_NPŠH_POROV",
+          "DOKLADY_9_PREHLAD",
+          "DOKLADY_9.1_DRUH_DOKLADU",
+          "DOKLADY_9.2_DRUH_FALSOVANIA",
+          "DOKLADY_9.3_DRUH_PRISLUSNOST",
+          "DOKLADY_9.4_PECIATKY",
+          "OV_10_PREHLAD",
+          "OV_10.1_PRISLUSNOST_DOVODY",
+          "OV_10.2_PRISLUSNOST_POZEMNA",
+          "OV_10.3_PRISLUSNOST_VZDUSNA",
+          "PREVADZACI_11_PREHLAD",
+          "PREVADZACI_11.1_PREHLAD_TC",
+          "PREVADZACI_11.2_REALIZOVANE",
+          "PREVADZACI_11.3_PRISLUSNOST",
+          "PREVADZACI_11.4_OBCHODOVANIE ",
+          "NAVRATY_12_READMISIA",
+          "NAVRATY_12.1_READMISIA_ODOVZD",
+          "NAVRATY_12.2_READMISIA_PRIJATE",
+          "NAVRATY_12.3_DOBROVOLNE",
+          "NAVRATY_12.4_DUBLIN",
+          "NAVRATY_12.5_DUBLIN_PRIJATE",
+          "NAVRATY_12.6_DUBLIN_ODOVZDANE",
+          "UPZC_13_PRISLUSNOST_UMIESTNENÍ",
+          "UPZC_13.1_PRISLUSNOST_PREPUSTEN",
+          "VYHOSTENIE_14_VYDANE_PREHLAD",
+          "VYHOSTENIE_14.1_VYKONANE",
+          "VYHOSTENIE_14.2_VYKONANE_STAT",
+          "VYHOSTENIE_14.3_VYKONANE_DRUH",
+          "VYHOSTENIE_14.4_VYKONANIE_EU",
+          "PASOVANIE CIGARIET_15",
+          "POZITIVNE LUSTRACIE_16"
+        ]
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 4,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SK-04",
+      "title": "МВД Словакии. Ежегодник за 2022 год PDF",
+      "source_url": "https://www.minv.sk/swift_data/source/policia/hranicna_a_cudzinecka_policia/rocenky/rok_2022/2022-rocenka-UHCP-SK.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:53+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SK/SK-04.pdf",
+      "sha256": "42a05bbcbac0c43a07c53f7bb3cf46352a6a915804f102833a75799949969d68",
+      "bytes": 5156486,
+      "http_status": 200,
+      "final_url": "https://www.minv.sk/swift_data/source/policia/hranicna_a_cudzinecka_policia/rocenky/rok_2022/2022-rocenka-UHCP-SK.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:53+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "42a05bbcbac0c43a07c53f7bb3cf46352a6a915804f102833a75799949969d68",
+        "bytes": 5156486,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 113
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 4,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SK-05",
+      "title": "МВД Словакии. Ежегодник за 2013 год PDF",
+      "source_url": "https://www.minv.sk/swift_data/source/policia/hranicna_a_cudzinecka_policia/rocenky/rok_2013/2013-rocenka-UHCP-SK.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:54+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SK/SK-05.pdf",
+      "sha256": "d81a43e135004b66f9c578ee375741410a2c6c18fea41a7416b04552e8642abc",
+      "bytes": 3917211,
+      "http_status": 200,
+      "final_url": "https://www.minv.sk/swift_data/source/policia/hranicna_a_cudzinecka_policia/rocenky/rok_2013/2013-rocenka-UHCP-SK.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:54+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "d81a43e135004b66f9c578ee375741410a2c6c18fea41a7416b04552e8642abc",
+        "bytes": 3917211,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 85
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 4,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "AT-01",
+      "title": "Парламент Австрии. Карточка ответа МИД 17587 AB",
+      "source_url": "https://www.parlament.gv.at/gegenstand/XXVII/AB/17587",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:54+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "AT/AT-01.html",
+      "sha256": "c97ad6ff59311bbe61d91ae0afc647ec680d59bc4e47870e4527828914825008",
+      "bytes": 41994,
+      "http_status": 200,
+      "final_url": "https://www.parlament.gv.at/gegenstand/XXVII/AB/17587",
+      "content_type": "text/html",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:54+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "c97ad6ff59311bbe61d91ae0afc647ec680d59bc4e47870e4527828914825008",
+        "bytes": 41994,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Parlament Österreich Erteilung von Visa an russische Staatsangehörige (17587/AB) | Parlament Österreich"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "AT-02",
+      "title": "Парламент Австрии. Ответ с таблицами виз гражданам РФ PDF",
+      "source_url": "https://www.parlament.gv.at/dokument/XXVII/AB/17587/imfname_1629421.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:55+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "AT/AT-02.pdf",
+      "sha256": "33218536f174fdda5eb457686558aa567c23a259971f929ac3236bff8fc895ae",
+      "bytes": 617477,
+      "http_status": 200,
+      "final_url": "https://www.parlament.gv.at/dokument/XXVII/AB/17587/imfname_1629421.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:55+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "33218536f174fdda5eb457686558aa567c23a259971f929ac3236bff8fc895ae",
+        "bytes": 617477,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 10
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "partial_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 468,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "DE-01",
+      "title": "МИД Германии. Архив визовой статистики",
+      "source_url": "https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/2231558-2231558",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:56+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "DE/DE-01.html",
+      "sha256": "0f5dfd5ce96db204e3109f10e262be5a3814d8f4e9326046a921ce7ae100b824",
+      "bytes": 89595,
+      "http_status": 200,
+      "final_url": "https://www.auswaertiges-amt.de/de/service/visa-und-aufenthalt/2231558-2231558",
+      "content_type": "text/html;charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:56+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "0f5dfd5ce96db204e3109f10e262be5a3814d8f4e9326046a921ce7ae100b824",
+        "bytes": 89595,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Statistik zu bearbeiteten Visa - Auswärtiges Amt"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "DE-02",
+      "title": "Бундестаг. Ответ о визовой статистике за 2024 год PDF",
+      "source_url": "https://dserver.bundestag.de/btd/21/004/2100415.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:17+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "DE/DE-02.pdf",
+      "sha256": "efabf668998c428c98181a876749bcbd8c83a03a860bafaabf509ef326f66b1c",
+      "bytes": 2017135,
+      "http_status": 200,
+      "final_url": "https://dserver.bundestag.de/btd/21/004/2100415.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:57+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:17+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "efabf668998c428c98181a876749bcbd8c83a03a860bafaabf509ef326f66b1c",
+        "bytes": 2017135,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 140
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "partial_citizenship_data",
+      "analysis_coverage_type": "citizenship_border_only",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 1,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "DE-03",
+      "title": "Бундестаг. Ответ о национальных визах и посольстве в Москве PDF",
+      "source_url": "https://dserver.bundestag.de/btd/21/086/2108653.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:22:17+00:00",
+      "attempts": 2,
+      "error": "",
+      "local_path": "DE/DE-03.pdf",
+      "sha256": "c5eb49cfa79206ef7c2017acc80e85d68477a0d6ac6ed58d39f91b22ba290bff",
+      "bytes": 1868833,
+      "http_status": 200,
+      "final_url": "https://dserver.bundestag.de/btd/21/086/2108653.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:57+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:17+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "c5eb49cfa79206ef7c2017acc80e85d68477a0d6ac6ed58d39f91b22ba290bff",
+        "bytes": 1868833,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 107
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "wrong_metric_scope",
+      "analysis_coverage_type": "citizenship_geographically_restricted",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "DK-01",
+      "title": "Udlændingestyrelsen. Архив Tal og fakta",
+      "source_url": "https://us.dk/tal-og-statistik/tal-og-fakta/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:57+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "DK/DK-01.html",
+      "sha256": "78fdd931cbbd85226a220e8d349f9b677db9fc0afda08d6346f05813189c4333",
+      "bytes": 39292,
+      "http_status": 200,
+      "final_url": "https://us.dk/tal-og-statistik/tal-og-fakta/",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:57+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "78fdd931cbbd85226a220e8d349f9b677db9fc0afda08d6346f05813189c4333",
+        "bytes": 39292,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Tal og fakta"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "DK-02",
+      "title": "Udlændingestyrelsen. Tal og fakta 2019 PDF",
+      "source_url": "https://us.dk/media/ypanbpcu/talogfakta2019_web-final-a.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:58+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "DK/DK-02.pdf",
+      "sha256": "0c0c8c2b5175a79b8339724ff671207d6e90a4ec82eb96c733c635200cc8df1e",
+      "bytes": 8970835,
+      "http_status": 200,
+      "final_url": "https://us.dk/media/ypanbpcu/talogfakta2019_web-final-a.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:58+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "0c0c8c2b5175a79b8339724ff671207d6e90a4ec82eb96c733c635200cc8df1e",
+        "bytes": 8970835,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 79
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 8,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "DK-03",
+      "title": "Udlændingestyrelsen. Tal og fakta 2025 PDF",
+      "source_url": "https://us.dk/media/daalqr13/tal-og-fakta-2025-rev-09062026-a.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:58+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "DK/DK-03.pdf",
+      "sha256": "6d3a02666eab18472607dcf7303d64ba3fa83adfaa1f12d2e72d2f3630a4152d",
+      "bytes": 2959084,
+      "http_status": 200,
+      "final_url": "https://us.dk/media/daalqr13/tal-og-fakta-2025-rev-09062026-a.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:58+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "6d3a02666eab18472607dcf7303d64ba3fa83adfaa1f12d2e72d2f3630a4152d",
+        "bytes": 2959084,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 100
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "LU-01",
+      "title": "МИД Люксембурга. Архив ежегодных отчётов",
+      "source_url": "https://mae.gouvernement.lu/fr/le-ministere/rapports-annuels.html",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:58+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "LU/LU-01.html",
+      "sha256": "e324d4ddf020d28af4d986761e93b27a3849086127ed1e2fc554b926b0531bd9",
+      "bytes": 124981,
+      "http_status": 200,
+      "final_url": "https://mae.gouvernement.lu/fr/le-ministere/rapports-annuels.html",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:58+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "e324d4ddf020d28af4d986761e93b27a3849086127ed1e2fc554b926b0531bd9",
+        "bytes": 124981,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Rapports - Ministère des Affaires étrangères et européennes, de la Défense, de la Coopération et du Commerce extérieur - Le gouvernement luxembourgeois"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "LU-02",
+      "title": "МИД Люксембурга. Ежегодный отчёт за 2025 год PDF",
+      "source_url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/rapport-annuel-2025.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:19:59+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "LU/LU-02.pdf",
+      "sha256": "21cb37f40f720399fa94aa52a006a12477ec6b9fe5f8f8edd1a1040db18ea9a4",
+      "bytes": 3730055,
+      "http_status": 200,
+      "final_url": "https://mae.gouvernement.lu/dam-assets/minist%C3%A8re/rapports-annuels/rapport-annuel-2025.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:19:59+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "21cb37f40f720399fa94aa52a006a12477ec6b9fe5f8f8edd1a1040db18ea9a4",
+        "bytes": 3730055,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 146
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "scope_unconfirmed",
+      "analysis_coverage_type": "not_verified",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 1,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "NL-01",
+      "title": "Парламент Нидерландов. Правительственный ответ от 28 октября 2022 года PDF",
+      "source_url": "https://www.eerstekamer.nl/bijlage/20221101/verslag_van_de_raad_buitenlandse/document3/f=/vlxoi63gnxif.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:00+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "NL/NL-01.pdf",
+      "sha256": "31a4619b053ea25470936302e8774e71e9777e4fe34be0396d679c6dcd1f2ef7",
+      "bytes": 258275,
+      "http_status": 200,
+      "final_url": "https://www.eerstekamer.nl/bijlage/20221101/verslag_van_de_raad_buitenlandse/document3/f=/vlxoi63gnxif.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:00+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "31a4619b053ea25470936302e8774e71e9777e4fe34be0396d679c6dcd1f2ef7",
+        "bytes": 258275,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 8
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "partial_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 8,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "FI-01",
+      "title": "EMN Finland. Обзор миграции за 2025 год PDF",
+      "source_url": "https://emn.fi/wp-content/uploads/EMN_Asylum-and-Migration-Overview_Finland-2025.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:00+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "FI/FI-01.pdf",
+      "sha256": "1692965eb5a0b0ba2ba59ef11b59ba91491d9bac306060a5034e89fcb83f2f8c",
+      "bytes": 3167552,
+      "http_status": 200,
+      "final_url": "https://emn.fi/wp-content/uploads/EMN_Asylum-and-Migration-Overview_Finland-2025.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:00+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "1692965eb5a0b0ba2ba59ef11b59ba91491d9bac306060a5034e89fcb83f2f8c",
+        "bytes": 3167552,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 80
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "partial_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 1,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "CZ-01",
+      "title": "МИД Чехии. Статистика виз для российских граждан по информационному запросу",
+      "source_url": "https://mzv.gov.cz/jnp/cz/zahranicni_vztahy/vyrocni_zpravy_a_dokumenty/poskytnute_informace/statistika_viz_pro_ruske_obcany.html",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:01+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "CZ/CZ-01.html",
+      "sha256": "0ebc7132fa4308d8f67b38b94a89fa46d0ecd223475c63af6db04de7d0f9e0d9",
+      "bytes": 27908,
+      "http_status": 200,
+      "final_url": "https://mzv.gov.cz/jnp/cz/zahranicni_vztahy/vyrocni_zpravy_a_dokumenty/poskytnute_informace/statistika_viz_pro_ruske_obcany.html",
+      "content_type": "text/html;charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:01+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "0ebc7132fa4308d8f67b38b94a89fa46d0ecd223475c63af6db04de7d0f9e0d9",
+        "bytes": 27908,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Statistika víz pro ruské občany | Ministerstvo zahraničních věcí České republiky"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "CZ-02",
+      "title": "МИД Чехии. Таблица краткосрочных виз гражданам РФ за 2020–2024 годы PDF",
+      "source_url": "https://mzv.gov.cz/file/5709701/_106_Statistika_viz___priloha.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:01+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "CZ/CZ-02.pdf",
+      "sha256": "653ee5a083b82e7675262c4f9e3cec0686225c3cdb25a331d5fde13eedbd6c3d",
+      "bytes": 123589,
+      "http_status": 200,
+      "final_url": "https://mzv.gov.cz/file/5709701/_106_Statistika_viz___priloha.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:01+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "653ee5a083b82e7675262c4f9e3cec0686225c3cdb25a331d5fde13eedbd6c3d",
+        "bytes": 123589,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 2
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "partial_citizenship_data",
+      "analysis_coverage_type": "citizenship_geographically_restricted",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 70,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "CH-01",
+      "title": "SEM. Архив Visa Monitoring",
+      "source_url": "https://www.sem.admin.ch/sem/de/home/publiservice/statistik/visamonitoring.html",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:02+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "CH/CH-01.html",
+      "sha256": "8ab66a6c4052ff97f8b900417b82d0049b5e9129f91aab93c70930aa7d5273b1",
+      "bytes": 71964,
+      "http_status": 200,
+      "final_url": "https://www.sem.admin.ch/sem/de/home/publiservice/statistik/visamonitoring.html",
+      "content_type": "text/html;charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:02+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "8ab66a6c4052ff97f8b900417b82d0049b5e9129f91aab93c70930aa7d5273b1",
+        "bytes": 71964,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Visa Monitoring"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "CH-02",
+      "title": "SEM. Visa Monitoring 2022 PDF",
+      "source_url": "https://www.sem.admin.ch/dam/sem/de/data/publiservice/statistik/visamonitoring/ab-2020/visamonitoring-2022.pdf.download.pdf/visamonitoring-2022-d.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:02+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "CH/CH-02.pdf",
+      "sha256": "aa9924beb06ec58d94843c148a9aef342e0bc5efc8432f04abfc7fd98cc0c080",
+      "bytes": 1408780,
+      "http_status": 200,
+      "final_url": "https://www.sem.admin.ch/dam/sem/de/data/publiservice/statistik/visamonitoring/ab-2020/visamonitoring-2022.pdf.download.pdf/visamonitoring-2022-d.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:02+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "aa9924beb06ec58d94843c148a9aef342e0bc5efc8432f04abfc7fd98cc0c080",
+        "bytes": 1408780,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 32
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "RUS_source_defined_observations_extracted_and_reviewed",
+      "analysis_status": "usable_citizenship_data",
+      "analysis_coverage_type": "citizenship_all_published_posts",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 15,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EE-01",
+      "title": "EMN Estonia. Краткосрочные визы A и C за 2025 год по пяти крупнейшим гражданствам",
+      "source_url": "https://www.emn.ee/statistics/luhiajalised-viisad-a-ja-c-top-5-kodakondsus/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:02+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EE/EE-01.html",
+      "sha256": "dee69e2b061033cc0d91dfc5f6c55b04643bf2d2d8981ae5f79f6b74cbde4d4c",
+      "bytes": 180880,
+      "http_status": 200,
+      "final_url": "https://www.emn.ee/statistics/luhiajalised-viisad-a-ja-c-top-5-kodakondsus/",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:02+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "dee69e2b061033cc0d91dfc5f6c55b04643bf2d2d8981ae5f79f6b74cbde4d4c",
+        "bytes": 180880,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "LÃ¼hiajalised viisad (A ja C) 2025: top 5 kodakondsused ja kokku - EMN"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EE-02",
+      "title": "EMN Estonia. Обзор миграционной статистики за 2021–2025 годы",
+      "source_url": "https://www.emn.ee/en/migration-statistics-2021-2025-overview-now-published/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:03+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EE/EE-02.html",
+      "sha256": "9ac5ac3baba9ff8b836b5fb93b48fc43a8cc46f12fc6ae51ed61398b74e06b73",
+      "bytes": 199364,
+      "http_status": 200,
+      "final_url": "https://www.emn.ee/en/migration-statistics-2021-2025-overview-now-published/",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:03+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "9ac5ac3baba9ff8b836b5fb93b48fc43a8cc46f12fc6ae51ed61398b74e06b73",
+        "bytes": 199364,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Migration Statistics 2021â2025 overview now published - EMN"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EE-03",
+      "title": "EMN Estonia. Страница публикации обзора за 2021–2025 годы",
+      "source_url": "https://www.emn.ee/en/publication/migration-statistics-2021-2025/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:03+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EE/EE-03.html",
+      "sha256": "91cccc75c2a058a6444edb0e4fc7c93bac7a81666f74fa56896eb8e69f8105e1",
+      "bytes": 180783,
+      "http_status": 200,
+      "final_url": "https://www.emn.ee/en/publication/migration-statistics-2021-2025/",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:03+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "91cccc75c2a058a6444edb0e4fc7c93bac7a81666f74fa56896eb8e69f8105e1",
+        "bytes": 180783,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Migration Statistics 2021-2025 - EMN"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "EE-04",
+      "title": "EMN Estonia. Брошюра со статистикой за 2021–2025 годы PDF",
+      "source_url": "https://www.emn.ee/wp-content/uploads/2026/05/Randestatistika-2026-EST_veeb.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:03+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "EE/EE-04.pdf",
+      "sha256": "ca13802ed107f209457708d727e792e3c78322bd9c24d5e67425fe6351d4ca86",
+      "bytes": 19697367,
+      "http_status": 200,
+      "final_url": "https://www.emn.ee/wp-content/uploads/2026/05/Randestatistika-2026-EST_veeb.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:03+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "ca13802ed107f209457708d727e792e3c78322bd9c24d5e67425fe6351d4ca86",
+        "bytes": 19697367,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 19
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "BG-01",
+      "title": "МИД Болгарии. Документ с агрегированными показателями визовой деятельности 2025 PDF",
+      "source_url": "https://www.mfa.bg/upload/147077/UP_MVNR_OCENKA_12.09.2025.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:05+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "BG/BG-01.pdf",
+      "sha256": "8cff77b621e1d5c413348effcd469eb42cf7d8459b29e672a8231c50ad238f69",
+      "bytes": 340117,
+      "http_status": 200,
+      "final_url": "https://www.mfa.bg/upload/147077/UP_MVNR_OCENKA_12.09.2025.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:05+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "8cff77b621e1d5c413348effcd469eb42cf7d8459b29e672a8231c50ad238f69",
+        "bytes": 340117,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 16
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "HU-01",
+      "title": "OIF. Архив статистических ежегодников",
+      "source_url": "https://www.oif.gov.hu/statisztikak-kiadvanyfuzetek",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:05+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "HU/HU-01.html",
+      "sha256": "0149b2fe5da1c9b6cbdb80b80184f4d66d24a6434e676b85af168cd3f55a4c4e",
+      "bytes": 159574,
+      "http_status": 200,
+      "final_url": "https://www.oif.gov.hu/statisztikak-kiadvanyfuzetek",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:05+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "0149b2fe5da1c9b6cbdb80b80184f4d66d24a6434e676b85af168cd3f55a4c4e",
+        "bytes": 159574,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Statisztikák - kiadványfüzetek"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "HU-02",
+      "title": "OIF. Статистический сборник за 2025 год PDF",
+      "source_url": "https://oif.gov.hu/storage/media/K%C3%B6z%C3%A9rdek%C5%B1%20adatok/Gazd%C3%A1lkod%C3%A1si%20adatok/kiadv%C3%A1nyf%C3%BCzetek/2025%20statisztik%C3%A1k.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:05+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "HU/HU-02.pdf",
+      "sha256": "d3521f523981f503580a9ce7bde7dfa4858688c917aa8dba19558c133c878290",
+      "bytes": 1005470,
+      "http_status": 200,
+      "final_url": "https://oif.gov.hu/storage/media/K%C3%B6z%C3%A9rdek%C5%B1%20adatok/Gazd%C3%A1lkod%C3%A1si%20adatok/kiadv%C3%A1nyf%C3%BCzetek/2025%20statisztik%C3%A1k.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:05+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "d3521f523981f503580a9ce7bde7dfa4858688c917aa8dba19558c133c878290",
+        "bytes": 1005470,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 11
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "wrong_metric_scope",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "GR-01",
+      "title": "EMN и Евростат. Профиль Греции за 2024 год PDF",
+      "source_url": "https://home-affairs.ec.europa.eu/document/download/fa86c20b-e978-4083-b000-11f2bacf5202_en?filename=2024_EMN-ESTAT_EL_countryfactsheet.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:06+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "GR/GR-01.pdf",
+      "sha256": "1ddca7c4114d650e1d0ca4dc8f554e03cbb6d0ef3c865a552a373ce52bba1e56",
+      "bytes": 729626,
+      "http_status": 200,
+      "final_url": "https://home-affairs.ec.europa.eu/document/download/fa86c20b-e978-4083-b000-11f2bacf5202_en?filename=2024_EMN-ESTAT_EL_countryfactsheet.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:06+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "1ddca7c4114d650e1d0ca4dc8f554e03cbb6d0ef3c865a552a373ce52bba1e56",
+        "bytes": 729626,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 21
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "geographic_only",
+      "analysis_coverage_type": "application_geography",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "IS-01",
+      "title": "Управление иммиграции Исландии. Раздел статистики",
+      "source_url": "https://island.is/en/o/directorate-of-immigration/statistics",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:07+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "IS/IS-01.html",
+      "sha256": "277f94decb605aa4beaee05fb370900407f1811e498f9f0e7f4b58030423ccf7",
+      "bytes": 237203,
+      "http_status": 200,
+      "final_url": "https://island.is/en/o/directorate-of-immigration/statistics",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:07+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "277f94decb605aa4beaee05fb370900407f1811e498f9f0e7f4b58030423ccf7",
+        "bytes": 237203,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Statistics | Directorate of Immigration"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "IT-01",
+      "title": "МИД Италии MAECI. Annuario statistico 2025 PDF с данными за 2024 год",
+      "source_url": "https://www.esteri.it/wp-content/uploads/2025/12/ANNUARIO_STATISTICO_integrale_2025_WEB.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:09+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "IT/IT-01.pdf",
+      "sha256": "b7c466200238b0f93d7ec4f2505ebaeac6e7cdf624665caa29869c17214b6e4f",
+      "bytes": 1341680,
+      "http_status": 200,
+      "final_url": "https://www.esteri.it/wp-content/uploads/2025/12/ANNUARIO_STATISTICO_integrale_2025_WEB.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:09+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "b7c466200238b0f93d7ec4f2505ebaeac6e7cdf624665caa29869c17214b6e4f",
+        "bytes": 1341680,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 297
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "scope_unconfirmed",
+      "analysis_coverage_type": "not_verified",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "LV-01",
+      "title": "PMLP. Визовая статистика Латвии",
+      "source_url": "https://www.pmlp.gov.lv/en/visas",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:09+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "LV/LV-01.html",
+      "sha256": "1640aae86f3e748adae943b2291a2fd8a8ca1f71eca148beb1c2e8f751bec50d",
+      "bytes": 143266,
+      "http_status": 200,
+      "final_url": "https://www.pmlp.gov.lv/en/visas",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:09+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "1640aae86f3e748adae943b2291a2fd8a8ca1f71eca148beb1c2e8f751bec50d",
+        "bytes": 143266,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Visas | Pilsonības un migrācijas lietu pārvalde"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "scope_unconfirmed",
+      "analysis_coverage_type": "not_verified",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MT-01",
+      "title": "Identità. Страница публикации ежегодного отчёта за 2025 год",
+      "source_url": "https://identita.gov.mt/identita-publishes-its-2025-annual-report/",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:09+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "MT/MT-01.html",
+      "sha256": "b997d17c184a3e84934d6bd245ebe040cd5f8482e1a00732610eb7de589357eb",
+      "bytes": 129978,
+      "http_status": 200,
+      "final_url": "https://identita.gov.mt/identita-publishes-its-2025-annual-report/",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:09+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "b997d17c184a3e84934d6bd245ebe040cd5f8482e1a00732610eb7de589357eb",
+        "bytes": 129978,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Identità Publishes its 2025 Annual Report - Identità Search Button-svg Search Button-svg plus-svgrepo-com (1)-svg"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "MT-02",
+      "title": "Identità. Ежегодный отчёт за 2025 год PDF",
+      "source_url": "https://identita.gov.mt/wp-content/uploads/2026/09/Annual-Report-2025.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:09+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "MT/MT-02.pdf",
+      "sha256": "3e9131f77abd6fa833af3506f0e41b52b601d4d8bda8b8a194b9b073c36fa091",
+      "bytes": 2602950,
+      "http_status": 200,
+      "final_url": "https://identita.gov.mt/wp-content/uploads/2026/09/Annual-Report-2025.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:09+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "3e9131f77abd6fa833af3506f0e41b52b601d4d8bda8b8a194b9b073c36fa091",
+        "bytes": 2602950,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 44
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "wrong_metric_scope",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "PT-01",
+      "title": "МИД Португалии DGACCP. Отчёт о деятельности за 2023 год PDF",
+      "source_url": "https://portaldascomunidades.mne.gov.pt/files/Gestor%20Postos/Relat%C3%B3rio_atividades_2023_DGACCP_12_04_2024.pdf",
+      "status": "available_manual_file",
+      "retrieved_at": null,
+      "attempts": 2,
+      "error": "",
+      "local_path": "Relatório_atividades_2023_DGACCP_12_04_2024.pdf",
+      "sha256": "cc6816d29cc24fae2d79085ad1e85ab1089cd74e286ff0af5c9ab5fd7c5e6f7d",
+      "bytes": 2332148,
+      "http_status": null,
+      "final_url": null,
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:10+00:00",
+          "status": "network_error",
+          "http_status": null,
+          "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+        },
+        {
+          "retrieved_at": "2026-10-27T08:22:17+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        },
+        {
+          "imported_at": "2026-10-27T09:54:28+00:00",
+          "status": "available_manual_file",
+          "acquisition_method": "user_supplied",
+          "manual_source_id": "MANUAL-PT-report-2023"
+        }
+      ],
+      "related_manual_source_ids": [
+        "MANUAL-PT-report-2023"
+      ],
+      "last_automated_response_path": "_responses/PT-01.html",
+      "last_automated_http_status": 403,
+      "last_automated_attempt_at": "2026-10-27T08:22:17+00:00",
+      "acquisition_method": "user_supplied",
+      "manual_source_ids": [
+        "MANUAL-PT-report-2023"
+      ],
+      "imported_at": "2026-10-27T09:54:28+00:00",
+      "technical_validation": {
+        "sha256": "cc6816d29cc24fae2d79085ad1e85ab1089cd74e286ff0af5c9ab5fd7c5e6f7d",
+        "bytes": 2332148,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 99
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "limited_content_review",
+      "content_type_source": "local_file_signature",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "RO-01",
+      "title": "МВД Румынии. Статистика труда проживания и национальных рабочих виз",
+      "source_url": "https://hub.mai.gov.ro/workinro/default/statistici-si-transparenta?lang=ro",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:10+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "RO/RO-01.html",
+      "sha256": "a8cf344c4219b8453cb985ab3b29f504f6b236dc475c33bbac406c2dc16e921a",
+      "bytes": 96818,
+      "http_status": 200,
+      "final_url": "https://hub.mai.gov.ro/workinro/default/statistici-si-transparenta?lang=ro",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:10+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "a8cf344c4219b8453cb985ab3b29f504f6b236dc475c33bbac406c2dc16e921a",
+        "bytes": 96818,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Statistici și transparență"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "wrong_metric_scope",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SI-01",
+      "title": "Государственный портал OPSI. Описание реестра виз Evidenca o vizumih",
+      "source_url": "https://podatki.gov.si/dataset/evidenca-o-vizumih",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:11+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SI/SI-01.html",
+      "sha256": "1a4881c8da59e06500d334044762de65806aeb231096e4f11792201079da60e6",
+      "bytes": 53175,
+      "http_status": 200,
+      "final_url": "https://podatki.gov.si/dataset/evidenca-o-vizumih",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:11+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "1a4881c8da59e06500d334044762de65806aeb231096e4f11792201079da60e6",
+        "bytes": 53175,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Evidenca o vizumih - Zbirke | OPSI - Odprti podatki Slovenije"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "not_verified",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SI-02",
+      "title": "МИД Словении. Ежегодный отчёт за 2025 год PDF",
+      "source_url": "https://www.gov.si/assets/ministrstva/MZEZ/Dokumenti/javne-objave/letna-porocila/Letno-porocilo-Ministrstva-za-zunanje-in-evropske-zadeve-2025.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:12+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SI/SI-02.pdf",
+      "sha256": "46774461d33c5fd9782718f3ccf9880cbacbe9ad799b131226238c7a55709703",
+      "bytes": 9485362,
+      "http_status": 200,
+      "final_url": "https://www.gov.si/assets/ministrstva/MZEZ/Dokumenti/javne-objave/letna-porocila/Letno-porocilo-Ministrstva-za-zunanje-in-evropske-zadeve-2025.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:12+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "46774461d33c5fd9782718f3ccf9880cbacbe9ad799b131226238c7a55709703",
+        "bytes": 9485362,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 56
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "HR-01",
+      "title": "МВД Хорватии. Статистика по иностранцам",
+      "source_url": "https://mup.gov.hr/gradjani-281562/moji-dokumenti-281563/stranci-333/statistika-169019/169019",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:13+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "HR/HR-01.html",
+      "sha256": "f8f82f0debc358d9b2ed2593b443b600a1d54601076f8d62c86e438f7b753213",
+      "bytes": 162153,
+      "http_status": 200,
+      "final_url": "https://mup.gov.hr/gradjani-281562/moji-dokumenti-281563/stranci-333/statistika-169019/169019",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:13+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "f8f82f0debc358d9b2ed2593b443b600a1d54601076f8d62c86e438f7b753213",
+        "bytes": 162153,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Ministarstvo unutarnjih poslova Republike Hrvatske - Statistika"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "HR-02",
+      "title": "МВД Хорватии. Версия страницы статистики для печати",
+      "source_url": "https://mup.gov.hr/print.aspx?id=169019&url=print",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:13+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "HR/HR-02.html",
+      "sha256": "86486dd1fa09f1507246f65495639afa7aad4f67f1f5fdc5fde1f1036ca56569",
+      "bytes": 60010,
+      "http_status": 200,
+      "final_url": "https://mup.gov.hr/print.aspx?id=169019&url=print",
+      "content_type": "text/html; charset=utf-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:13+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "86486dd1fa09f1507246f65495639afa7aad4f67f1f5fdc5fde1f1036ca56569",
+        "bytes": 60010,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Ministarstvo unutarnjih poslova Republike Hrvatske - Statistika"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SE-01",
+      "title": "Migrationsverket. Общий раздел статистики",
+      "source_url": "https://www.migrationsverket.se/Om-Migrationsverket/Statistik.html",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:13+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SE/SE-01.html",
+      "sha256": "e04f81baf76e8320df3bd1ac97ef42c9dccefbee23c532260a248c52890b14e1",
+      "bytes": 161900,
+      "http_status": 200,
+      "final_url": "https://www.migrationsverket.se/Om-Migrationsverket/Statistik.html",
+      "content_type": "text/html;charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:13+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "e04f81baf76e8320df3bd1ac97ef42c9dccefbee23c532260a248c52890b14e1",
+        "bytes": 161900,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Migrationsverkets statistik – Migrationsverket Migrationsverket - Logotyp för dator Migrationsverket - Logotyp för mobil Migrationsverket - Mobile Logo Footer Migrationsverket - Desktop Logo Footer"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SE-02",
+      "title": "Migrationsverket. Раздел открытых данных",
+      "source_url": "https://www.migrationsverket.se/om-migrationsverket/statistik/oppna-data.html",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:14+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SE/SE-02.html",
+      "sha256": "908f35b39adfc0802ac86fc136e926f824e851ec44e20cc2b1ab88ba2bf2b9d8",
+      "bytes": 181068,
+      "http_status": 200,
+      "final_url": "https://www.migrationsverket.se/om-migrationsverket/statistik/oppna-data.html",
+      "content_type": "text/html;charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:14+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "908f35b39adfc0802ac86fc136e926f824e851ec44e20cc2b1ab88ba2bf2b9d8",
+        "bytes": 181068,
+        "format": "html",
+        "validation": "HTML parsed and title checked",
+        "page_title": "Öppna data – Migrationsverket Migrationsverket - Logotyp för dator Migrationsverket - Logotyp för mobil Migrationsverket - Mobile Logo Footer Migrationsverket - Desktop Logo Footer"
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "snapshot_kind": "html_page_only",
+      "analysis_status": "catalog_only",
+      "analysis_coverage_type": "no_statistics",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "SE-03",
+      "title": "Migrationsverket. Ежегодный отчёт за 2025 год PDF",
+      "source_url": "https://www.migrationsverket.se/download/18.f09188f19bb7cf3a2ad60/1771595185205/arsredovisning_2025.pdf",
+      "status": "downloaded",
+      "retrieved_at": "2026-10-27T08:20:15+00:00",
+      "attempts": 1,
+      "error": "",
+      "local_path": "SE/SE-03.pdf",
+      "sha256": "8446e1957b32c6b884b91cfd1d9cc22040a32d0929ad7fbea2a8fef32f537239",
+      "bytes": 4910853,
+      "http_status": 200,
+      "final_url": "https://www.migrationsverket.se/download/18.f09188f19bb7cf3a2ad60/1771595185205/arsredovisning_2025.pdf",
+      "content_type": "application/pdf",
+      "format": "pdf",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:15+00:00",
+          "status": "downloaded",
+          "http_status": 200,
+          "error": ""
+        }
+      ],
+      "technical_validation": {
+        "sha256": "8446e1957b32c6b884b91cfd1d9cc22040a32d0929ad7fbea2a8fef32f537239",
+        "bytes": 4910853,
+        "format": "pdf",
+        "validation": "PDF signature, EOF and pypdf page tree",
+        "page_count": 149
+      },
+      "technical_validation_at": "2026-10-27T10:12:27+00:00",
+      "data_validation_status": "not_extracted",
+      "analysis_status": "context_only",
+      "analysis_coverage_type": "all_nationalities",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    },
+    {
+      "source_id": "LI-01",
+      "title": "Миграционное ведомство Лихтенштейна. Визовые вопросы и представляющие государства",
+      "source_url": "https://www.llv.li/en/national-administration/migration-and-passport-office/visa",
+      "status": "http_error",
+      "retrieved_at": "2026-10-27T08:20:15+00:00",
+      "attempts": 1,
+      "error": "HTTP 403",
+      "local_path": "_responses/LI-01.html",
+      "sha256": "e0490a1f1268e38881064dd234f9a2400079ef008a88a2b68e43f2d1537aeecb",
+      "bytes": 5637,
+      "http_status": 403,
+      "final_url": "https://www.llv.li/en/national-administration/migration-and-passport-office/visa",
+      "content_type": "text/html; charset=UTF-8",
+      "format": "html",
+      "history": [
+        {
+          "retrieved_at": "2026-10-27T08:20:15+00:00",
+          "status": "http_error",
+          "http_status": 403,
+          "error": "HTTP 403"
+        }
+      ],
+      "analysis_status": "unavailable_http_error",
+      "analysis_coverage_type": "not_verified",
+      "analysis_verified_at": "2026-10-27T11:19:11+00:00",
+      "analysis_extracted_observations": 0,
+      "analysis_audit_csv": "data/processed/eu/all_sources_audit.csv",
+      "analysis_report": "docs/research/eu_sources_audit_2009_2025.md"
+    }
+  ],
+  "updated_at": "2026-10-27T11:26:01+00:00",
+  "source_document_sha256": "e64d937ff9a392373f0f120fd4fc5409259543087b0eead8488307cea88036f1",
+  "linked_download_manifests": [
+    "eu_archive_manifest.json",
+    "es_exports_manifest.json",
+    "manual_sources_manifest.json",
+    "additional_sources_manifest.json"
+  ],
+  "integrity_verified_at": "2026-10-27T10:12:27+00:00"
+}
