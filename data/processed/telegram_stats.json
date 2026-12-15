@@ -66,6 +66,123 @@
       "2026-07": 3
     }
   },
+  "france_visa_chat": {
+    "messages": 179561,
+    "authors": 3631,
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-15",
+    "replies_share": 0.723,
+    "forwards": 177,
+    "text_len_median": 49,
+    "text_len_p90": 165,
+    "threads": 53515,
+    "threads_with_replies": 27749,
+    "thread_size_p90": 7,
+    "thread_size_max": 129,
+    "segments": 71638,
+    "segments_multi_message": 34489,
+    "segment_size_p99": 15,
+    "segment_size_max": 68,
+    "case_candidates": 1071,
+    "case_candidates_share": 0.006,
+    "case_candidates_by_rule": {
+      "heuristic": 333,
+      "hashtag": 738
+    },
+    "pii_removed": {
+      "username": 2272,
+      "email": 207,
+      "phone": 65,
+      "passport": 206,
+      "birth_date": 1
+    },
+    "messages_by_month": {
+      "2026-01": 13245,
+      "2026-02": 14729,
+      "2026-03": 16011,
+      "2026-04": 16144,
+      "2026-05": 18657,
+      "2026-06": 15700,
+      "2026-07": 15772,
+      "2026-08": 16185,
+      "2026-09": 16211,
+      "2026-10": 19159,
+      "2026-11": 11229,
+      "2026-12": 6519
+    },
+    "case_candidates_by_month": {
+      "2026-01": 34,
+      "2026-02": 66,
+      "2026-03": 70,
+      "2026-04": 85,
+      "2026-05": 82,
+      "2026-06": 141,
+      "2026-07": 121,
+      "2026-08": 132,
+      "2026-09": 111,
+      "2026-10": 134,
+      "2026-11": 64,
+      "2026-12": 31
+    }
+  },
+  "italy_travelask_chat": {
+    "messages": 176628,
+    "authors": 7884,
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-15",
+    "replies_share": 0.722,
+    "forwards": 269,
+    "text_len_median": 61.0,
+    "text_len_p90": 202,
+    "threads": 52483,
+    "threads_with_replies": 28658,
+    "thread_size_p90": 7,
+    "thread_size_max": 163,
+    "segments": 92012,
+    "segments_multi_message": 33808,
+    "segment_size_p99": 10,
+    "segment_size_max": 123,
+    "case_candidates": 3027,
+    "case_candidates_share": 0.0171,
+    "case_candidates_by_rule": {
+      "hashtag": 2048,
+      "heuristic": 979
+    },
+    "pii_removed": {
+      "username": 5680,
+      "email": 232,
+      "phone": 64,
+      "passport": 175
+    },
+    "messages_by_month": {
+      "2026-01": 15472,
+      "2026-02": 15471,
+      "2026-03": 14934,
+      "2026-04": 15755,
+      "2026-05": 17312,
+      "2026-06": 20148,
+      "2026-07": 24327,
+      "2026-08": 19663,
+      "2026-09": 10178,
+      "2026-10": 10434,
+      "2026-11": 8203,
+      "2026-12": 4731
+    },
+    "case_candidates_by_month": {
+      "2026-01": 227,
+      "2026-02": 355,
+      "2026-03": 251,
+      "2026-04": 290,
+      "2026-05": 241,
+      "2026-06": 313,
+      "2026-07": 405,
+      "2026-08": 388,
+      "2026-09": 262,
+      "2026-10": 160,
+      "2026-11": 102,
+      "2026-12": 33
+    }
+  },
   "shengen_chat": {
     "messages": 78273,
     "authors": 5012,
