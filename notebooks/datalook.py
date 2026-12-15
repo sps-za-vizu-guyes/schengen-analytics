@@ -310,6 +310,89 @@ def report_items(texts: pd.Series) -> pd.DataFrame:
     return items.reindex(columns=list(REPORT_ITEMS.values())).fillna("")
 
 
+# Отчёты в чатах Telegram. В чате одной страны отчёт помечают тегом #статистика, в общем чате
+# пишут по шаблону «страна подачи / дата подачи / дата вклейки». Номеров пунктов, как на форуме, нет.
+CHAT_COUNTRY = {"spain_visa_chat": "ES", "france_visa_chat": "FR", "italy_travelask_chat": "IT"}
+_CHAT_REPORT = r"#[сc]тат|страна подачи|дата подачи|город подачи|дата вклейки"
+_SUBMITTED = r"пода[чвлёе]"
+# Визу вклеили, пришло СМС о готовности или паспорт забрали: между этими событиями обычно один-три дня.
+_READY = r"вкле|получ|готов|курьер|доставк|забра|выда[лч]|смс|sms|статус"
+_SUBMIT_PLACE = _SUBMITTED + r"|город|\bвц\b|визов|вмс|vms|альмавив|almaviva|bls|vfs|капаго|capago"
+_DATE = re.compile(r"(?<!\d)(\d{1,2})[./](\d{1,2})(?:[./](\d{2,4}))?(?!\d)")
+
+
+def _date_by_word(text: str, words: str, posted: pd.Timestamp) -> pd.Timestamp:
+    """Дата из первой строки, где есть одно из слов: та, что стоит после слова, иначе первая в строке.
+
+    Год в отчётах обычно не пишут. Тогда берётся год сообщения, а если дата выходит позже
+    сообщения, то предыдущий год: так читается январский отчёт о подаче «03.12».
+    """
+    for line in text.lower().split("\n"):
+        word = re.search(words, line)
+        found = word and (_DATE.search(line, word.start()) or _DATE.search(line))
+        if not found:
+            continue
+        day, month, year = int(found.group(1)), int(found.group(2)), found.group(3)
+        full_year = posted.year if year is None else int(year) + (2000 if len(year) == 2 else 0)
+        try:
+            value = pd.Timestamp(year=full_year, month=month, day=day)
+        except ValueError:
+            continue
+        if year is None and value > posted + pd.Timedelta(days=3):
+            value -= pd.DateOffset(years=1)
+        return value
+    return pd.NaT
+
+
+def _report_country(text: str, chat: str) -> str | None:
+    """Страна подачи: названная в пункте «страна подачи», иначе тег страны, иначе страна чата."""
+    lowered = text.lower()
+    named = re.search(r"страна подачи\W*([а-яё]+)", lowered)
+    tagged = []
+    for code, (_, pattern) in COUNTRIES.items():
+        if named and re.search(pattern, named.group(1)):
+            return code
+        if re.search(rf"#(?:{pattern})", lowered):
+            tagged.append(code)
+    return tagged[0] if len(tagged) == 1 else CHAT_COUNTRY.get(chat)
+
+
+def _submit_city(text: str) -> str | None:
+    """Город из первой строки, где сказано о подаче или назван визовый центр."""
+    for line in text.lower().split("\n"):
+        if re.search(_SUBMIT_PLACE, line):
+            for city, pattern in CITIES.items():
+                if re.search(pattern, line):
+                    return city
+    return None
+
+
+def parse_chat_reports(messages: pd.DataFrame) -> pd.DataFrame:
+    """Отчёты о подаче из чатов Telegram: грубый разбор правилами, как parse_reports для форума.
+
+    Отчёт — сообщение с тегом #статистика или пунктом шаблона («дата подачи», «дата вклейки»),
+    где есть слово про подачу, слово про готовность и хотя бы две даты.
+    submit и ready — даты рядом с этими словами, days — календарные дни между ними.
+    Срок вне 1–200 дней считается ошибкой разбора: в days тогда пусто.
+    Возвращает строки исходной таблицы с добавленными country, city, submit, ready, days.
+    """
+    text = messages.text
+    is_report = (
+        text.str.contains(_CHAT_REPORT, case=False)
+        & text.str.contains(_SUBMITTED, case=False)
+        & text.str.contains(_READY, case=False)
+        & (text.str.count(_DATE.pattern) >= 2)
+    )
+    reports = messages[is_report].copy()
+    reports["country"] = [_report_country(body, chat) for body, chat in zip(reports.text, reports.chat)]
+    reports["city"] = reports.text.map(_submit_city)
+    for column, words in (("submit", _SUBMITTED), ("ready", _READY)):
+        reports[column] = pd.to_datetime([_date_by_word(body, words, posted) for body, posted in zip(reports.text, reports.date)])
+    days = (reports.ready - reports.submit).dt.days
+    reports["days"] = days.where(days.between(1, 200))
+    return reports
+
+
 def load_ec() -> pd.DataFrame:
     """Статистика Еврокомиссии по консульствам в России: строка на страну и год, визы категории C.
 
