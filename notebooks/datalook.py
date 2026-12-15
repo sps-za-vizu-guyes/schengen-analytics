@@ -1,7 +1,7 @@
 """Загрузка, разметка и чтение всех данных проекта для ноутбуков data_overview.ipynb и workbook.ipynb.
 
-Источники лежат вне git: общая база сообщений в data/interim/messages.sqlite,
-данные из веток команды (официальная статистика, слоты, требования консульств) в data/interim/team/.
+Общая база сообщений лежит вне git, в data/interim/messages.sqlite.
+Официальная статистика, слоты и требования консульств берутся из репозитория, из data/processed/.
 """
 
 from __future__ import annotations
@@ -18,11 +18,10 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / "data/interim/messages.sqlite"
 FORUM_STATS = ROOT / "data/processed/forum_stats.json"
-TEAM = ROOT / "data/interim/team"
-EC_STATS = TEAM / "eustat/data/processed/eu/comprehensive/comprehensive_country_statistics.csv"
-EC_OBSERVATIONS = TEAM / "eustat/data/processed/eu/comprehensive/comprehensive_observations.csv"
-SLOTS = TEAM / "slots/data/processed/slots"
-KB_MANIFEST = TEAM / "kb/data/processed/kb/manifest.json"
+EC_STATS = ROOT / "data/processed/eu/comprehensive/comprehensive_country_statistics.csv"
+EC_OBSERVATIONS = ROOT / "data/processed/eu/comprehensive/comprehensive_observations.csv"
+SLOTS = ROOT / "data/processed/slots"
+KB_MANIFEST = ROOT / "data/processed/kb/manifest.json"
 
 # Страны Шенгена: код -> (название, как страну называют в тексте).
 COUNTRIES = {
@@ -360,4 +359,4 @@ def kb_text(doc_id: str) -> str:
     """Текст последней версии документа из базы требований."""
     documents = json.loads(KB_MANIFEST.read_text(encoding="utf-8"))["documents"]
     document = next(document for document in documents if document["doc_id"] == doc_id)
-    return (TEAM / "kb" / document["versions"][-1]["text_path"]).read_text(encoding="utf-8")
+    return (ROOT / document["versions"][-1]["text_path"]).read_text(encoding="utf-8")
