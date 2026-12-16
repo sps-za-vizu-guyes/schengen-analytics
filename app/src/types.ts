@@ -25,5 +25,4 @@ export interface Example {
   /** Короткая подпись кнопки над полем ввода */
   label: string;
   question: string;
-  answer: Answer;
 }

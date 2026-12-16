@@ -12,7 +12,7 @@ import {Text} from '@astryxdesign/core/Text';
 import {VStack} from '@astryxdesign/core/VStack';
 import {AnswerView} from './AnswerView';
 import {ask} from './api';
-import {EXAMPLES} from './mocks';
+import {EXAMPLES} from './examples';
 import type {Answer} from './types';
 
 interface Exchange {

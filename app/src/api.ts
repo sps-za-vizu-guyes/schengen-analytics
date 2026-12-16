@@ -1,10 +1,19 @@
-import {EXAMPLES, UNKNOWN_QUESTION} from './mocks';
 import type {Answer} from './types';
 
-const MOCK_DELAY_MS = 600;
+const FAILED: Answer = {
+  text: 'Не получилось получить ответ. Попробуйте ещё раз через минуту.',
+};
 
-/** Единственное место, где интерфейс обращается за ответом. Бэкенд подключается здесь. */
+/** Единственное место, где интерфейс обращается за ответом. */
 export async function ask(question: string): Promise<Answer> {
-  await new Promise(resolve => setTimeout(resolve, MOCK_DELAY_MS));
-  return EXAMPLES.find(example => example.question === question)?.answer ?? UNKNOWN_QUESTION;
+  try {
+    const response = await fetch('/api/ask', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({question}),
+    });
+    return response.ok ? await response.json() : FAILED;
+  } catch {
+    return FAILED;
+  }
 }

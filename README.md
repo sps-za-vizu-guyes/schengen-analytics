@@ -99,7 +99,7 @@ python -m etl.telegram.run
 Тесты всего репозитория. На GitHub они запускаются при каждом push в `main` и в каждом PR (`.github/workflows/tests.yml`):
 
 ```bash
-pip install pytest -r kb/requirements.txt -r eval/requirements.txt -r etl/extract/requirements.txt -r etl/eu/requirements.txt -r etl/forum/requirements.txt
+pip install pytest -r kb/requirements.txt -r eval/requirements.txt -r etl/extract/requirements.txt -r api/requirements.txt -r etl/eu/requirements.txt -r etl/forum/requirements.txt
 python -m pytest tests
 ```
 
@@ -136,9 +136,26 @@ python -m pytest tests
 
 Остальные компоненты: _TODO_
 
-### Прототип интерфейса
+### Извлечение отчётов
 
-Чат первого сценария («Сколько займёт виза») на React и TypeScript, компоненты — [Astryx](https://github.com/meta/astryx). Бэкенда пока нет: чат отвечает на шесть готовых вопросов, ответы лежат в `app/src/mocks.ts`. Нужен Node.js 22.13 или новее.
+Модель читает похожие на отчёт сообщения чатов и выписывает даты, код проверяет их и складывает в таблицу `cases` той же базы. Нужны база сообщений ([docs/data.md](docs/data.md)) и ключ `LLM_API_KEY` в `.env`.
+
+```bash
+pip install -r etl/extract/requirements.txt
+python -m etl.extract.run --days 60  # прервался — запустите ещё раз, продолжит с того же места
+```
+
+### Чат «Сколько займёт виза»
+
+Сервер на FastAPI (`api/`): модель достаёт из вопроса страну, город и дату поездки, код считает срок по таблице `cases` и подставляет его в готовую фразу. Нужны заполненная таблица `cases` и `LLM_API_KEY`.
+
+```bash
+pip install -r api/requirements.txt
+python -m api.terms            # посмотреть все сроки без сервера
+uvicorn api.main:app --reload  # http://127.0.0.1:8000
+```
+
+Интерфейс (`app/`) на React и TypeScript, компоненты — [Astryx](https://github.com/meta/astryx). Нужен Node.js 22.13 или новее. Сервер запускается рядом, в другом окне терминала.
 
 ```bash
 cd app
@@ -147,7 +164,7 @@ npm run dev    # http://localhost:5173
 npm run build  # проверка типов и сборка в app/dist/
 ```
 
-Бэкенд подключается в `app/src/api.ts`, форма ответа описана в `app/src/types.ts`.
+Форма ответа описана в `app/src/types.ts` и `api/answer.py`, менять их нужно вместе.
 
 ## Использование
 

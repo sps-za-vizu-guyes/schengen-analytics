@@ -25,6 +25,7 @@ jobs:
           -r kb/requirements.txt
           -r eval/requirements.txt
           -r etl/extract/requirements.txt
+          -r api/requirements.txt
           -r etl/eu/requirements.txt
           -r etl/forum/requirements.txt
       - name: Тесты

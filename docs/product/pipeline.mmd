@@ -1,0 +1,53 @@
+flowchart TB
+  subgraph before["1. Заранее, до прихода пользователя"]
+    direction TB
+    chats["Выгрузки чатов Telegram"] --> clean["Вырезаем телефоны и почту,<br/>автора заменяем на код"]
+    clean --> messages[("messages.sqlite<br/>711 тыс. сообщений")]
+    messages --> filter["Правило отбирает<br/>похожие на отчёт"]
+    filter --> llm["Модель с промптом v5:<br/>отчёт ли это, подача,<br/>события, город, цитаты"]
+    llm --> check["Код проверяет цитаты,<br/>ставит год, сверяет город,<br/>выбирает дату готовности"]
+    check --> cases[("Таблица cases:<br/>страна, город, подача,<br/>готовность, номер сообщения")]
+    cases --> term["Считаем медиану срока<br/>за 60 дней"]
+    sites["Сайты консульств"] --> kb[("103 документа<br/>с требованиями")]
+    slots["Каналы со слотами"] --> slotdb[("Наблюдения<br/>за слотами")]
+  end
+
+  subgraph quality["2. Проверка качества, в ответы не попадает"]
+    direction TB
+    r1["Разметка r1:<br/>300 строк, отчёт или нет"]
+    tune["Разметка дат:<br/>51 строка для настройки"] --> score["Сравнили версии промпта,<br/>выбрали v5"]
+    score --> final["50 закрытых строк:<br/>итоговая цифра для защиты"]
+  end
+
+  subgraph online["3. Пришёл пользователь"]
+    direction TB
+    user(["Пользователь"]) --> page["Страница:<br/>сроки по странам"]
+    user --> question["Вопрос в чате:<br/>«Сколько ждать Италию в Москве?»"]
+    question --> understand["Модель понимает вопрос:<br/>страна и город"]
+    understand --> tools["Код достаёт срок<br/>и отчёты"]
+    tools --> answer["Код подставляет числа<br/>в готовую фразу"]
+    answer --> result(["Срок, число отчётов,<br/>примеры, дата данных"])
+  end
+
+  r1 -. "проверили" .-> filter
+  score -. "промпт v5" .-> llm
+  term ~~~ user
+  kb ~~~ user
+  term ==> page
+  term ==> tools
+  cases ==> tools
+  kb -. "позже" .-> tools
+  slotdb -. "позже" .-> tools
+
+  classDef ready fill:#d5f0dc,stroke:#2e8b57,color:#12351f
+  classDef partial fill:#fdeebf,stroke:#b8860b,color:#3d2e00
+  classDef todo fill:#f9d9d6,stroke:#c0392b,color:#4a1510,stroke-dasharray:5 4
+  classDef person fill:#dce8f7,stroke:#3b6ea5,color:#14283f
+
+  class chats,clean,messages,filter,sites,kb,slots,slotdb,r1,tune,score,llm,check,cases,term,question,tools,answer,result ready
+  class understand partial
+  class final,page todo
+  class user person
+  style before fill:#f6f7f8,stroke:#9aa5ad,color:#222
+  style quality fill:#f6f7f8,stroke:#9aa5ad,color:#222
+  style online fill:#f6f7f8,stroke:#9aa5ad,color:#222

@@ -1,0 +1,52 @@
+"""Сервер чата: один адрес, который принимает вопрос и отдаёт готовый ответ.
+
+Запуск из корня репозитория: uvicorn api.main:app --reload
+"""
+
+import logging
+import sqlite3
+from datetime import date
+
+import openai
+from fastapi import Depends, FastAPI, HTTPException
+from openai import OpenAI
+from pydantic import BaseModel, Field, ValidationError
+
+from api import terms
+from api.answer import Answer, make_answer
+from api.question import parse_question
+from etl import llm
+from etl.extract.run import DB
+
+log = logging.getLogger("uvicorn.error")
+app = FastAPI(title="Сколько займёт виза")
+
+
+class Request(BaseModel):
+    question: str = Field(min_length=1, max_length=500)
+
+
+def get_client() -> OpenAI:
+    # В чате человек ждёт, поэтому не пять минут, как при прогоне, а полминуты.
+    return llm.get_client().with_options(timeout=30)
+
+
+def get_reports() -> list[dict]:
+    """Читаем базу на каждый вопрос: после нового прогона сроки обновятся без перезапуска."""
+    conn = sqlite3.connect(f"file:{DB}?mode=ro", uri=True)
+    try:
+        return terms.load_reports(conn)
+    finally:
+        conn.close()
+
+
+@app.post("/api/ask", response_model_exclude_none=True)
+def ask(request: Request, client: OpenAI = Depends(get_client), reports: list[dict] = Depends(get_reports)) -> Answer:
+    try:
+        question = parse_question(client, request.question)
+    except (openai.OpenAIError, ValidationError) as e:
+        log.error("Вопрос не разобран: %s", type(e).__name__)
+        raise HTTPException(503, "Модель не ответила") from e
+
+    log.info("Вопрос разобран: %s", question)
+    return make_answer(question, reports, date.today())
