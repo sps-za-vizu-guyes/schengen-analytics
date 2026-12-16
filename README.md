@@ -96,7 +96,12 @@ python -m etl.telegram.run
 
 Схема таблицы `messages` и индексы лежат в `data/schemas/`. Таблица общая для всех источников, поле `source` различает телеграм и форум.
 
-Тесты (весь репозиторий; базе требований из следующего раздела нужны `beautifulsoup4` и `pypdf`): `uv run --no-project --with pytest --with-requirements kb/requirements.txt python -m pytest tests`.
+Тесты всего репозитория. На GitHub они запускаются при каждом push в `main` и в каждом PR (`.github/workflows/tests.yml`):
+
+```bash
+pip install pytest -r kb/requirements.txt -r eval/requirements.txt -r etl/extract/requirements.txt -r etl/eu/requirements.txt -r etl/forum/requirements.txt
+python -m pytest tests
+```
 
 ### База требований консульств
 
