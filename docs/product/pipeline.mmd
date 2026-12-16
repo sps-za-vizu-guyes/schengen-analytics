@@ -1,53 +1,69 @@
+%%{init: {"flowchart": {"wrappingWidth": 420}}}%%
+%% Кто что делает от сообщения в чате до ответа. Цвет показывает исполнителя: человек, LLM или код.
 flowchart TB
-  subgraph before["1. Заранее, до прихода пользователя"]
-    direction TB
-    chats["Выгрузки чатов Telegram"] --> clean["Вырезаем телефоны и почту,<br/>автора заменяем на код"]
-    clean --> messages[("messages.sqlite<br/>711 тыс. сообщений")]
-    messages --> filter["Правило отбирает<br/>похожие на отчёт"]
-    filter --> llm["Модель с промптом v5:<br/>отчёт ли это, подача,<br/>события, город, цитаты"]
-    llm --> check["Код проверяет цитаты,<br/>ставит год, сверяет город,<br/>выбирает дату готовности"]
-    check --> cases[("Таблица cases:<br/>страна, город, подача,<br/>готовность, номер сообщения")]
-    cases --> term["Считаем медиану срока<br/>за 60 дней"]
-    sites["Сайты консульств"] --> kb[("103 документа<br/>с требованиями")]
-    slots["Каналы со слотами"] --> slotdb[("Наблюдения<br/>за слотами")]
+  subgraph legend["Кто делает шаг"]
+    direction LR
+    l1["Человек"] ~~~ l2["LLM"] ~~~ l3["Код"] ~~~ l4[("Данные")] ~~~ l5["Ещё не сделано"]
   end
 
-  subgraph quality["2. Проверка качества, в ответы не попадает"]
+  subgraph prep["1. Заранее: сообщения превращаем в таблицу отчётов"]
     direction TB
-    r1["Разметка r1:<br/>300 строк, отчёт или нет"]
-    tune["Разметка дат:<br/>51 строка для настройки"] --> score["Сравнили версии промпта,<br/>выбрали v5"]
-    score --> final["50 закрытых строк:<br/>итоговая цифра для защиты"]
+    authors["Люди в чатах пишут,<br/>когда подали и когда готово"] --> export["Разработчик вручную выгружает чаты<br/>и запускает обработку"]
+    export --> clean["Убирает телефоны, почту, паспорта,<br/>автора заменяет шифром"]
+    clean --> messages[("База сообщений:<br/>711 тыс.")]
+    messages --> filter["Отбирает похожие на отчёт:<br/>3 чата, 60 дней, 432 сообщения"]
+    filter --> extract["Читает сообщение, один вызов на каждое:<br/>отчёт ли это, даты, события, город, цитаты"]
+    extract --> check["Ищет цитату в сообщении, ставит год,<br/>сверяет город, выбирает дату готовности"]
+    check --> cases[("Таблица cases: 351 отчёт,<br/>у 282 обе даты")]
   end
 
-  subgraph online["3. Пришёл пользователь"]
+  subgraph online["2. Путь пользователя: один вызов LLM на вопрос"]
     direction TB
-    user(["Пользователь"]) --> page["Страница:<br/>сроки по странам"]
-    user --> question["Вопрос в чате:<br/>«Сколько ждать Италию в Москве?»"]
-    question --> understand["Модель понимает вопрос:<br/>страна и город"]
-    understand --> tools["Код достаёт срок<br/>и отчёты"]
-    tools --> answer["Код подставляет числа<br/>в готовую фразу"]
-    answer --> result(["Срок, число отчётов,<br/>примеры, дата данных"])
+    user["Пользователь пишет вопрос:<br/>«Еду в Италию 10 марта, подаюсь в Казани»"] --> parse["Достаёт из вопроса четыре поля:<br/>тему, страну, город, дату поездки"]
+    parse --> enough{"Можем<br/>ответить?"}
+    enough -- "да" --> term["Берёт отчёты нужной группы городов<br/>и считает медиану за 60 дней"]
+    enough -- "нет" --> honest["Просит уточнить город<br/>или говорит, что данных нет"]
+    term --> phrase["Отсчитывает день подачи от поездки,<br/>подставляет числа в готовую фразу"]
+    phrase --> result["Пользователь видит срок или крайний день подачи,<br/>число отчётов, примеры и дату данных"]
+    honest --> result
   end
 
-  r1 -. "проверили" .-> filter
-  score -. "промпт v5" .-> llm
-  term ~~~ user
-  kb ~~~ user
-  term ==> page
-  term ==> tools
-  cases ==> tools
-  kb -. "позже" .-> tools
-  slotdb -. "позже" .-> tools
+  subgraph quality["3. Проверка качества: в ответы не попадает"]
+    direction TB
+    r1["Разметили 300 сообщений:<br/>отчёт или нет"]
+    tune["Разметил даты<br/>в 51 сообщении"] --> compare["Сравнивает ответы LLM<br/>с разметкой"]
+    compare --> choose["Выбрал промпт v5"]
+    draft["Другая LLM сделала черновик<br/>для 50 закрытых строк"] --> closed["Проверил каждую строку,<br/>исправил 8"]
+    closed --> final["Итоговый замер: обе даты<br/>верны в 31 из 40"]
+  end
 
-  classDef ready fill:#d5f0dc,stroke:#2e8b57,color:#12351f
-  classDef partial fill:#fdeebf,stroke:#b8860b,color:#3d2e00
-  classDef todo fill:#f9d9d6,stroke:#c0392b,color:#4a1510,stroke-dasharray:5 4
-  classDef person fill:#dce8f7,stroke:#3b6ea5,color:#14283f
+  subgraph later["4. Ещё не сделано"]
+    direction TB
+    second["Второй разметчик дат"] ~~~ questions["Набор вопросов: верно ли<br/>LLM понимает их в чате"]
+    questions ~~~ writer["Пишет текст ответа,<br/>код сверяет числа"]
+    writer ~~~ kb[("Собраны, но не подключены:<br/>документы консульств и слоты")]
+  end
 
-  class chats,clean,messages,filter,sites,kb,slots,slotdb,r1,tune,score,llm,check,cases,term,question,tools,answer,result ready
-  class understand partial
-  class final,page todo
-  class user person
-  style before fill:#f6f7f8,stroke:#9aa5ad,color:#222
-  style quality fill:#f6f7f8,stroke:#9aa5ad,color:#222
-  style online fill:#f6f7f8,stroke:#9aa5ad,color:#222
+  cases ==> term
+  r1 -. "проверили правило" .-> filter
+  choose -. "промпт v5" .-> extract
+  legend ~~~ prep
+  legend ~~~ quality
+  result ~~~ second
+
+  classDef human fill:#dce8f7,stroke:#3b6ea5,color:#14283f
+  classDef llm fill:#f6d9ec,stroke:#a8397e,color:#43102f,stroke-width:3px
+  classDef code fill:#e3efe0,stroke:#4d8a45,color:#17330f
+  classDef data fill:#f1f1ee,stroke:#85857c,color:#2b2b27
+  classDef todo stroke-dasharray:6 4
+
+  class l1,authors,export,user,result,r1,tune,choose,closed,second,questions human
+  class l2,extract,parse,draft,writer llm
+  class l3,clean,filter,check,enough,honest,term,phrase,compare,final code
+  class l4,messages,cases,kb data
+  class l5,second,questions,writer,kb todo
+  style legend fill:none,stroke:#b5b5ad,color:#222
+  style prep fill:#fafaf8,stroke:#b5b5ad,color:#222
+  style online fill:#fafaf8,stroke:#55554f,color:#222,stroke-width:2px
+  style quality fill:#fafaf8,stroke:#b5b5ad,color:#222
+  style later fill:#fafaf8,stroke:#b5b5ad,color:#222,stroke-dasharray:6 4
