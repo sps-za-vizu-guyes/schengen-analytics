@@ -2,7 +2,6 @@ import json
 import sqlite3
 from types import SimpleNamespace
 
-import httpx
 import openai
 import pytest
 
@@ -89,7 +88,8 @@ def test_saves_report_and_not_report(conn, log):
 def test_continues_after_rate_limit(conn, capsys):
     fill(conn, message(1), message(2, TEXT + "!"))
     messages = run.load_messages(conn, 60)
-    limit = openai.RateLimitError("лимит", response=httpx.Response(429, request=httpx.Request("POST", "http://x")), body=None)
+    response = SimpleNamespace(status_code=429, headers={}, request=None)
+    limit = openai.RateLimitError("лимит", response=response, body=None)
 
     run.run(conn, client(REPORT, limit), "m", messages)
 
