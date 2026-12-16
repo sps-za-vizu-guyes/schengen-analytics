@@ -22,9 +22,17 @@ header { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; mar
 header .count { font-weight: 600; font-variant-numeric: tabular-nums; }
 header .actions { margin-left: auto; display: flex; gap: 8px; }
 .notice { background: var(--warn-bg); border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
-details { margin-bottom: 12px; }
-summary { color: var(--accent); cursor: pointer; font-weight: 500; }
-details li { margin: 6px 0; }
+h1 { font-size: 24px; margin: 0; }
+h2 { font-size: 17px; margin: 0; }
+#intro { display: grid; gap: 22px; max-width: 760px; margin: 16px auto 40px; }
+#intro section { display: grid; gap: 8px; }
+#intro p, #intro ul, #intro ol { margin: 0; }
+#intro ul, #intro ol { padding-left: 22px; display: grid; gap: 6px; }
+#intro .main { justify-self: start; min-height: 48px; padding: 0 22px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th { text-align: left; font-weight: 500; color: var(--muted); }
+th, td { padding: 7px 14px 7px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.finish { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; border: 1px solid var(--yes); border-radius: 8px; padding: 10px 14px; margin-bottom: 12px; }
 .work { display: grid; gap: 16px; }
 @media (min-width: 860px) { .work { grid-template-columns: minmax(0, 1fr) 420px; align-items: start; } }
 .meta { color: var(--muted); font-size: 14px; margin-bottom: 6px; }
@@ -49,31 +57,88 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
 .nav button { padding: 0 10px; }
 </style>
 
+<main id="intro" hidden>
+  <h1>Разметка отчётов о визах</h1>
+  <p>Здесь <span id="total"></span> сообщений из чатов о шенгенских визах. Для каждого нужно отметить, рассказывает ли человек о своей подаче, и выписать даты. По этим ответам мы проверим, насколько хорошо даты находит модель.</p>
+  <section>
+    <h2>Отчёт или нет</h2>
+    <ul>
+      <li><b>Отчёт</b> — человек рассказывает о своей подаче на шенген или о подаче семьи, с которой подавался, и документы уже сданы. «Подался, ещё жду» — тоже отчёт.</li>
+      <li><b>Нет</b> — вопрос, совет, план, чужая история, национальная виза.</li>
+      <li><b>Не уверен</b> — по тексту не понять.</li>
+      <li>Подач несколько — берите последнюю, по которой есть результат.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Даты</h2>
+    <ul>
+      <li><b>Подача</b> — день, когда документы сдали в визовый центр. День передачи в консульство не подходит.</li>
+      <li><b>Готовность</b> — день, когда паспорт готов и его можно забрать. Берите первое, что есть в тексте:
+        <ol>
+          <li>СМС, «готов к выдаче», отправили курьером, сменился статус на сайте визового центра — самый ранний день;</li>
+          <li>забрал сам;</li>
+          <li>день визы: вклейка, «решение от», ОК на EES, «корзинка» — самый поздний из них.</li>
+        </ol>
+      </li>
+      <li><b>Доставлен домой</b> — день, когда паспорт привёз курьер. Названа только доставка — готовность пустая.</li>
+      <li><b>Отказ</b> — поставьте отметку. Назван день отказа — это готовность, событие «другое».</li>
+    </ul>
+    <table>
+      <thead><tr><th>В сообщении</th><th>Готовность</th><th>Событие</th></tr></thead>
+      <tbody>
+        <tr><td>решение 12.05, доставлен 15.05</td><td>12.05</td><td>вклеена</td></tr>
+        <tr><td>решение 12.05, СМС 14.05</td><td>14.05</td><td>СМС, готов к выдаче</td></tr>
+        <tr><td>корзинка 12.05, самовывоз 13.05</td><td>13.05</td><td>забрал сам</td></tr>
+        <tr><td>привезли 15.05</td><td>пусто</td><td>—</td></tr>
+        <tr><td>статус уже ready, день не назван</td><td>пусто</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Чего нет в тексте, то оставляем пустым</h2>
+    <ul>
+      <li>«Сегодня», «вчера», «в пятницу», «3 дня назад» — посчитайте день от даты сообщения и отметьте «восстановлена по словам».</li>
+      <li>«На днях», «неделю назад», «в начале мая» — не дата, поле пустое.</li>
+      <li>Даты поездки и коридор не пишем: «20/30», «виза с 05.10».</li>
+      <li><b>Город</b> — где подавали, а не где живут или забирали паспорт.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Слова из чатов</h2>
+    <table>
+      <thead><tr><th>Пишут</th><th>Что это</th><th>Событие</th></tr></thead>
+      <tbody>
+        <tr><td>«ОК на ees», «еес»</td><td>европейский сайт показывает, что виза есть</td><td>статус</td></tr>
+        <tr><td>«корзинка»</td><td>значок на французском сайте: заявление рассмотрено</td><td>статус</td></tr>
+        <tr><td>«проставили», «решение от»</td><td>консульство выдало визу</td><td>вклеена</td></tr>
+        <tr><td>«processing at mission», «NOT OK»</td><td>человек ещё ждёт</td><td>—</td></tr>
+        <tr><td>BLS; VMS, Almaviva; VFS</td><td>визовые центры Испании, Италии, Франции</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Как работать</h2>
+    <ul>
+      <li>В датах печатайте только цифры: 1203 — это 12.03. Год подставится сам.</li>
+      <li>Ответы сохраняются в этом браузере, можно прерваться и вернуться.</li>
+      <li>Размечайте сами, ни с кем не сверяясь: мы сравним ответы разных людей. Сомневаетесь — напишите в комментарии почему.</li>
+      <li>В конце нажмите «скачать ответы» и пришлите файл.</li>
+    </ul>
+  </section>
+  <button type="button" class="main" id="start"></button>
+</main>
+
+<div id="labeling" hidden>
 <header>
   <span class="count" id="count"></span>
-  <span class="meta" id="parts" style="margin:0"></span>
   <span class="actions">
+    <button type="button" id="rules">правила</button>
     <button type="button" id="empty">к первой без ответа</button>
     <button type="button" id="download">скачать ответы</button>
   </span>
 </header>
 <div class="notice" id="notice" hidden></div>
-
-<details id="rules">
-  <summary>Правила разметки</summary>
-  <ul>
-    <li><b>Отчёт</b> — человек рассказывает о подаче на шенгенскую визу, своей или семьи, с которой подавался, и документы уже сданы. «Подался, ещё жду» — тоже «да», дата готовности тогда пустая.</li>
-    <li><b>«нет»</b> — вопросы, советы, планы, чужая история, национальная виза. <b>«не уверен»</b> — по тексту не понять.</li>
-    <li>Судите только по тексту и дате сообщения. Чего в тексте нет, то оставляйте пустым, даже если догадываетесь.</li>
-    <li><b>Дата подачи</b> — день, когда документы сдали в визовый центр, а не день передачи в консульство.</li>
-    <li><b>Дата готовности</b> — первый день, когда паспорт можно забрать. Берите первое, что есть в тексте, по порядку: 1) СМС, «готов к выдаче» или «отправили мне курьером»; 2) «забрала сама» в визовом центре; 3) вклейка, статус, французская «корзинка» — последнее из них.</li>
-    <li><b>Доставлен домой</b> — день, когда паспорт привёз курьер. В срок он не входит. Названа только доставка — готовность оставьте пустой.</li>
-    <li>СМС 20.04, забрала 25.04 — готовность 20.04. Дорога из консульства в визовый центр — ещё не «отправили мне»: это статус.</li>
-    <li><b>Дата словами.</b> Указывает на один день — восстановите по дате сообщения и поставьте отметку: «сегодня», «вчера», «3 дня назад», «в пятницу», «на 13-й день». Период примерный — оставьте пустым: «на днях», «неделю назад», «в начале мая».</li>
-    <li>«Сегодня пишу статистику, забрала давно» — «сегодня» относится не к паспорту, поле пустое.</li>
-    <li>Подач несколько — берите последнюю, по которой есть результат. Результата нет ни у одной — последнюю.</li>
-  </ul>
-</details>
+<div class="finish" id="finish" hidden>Всё размечено, спасибо! Скачайте ответы и пришлите файл. <button type="button" class="main" id="downloadAll">скачать ответы</button></div>
 
 <div class="work">
   <section>
@@ -90,7 +155,7 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
       <div class="field date" data-date="submit">
         <label for="submit">Дата подачи</label>
         <div class="row">
-          <input type="text" id="submit" placeholder="12.03" inputmode="decimal">
+          <input type="text" id="submit" placeholder="дд.мм" inputmode="numeric" autocomplete="off">
           <button type="button" data-back="0">в день сообщения</button>
           <button type="button" data-back="1">накануне</button>
         </div>
@@ -99,7 +164,7 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
       <div class="field date" data-date="ready">
         <label for="ready">Дата готовности</label>
         <div class="row">
-          <input type="text" id="ready" placeholder="21.04" inputmode="decimal">
+          <input type="text" id="ready" placeholder="дд.мм" inputmode="numeric" autocomplete="off">
           <button type="button" data-back="0">в день сообщения</button>
           <button type="button" data-back="1">накануне</button>
         </div>
@@ -120,16 +185,16 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
       <div class="field date" data-date="delivered">
         <label for="delivered">Доставлен домой, если везли курьером</label>
         <div class="row">
-          <input type="text" id="delivered" placeholder="28.04" inputmode="decimal">
+          <input type="text" id="delivered" placeholder="дд.мм" inputmode="numeric" autocomplete="off">
           <button type="button" data-back="0">в день сообщения</button>
           <button type="button" data-back="1">накануне</button>
         </div>
         <label class="check"><input type="checkbox" id="delivered_restored"> восстановлена по словам</label>
       </div>
+      <label class="check"><input type="checkbox" id="refused"> отказ</label>
       <div class="field">
-        <label for="country">Страна, если названа в тексте</label>
+        <label for="country">Страна: стоит по чату, поменяйте, если в сообщении другая</label>
         <select id="country">
-          <option value="">не названа</option>
           <option>Италия</option>
           <option>Франция</option>
           <option>Испания</option>
@@ -144,6 +209,8 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
           <option>Самара</option><option>Новосибирск</option><option>Ростов-на-Дону</option><option>Краснодар</option>
           <option>Нижний Новгород</option><option>Калининград</option><option>Уфа</option><option>Пермь</option>
           <option>Красноярск</option><option>Иркутск</option><option>Владивосток</option>
+          <option>Архангельск</option><option>Воронеж</option><option>Мурманск</option><option>Новороссийск</option>
+          <option>Омск</option><option>Петрозаводск</option><option>Псков</option><option>Саратов</option><option>Хабаровск</option>
         </datalist>
       </div>
     </fieldset>
@@ -159,11 +226,14 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
     </div>
   </form>
 </div>
+</div>
 
 <script>
 (function () {
   const ITEMS = /*ITEMS*/[];
-  const KEY = "dates1-answers", POS = "dates1-pos";
+  // У каждого набора строк свои ключи, чтобы ответы разных файлов не смешались.
+  const PACK = ITEMS[0].id + "_" + ITEMS[ITEMS.length - 1].id;
+  const KEY = "dates1-answers-" + PACK, POS = "dates1-pos-" + PACK, STARTED = "dates1-started-" + PACK;
   const DATES = ["submit", "ready", "delivered"], TEXTS = ["event", "country", "city"];
   const $ = id => document.getElementById(id);
   const labels = [...document.querySelectorAll(".labels button")];
@@ -172,12 +242,7 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
   function read(key) { try { return localStorage.getItem(key); } catch (e) { stored = false; return null; } }
   function write(key, value) { try { localStorage.setItem(key, value); } catch (e) { stored = false; } }
   try { answers = JSON.parse(read(KEY)) || {}; } catch (e) { answers = {}; }
-  // Ответы по первой версии правил. «Паспорт на руках» мог быть и доставкой: такие строки нужно пересмотреть.
-  for (const answer of Object.values(answers)) {
-    if (answer.event === "СМС") answer.event = "СМС, готов к выдаче";
-    if (answer.event === "паспорт на руках") answer.event = "";
-  }
-  const isDone = item => { const a = answers[item.id]; return !!a && !(a.ready && !a.event); };
+  const isDone = item => !!answers[item.id];
 
   // Даты считаем в UTC: иначе перевод часов сдвинул бы день.
   const iso = date => date.toISOString().slice(0, 10);
@@ -195,6 +260,24 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
     if (found[3]) return build(+found[3] + (found[3].length === 2 ? 2000 : 0));
     const year = +item.date.slice(0, 4), value = build(year);
     return value && value > item.date ? build(year - 1) : value;
+  }
+
+  // Маска: печатают только цифры, точки встают сами. 1203 -> 12.03, 53 -> 05.03, 12032026 -> 12.03.2026.
+  function mask(raw) {
+    const parts = [""];
+    for (const char of raw) {
+      const last = parts.length - 1, size = last < 2 ? 2 : 4;
+      if (/\d/.test(char)) {
+        if (parts[last].length < size) parts[last] += char;
+        else if (last < 2) parts.push(char);
+        // День не начинается с 4–9, месяц с 2–9: значит, число однозначное.
+        const now = parts.length - 1;
+        if (now < 2 && parts[now].length === 1 && +parts[now] > (now === 0 ? 3 : 1)) parts[now] = "0" + parts[now];
+      } else if (/[.,\/ -]/.test(char) && parts[last] && last < 2) {
+        parts[last] = parts[last].padStart(2, "0"); parts.push("");
+      }
+    }
+    return parts.join(".");
   }
 
   function hint(text, bad) { $("hint").textContent = text || ""; $("hint").className = "hint" + (bad ? " bad" : ""); }
@@ -217,6 +300,7 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
       answer[name + "_restored"] = !!answer[name] && $(name + "_restored").checked;
     }
     for (const name of TEXTS) answer[name] = $(name).value.trim();
+    answer.refused = $("refused").checked;
     if (answer.ready && !answer.event) return { error: "Укажите, что произошло в дату готовности." };
     if (!answer.ready) answer.event = "";
     if (answer.submit && answer.ready && answer.ready < answer.submit) return { error: "Готовность раньше подачи." };
@@ -235,11 +319,7 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
   function counts() {
     const done = ITEMS.filter(isDone).length;
     $("count").textContent = done + " из " + ITEMS.length;
-    const parts = [...new Set(ITEMS.map(item => item.part))].map(part => {
-      const rows = ITEMS.filter(item => item.part === part);
-      return part + " " + rows.filter(isDone).length + "/" + rows.length;
-    });
-    $("parts").textContent = parts.join(" · ");
+    $("finish").hidden = done < ITEMS.length;
     $("notice").hidden = stored;
     $("notice").textContent = stored ? "" : "Браузер не хранит ответы. Не закрывайте вкладку, пока не скачаете их.";
   }
@@ -248,15 +328,17 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
     pos = Math.max(0, Math.min(ITEMS.length - 1, to));
     write(POS, String(pos));
     const item = ITEMS[pos], answer = answers[item.id] || {};
-    $("where").innerHTML = "<b></b> · чат по стране: <span></span> · часть: <span></span> · <span></span>";
+    $("where").innerHTML = "<b></b> · чат по стране: <span></span> · <span></span>";
     const slots = $("where").children;
     slots[0].textContent = "Сообщение от " + show(item.date) + ", " +
       new Date(item.date + "T00:00:00Z").toLocaleDateString("ru", { weekday: "long", timeZone: "UTC" });
-    slots[1].textContent = item.chat; slots[2].textContent = item.part; slots[3].textContent = item.id;
+    slots[1].textContent = item.chat; slots[2].textContent = item.id;
     $("text").textContent = item.text;
     setLabel(answer.label || "");
     for (const name of DATES) { $(name).value = show(answer[name]); $(name + "_restored").checked = !!answer[name + "_restored"]; }
     for (const name of TEXTS) $(name).value = answer[name] || "";
+    $("country").value = answer.country || item.chat;
+    $("refused").checked = !!answer.refused;
     $("comment").value = answer.comment || "";
     $("prev").disabled = pos === 0; $("next").disabled = pos === ITEMS.length - 1;
     term(); counts(); window.scrollTo(0, 0);
@@ -273,7 +355,7 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
     if (document.activeElement) document.activeElement.blur();
     const empty = firstEmpty(pos + 1);
     go(empty === -1 ? pos : empty);
-    if (empty === -1) hint("Всё размечено. Скачайте ответы.");
+    if (empty === -1) hint("");
   }
   // «Нет» не требует полей, поэтому сразу ведёт дальше.
   function choose(value) {
@@ -289,6 +371,14 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
       $(name + "_restored").checked = true;
       term();
     });
+    $(name).addEventListener("input", event => {
+      const field = $(name), atEnd = field.selectionStart === field.value.length;
+      // При стирании и правке в середине не вмешиваемся, иначе курсор прыгает.
+      if (atEnd && !(event.inputType || "").startsWith("delete")) field.value = mask(field.value);
+      term();
+    });
+    // Клик по заполненной дате выделяет её целиком: новую можно сразу печатать поверх.
+    $(name).addEventListener("focus", () => setTimeout(() => { if (document.activeElement === $(name)) $(name).select(); }, 0));
     $(name).addEventListener("change", () => {
       const value = parse($(name).value, ITEMS[pos]);
       if (value) $(name).value = show(value);
@@ -299,23 +389,36 @@ input[type="text"], select { width: 100%; min-height: 40px; padding: 6px 10px; b
   $("prev").addEventListener("click", () => go(pos - 1));
   $("next").addEventListener("click", () => go(pos + 1));
   $("empty").addEventListener("click", () => { const i = firstEmpty(0); if (i !== -1) go(i); });
-  $("download").addEventListener("click", () => {
+  function download() {
     const rows = ITEMS.filter(isDone).map(item => Object.assign({ item_id: item.id }, answers[item.id]));
     const link = document.createElement("a");
     link.href = URL.createObjectURL(new Blob([JSON.stringify(rows, null, 1)], { type: "application/json" }));
-    link.download = "dates1_answers.json";
+    link.download = "dates1_answers_" + PACK + ".json";
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 10000);
-  });
+  }
+  $("download").addEventListener("click", download);
+  $("downloadAll").addEventListener("click", download);
+
+  // Правила показываем на первом экране, дальше они открываются только по кнопке.
+  function showRules(open) {
+    $("intro").hidden = !open; $("labeling").hidden = open;
+    $("start").textContent = read(STARTED) ? "вернуться к разметке" : "начать разметку";
+    window.scrollTo(0, 0);
+  }
+  $("rules").addEventListener("click", () => showRules(true));
+  $("start").addEventListener("click", () => { write(STARTED, "1"); showRules(false); });
   document.addEventListener("keydown", event => {
-    if (event.metaKey || event.ctrlKey || event.altKey || /^(INPUT|SELECT)$/.test(event.target.tagName)) return;
+    if ($("labeling").hidden || event.metaKey || event.ctrlKey || event.altKey || /^(INPUT|SELECT)$/.test(event.target.tagName)) return;
     const b = labels[+event.key - 1];
     if (b) { event.preventDefault(); choose(b.dataset.label); }
   });
 
   write(KEY, JSON.stringify(answers));
   const saved = parseInt(read(POS), 10);
+  $("total").textContent = ITEMS.length;
   go(Number.isInteger(saved) ? saved : 0);
+  showRules(!read(STARTED));
 })();
 </script>
 </html>
