@@ -27,6 +27,15 @@ def test_load_gold_takes_last_file_without_closed_rows(tmp_path):
     assert load_gold(tmp_path) == {"tune-001": {"item_id": "tune-001", "label": "да"}}
 
 
+def test_load_gold_takes_closed_rows_without_unsure(tmp_path):
+    (tmp_path / "done").mkdir()
+    rows = [{"item_id": "tune-001", "label": "да"}, {"item_id": "test-001", "label": "да"},
+            {"item_id": "test-002", "label": "не уверен"}]
+    (tmp_path / "done/a.json").write_text(json.dumps(rows), encoding="utf-8")
+
+    assert set(load_gold(tmp_path, "test")) == {"test-001"}
+
+
 def test_compare_not_a_report_is_all_empty():
     gold = {"tune-001": {"item_id": "tune-001", "label": "нет", "comment": ""}}
     case = {"is_report": False, "submit": None, "ready": None, "delivered": None, "city": None, "event": None,

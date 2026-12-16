@@ -1,6 +1,7 @@
 """Прогон извлечения дат на размеченных строках и сравнение с разметкой.
 
-Берёт только часть «настройка»: закрытые строки до финального замера не трогаем (решение 28).
+По умолчанию берёт часть «настройка». Закрытые строки (--part test) прогоняем один раз готовым промптом
+и по их ошибкам промпт не правим (решение 28).
 Сырые ответы модели сохраняются в runs/, поэтому готовые строки повторно не запускаются.
 Запуск: python -m eval.dates_score --model qwen4-35b-a3b-noreason
 """
@@ -45,11 +46,12 @@ LEADERBOARD_ROWS = {
 }
 
 
-def load_gold(folder: Path) -> dict[str, dict]:
-    """Последний файл разметки, только часть «настройка»."""
+def load_gold(folder: Path, part: str = "tune") -> dict[str, dict]:
+    """Последний файл разметки, одна часть. Строки «не уверен» не считаем: правильного ответа у них нет."""
     path = sorted((folder / "done").glob("*.json"))[-1]
     rows = json.loads(path.read_text(encoding="utf-8"))
-    return {row["item_id"]: row for row in rows if row["item_id"].startswith("tune-")}
+    return {row["item_id"]: row for row in rows
+            if row["item_id"].startswith(f"{part}-") and row["label"] != "не уверен"}
 
 
 def run(items: list[dict], model: str, path: Path) -> dict[str, dict]:
@@ -204,14 +206,17 @@ def show_leaderboard(table: pd.DataFrame) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--model", default=MODEL)
-    model = parser.parse_args().model
+    parser.add_argument("--part", choices=["tune", "test"], default="tune")
+    args = parser.parse_args()
+    model = args.model
 
-    gold = load_gold(FOLDER)
+    gold = load_gold(FOLDER, args.part)
+    runs = FOLDER / "runs" if args.part == "tune" else FOLDER / "runs" / args.part
     items = json.loads((FOLDER / "artifact/items.json").read_text(encoding="utf-8"))
     items = {item["id"]: item for item in items if item["id"] in gold}
 
     name = f"{model}_{dates.PROMPT_NAME}_{dates.PROMPT_VERSION}"
-    answers = run(list(items.values()), model, FOLDER / "runs" / f"{name}.json")
+    answers = run(list(items.values()), model, runs / f"{name}.json")
     if not answers:
         return
 
@@ -228,7 +233,7 @@ def main() -> None:
     print("\nРасхождения:\n" + mistakes.fillna("").to_string(index=False))
 
     print()
-    show_leaderboard(leaderboard(gold, items, FOLDER / "runs"))
+    show_leaderboard(leaderboard(gold, items, runs))
 
 
 if __name__ == "__main__":
