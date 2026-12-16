@@ -136,6 +136,19 @@ python -m pytest tests
 
 Остальные компоненты: _TODO_
 
+### Прототип интерфейса
+
+Чат первого сценария («Сколько займёт виза») на React и TypeScript, компоненты — [Astryx](https://github.com/meta/astryx). Бэкенда пока нет: чат отвечает на шесть готовых вопросов, ответы лежат в `app/src/mocks.ts`. Нужен Node.js 22.13 или новее.
+
+```bash
+cd app
+npm ci
+npm run dev    # http://localhost:5173
+npm run build  # проверка типов и сборка в app/dist/
+```
+
+Бэкенд подключается в `app/src/api.ts`, форма ответа описана в `app/src/types.ts`.
+
 ## Использование
 
 _TODO_

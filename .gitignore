@@ -22,6 +22,7 @@ __pycache__/
 .DS_Store
 tmp/
 node_modules/
+app/dist/
 data/eu_data/**/*.pdf
 data/eu_data/**/*.xls
 data/eu_data/**/*.xlsx
