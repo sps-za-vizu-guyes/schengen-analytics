@@ -67,6 +67,8 @@ data/raw/        в .gitignore
 data/interim/    в .gitignore
 data/processed/  агрегаты
 docs/research/   исследования команды
+docs/product/    решения, план, история проекта
+docs/presentation/ презентации к чекпоинтам, как править — в README внутри
 ```
 
 ## Как работаем

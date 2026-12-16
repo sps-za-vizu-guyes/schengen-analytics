@@ -1,0 +1,10 @@
+<section id="prompts" lang="ru">
+<h2>Пять версий промпта</h2>
+<p class="lead">У скольких отчётов из одних и тех же 18 верны обе даты. На всех строках настройки у v5 верны 39 из 43</p>
+<div class="body low">
+<div class="vers"><div class="ver"><p class="val">16</p><div class="tower" style="height:288px"></div><h3>v1</h3><p class="cap">Первый вариант</p></div><div class="ver"><p class="val">13</p><div class="tower" style="height:234px"></div><h3>v2</h3><p class="cap">Сменили сразу несколько правил</p></div><div class="ver"><p class="val">15</p><div class="tower" style="height:270px"></div><h3>v3</h3><p class="cap">Правила про город и отчёт</p></div><div class="ver"><p class="val">16</p><div class="tower" style="height:288px"></div><h3>v4</h3><p class="cap">Нужную дату выбирает код</p></div><div class="ver"><p class="val hot">17</p><div class="tower hot" style="height:306px"></div><h3>v5</h3><p class="cap">«Обещали привезти» не событие</p></div></div>
+</div>
+<aside>Промпт прошёл пять версий. Во второй мы поменяли сразу несколько правил, и стало хуже: 13 верных из 18 вместо 16. После этого меняли понемногу.
+
+Главное открытие было таким. Даты модель находила верно, но ошибалась, когда выбирала между ними. Мы разделили работу: модель выписывает все события с датами, а нужное выбирает код по нашему правилу. С пятой версией на всех настроечных строках обе даты верны в 39 отчётах из 43.</aside>
+</section>
