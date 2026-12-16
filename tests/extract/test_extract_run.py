@@ -88,8 +88,8 @@ def test_saves_report_and_not_report(conn, log):
 def test_continues_after_rate_limit(conn, capsys):
     fill(conn, message(1), message(2, TEXT + "!"))
     messages = run.load_messages(conn, 60)
-    response = SimpleNamespace(status_code=429, headers={}, request=None)
-    limit = openai.RateLimitError("лимит", response=response, body=None)
+    # Без __init__: ему нужен ответ сервера из библиотеки, которая зависит от версии openai.
+    limit = openai.RateLimitError.__new__(openai.RateLimitError)
 
     run.run(conn, client(REPORT, limit), "m", messages)
 
