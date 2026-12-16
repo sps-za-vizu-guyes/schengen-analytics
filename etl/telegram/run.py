@@ -6,14 +6,13 @@
 import argparse
 import json
 import logging
-import os
 import sqlite3
 import statistics
 from collections import Counter
 from dataclasses import asdict
 from pathlib import Path
 
-from etl import db
+from etl import db, env
 from etl.models import Message
 from etl.telegram.candidates import case_signals, is_case_candidate
 from etl.telegram.parse import assign_threads, parse_export
@@ -25,12 +24,7 @@ SALT_VAR = "PII_HMAC_SALT"
 
 def load_salt(env_file: Path) -> bytes:
     """Соль берётся из окружения, иначе из .env. Без соли прогон не стартует."""
-    value = os.environ.get(SALT_VAR)
-    if not value and env_file.exists():
-        for line in env_file.read_text(encoding="utf-8").splitlines():
-            key, _, raw = line.partition("=")
-            if key.strip() == SALT_VAR:
-                value = raw.strip().strip("'\"")
+    value = env.read(SALT_VAR, env_file)
     if not value:
         raise SystemExit(f"Не задана {SALT_VAR}: добавьте её в .env (см. .env.example)")
     return value.encode()
