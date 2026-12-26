@@ -22,7 +22,7 @@ def message(msg_id, text=TEXT, chat="spain_visa_chat", day="2026-05-20", candida
 
 @pytest.fixture
 def conn(tmp_path, monkeypatch):
-    monkeypatch.setattr(llm, "PAUSE", 0)
+    monkeypatch.setattr(llm, "wait", lambda start: None)
     connection = db.connect(tmp_path / "messages.sqlite")
     connection.row_factory = sqlite3.Row
     connection.executescript(run.CASES_SQL.read_text(encoding="utf-8"))

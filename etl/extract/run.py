@@ -104,7 +104,7 @@ def run(conn: sqlite3.Connection, client: OpenAI, model: str, messages: list[sql
         save(conn, row, model, answer, dates.check_answer(answer, row["text"], posted, country))
         if number % 10 == 0 or number == len(messages):
             print(f"{number} из {len(messages)}")
-        time.sleep(max(0, llm.PAUSE - (time.perf_counter() - start)))
+        llm.wait(start)
 
 
 def show_summary(conn: sqlite3.Connection, model: str) -> None:
