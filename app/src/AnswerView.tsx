@@ -19,9 +19,9 @@ const COLUMNS = [
   {key: 'days', header: 'Дней', width: proportional(1, {minWidth: 56}), align: 'end' as const},
 ];
 
-/** Один шаблон на все ответы: сам ответ, пояснение, источник. */
+/** Один шаблон на все ответы: что понял чат, сам ответ, пояснение, источник. */
 export function AnswerView({answer}: {answer: Answer}) {
-  const {label, headline, text, dataDate, evidence} = answer;
+  const {label, headline, text, dataDate, evidence, understood} = answer;
   const [isOpen, setIsOpen] = useState(false);
   const reportsEnd = useRef<HTMLDivElement>(null);
 
@@ -32,6 +32,12 @@ export function AnswerView({answer}: {answer: Answer}) {
 
   return (
     <VStack gap={3}>
+      {understood && (
+        <Text type="supporting" color="secondary">
+          Понял так: {understood}
+        </Text>
+      )}
+
       {headline && (
         <VStack gap={1}>
           {label && <Text color="secondary">{label}</Text>}
@@ -41,7 +47,11 @@ export function AnswerView({answer}: {answer: Answer}) {
         </VStack>
       )}
 
-      <Text as="p">{text}</Text>
+      {text.split('\n\n').map(paragraph => (
+        <Text key={paragraph} as="p">
+          {paragraph}
+        </Text>
+      ))}
 
       {evidence ? (
         <Collapsible

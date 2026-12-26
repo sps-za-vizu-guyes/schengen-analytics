@@ -1,4 +1,8 @@
-"""Разбор вопроса из чата: модель достаёт тему, страну, город подачи и дату поездки, на вопрос не отвечает."""
+"""Разбор вопроса из чата: модель достаёт тему, страну, город подачи и дату поездки, на вопрос не отвечает.
+
+Память разговора — это сами поля, без текстов. Сервер их не хранит: отдаёт вместе с ответом, а интерфейс
+присылает обратно со следующим вопросом.
+"""
 
 import hashlib
 import json
@@ -8,6 +12,7 @@ from typing import Literal
 from openai import OpenAI
 from pydantic import BaseModel, Field
 
+from api import terms
 from etl import llm
 from etl.extract.run import MODEL
 
@@ -15,35 +20,115 @@ PROMPT = """Ты читаешь вопрос человека о шенгенс�
 Чего в вопросе нет, того не пиши: null лучше догадки.
 
 topic - о чём вопрос:
-- «срок» - сколько ждать визу или паспорт после подачи, когда подавать документы, успеет ли человек к поездке. Названы только страна и город - тоже «срок».
+- «срок» - сколько ждать визу или паспорт после подачи, когда подавать документы, успеет ли человек к поездке. Человек просто назвал страну, город или дату, даже одним словом: «Испания», «хочу в Грецию, подаюсь в Омске», - тоже «срок». «Сколько ждать» без слов о записи или слоте - тоже «срок».
 - «слот» - сколько ждать запись на подачу, как поймать слот.
+- «города» - где или откуда можно подать документы, в каких городах их принимают, какие города есть, какой список городов.
+- «о чате» - что чат умеет, какие страны знает, откуда у него цифры.
+- «привет» - только здоровается.
+- «спасибо» - только благодарит или говорит, что всё понял.
+- «пока» - только прощается.
 - «другое» - всё остальное: документы, отказы, шансы получить визу, разговор не о визах.
 
-country - страна, куда нужна виза, в именительном падеже: «во Францию» - «Франция». Назван только город или курорт за границей - пиши его страну: «в Рим» - «Италия».
-city - город в России, где человек подаёт документы, полное название: «в Питере» - «Санкт-Петербург», «мск» - «Москва». Сказано только, где человек живёт, - бери этот город.
+country - страна, куда нужна виза, в именительном падеже: «во Францию» - «Франция». Назван только город или курорт за границей - пиши его страну: «в Рим» - «Италия». Спрашивают, какие есть данные «по Испании», - тоже пиши страну.
+city - место, где человек подаёт документы, полное название в именительном падеже: «в Питере» - «Санкт-Петербург», «мск» - «Москва». Сказано только, где человек живёт, - бери это место. Обычно это город в России, но бывает и другая страна: «из Грузии» - «Грузия». Смотри на вопрос: куда человек едет - «в Лиссабон», «в Стокгольм» - это country, а где или откуда подаётся - «в Тбилиси», «из Тбилиси» - это city.
 trip_day, trip_month - число и номер месяца, когда начинается поездка: «еду 10 марта» - 10 и 3. Назван только месяц - trip_day = null. Дата подачи документов - не поездка.
 
 Пример вопроса:
 Хочу в Барселону на майские, с 1 мая, живу в Казани. Когда подаваться?
 
 Ответ:
-{"topic": "срок", "country": "Испания", "city": "Казань", "trip_day": 1, "trip_month": 5}"""
+{"topic": "срок", "country": "Испания", "city": "Казань", "trip_day": 1, "trip_month": 5}
+
+Сообщение может продолжать разговор. Тогда перед ним стоит строка «Уже известно» с полями из прошлых сообщений.
+По ней понимай, о чём речь, но выписывай только то, что сказано в новом сообщении: остальное null, даже если уже известно.
+Человек уточняет или меняет страну, город или дату - topic бери из «Уже известно».
+Спрашивает, какие есть города или что есть в списке - topic «города», что ты умеешь - topic «о чате».
+Новое сообщение ничего не уточняет и о сроке не спрашивает - topic «другое».
+
+Примеры продолжения:
+Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
+Новое сообщение: а в Уфе?
+Ответ: {"topic": "срок", "country": null, "city": "Уфа", "trip_day": null, "trip_month": null}
+
+Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
+Новое сообщение: а из Узбекистана?
+Ответ: {"topic": "срок", "country": null, "city": "Узбекистан", "trip_day": null, "trip_month": null}
+
+Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
+Новое сообщение: а если в Ташкенте?
+Ответ: {"topic": "срок", "country": null, "city": "Ташкент", "trip_day": null, "trip_month": null}
+
+Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
+Новое сообщение: а в Венецию?
+Ответ: {"topic": "срок", "country": "Италия", "city": null, "trip_day": null, "trip_month": null}
+
+Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
+Новое сообщение: по каким городам Испании есть данные?
+Ответ: {"topic": "города", "country": "Испания", "city": null, "trip_day": null, "trip_month": null}"""
+
+
+ASIDE = ("привет", "спасибо", "пока", "другое")  # разговор ушёл в сторону, память не меняем
 
 
 class Question(BaseModel):
-    topic: Literal["срок", "слот", "другое"]
+    topic: Literal["срок", "слот", "города", "о чате", "привет", "спасибо", "пока", "другое"]
     country: str | None
     city: str | None
     trip_day: int | None = Field(ge=1, le=31)
     trip_month: int | None = Field(ge=1, le=12)
 
 
+class Known(Question):
+    """Что чат понял за разговор. Приходит из браузера, поэтому длина строк ограничена."""
+    country: str | None = Field(None, max_length=60)
+    city: str | None = Field(None, max_length=60)
+    trip_day: int | None = Field(None, ge=1, le=31)
+    trip_month: int | None = Field(None, ge=1, le=12)
+
+
 SCHEMA = json.dumps(Question.model_json_schema(), ensure_ascii=False, sort_keys=True)
 PROMPT_VERSION = hashlib.sha1((PROMPT + SCHEMA).encode()).hexdigest()[:8]
 
 
-def parse_question(client: OpenAI, text: str) -> Question:
-    return llm.ask(client, MODEL, PROMPT, text, Question, PROMPT_VERSION, "chat")
+def parse_question(client: OpenAI, text: str, known: Known | None = None) -> Question:
+    """Только то, что сказано в этом сообщении. С прошлым объединяет add_known."""
+    # Без темы по умолчанию модель считает одно слово «Италия» посторонним вопросом
+    about = (known or Known(topic="срок")).model_dump_json(exclude_none=True)
+    message = f"Уже известно: {about}\nНовое сообщение: {text}"
+    return llm.ask(client, MODEL, PROMPT, message, Question, PROMPT_VERSION, "chat")
+
+
+def adds_nothing(question: Question, known: Known | None) -> bool:
+    """Сообщение продолжает тему, но ни страны, ни города, ни даты в нём не нашлось."""
+    if known is None or known.topic not in ("срок", "слот"):
+        return False
+    return question.model_dump(exclude_none=True) == {"topic": known.topic}
+
+
+def add_known(question: Question, known: Known | None) -> Known:
+    """Новое заменяет прежнее, чего в сообщении нет — остаётся. Объединяет код: модель может потерять поле."""
+    new = question.model_dump(exclude_none=True)
+    if new.get("city") in terms.GROUPS:  # «а в Италию?» — это куда едут, а не где подаются
+        new["country"] = new.pop("city")
+    if question.topic in ("привет", "спасибо", "пока") and len(new) > 1:  # «спасибо, а в Казани?» — это всё-таки вопрос
+        question = question.model_copy(update={"topic": known.topic if known else "срок"})
+        new["topic"] = question.topic
+    if known is None or question.topic in ASIDE:
+        return Known(**new)
+    if known.topic == question.topic == "города" and ("city" in new or "trip_month" in new):
+        new["topic"] = "срок"  # посмотрел список городов и выбрал: «тогда в Казани»
+    if question.trip_month:  # после «10 марта» сказали «в апреле» — это уже не 10-е
+        new["trip_day"] = question.trip_day
+    return Known(**known.model_dump() | new)
+
+
+def get_memory(question: Known, known: Known | None) -> Known | None:
+    """Что запомнить после ответа. None — ничего нового, у интерфейса остаются прежние поля."""
+    if question.topic in ASIDE:
+        return None
+    if question.topic == "о чате":  # это справка, а разговор по-прежнему о сроке
+        return question.model_copy(update={"topic": known.topic if known else "срок"})
+    return question
 
 
 def trip_date(question: Question, today: date) -> date | None:

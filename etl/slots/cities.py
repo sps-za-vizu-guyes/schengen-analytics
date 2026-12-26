@@ -46,3 +46,9 @@ for _city, _aliases in _CITIES.items():
 def normalize(name: str) -> str | None:
     """Каноническое название города. None — написание незнакомое, его показывают в сводке."""
     return _NAMES.get(name.strip().casefold())
+
+
+def where(city: str) -> str:
+    """Каноническое название с предлогом: «в Самаре», «во Владивостоке»."""
+    name = next(alias for alias in _CITIES[city] if not alias.isascii())
+    return f"{'во' if city == 'Владивосток' else 'в'} {name}"

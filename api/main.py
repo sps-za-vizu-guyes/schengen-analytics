@@ -13,8 +13,8 @@ from openai import OpenAI
 from pydantic import BaseModel, Field, ValidationError
 
 from api import terms
-from api.answer import Answer, make_answer
-from api.question import parse_question
+from api.answer import Answer, make_answer, not_understood, understood_text
+from api.question import Known, add_known, adds_nothing, get_memory, parse_question
 from etl import llm
 from etl.extract.run import DB
 
@@ -24,6 +24,7 @@ app = FastAPI(title="Сколько займёт виза")
 
 class Request(BaseModel):
     question: str = Field(min_length=1, max_length=500)
+    known: Known | None = None  # что чат понял раньше в этом разговоре
 
 
 def get_client() -> OpenAI:
@@ -43,10 +44,16 @@ def get_reports() -> list[dict]:
 @app.post("/api/ask", response_model_exclude_none=True)
 def ask(request: Request, client: OpenAI = Depends(get_client), reports: list[dict] = Depends(get_reports)) -> Answer:
     try:
-        question = parse_question(client, request.question)
+        said = parse_question(client, request.question, request.known)
+        question = add_known(said, request.known)
     except (openai.OpenAIError, ValidationError) as e:
         log.error("Вопрос не разобран: %s", type(e).__name__)
         raise HTTPException(503, "Модель не ответила") from e
 
     log.info("Вопрос разобран: %s", question)
-    return make_answer(question, reports, date.today())
+    today = date.today()
+    if adds_nothing(said, request.known):  # повторить прошлый ответ нельзя: его примут за ответ на новый вопрос
+        return not_understood(question, today)
+    answer = make_answer(question, reports, today, request.known)
+    understood = understood_text(question, today) if question.topic in ("срок", "слот") else None
+    return answer.model_copy(update={"known": get_memory(question, request.known), "understood": understood})
