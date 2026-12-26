@@ -80,7 +80,7 @@ def run(items: list[dict], model: str, path: Path) -> dict[str, dict]:
 
         done[item["id"]] = answer.model_dump()
         path.write_text(json.dumps(done, ensure_ascii=False, indent=1), encoding="utf-8")
-        time.sleep(max(0, llm.PAUSE - (time.perf_counter() - start)))
+        llm.wait(start)
 
     return done
 
