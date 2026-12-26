@@ -1,12 +1,17 @@
-name: Тесты
+name: Тесты и выкладка
 
 on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
+
+# Запуски одной ветки идут по очереди, чтобы старый коммит не выложился поверх нового.
+concurrency:
+  group: tests-${{ github.ref }}
 
 jobs:
   tests:
@@ -30,3 +35,57 @@ jobs:
           -r etl/forum/requirements.txt
       - name: Тесты
         run: python -m pytest tests
+
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: app/.nvmrc
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Интерфейс
+        working-directory: app
+        run: |
+          npm ci
+          npm run build
+      # git archive берёт только файлы из git, поэтому .env и база сюда попасть не могут.
+      # Статистика ЕС (62 МБ) чату не нужна.
+      - name: Архив для сервера
+        run: |
+          git archive -o release.tar HEAD api etl kb data/schemas data/processed ':!data/processed/eu'
+          tar -rf release.tar app/dist
+          gzip release.tar
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release
+          path: release.tar.gz
+          retention-days: 7
+
+  deploy:
+    needs: [tests, build]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: deploy
+    env:
+      DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: release
+      - name: Выкладка
+        id: deploy
+        run: deploy/remote.sh deploy "$GITHUB_SHA" < release.tar.gz
+      - name: Сайт открывается и отдаёт новую версию
+        run: |
+          get() { curl -fsS -m 10 --retry 5 --retry-all-errors "https://195-200-17-248.sslip.io$1"; }
+          get / | grep -q '<div id="root">'
+          get /api/health | grep -F "$GITHUB_SHA"
+      - name: Откат, если сайт не открылся
+        if: failure() && steps.deploy.outcome == 'success'
+        run: deploy/remote.sh rollback

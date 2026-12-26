@@ -6,19 +6,21 @@
 import logging
 import sqlite3
 from datetime import date
+from pathlib import Path
 
 import openai
 from fastapi import Depends, FastAPI, HTTPException
 from openai import OpenAI
 from pydantic import BaseModel, Field, ValidationError
 
-from api import terms
+from api import places, terms
 from api.answer import Answer, make_answer, not_understood, understood_text
 from api.question import Known, add_known, adds_nothing, get_memory, parse_question
 from etl import llm
 from etl.extract.run import DB
 
 log = logging.getLogger("uvicorn.error")
+VERSION = Path(__file__).resolve().parents[1] / "VERSION"  # номер коммита, файл пишет deploy/server.sh
 app = FastAPI(title="Сколько займёт виза")
 
 
@@ -57,3 +59,13 @@ def ask(request: Request, client: OpenAI = Depends(get_client), reports: list[di
     answer = make_answer(question, reports, today, request.known)
     understood = understood_text(question, today) if question.topic in ("срок", "слот") else None
     return answer.model_copy(update={"known": get_memory(question, request.known), "understood": understood})
+
+
+@app.get("/api/health")
+def health(client: OpenAI = Depends(get_client), reports: list[dict] = Depends(get_reports)) -> dict:
+    """Готов ли чат отвечать: на месте ключ, отчёты и города. Модель не вызываем, запрос бесплатный."""
+    if not reports:
+        raise HTTPException(503, "В базе нет отчётов")
+    if not all(places.get_cities(country) for country in places.CODES):
+        raise HTTPException(503, "Нет списка городов")
+    return {"version": VERSION.read_text().strip() if VERSION.exists() else None, "reports": len(reports)}

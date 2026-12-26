@@ -98,7 +98,7 @@ python -m etl.telegram.run
 
 Схема таблицы `messages` и индексы лежат в `data/schemas/`. Таблица общая для всех источников, поле `source` различает телеграм и форум.
 
-Тесты всего репозитория. На GitHub они запускаются при каждом push в `main` и в каждом PR (`.github/workflows/tests.yml`):
+Тесты всего репозитория. На GitHub они запускаются при каждом push в `main` и в каждом PR (`.github/workflows/tests.yml`), там же собирается интерфейс:
 
 ```bash
 pip install pytest -r kb/requirements.txt -r eval/requirements.txt -r etl/extract/requirements.txt -r api/requirements.txt -r etl/eu/requirements.txt -r etl/forum/requirements.txt
@@ -172,6 +172,22 @@ npm run build  # проверка типов и сборка в app/dist/
 
 ```bash
 python -m eval.chat_dialogs  # короткие диалоги на настоящей модели: верны ли поля после каждой реплики
+```
+
+### Выкладка на сайт
+
+Каждый push в `main` сам попадает на https://195-200-17-248.sslip.io. GitHub прогоняет тесты, собирает интерфейс и отправляет архив на сервер (`.github/workflows/tests.yml`). Если тесты или сборка упали, сайт остаётся прежним. Запустить выкладку без нового коммита: Actions → «Тесты и выкладка» → Run workflow.
+
+На сервере архив принимает `deploy/server.sh`: кладёт версию в отдельную папку, переключает на неё службу и ждёт ответа от `/api/health`. Этот адрес проверяет, что читаются ключ, отчёты и города, и называет номер коммита. Модель он не вызывает. Не ответил за полминуты — скрипт сам возвращает прошлую версию, а запуск на GitHub становится красным.
+
+**Откатиться вручную:** Actions → «Откат» → Run workflow. Вернётся предыдущая версия, повторный запуск вернёт всё обратно. Следующий push выложит `main` заново, поэтому плохой коммит нужно ещё и отменить через `git revert`.
+
+`.env` и база `messages.sqlite` лежат на сервере отдельно от версий, выкладка их не трогает. Новую базу копируют руками.
+
+GitHub заходит на сервер отдельным ключом (секрет `DEPLOY_SSH_KEY`) под пользователем `deploy`. Ключ умеет только три команды скрипта: `deploy`, `rollback` и `status`. Сам себя скрипт не обновляет. После правки `deploy/server.sh` его ставит тот, у кого есть root:
+
+```bash
+ssh root@195.200.17.248 'cat > /tmp/release && install -m 755 /tmp/release /usr/local/bin/sps-za-vizu-release' < deploy/server.sh
 ```
 
 ## Использование

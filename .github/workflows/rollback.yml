@@ -1,0 +1,24 @@
+name: Откат
+
+# Возвращает на сайт прошлую версию. Следующий push в main выложит main заново,
+# поэтому после отката плохой коммит нужно отменить: git revert.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+
+jobs:
+  rollback:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Откат
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: deploy/remote.sh rollback
