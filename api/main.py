@@ -5,11 +5,13 @@
 
 import logging
 import sqlite3
+import time
 from datetime import date
 from pathlib import Path
 
 import openai
 from fastapi import Depends, FastAPI, HTTPException
+from fastapi.requests import HTTPConnection
 from openai import OpenAI
 from pydantic import BaseModel, Field, ValidationError
 
@@ -21,12 +23,28 @@ from etl.extract.run import DB
 
 log = logging.getLogger("uvicorn.error")
 VERSION = Path(__file__).resolve().parents[1] / "VERSION"  # номер коммита, файл пишет deploy/server.sh
+PER_MINUTE = 10  # вопросов с одного адреса: у модели на всех 20 в минуту
 app = FastAPI(title="Сколько займёт виза")
+asked: dict[str, list[float]] = {}  # адрес -> когда спрашивал за последнюю минуту, живёт только в памяти
 
 
 class Request(BaseModel):
     question: str = Field(min_length=1, max_length=500)
     known: Known | None = None  # что чат понял раньше в этом разговоре
+
+
+async def limit_rate(connection: HTTPConnection) -> None:
+    """Не даёт одному адресу занять модель. Адрес посетителя uvicorn берёт из заголовка Caddy."""
+    now = time.monotonic()
+    for address, times in list(asked.items()):
+        asked[address] = [t for t in times if now - t < 60]
+        if not asked[address]:
+            del asked[address]
+
+    times = asked.setdefault(connection.client.host, [])
+    if len(times) >= PER_MINUTE:
+        raise HTTPException(429, "Слишком много вопросов, попробуйте через минуту")
+    times.append(now)
 
 
 def get_client() -> OpenAI:
@@ -43,7 +61,7 @@ def get_reports() -> list[dict]:
         conn.close()
 
 
-@app.post("/api/ask", response_model_exclude_none=True)
+@app.post("/api/ask", response_model_exclude_none=True, dependencies=[Depends(limit_rate)])
 def ask(request: Request, client: OpenAI = Depends(get_client), reports: list[dict] = Depends(get_reports)) -> Answer:
     try:
         said = parse_question(client, request.question, request.known)

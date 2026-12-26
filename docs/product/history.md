@@ -342,8 +342,8 @@
 | Текущая и прошлая версии | `/opt/sps-za-vizu/deploy/current` и `previous`, ссылки на папки в `releases/` |
 | Ключ модели и база, выкладка их не меняет | `/opt/sps-za-vizu/.env`, `/opt/sps-za-vizu/data/interim/messages.sqlite` |
 | Скрипт выкладки и отката | `/usr/local/bin/sps-za-vizu-release`, исходник — `deploy/server.sh` |
-| Настройки служб до 27.12 | `/root/vizu-before-cicd` |
+| Прежние настройки: служб и входа по SSH | `/root/vizu-before-cicd`, `/root/vizu-before-security` |
 
-Базу обновляем руками: скопировать через `VACUUM INTO`, перезапуск не нужен. Ключи root есть у Антона и у ZetoOfficial. У GitHub свой ключ, он умеет только выкладывать и откатывать.
+Базу обновляем руками: скопировать через `VACUUM INTO`, перезапуск не нужен. На сервер пускают только по ключу, пароль отключён 27.12. Ключи root есть у Антона и у ZetoOfficial. Обновления безопасности ставятся сами, но новое ядро начинает работать после перезагрузки, её делаем руками. У GitHub свой ключ, он умеет только выкладывать и откатывать.
 
 **Вне git,** в `data/interim/`: рабочая база `messages.sqlite`, эталон дат `labeling/dates1/`, журнал вызовов модели `llm_calls.jsonl`.

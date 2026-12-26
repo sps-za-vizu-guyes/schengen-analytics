@@ -188,6 +188,7 @@ def test_plural():
 def ask(tmp_path, monkeypatch):
     """Отправляет вопрос настоящему серверу с поддельной моделью."""
     monkeypatch.setattr(llm.ask, "__defaults__", (tmp_path / "calls.jsonl",))
+    monkeypatch.setattr(main, "asked", {})  # лимит вопросов у каждого теста свой
 
     def send(reply, text="Италия, Москва", known=None):
         def create(**kwargs):
