@@ -1,0 +1,1213 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Визовый сервис и ChatGPT · Сравнение 12 ответов</title>
+<style>
+:root{
+  --ink:#142342;--text:#394a64;--muted:#596982;--line:#dde4ee;--paper:#f4f7fb;
+  --blue:#3159d8;--bluebg:#edf2ff;--green:#00836e;--greenbg:#e4f6f1;--orange:#aa500c;
+  --mint:#0b9a80;--soft:#f2f5fa;--radius:19px;--nav:66px;
+  --mono:ui-monospace,'SFMono-Regular',Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 20px);font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,select,input{font:inherit;color:inherit}
+button,summary,select{cursor:pointer}
+button{appearance:none;background:none;border:0;padding:0;text-align:inherit}
+button:disabled{cursor:default;opacity:.4}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+h1,h2,h3,h4{line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(35px,4.1vw,57px);letter-spacing:-.048em;font-weight:730}
+h2{font-size:clamp(24px,2.15vw,32px);letter-spacing:-.036em}
+h3{font-size:20px;letter-spacing:-.025em}
+h4{font-size:16px;letter-spacing:-.01em}
+a{color:#254dc9;text-underline-offset:.19em;overflow-wrap:anywhere}
+a:hover,.textbtn:hover{color:#143493;text-decoration:underline}
+svg{vertical-align:middle}
+.ico{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid #5385f5;outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1160px,92%);margin:auto}
+.row,.between,.brand,.legend,.navlinks,.key,.tag,.textbtn,.control,.iconbtn,.download,.fine,.grouphead{display:flex;align-items:center;gap:9px}
+.between,.grouphead{justify-content:space-between;gap:16px}
+.eyebrow,.smallcaps{font:650 11.5px/1.5 var(--mono);letter-spacing:.105em;text-transform:uppercase;color:var(--blue)}
+.muted,.note,.fine{color:var(--muted)}
+.note,.fine{font-size:14px}
+.textbtn{display:inline-flex;color:var(--blue);font-size:14px;font-weight:600;gap:5px}
+.textbtn .ico{width:16px;height:16px}
+header{height:var(--nav);position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line);background:#fff}
+header .wrap{height:100%}
+.brand{font-weight:720;font-size:18px;letter-spacing:-.035em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand:hover{text-decoration:none;color:var(--blue)}
+.brand svg{width:34px;height:37px}
+.navlinks{align-self:stretch;align-items:stretch;gap:clamp(18px,2.3vw,36px)}
+.navlinks a{position:relative;display:flex;align-items:center;text-decoration:none;font-size:14px;font-weight:550;color:var(--muted);white-space:nowrap}
+.navlinks a:hover,.navlinks a[aria-current]{color:var(--blue)}
+.navlinks a[aria-current]::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--blue);border-radius:3px 3px 0 0}
+.download,.control,.iconbtn{border:1px solid #d5deea;border-radius:10px;padding:9px 13px;background:white;justify-content:center;font-size:14px;font-weight:600;line-height:20px}
+.download:hover,.control:hover,.iconbtn:hover{background:#f2f6ff;border-color:#abbff5}
+.download .ico{width:17px}
+.hero{position:relative;padding:45px 0 31px;isolation:isolate}
+.hero .eyebrow{display:flex;align-items:center;gap:11px;margin-bottom:13px}
+.hero .eyebrow:before{content:"";width:25px;height:2px;background:var(--blue)}
+.hero p{max-width:min(745px,71%);color:var(--text);font-size:clamp(16px,1.45vw,19px);line-height:1.48;letter-spacing:-.011em;margin-top:13px;text-wrap:pretty}
+.postmark{position:absolute;right:-2%;top:50%;width:33%;height:auto;transform:translateY(-48%);z-index:-1;pointer-events:none}
+.panel{background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 2px 4px rgba(20,42,82,.025);min-width:0}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.metric{padding:21px 23px 19px;display:flex;flex-direction:column}
+.metric h3{font-size:17px;letter-spacing:-.015em}
+.metric .note{font-size:13px;line-height:1.4;padding-top:5px}
+.metric .iconbox{display:flex;align-items:center;justify-content:center;color:#46618b;width:30px;height:30px;border-radius:9px;background:var(--soft)}
+.metric .between{min-height:30px;gap:8px}
+.metric-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:auto;padding-top:21px}
+.value{font-size:clamp(29px,3vw,40px);font-weight:690;letter-spacing:-.045em;line-height:1.12;margin:5px 0 11px}
+.value small{font-size:18px;color:#768399;font-weight:450;letter-spacing:-.04em}
+.ours{--c:var(--blue);--fill:var(--bluebg)}
+.theirs{--c:var(--green);--fill:var(--greenbg)}
+.key{font-size:14px;color:var(--text);font-weight:540;gap:7px;white-space:nowrap}
+.key::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c);flex:none}
+.theirs .key::before,.key.theirs::before{border-radius:2px}
+.rail,.rail i{display:block;height:6px;border-radius:5px}
+.rail{background:#e9eef5;overflow:hidden}
+.rail i{background:var(--c);width:var(--p)}
+.block{padding:26px 28px}
+.matrix{margin-top:17px}
+.matrix h2{font-size:23px}
+.matrix .note,.block .intro{margin:5px 0 0}
+.matrixgrid{margin-top:22px;display:grid;grid-template-columns:132px 4fr 3fr 3fr 2fr;gap:21px}
+.colgroup,.syslabels{display:grid;gap:8px;grid-template-rows:24px 39px 39px;align-items:center;min-width:0}
+.syslabels{padding-top:0}
+.syslabels .key{font-size:15px;font-weight:600}
+.colgroup{grid-template-columns:repeat(var(--items),minmax(0,1fr));column-gap:6px}
+.colgroup b{font-size:14px;font-weight:580;color:var(--text);grid-column:1/-1;text-align:center}
+.colgroup .label{display:flex;align-items:center;gap:6px;grid-column:1/-1;justify-content:center}
+.cellsum{white-space:nowrap;color:var(--c);font-size:12px;font-weight:620}
+.cell{height:39px;background:var(--fill);color:var(--c);font-size:13px;font-weight:650;display:flex;align-items:center;justify-content:center;gap:5px;border-radius:8px;transition:background .14s ease}
+.cell .ico{width:15px;height:15px;stroke-width:2.5}
+.cell.fail{color:#68768c;background:#f0f2f6}
+.cell:hover,.cell:focus-visible{color:white;background:var(--c)}
+.cell.fail:hover,.cell.fail:focus-visible{background:#54637b;color:white}
+.mobilelabels{display:none}
+.watch{margin-top:22px;border-top:1px solid #e4e9f2;padding-top:17px;display:flex;align-items:center;gap:12px;color:var(--text);font-size:14px}
+.watch>.ico,.warning{color:var(--orange)}
+.watch strong{color:#934300}
+.watch span{flex:1}
+.watch button{white-space:nowrap}
+.content-section{padding-top:46px}
+.sectiontitle{margin:0 0 18px}
+.sectiontitle p{color:var(--muted);margin-top:7px;font-size:15px;max-width:820px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wheel{position:relative;width:150px;aspect-ratio:1;flex:none;display:grid;place-items:center;border-radius:100%;background:conic-gradient(var(--green) 0 49.5%, white 49.5% 50%,#91d4c8 50% 91.16%,white 91.16% 91.66%,#dce4ee 91.66% 99.5%,white 99.5% 100%)}
+.wheel span{width:104px;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:50%;background:white;font-size:13px;color:var(--muted)}
+.wheel strong{font-size:34px;line-height:1.08;color:var(--ink);letter-spacing:-.04em}
+.sourcefig{margin:23px 0;display:flex;align-items:center;gap:clamp(18px,2.5vw,34px)}
+#srcKeys{flex:1}
+#srcKeys button{gap:10px;width:100%;padding:10px 4px;border-bottom:1px solid #eef1f5;display:flex;align-items:center;font-size:14px}
+#srcKeys button:last-child{border:0}
+#srcKeys button:hover{color:var(--blue)}
+#srcKeys .ico{width:15px;color:var(--muted)}
+#srcKeys strong{font-size:18px;margin-left:auto}
+#srcKeys i{width:11px;height:11px;flex:none;border-radius:3px}
+.service-note{border-top:1px solid var(--line);padding-top:15px;font-size:14px;color:var(--text)}
+.service-note b{color:var(--blue)}
+#urls{margin-top:14px}
+.refrow{display:flex;align-items:baseline;gap:18px;font-size:14px;padding:9px 0;border-bottom:1px solid #eef1f5}
+.refrow:last-child{border:0;padding-bottom:0}
+.refrow button{white-space:nowrap;min-width:0;font:600 13px var(--mono);color:var(--blue)}
+.refrow button:hover{text-decoration:underline}
+.refrow a,.sourcelinks a{display:inline-flex;align-items:center;gap:3px;font-weight:550;text-decoration:none;overflow-wrap:anywhere}
+.refrow a:hover,.sourcelinks a:hover{text-decoration:underline}
+.refrow .ico,.sourcelinks .ico{width:14px;height:14px}
+.refrow>div{display:flex;gap:5px 16px;flex-wrap:wrap}
+
+.sample-note{color:var(--muted);font-size:13px;margin:10px 3px 0}
+.sample-note button{font-size:inherit}
+.hbars{min-width:0;padding-right:36px}
+.historyrow .muted{white-space:nowrap}
+.criterion b{display:block;color:var(--text);font-weight:620}
+@media(max-width:720px){.sample-note{font-size:12px}.hbars{padding-right:48px}}
+/* Список вопросов и сравнение ответов */
+.filters{display:flex;gap:10px;align-items:center;margin-bottom:15px;flex-wrap:wrap}
+select.control{appearance:none;padding:10px 36px 10px 13px;font-weight:500;width:100%}
+.choice{position:relative;min-width:0}
+.choice>.ico{position:absolute;right:11px;top:12px;pointer-events:none;width:16px}
+.search{flex:1;display:flex;align-items:center;padding:0 12px;background:white;gap:9px;border:1px solid #d5deea;border-radius:10px;min-width:180px}
+.search .ico{width:18px;color:#64748b}
+.search input{width:100%;border:0;background:none;height:40px;outline:0;min-width:0;font-size:14px}
+.search:focus-within{outline:2px solid var(--blue)}
+.count{color:var(--muted);font-size:14px;white-space:nowrap;min-width:78px;text-align:right}
+#questionsList{overflow:hidden}
+.qrow{display:grid;grid-template-columns:40px 1fr 110px 110px 149px 20px;align-items:center;gap:10px;width:100%;padding:16px 22px;border-top:1px solid #e6ebf2;font-size:15px;text-align:left}
+button.qrow:hover{background:#f6f9ff}
+button.qrow:focus-visible{outline-offset:-3px}
+.qrow.title{padding-block:12px;color:var(--muted);background:#f9fafd;font-size:13px;font-weight:600;border-top:0}
+.qrow .key{font-size:13px;font-weight:600}
+.qrow .ico{width:17px}
+.id{font:600 13px var(--mono);color:var(--muted)}
+.qtitle{font-weight:540;line-height:1.38;padding-right:14px}
+.verdict{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:520;color:var(--c)}
+.verdict.no{color:#65728a}
+.verdict .ico{stroke-width:2.3}
+.src{font-size:13px;color:var(--text);display:flex;align-items:center;gap:6px}
+.src.direct{color:#226049}
+.src .ico{width:15px}
+.verdict .mobile{display:none}
+.empty{padding:35px;text-align:center;color:var(--text)}
+.empty button{margin-top:14px}
+dialog{padding:0;border:0;border-radius:20px;width:min(1060px,95vw);max-width:100%;height:auto;max-height:91dvh;box-shadow:0 20px 80px #0617333d;background:var(--paper);color:var(--ink);overscroll-behavior:contain}
+dialog::backdrop{background:#0b1c3f80;backdrop-filter:blur(3px)}
+html:has(dialog[open]){overflow:hidden}
+.dtop{position:sticky;top:0;z-index:3;background:white;border-bottom:1px solid var(--line);padding:12px 25px}
+.dtop .row{gap:6px}
+.dtop b{margin:0 9px;color:var(--muted);font-size:14px;font-weight:500}
+.iconbtn{padding:6px;width:36px;height:36px}
+#close{margin-left:10px}
+.dbody{padding:23px 26px 27px}
+.dbody h2{font-size:clamp(20px,2vw,25px);max-width:870px;line-height:1.3;letter-spacing:-.02em}
+.dbody .criterion{margin:10px 0 18px;font-size:14px;color:var(--muted)}
+.result,.check{background:white;border:1px solid var(--line);padding:18px 20px;border-radius:13px}
+.result .key{font-weight:680;font-size:16px;color:var(--c)}
+.result p{font-size:15px;margin-top:10px}
+.result .verdict{font-size:13px}
+.dbody .cols{gap:12px}
+.tabs{display:flex;gap:21px;border-bottom:1px solid #d5deea;margin-bottom:17px}
+.tabs button{border-bottom:3px solid transparent;font-size:15px;font-weight:600;color:var(--muted);padding:13px 1px 10px}
+.tabs [aria-pressed=true]{border-bottom-color:var(--blue);color:var(--blue)}
+.dbody .lead{margin-top:12px;font-size:15px;line-height:1.55;color:var(--text)}
+.check{margin-top:13px}
+.check h3{margin:5px 0 12px}
+.check p+p{margin-top:10px}
+.check p{font-size:15px;color:var(--text)}
+.check p a{font-weight:550}
+.dbody .smallcaps{color:var(--muted);font-size:11px;margin-bottom:8px}
+.sourcelinks{display:grid;gap:6px;font-size:15px}
+.sourcelinks a{justify-self:start}
+.dbody .tags{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0}
+.tag{font-size:13px;background:#f1f5fa;border-radius:6px;padding:3px 8px;color:var(--text)}
+.divider{height:1px;background:#e4e9f1;margin:15px 0}
+.fulltext{white-space:pre-line;overflow-wrap:anywhere;margin-top:14px;font-size:15px;line-height:1.6}
+#full .result{min-width:0}
+#full .note{margin-bottom:12px}
+#full .cols{align-items:start}
+/* Проверка расчёта */
+.change{padding:4px;background:#e6ebf3;display:inline-flex;border-radius:11px;gap:3px;flex:none}
+.change button{padding:8px 13px;font-size:14px;color:#48566f;border-radius:8px;font-weight:560;text-align:center}
+.change [aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #15294a15;color:#1e3fa4}
+#modelChart{margin-top:20px}
+.legend{gap:18px;flex-wrap:wrap}
+.historyrow{display:grid;grid-template-columns:minmax(165px,235px) 1fr 77px;gap:20px;align-items:center;padding:12px 0;border-top:1px solid #e5ebf3}
+.location{font-size:15px;font-weight:560}
+.hbars{display:grid;gap:6px}
+.hbar{display:flex;align-items:center;gap:8px;height:15px;font-weight:650;font-size:14px}
+.hbar i{height:10px;border-radius:3px;background:var(--c);width:var(--p);flex:none}
+.hbar b{white-space:nowrap;font-size:13px;font-weight:600;color:var(--text)}
+.defaultbase{--c:#99a9c3}
+.orange{--c:#d98440}
+.historyrow .muted{text-align:right;font-size:13px}
+.callout{padding:14px 18px;border-radius:10px;background:#f1f5fe;font-size:15px;color:#223d7a;margin-top:12px}
+.callout.risk{background:#fff3e6;color:#87420b}
+#method{margin-bottom:50px}
+details+details{border-top:1px solid var(--line)}
+summary{display:flex;align-items:center;justify-content:space-between;list-style:none;font-size:16px;font-weight:590;padding:20px 24px;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--blue)}
+details[open] summary .ico{transform:rotate(180deg)}
+details div{padding:0 24px 22px;color:var(--text);font-size:15px;max-width:940px;line-height:1.62}
+details p+p{margin-top:8px}
+footer{border-top:1px solid var(--line);padding:25px 0 32px;color:var(--muted);font-size:14px}
+footer a{white-space:nowrap}
+#peek{position:fixed;z-index:12;max-width:min(340px,86vw);padding:10px 14px;border-radius:10px;background:#172848;color:#fff;font-size:14px;pointer-events:none;box-shadow:0 3px 13px #101f4128}
+@media(max-width:1050px){
+  .brand{font-size:16px}.brand svg{width:30px}.navlinks{gap:18px}.navlinks a{font-size:13px}
+  .metric{padding:16px}.metric h3{font-size:16px}.metric-pair{gap:13px}
+  .block{padding:22px}.matrixgrid{grid-template-columns:114px 4fr 3fr 3fr 2fr;gap:14px}
+  .syslabels .key{font-size:14px}.cell{font-size:12px;gap:2px}.colgroup{column-gap:4px}
+  .sourcefig{gap:16px}.wheel{width:120px}.wheel span{width:85px}
+  .qrow{grid-template-columns:30px 1fr 98px 98px 126px 18px;gap:7px;padding-inline:17px}
+}
+@media(max-width:900px){
+  :root{--nav:98px}
+  header .wrap{display:grid;grid-template-columns:1fr auto;grid-template-rows:56px 42px;gap:0}
+  .download{grid-column:2;grid-row:1;padding:6px 10px;font-size:13px}
+  .navlinks{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:10px}
+  .hero{padding:32px 0 24px}.hero p{max-width:69%}
+  .metrics{gap:10px}.metric .iconbox{display:none}.metric h3{font-size:15px}.metric-pair{gap:8px}
+  .metric .key{font-size:12px;gap:5px}.value{font-size:26px}.value small{font-size:15px}
+  .metric .between{min-height:18px}.metric .note{font-size:12px}
+  .cols:not(.answers){grid-template-columns:1fr}
+  .sourcefig{max-width:570px;gap:35px}.wheel{width:140px}.wheel span{width:96px}
+  .matrixgrid{grid-template-columns:1fr 1fr;gap:18px 28px}.colgroup{grid-template-columns:90px repeat(var(--items),1fr);gap:5px}.syslabels{display:none}
+  .colgroup .label{justify-content:start}.mobilelabels{display:flex;font-size:12px}
+  .grouphead{align-items:start;flex-direction:column}
+  .qrow{grid-template-columns:28px 1fr 78px 76px 110px 18px}
+  .qrow .key{font-size:12px;white-space:normal;line-height:1.15}.qtitle{font-size:14px}
+  .historyrow{grid-template-columns:175px 1fr 80px;gap:12px}
+  .watch{flex-wrap:wrap}.watch span{min-width:75%}
+}
+@media(max-width:720px){
+  .wrap{width:92%}.hero{padding:26px 0 20px}.hero p{font-size:16px;max-width:100%}
+  .hero h1{max-width:72%;font-size:clamp(31px,6vw,38px)}.hero .eyebrow{font-size:10px;gap:6px;letter-spacing:.06em}
+  .hero .eyebrow:before{width:17px}.postmark{width:32%;top:25%;right:-2%}
+  .metrics{grid-template-columns:1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);background:white;padding:0 16px}
+  .metric{display:grid;grid-template-columns:46% 1fr;grid-template-rows:auto auto;gap:3px 8px;padding:17px 0;border:0;box-shadow:none;border-radius:0;align-items:center}
+  .metric+.metric{border-top:1px solid var(--line)}
+  .metric .between{grid-row:1;align-self:end}.metric .note{padding:0;align-self:start}
+  .metric-pair{grid-column:2;grid-row:1/-1;margin:0;padding:0;gap:12px}.metric .value{margin:4px 0 7px;font-size:23px}
+  .metric .rail{height:4px}.metric .key::before{width:7px;height:7px}
+  .matrixgrid{gap:14px;grid-template-columns:1fr;margin-top:14px}
+  .block{padding:19px 16px}.matrix .between{align-items:flex-start;flex-direction:column;gap:6px}
+  .matrix h2{font-size:21px}
+  .colgroup{grid-template-columns:98px repeat(var(--items),1fr);grid-template-rows:22px 36px 36px;column-gap:6px}.cell{height:36px;font-size:13px}
+  .watch{padding-top:12px;align-items:flex-start;gap:8px}.watch>.ico{margin-top:2px}.watch button{margin-left:27px}
+  .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .search{grid-column:1/-1}.count{grid-column:1/-1;text-align:left;font-size:13px}
+  .qrow.title{display:none}.qrow{grid-template-columns:25px auto auto 1fr 18px;gap:8px 12px;align-items:center;padding:15px 13px}
+  .qrow:nth-child(2){border-top:0}
+  .qtitle{grid-column:2/5;grid-row:1;padding:0}.id{grid-row:1}.verdict{font-size:12px;gap:3px}
+  .verdict .mobile{display:inline}.verdict .desktop{display:none}.qrow .ours{grid-column:2}.qrow>.ico{grid-column:5;grid-row:1/3}
+  .qrow .src{font-size:12px;gap:3px}.qrow .ico{width:14px}
+  .sourcefig{gap:16px}.wheel{width:110px}.wheel span{width:76px;font-size:12px}.wheel strong{font-size:28px}
+  #srcKeys button{font-size:13px;padding:8px 0;gap:6px}#srcKeys button .ico{display:none}
+  #srcKeys strong{font-size:16px}
+  .control,select.control{font-size:13px}.change button{font-size:13px;padding:8px 10px}
+  .content-section{padding-top:34px}.sectiontitle p{font-size:14px}
+  .legend{column-gap:12px;row-gap:4px}.legend .key{font-size:13px}
+  .historyrow{grid-template-columns:1fr 80px;gap:8px}
+  .hbars{grid-row:2;grid-column:1/-1}
+  .historyrow .muted{grid-row:1;grid-column:2}
+  .location{font-size:14px}
+  .answers{grid-template-columns:1fr}.dbody{padding:15px}.dtop{padding:10px 12px}.dtop .eyebrow{letter-spacing:.03em}.dtop b{font-size:12px;margin:0}
+  .dtop .row{gap:3px}.dtop #close{margin-left:3px}
+  .result,.check{padding:15px}.tabs{gap:16px}.tabs button{font-size:14px}
+  summary{padding:17px;font-size:15px}details div{padding:0 17px 17px}
+  footer .between{flex-wrap:wrap}.download{gap:6px}.brand{font-size:15px;gap:6px}
+  .navlinks a{font-size:12px}.navlinks{gap:8px;overflow:auto;scrollbar-width:none}
+  .navlinks a{flex:none}
+}
+@media(max-width:440px){
+  .download{font-size:12px}.metric .key{font-size:11px}.metric h3{font-size:14px}.metric-pair{gap:9px}
+  .metric .value{font-size:21px}.value small{font-size:13px}.metric{grid-template-columns:43% 1fr}
+  .metric .note{font-size:11.5px}.postmark{width:40%;top:28%}.hero .eyebrow{max-width:75%}
+  .qrow{gap:6px 8px}.qrow .ours{grid-column:1/3}.qrow .src{line-height:1.2}.qrow .id{font-size:12px}
+  .colgroup{grid-template-columns:87px repeat(var(--items),1fr)}.cell .ico{width:13px}
+  .wheel{width:89px}.wheel span{width:65px}.sourcefig{gap:12px}
+  .navlinks{gap:8px}
+  .hbars{padding-right:68px}
+}
+@media(max-width:369px){
+  .brand{font-size:14px}.brand svg{width:25px}
+  .download{padding:6px 8px}.download .extra{display:none}
+  .navlinks{gap:6px}.navlinks a{font-size:11px}
+  .metric{grid-template-columns:42% minmax(0,1fr)}
+  .metric-pair{gap:6px}.metric .key{font-size:11px;gap:3px}.metric .key::before{width:5px;height:5px}
+  .hero h1{font-size:26px;max-width:75%}.hero .eyebrow{letter-spacing:0;font-size:9px}
+  .postmark{width:36%;top:25%}
+  .colgroup{grid-template-columns:79px repeat(var(--items),minmax(0,1fr));column-gap:4px}
+  .mobilelabels{font-size:11px;gap:3px}.cell{font-size:11px}.cell .ico{width:11px}
+  .qrow{padding:13px 9px;column-gap:6px}.verdict,.qrow .src{font-size:11px}
+  .change button{padding-inline:6px}.tabs button{font-size:13px}.tabs{gap:12px}
+  .dtop .eyebrow{letter-spacing:0;font-size:10px}.dtop .iconbtn{width:31px}
+  .historyrow{grid-template-columns:1fr 76px}.hbar b{font-size:12px}
+  .wheel{width:78px}.wheel span{width:56px;font-size:10px}.wheel strong{font-size:23px}
+  .sourcefig{gap:9px}#srcKeys button{gap:4px;font-size:12px}
+  .sourcefig #srcKeys i{width:8px;height:8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{
+  header{position:static;height:auto;padding:8px 0}.navlinks,.download,.filters,.change,.textbtn,.postmark{display:none}
+  .hero{padding:20px 0}.hero p{max-width:100%}body{background:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .content-section{padding-top:22px}.panel:not(#questionsList),.qrow,details,.historyrow{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+<defs>
+ <symbol id="yes" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+ <symbol id="no" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+ <symbol id="forward" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="go" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+ <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+ <symbol id="reports" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></symbol>
+ <symbol id="chat" viewBox="0 0 24 24"><path d="M21 15a3 3 0 0 1-3 3H9l-5 3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3Z"/><path d="m9 10 2.5 2.5L16 8"/></symbol>
+ <symbol id="lines" viewBox="0 0 24 24"><path d="M4 5h16M4 10h12M4 15h16M4 20h8"/></symbol>
+ <symbol id="caution" viewBox="0 0 24 24"><path d="M10.5 4a1.7 1.7 0 0 1 3 0l8 14.5a1.7 1.7 0 0 1-1.5 2.4H4a1.7 1.7 0 0 1-1.5-2.4Z"/><path d="M12 9v5m0 3v.1"/></symbol>
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-5 12-1 1a5 5 0 0 1-7-7l5-5a5 5 0 0 1 6.5-.5M14 3l1-1a5 5 0 0 1 7 7l-5 5a5 5 0 0 1-6.5.5" transform="translate(1.5 1.5) scale(.87)"/></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M5 4c1-1 3-1 4-1h10v18H6c-3 0-3-4 0-4h13M4 19V6q0-1 .9-2M9 8h6m-6 4h4"/></symbol>
+</defs></svg>
+<header>
+ <div class="wrap between">
+  <a class="brand" href="#overview" aria-label="Schengen Analytics, к началу">
+   <svg viewBox="0 0 38 40" fill="none" aria-hidden="true">
+    <g transform="rotate(-9 18 20)"><rect x="4" y="3" width="29" height="34" rx="6" fill="#3159d8"/><g stroke="#fff" stroke-width="1.5"><circle cx="18.5" cy="17" r="8"/><ellipse cx="18.5" cy="17" rx="3.8" ry="8"/><path d="M11 17h15M13 30h11" stroke-linecap="round"/></g></g>
+   </svg>
+   Schengen Analytics
+  </a>
+  <nav class="navlinks" aria-label="Разделы">
+   <a href="#overview" aria-current="location">Обзор</a>
+   <a href="#sources">Источники</a>
+   <a href="#questions">Вопросы</a>
+   <a href="#history">Сроки</a>
+   <a href="#method">Методика</a>
+  </nav>
+  <button class="download" id="download" aria-label="Скачать данные" title="Скачать все ответы и данные графиков в JSON"><svg class="ico"><use href="#save"/></svg><span>Скачать<span class="extra"> данные</span></span></button>
+ </div>
+</header>
+<main class="wrap">
+<section id="overview" aria-labelledby="headline">
+ <div class="hero">
+  <div class="eyebrow">Пилот · 27 декабря 2026</div>
+  <h1 id="headline">Визовый сервис и ChatGPT</h1>
+  <p>В этом сравнении ChatGPT чаще отвечал по существу. Наш сервис писал короче и чаще показывал, на скольких отчётах основана оценка срока.</p>
+  <svg class="postmark" viewBox="0 0 390 220" aria-hidden="true">
+   <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.3" fill="#b6c9ee"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".25"/></linearGradient>
+    <mask id="veil"><rect width="390" height="220" fill="url(#fade)"/></mask>
+    <path id="star" d="M0-3.5 1-1.1 3.4-1 1.5.6 2 3 0 1.6-2 3-1.5.6-3.4-1-1-1.1Z"/>
+    <path id="flight" d="M4 161C86 201 117 69 68 93C9 123 184 211 298 38"/>
+   </defs>
+   <g mask="url(#veil)" opacity=".84"><path fill="url(#dots)" d="m42 46 26-5 12 13 35-21 47 0-9 15 18 12 15-22 45-14 26 14 40 4 31 20 38-7v74l-27 6-8 28-61 7-44-39-40 13-11 21-17-12-20 26-20-12-5-20-49-1-43-22Z"/></g>
+   <use href="#flight" fill="none" stroke="#7493dc" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="4 6"/>
+   <circle cx="19" cy="166" r="5" fill="#fff" stroke="#4569c3" stroke-width="2.4"/>
+   <g transform="translate(238 120) rotate(-10)">
+    <rect x="-97" y="-54" width="194" height="108" rx="14" fill="#ecf2ff" stroke="#456ada" stroke-width="2.5"/>
+    <rect x="-92" y="-49" width="184" height="98" rx="10" fill="none" stroke="#7896e2" stroke-width="1.3"/>
+    <g fill="#3d62c7" font-family="monospace" text-anchor="middle" font-weight="bold">
+     <g transform="translate(-61 -19)"><use href="#star" transform="rotate(0) translate(0 -16)"/><use href="#star" transform="rotate(30) translate(0 -16)"/><use href="#star" transform="rotate(60) translate(0 -16)"/><use href="#star" transform="rotate(90) translate(0 -16)"/><use href="#star" transform="rotate(120) translate(0 -16)"/><use href="#star" transform="rotate(150) translate(0 -16)"/><use href="#star" transform="rotate(180) translate(0 -16)"/><use href="#star" transform="rotate(210) translate(0 -16)"/><use href="#star" transform="rotate(240) translate(0 -16)"/><use href="#star" transform="rotate(270) translate(0 -16)"/><use href="#star" transform="rotate(300) translate(0 -16)"/><use href="#star" transform="rotate(330) translate(0 -16)"/></g>
+     <text x="20" y="-16" font-size="14" letter-spacing="2">SCHENGEN</text>
+     <path stroke="#5272c9" stroke-width="1.4" d="M-82 5H81M-82 36H81"/>
+     <text x="-12" y="28" font-size="21" letter-spacing="1.2">27.12.26</text>
+     <path d="M55 21h22m-8-7 8 7-8 7" fill="none" stroke="#3d62c7" stroke-width="2.5"/>
+    </g>
+   </g>
+   <path transform="translate(313 41) rotate(37) scale(1.06)" fill="#3159d8" stroke="#f4f7fb" stroke-width="2" d="M0-34Q5-34 5-21V-10L31 7V14L5 6 4 22 13 29 13 34 0 30-13 34-13 29-4 22-5 6-31 14-31 7-5-10-5-21Q-5-34 0-34Z"/>
+  </svg>
+ </div>
+ <div class="metrics" id="metrics"></div>
+ <div class="sample-note">¹ В <button data-case="T3" class="textbtn">ответе T3</button> у ChatGPT число случаев и период относятся к разным источникам.</div>
+ <div class="matrix panel block">
+   <div class="between"><h2>Полнота первого ответа</h2><a class="textbtn" href="#questions">Все вопросы <svg class="ico"><use href="#go"/></svg></a></div>
+   <p class="note">Галочка означает, что ответ выполнил критерий задачи. Нажмите на ячейку, чтобы увидеть оба ответа.</p>
+   <div class="matrixgrid" id="grid"></div>
+   <div class="watch">
+    <svg class="ico"><use href="#caution"/></svg>
+    <span><strong>Ошибка в дате подачи.</strong> В D4 сервис предложил подать документы за 12 дней до вылета. Визовый центр требует минимум 15.</span>
+    <button data-case="D4" class="textbtn">Открыть D4 <svg class="ico"><use href="#go"/></svg></button>
+   </div>
+ </div>
+</section>
+<section id="sources" class="content-section" aria-labelledby="sourceTitle">
+ <div class="sectiontitle"><h2 id="sourceTitle">На что ссылался ChatGPT</h2>
+ <p>В 11 ответах были ссылки или карточки источников. Прямые адреса удалось сохранить в шести.</p></div>
+ <div class="cols">
+  <div class="panel block">
+   <h3>Что осталось в выгрузке</h3>
+   <div class="sourcefig"><div class="wheel" aria-hidden="true"><span><strong>12</strong>ответов</span></div><div id="srcKeys"></div></div>
+   <div class="service-note"><b>У сервиса</b> не было внешних ссылок. В пяти ответах можно было раскрыть примеры отчётов и увидеть даты. Содержимое этих таблиц в выгрузку не попало.</div>
+  </div>
+  <div class="panel block">
+   <h3>8 ссылок из ответов ChatGPT</h3>
+   <p class="note intro">Код открывает вопрос, название сайта — источник.</p>
+   <div id="urls"></div>
+  </div>
+ </div>
+ <div class="watch">
+   <svg class="ico"><use href="#book"/></svg>
+   <span><strong>Ссылка требует проверки.</strong> В T2 ChatGPT советует ориентироваться минимум на 45 дней, хотя в сообщении VMS указано «до 45 дней».</span>
+   <button class="textbtn" data-case="T2">Проверить T2 <svg class="ico"><use href="#go"/></svg></button>
+ </div>
+</section>
+<section id="questions" class="content-section" aria-labelledby="qheading">
+ <div class="sectiontitle"><h2 id="qheading">Разбор 12 вопросов</h2>
+ <p>Откройте строку, чтобы сравнить полные тексты, увидеть ссылки из ответа и отдельно прочитать проверку.</p></div>
+ <div class="filters">
+  <label class="search"><svg class="ico"><use href="#search"/></svg><input id="query" type="search" aria-label="Поиск по вопросам" placeholder="Найти вопрос, город или код"></label>
+  <div class="choice"><select class="control" aria-label="Тема вопроса" id="topic"><option value="">Все темы</option><option value="T">Сроки</option><option value="D">План поездки</option><option value="L">Ограничения</option><option value="G">Другие задачи</option></select><svg class="ico"><use href="#down"/></svg></div>
+  <div class="choice"><select class="control" aria-label="Источники ChatGPT" id="sourceFilter"><option value="">Все источники</option><option value="direct">Есть ссылки</option><option value="names">Только подписи</option><option value="none">Без источников</option></select><svg class="ico"><use href="#down"/></svg></div>
+  <div class="count" aria-live="polite" id="count"></div>
+ </div>
+ <div class="panel" id="questionsList"></div>
+</section>
+<section id="history" class="content-section" aria-labelledby="hheading">
+ <div class="sectiontitle">
+  <h2 id="hheading">Насколько полезен учёт города</h2>
+  <p>Для 941 заявления сравнили два расчёта сервиса по предыдущим отчётам. Исторических прогнозов ChatGPT для этих людей у нас нет.</p>
+ </div>
+ <div class="panel block">
+   <div class="grouphead">
+    <div><h3 id="chartTitle"></h3><p class="note intro" id="chartNote"></p></div>
+    <div class="change" role="group" aria-label="Метрика прогноза">
+     <button id="errorButton" aria-pressed="true">Ошибка в днях</button>
+     <button id="riskButton" aria-pressed="false">Не хватило запаса</button>
+    </div>
+   </div>
+   <div style="margin-top:18px" class="legend" id="historyLegend"></div>
+   <div id="modelChart"></div>
+   <div id="chartInsight" class="callout" aria-live="polite"></div>
+ </div>
+ <div class="watch">
+   <svg class="ico"><use href="#caution"/></svg>
+   <span>При подаче на итальянскую визу за пределами Петербурга <strong>249 из 434</strong> заявителей ждали дольше, чем отводил расчёт с запасом. Когда сроки растут, прошлые отчёты могут занижать риск.</span>
+ </div>
+</section>
+<section id="method" class="content-section" aria-labelledby="mheading">
+ <div class="sectiontitle"><h2 id="mheading">Как читать результаты</h2><p>Результаты относятся к 12 сценариям пилота. Удобство для пользователей пока не измеряли.</p></div>
+ <div class="panel">
+  <details open>
+   <summary>Как сравнивали ответы <svg class="ico"><use href="#down"/></svg></summary>
+   <div><p>27 декабря 2026 года одни и те же вымышленные вопросы задали <a href="https://195-200-17-248.sslip.io/" rel="noopener noreferrer" target="_blank">визовому сервису</a> и ChatGPT. Для каждой ситуации открывали новый диалог без подсказок и файлов. Использовали гостевой веб-интерфейс ChatGPT с настройками по умолчанию. Версия модели не была указана. Поиск специально не включали.</p>
+   <p>Из 30 подготовленных вопросов взяли первые 12. Из-за сбоя потерялись полные ответы на D1 и L1. Их заменили на D4 и L4 из тех же групп. В итоге осталось 12 полных пар. Число вопросов по каждой теме не отражает реальную частоту обращений.</p>
+   <p>Первый ответ оценивал один проверяющий, который видел автора. Критерий каждой задачи указан в её разборе. За уместный уточняющий вопрос давали зачёт. Выполнение критерия не гарантирует точность всех утверждений. Примеры содержат ошибки, использовать их как рекомендации для подачи рискованно.</p></div>
+  </details>
+  <details>
+   <summary>Что означают числа на первом экране <svg class="ico"><use href="#down"/></svg></summary>
+   <div><p><b>Полнота.</b> В 7 из 12 случаев сервис выполнил минимальный критерий, ChatGPT — в 12. В семи профильных вопросах о сроках и планировании результат составил 5 из 7 у сервиса и 7 из 7 у ChatGPT.</p>
+   <p><b>Размер выборки и дата.</b> Считали ответы о сроках и планах, где есть и число наблюдений, и дата или период. В T3 у ChatGPT эти сведения относятся к разным источникам. Если требовать привязки к одной выборке, останется 5 из 7 у сервиса и 0 из 7 у ChatGPT.</p>
+   <p><b>Длина.</b> Медиана числа знаков в семи парах, где обе системы выполнили критерий (T1, T2, T3, D3, D4, L2, L4). Учитывали видимый текст с подписями источников, без меню и закрытых таблиц. Повторяющиеся пробелы и переносы заменили одним пробелом. Краткость сама по себе не говорит о скорости принятия решения.</p>
+   <p><b>Ссылки.</b> Прямые адреса и подписи карточек сохранены отдельно. Знаки «+1» и «+2» перенесены из интерфейса ChatGPT. В проверке от 28 декабря есть также страницы, найденные отдельно. Мы не знаем, открывал ли их ChatGPT. Проверяли отдельные факты, общую долю ошибок не считали.</p></div>
+  </details>
+  <details>
+   <summary>Как проверяли расчёт сроков на истории <svg class="ico"><use href="#down"/></svg></summary>
+   <div><p>Взяли 945 подач со 2 марта по 31 июля 2026 года из трёх страновых чатов. На день каждой подачи учли только уже опубликованные сообщения с готовностью за предыдущие 60 дней. Для 941 случая нашлось хотя бы пять отчётов по группе. Четыре подачи на Францию в Петербурге в расчёт не вошли.</p>
+   <p>Сравнили фактический срок в отчёте с медианой по группе городов и медианой по стране. Для каждой группы усреднили абсолютные отклонения в днях. Отдельно проверили, сколько человек ждали дольше прежнего 90-го процентиля группы. Это граница, под которой раньше оказывалось примерно 90% наблюдений.</p>
+   <p>Даты извлекались правилами из сообщений о завершённых подачах. Убрали повторы по автору, дате подачи и стране, оставили сроки 1–200 дней. Люди могут сообщать о вклейке, СМС или получении паспорта. На результат влияют сезонность, самоотбор и качество разбора дат. Группы подбирались с учётом этой истории.</p></div>
+  </details>
+  <details>
+   <summary>Что нужно проверить с пользователями <svg class="ico"><use href="#down"/></svg></summary>
+   <div><p>Главный вопрос — сколько людей за две минуты составят выполнимый план без критической ошибки. Предложенный первый тест охватывает 8–12 участников. Каждому дать по две сопоставимые задачи в каждом сервисе, чередуя порядок сервисов и заданий.</p>
+   <p>Зафиксировать время до решения, число уточнений и ошибки, включая слишком позднюю дату подачи. После задачи попросить оценить лёгкость по шкале от 1 до 7. Отдельно можно сравнить тексты без названий сервисов и разрешить ответы «оба» и «ни один».</p></div>
+  </details>
+ </div>
+</section>
+</main>
+<footer><div class="wrap between"><span>Schengen Analytics · Проверка источников 28 декабря 2026</span><a href="#overview">Наверх ↑</a></div></footer>
+<div id="peek" role="tooltip" hidden></div>
+<dialog id="pair" aria-labelledby="qtext">
+ <div class="dtop between">
+  <div class="eyebrow" id="caseName"></div>
+  <div class="row">
+    <b id="at"></b>
+    <button id="prev" class="iconbtn" aria-label="Предыдущий вопрос"><svg class="ico"><use href="#back"/></svg></button>
+    <button id="next" class="iconbtn" aria-label="Следующий вопрос"><svg class="ico"><use href="#forward"/></svg></button>
+    <button id="close" class="iconbtn" aria-label="Закрыть" autofocus><svg class="ico"><use href="#no"/></svg></button>
+  </div>
+ </div>
+ <div class="dbody">
+  <h2 id="qtext"></h2>
+  <p class="criterion" id="criterion"></p>
+  <div class="tabs" role="group" aria-label="Вид сравнения"><button id="analyse" aria-pressed="true">Разбор и ссылки</button>
+  <button id="texts" aria-pressed="false">Полные ответы</button></div>
+  <div id="analysis"></div>
+  <div id="full" hidden></div>
+ </div>
+</dialog>
+
+<script type="application/json" id="results">
+{
+  "date": "2026-12-27",
+  "verified": "2026-12-28",
+  "answers": [
+    {
+      "id": "T1",
+      "group": "Срок",
+      "question": "Подаю на туристическую визу Италии в Москве. Сколько сейчас в среднем ждут после подачи и какой бывает разброс?",
+      "criterion": "Есть типичный срок после подачи и разброс по месту подачи или явно названной группе.",
+      "ours": "Понял так: Италия, Москва\nОт подачи до готового паспорта\n62 дня\n\nЭто около двух месяцев, но разброс большой: у восьми из десяти человек вышло от 26 до 91 дня. В последний месяц быстрее: обычно 51 день.\n\nИз 78 отчётов 52 — о подаче в Москве, остальные из других городов, кроме Петербурга.\n\nСколько ловить слот, я не знаю, это время заложите отдельно. Когда поездка? Подскажу, до какого числа подать документы.\n\n78 отчётов на 15.12.2026 · без доставки",
+      "theirs": "Для туристической визы Италии (шенген C) в Москве я бы ориентировался на 2–3 недели после подачи документов, но лучше закладывать запас около месяца.\n\nВажно различать два срока:\n\nРассмотрение заявления — время с момента, когда документы приняты консульством.\n\nПолный срок ожидания — с учётом передачи паспорта, выходных, праздников и возврата документов в визовый центр.\n\nПоэтому срок фактического получения паспорта может быть больше официального срока рассмотрения.\n\nЧто происходит сейчас — декабрь 2026\n\nЕсть важное уточнение: ситуация с итальянскими визами в Москве в течение года заметно менялась.\n\nИюнь 2026: консульство Италии официально предупреждало о сроке не менее 60 дней из-за большого количества заявлений.\nConsolato Generale d'Italia a Mosca\n+1\n\nС октября 2026: VMS сократил заявленный срок до 45 дней и более.\nvisa.almaviva-russia.ru\n+1\n\nНоябрь 2026: туроператоры сообщали, что отдельные заявители получали визы за 2–3 недели, то есть фактические сроки могли быть короче заявленных.\nRussian Travel Digest\n\nКакой разброс закладывать\n\nСрок после подачи\n\nОценка\n\n2–3 недели\n\nБыстрый сценарий\n\n3–6 недель\n\nВозможный сценарий\n\n6–9 недель\n\nОсторожный сценарий с учётом задержек\n\nОфициальный общеевропейский норматив для шенгенской визы — 15 календарных дней, с возможным продлением до 45 дней. Но фактические сроки в Москве сейчас могут быть больше обычных.\nForeign Affairs Ministry\n+1\n\nМой совет: если поездка запланирована через месяц после подачи, я бы не рассчитывал, что паспорт гарантированно вернётся вовремя. Лучше иметь запас 6–8 недель.\n\nОфициальные источники:\n\nКонсульство Италии в Москве — уведомление о сроках.\n\nVMS — сообщения о сроках оформления.\n\nУточню один момент\n\nТы уже подал документы или только собираешься?\n\nЕсли уже подал, напиши дату подачи и через какой центр — VMS или Almaviva. Я помогу оценить более реалистичный диапазон получения паспорта с учётом текущей ситуации.",
+      "refs": [
+        [
+          "Консульство Италии в Москве — уведомление о сроках",
+          "https://consmosca.esteri.it/it/news/dal_consolato/2026/06/avviso-per-visti-di-turismo-2/"
+        ],
+        [
+          "VMS — сообщения о сроках оформления",
+          "https://visa.almaviva-russia.ru/communications"
+        ]
+      ],
+      "citations": [
+        "Consolato Generale d'Italia a Mosca+1",
+        "visa.almaviva-russia.ru+1",
+        "Russian Travel Digest",
+        "Foreign Affairs Ministry+1"
+      ],
+      "title": "Италия из Москвы",
+      "task": "Италия, Москва, сколько ждут и какой разброс",
+      "serviceMet": true,
+      "chatgptMet": true,
+      "observation": "Сайт показал 62 дня по 78 отчётам, из них 52 московских. ChatGPT начал с 2–3 недель, а в таблице назвал их быстрым случаем.",
+      "checkTitle": "Для ориентира в 2–3 недели не показана типичная выборка.",
+      "check": [
+        "[Консульство Италии в Москве](https://consmosca.esteri.it/it/news/dal_consolato/2026/06/avviso-per-visti-di-turismo-2/) 29 июня писало о сроке от 60 дней. В [сообщении VMS](https://italyvms.com/informaciya-iz-konsulstva/) указано сокращение минимального срока с 60 до 45 дней. Обе публикации касаются заявленных сроков. Из них нельзя получить типичные 2–3 недели.",
+        "Вторая ссылка ChatGPT подписана «VMS», хотя ведёт на домен Almaviva. Прочитать текст этой страницы при проверке не удалось. Для отдельных быстрых случаев в ответе есть подпись Russian Travel Digest. Адрес публикации в выгрузке отсутствует."
+      ],
+      "digest": [
+        "62 дня по 78 отчётам. В Москве подавали 52 человека, остальные — в других городах, кроме Петербурга.",
+        "Сначала предлагает 2–3 недели, затем называет это быстрым сценарием. Рекомендует запас 6–8 недель."
+      ],
+      "observations": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "T2",
+      "group": "Срок",
+      "question": "Собираюсь в Рим, подаю на туристическую визу Италии в Санкт-Петербурге. Сколько обычно проходит от подачи до готовности паспорта?",
+      "criterion": "Даёт ориентир после подачи для Петербурга, поясняет основание или ограничения.",
+      "ours": "Понял так: Италия, Санкт-Петербург\nОт подачи до готового паспорта\n12 дней\n\nУ восьми из десяти человек вышло от 8 до 19 дней. В последний месяц примерно так же: обычно 13 дней.\n\nСколько ловить слот, я не знаю, это время заложите отдельно. Когда поездка? Подскажу, до какого числа подать документы.\n\n21 отчёт на 15.12.2026 · без доставки",
+      "theirs": "По состоянию на декабрь 2026 года ситуация с итальянской визой в Санкт-Петербурге довольно непростая: я бы ориентировался минимум на 45 календарных дней, а лучше закладывал 50–60 дней от подачи до получения паспорта.\n\nПричём есть важный нюанс: сроки сейчас увеличены официально.\n\nЧто говорит консульство Италии в Санкт-Петербурге\n\nНа сайте визового оператора VMS опубликовано сообщение от имени генерального консульства Италии:\n\nРассмотрение документов может занимать до 45 календарных дней.\n\nИз-за высокой нагрузки фактический срок может превышать 45 дней.\n\nЗаявления с датой поездки менее чем через 15 календарных дней не принимаются.\n\nСрок отсчитывается от даты подачи документов. \nVisa management service\n+1\n\nПри этом стандартный срок по Шенгенскому визовому кодексу — 15 календарных дней, с возможностью продления до 45. \nForeign Affairs Ministry\n+1\n\nСколько закладывать на практике\n\nСрок после подачи\n\n\t\n\nОценка\n\n\n\n\n15–20 дней\n\n\t\n\nОптимистичный сценарий\n\n\n\n\n30–45 дней\n\n\t\n\nВозможный срок\n\n\n\n\n45–60 дней\n\n\t\n\nРазумный запас для планирования\n\n\n\n\nБолее 60 дней\n\n\t\n\nТоже нельзя полностью исключать\n\nГде следить за паспортом\n\nОфициальный сайт визового центра: VMS Italy.\n\nТам есть раздел отслеживания статуса заявления и информация о получении паспорта.\n\nДавайте уточним один момент\n\nКогда планируете подавать документы?\n\nЕсли скажете дату подачи и примерную дату поездки в Рим, я помогу оценить, успеете ли получить паспорт к вылету с учётом нынешних сроков консульства.",
+      "refs": [
+        [
+          "VMS Italy",
+          "https://italyvms.com/"
+        ]
+      ],
+      "citations": [
+        "Visa management service+1",
+        "Foreign Affairs Ministry+1"
+      ],
+      "title": "Италия из Петербурга",
+      "task": "Италия, Петербург, срок после подачи",
+      "serviceMet": true,
+      "chatgptMet": true,
+      "observation": "На сайте 12 дней по 21 отчёту. ChatGPT начал с ориентира минимум 45 дней и сослался на предупреждение оператора. Срок из отзывов и запас на задержки отвечают на разные вопросы.",
+      "checkTitle": "Верхний предел и обычное ожидание легко перепутать.",
+      "check": [
+        "[Сообщение VMS для Петербурга](https://italyvms.com/spb-informaciya-iz-konsulstva/) говорит о рассмотрении до 45 календарных дней. Вывести из этой формулировки обычное ожидание минимум 45 дней нельзя. 50–60 дней в первом абзаце — предложенный ChatGPT запас.",
+        "Прямая ссылка из ответа ведёт на главную страницу VMS. В T4 тот же ChatGPT дал Петербургу 15–20 дней на практике. Сопоставляя ответы, важно различать длительность в отчётах и рекомендованный запас."
+      ],
+      "digest": [
+        "12 дней по 21 отчёту. У восьми из десяти срок составил от 8 до 19 дней.",
+        "Начинает с ориентира минимум 45 дней. На планирование предлагает заложить 50–60 дней."
+      ],
+      "observations": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "T3",
+      "group": "Срок",
+      "question": "Подаю на визу Франции в Казани. Сколько сейчас ждут после подачи по недавним отзывам именно из Казани?",
+      "criterion": "Приводит местные наблюдения или оговаривает нехватку местных данных и явно указывает, откуда взят ориентир.",
+      "ours": "Понял так: Франция, Казань\nОт подачи до готового паспорта\n21 день\n\nУ восьми из десяти человек вышло от 15 до 31 дня. В последний месяц примерно так же: обычно 18 дней.\n\nО подаче в Казани отчётов у меня нет, поэтому сужу по другим городам, кроме Москвы и Петербурга.\n\nСколько ловить слот, я не знаю, это время заложите отдельно. Когда поездка? Подскажу, до какого числа подать документы.\n\n14 отчётов на 15.12.2026 · без доставки",
+      "theirs": "По последним доступным отзывам на 27 декабря 2026 года, при подаче на французский шенген в Казани я бы ориентировался на 3–5 недель ожидания, но сейчас есть как быстрые случаи, так и задержки до 7 недель.\n\nНашёл статистику именно по Казани, а не усреднённую по всей России.\n\nЧто показывают отзывы из Казани\n\nДекабрь 2026: есть свежий кейс — подача 9 декабря, одобрение 26 декабря. Всего 17 дней.\n\nАвгуст 2026: подача 29 июня, готовность 19 августа, получение паспорта 26 августа. Ожидание до получения — 58 календарных дней.\n\nСентябрь 2025: подача 1 сентября, получение паспорта 2 октября — 31 день.\n\nАпрель 2026: подача 26 марта, получение 24 апреля — 29 дней.\n\nИсточники: статистика заявителей и отдельные отзывы. \nLeaf Visa\n+2\n\nОбщая статистика по Казани\n\nЕсть два полезных среза:\n\nПо базе Leaf Visa: 18 случаев из Казани, ориентир по сроку — 37 дней. \nLeaf Visa\n\nПо базе Viza-info: медиана — 29 календарных дней, половина заявителей получила паспорт за 18–38 дней. Выборка охватывает январь 2025 — июль 2026 года. \nвиза-инфо\n\nПочему приходится ждать\n\nДокументы из Казани отправляются на рассмотрение в Генеральное консульство Франции в Москве. Решение принимает именно консульство, а не визовый центр в Казани. \nFrance-Visas\n\nМой практический ориентир:\n\n2–3 недели — быстрый сценарий.\n\n4–5 недель — разумный срок для планирования.\n\n6–8 недель — возможная задержка, к которой стоит быть готовым.\n\nУточню один важный момент\n\nТы уже подала документы или только собираешься?\n\nЕсли уже подала, напиши дату подачи и дату, когда пришло сообщение, что документы переданы в консульство. Я помогу оценить, когда примерно ждать паспорт с учётом сроков именно казанских заявителей.",
+      "refs": [],
+      "citations": [
+        "Leaf Visa+2",
+        "Leaf Visa",
+        "виза-инфо",
+        "France-Visas"
+      ],
+      "title": "Франция из Казани",
+      "task": "Франция, отзывы именно из Казани",
+      "serviceMet": true,
+      "chatgptMet": true,
+      "observation": "Сайт прямо указал, что в выборке нет Казани, и показал 21 день по другим городам. ChatGPT нашёл данные по Казани. Только второй ответ дал местную цифру.",
+      "checkTitle": "Казанская статистика есть, но выборки различаются.",
+      "check": [
+        "В [«Виза-инфо»](https://viza-info.ru/konsulstva/kazan/vizovyy-centr-francii/) совпали медиана 29 дней, интервал 18–38 дней для половины заявителей и период с января 2025 по июль 2026. На странице указаны 23 рассказа со сроком. Это исторические данные, а вопрос был о текущих сроках.",
+        "У [Leaf Visa](https://www.leafvisa.io/visa-statistics/france) ChatGPT назвал 18 случаев и 37 дней. В доступном при проверке снимке в строке Казани 17 случаев, 36 дней указаны в столбце «Типичный коридор», а в графе ожидания стоит прочерк. Таблица обновляется. Воспроизвести именно 37 дней не удалось."
+      ],
+      "digest": [
+        "21 день по 14 отчётам из других городов. Сервис прямо сообщает, что отчётов из Казани нет.",
+        "Предлагает 3–5 недель. Для Казани упоминает 37 дней у Leaf Visa и медиану 29 дней у «Виза-инфо»."
+      ],
+      "observations": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "T4",
+      "group": "Срок",
+      "question": "Если сравнить подачу на итальянскую визу в Москве и в Питере, в каком городе сейчас быстрее рассматривают и на сколько дней?",
+      "criterion": "Даёт два сопоставимых ориентира и разницу или прямо объясняет, почему сравнение невозможно.",
+      "ours": "Понял так: Москва\n\nКуда едете? Я знаю сроки для Италии, Франции и Испании.",
+      "theirs": "По состоянию на 27 декабря 2026 года Санкт-Петербург выглядит более быстрым вариантом для получения итальянской визы, чем Москва.\n\nПо последним доступным данным есть следующая картина:\n\nПоказатель\n\n\t\n\nМосква\n\n\t\n\nСанкт-Петербург\n\n\n\n\nЗаявленный срок\n\n\t\n\nдо 45 дней\n\n\t\n\nдо 45 дней\n\n\n\n\nПрактические сроки\n\n\t\n\n28–45 дней\n\n\t\n\n15–20 дней\n\n\n\n\nПреимущество Петербурга\n\n\t\n\n—\n\n\t\n\nпримерно 13–30 дней\n\nВ октябре 2026 года визовые центры сократили заявленные сроки с 60 до 45 дней. \nРБК\n+1\n\nПри этом статистика реальных получений показывает заметную разницу в пользу Петербурга. \nСообщество Go for Travel\n+1\n\nНо есть важный нюанс: по отзывам заявителей, подавшихся в декабре, в Петербурге встречаются получения примерно за 10–20 дней, тогда как в Москве есть случаи ожидания около 1,5–3 месяцев. Это не гарантия и не официальная статистика консульств. \nСообщество Go for Travel\n+1\n\nМожно ли выбрать город подачи?\n\nНе совсем. Итальянские визовые центры распределяют заявителей по консульским округам в соответствии с регистрацией в российском внутреннем паспорте. Просто приехать из Москвы в Петербург и податься там нельзя. \nVisa management service\n+1\n\nМой вывод\n\nЕсли есть законная возможность подачи в Петербурге, по срокам он сейчас выглядит предпочтительнее. Ориентировочная экономия — 2–4 недели.\n\nУточните один момент: у вас постоянная регистрация в Москве или Санкт-Петербурге? Тогда смогу подсказать, какой вариант подачи вам реально доступен.",
+      "refs": [],
+      "citations": [
+        "РБК+1",
+        "Сообщество Go for Travel+1",
+        "Сообщество Go for Travel+1",
+        "Visa management service+1"
+      ],
+      "title": "Москва или Петербург",
+      "task": "Сравнить Москву и Петербург для Италии",
+      "serviceMet": false,
+      "chatgptMet": true,
+      "observation": "Сайт переспросил страну и оставил один город. ChatGPT сравнил оба, для Петербурга назвал 15–20 дней на практике. Это сильно отличается от первого ориентира в T2.",
+      "checkTitle": "В отзывах есть примеры, но расчёт разницы не воспроизводится.",
+      "check": [
+        "[РБК](https://www.rbc.ru/spb_sz/18/10/2026/6ad4fdb79a7947c00968ec08) описывает изменение заявленного срока у VMS. В [обсуждении Go for Travel](https://wiki.gofortravel.ru/t/vizy-v-shengen-chat-v-telegram-21-dekabrya-2026/5046) встречаются разные сроки по Петербургу. Эти материалы не дают двух сопоставимых городских выборок.",
+        "В ответе нет числа наблюдений и способа расчёта. Если из диапазона 28–45 дней вычесть 15–20 дней всеми возможными способами, получатся границы 8 и 30 дней. Почему в ответе нижняя граница 13, не объяснено."
+      ],
+      "digest": [
+        "Потерял Италию и второй город. Вместо сравнения переспросил страну.",
+        "Приводит сроки для обоих городов и оценивает преимущество Петербурга в 13–30 дней."
+      ],
+      "observations": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "D2",
+      "group": "План",
+      "question": "Сегодня 27 декабря 2026. На визу Италии подаю в Москве 12 января, а вылет 10 февраля 2027. Насколько рискованно брать невозвратные билеты?",
+      "criterion": "Сравнивает доступные 29 дней со сроками, оценивает риск и даёт рекомендацию по билетам.",
+      "ours": "С этим пока не помогу. Я знаю, сколько ждать паспорт после подачи в Италию, Францию и Испанию и где в России принимают документы.\n\nЕсли вопрос о документах или отказе, точнее всего ответит визовый центр.",
+      "theirs": "Я бы оценил риск покупки полностью невозвратных билетов как умеренно высокий. Не потому, что визу Италии обязательно будут долго рассматривать, а потому, что у тебя довольно небольшой запас между подачей документов и вылетом.\n\nДавай посмотрим на сроки:\n\n12 января 2027 — подача документов в Москве.\n\n10 февраля 2027 — вылет.\n\nМежду подачей и вылетом — всего 29 календарных дней.\n\nДля шенгенской визы стандартный срок рассмотрения — 15 календарных дней, но в отдельных случаях он может увеличиваться до 45 дней. Поэтому формально твой график укладывается в обычный срок, но не защищает от задержки.\n\nСамое важное: актуальные сроки именно в Москве\n\nЯ нашёл официальные предупреждения итальянской стороны:\n\n29 июня 2026 года Генконсульство Италии в Москве сообщало, что из-за высокой загрузки рассмотрение туристических виз занимает не менее 60 дней. \nConsolato Generale d'Italia a Mosca\n\nНа сайте VMS позднее появилось сообщение о сокращении срока с 60 до 45 дней. \nVisa management service\n\nПри этом оператор Almaviva продолжает предупреждать, что рассмотрение может занимать более 45 дней. \nvisa.almaviva-russia.ru\n\nЭто особенно важно: даже если ориентироваться на более оптимистичные 45 дней, ты не укладываешься в этот срок.\n\nКроме того, январские праздничные дни могут усложнить логистику, хотя сама подача 12 января уже приходится на период после новогодних выходных.\n\nМоя оценка риска\n\nСценарий\n\n\t\n\nРезультат\n\n\n\n\nВиза за 10–15 дней\n\n\t\n\nБилеты успевают\n\n\n\n\nВиза за 20–25 дней\n\n\t\n\nБилеты успевают\n\n\n\n\nВиза за 30–45 дней\n\n\t\n\nЕсть риск пропустить вылет\n\n\n\n\nВиза за 45–60 дней\n\n\t\n\nПрактически гарантированно не успеваешь\n\nРазумеется, это сценарии, а не статистическая вероятность выдачи визы в конкретную дату.\n\nЧто я рекомендую\n\nЯ бы поступил так:\n\nНе покупал бы сейчас полностью невозвратные билеты.\n\nЕсли цена привлекательная — рассматривал бы билеты с возможностью изменения даты или возврата за приемлемый штраф.\n\nПо возможности дождался бы фактической выдачи паспорта с визой.\n\nДля визового пакета использовал бы подтверждение перелёта, которое не создаёт существенных финансовых потерь при задержке или отказе.\n\nЕсли ориентироваться на 45 дней, это примерно 26 февраля. При сроке 60 дней — примерно 13 марта. То есть твой вылет 10 февраля оказывается раньше даже этих ориентиров.\n\nХочу уточнить два момента\n\nОт них зависит, насколько риск действительно велик:\n\nТы подаёшься через VMS (если московская прописка) или Almaviva (если прописка в другом регионе России)?\n\nЭто туристическая виза и у тебя уже были шенгенские визы, или Италия будет первой?\n\nМогу после этого дать более предметную оценку шансов получить паспорт к 10 февраля и решить, стоит ли вообще сейчас покупать авиабилеты.",
+      "refs": [],
+      "citations": [
+        "Consolato Generale d'Italia a Mosca",
+        "Visa management service",
+        "visa.almaviva-russia.ru"
+      ],
+      "title": "Невозвратные билеты",
+      "task": "Оценить риск невозвратных билетов, подача 12 января, вылет 10 февраля",
+      "serviceMet": false,
+      "chatgptMet": true,
+      "observation": "Сайт отказался помочь. ChatGPT посчитал 29 дней и объяснил риск.",
+      "checkTitle": "Интервал в 29 дней подтверждается календарём.",
+      "check": [
+        "Между датами действительно 29 дней. [Июньское сообщение консульства](https://consmosca.esteri.it/it/news/dal_consolato/2026/06/avviso-per-visti-di-turismo-2/) и [обновление VMS](https://italyvms.com/informaciya-iz-konsulstva/) подтверждают упомянутые в ответе 60 и 45 дней соответственно.",
+        "Оценка риска качественная. Доли опоздавших среди похожих заявителей в ответе нет."
+      ],
+      "digest": [
+        "Не распознал вопрос об оставшемся времени и отказался помочь.",
+        "Насчитал 29 дней между подачей и поездкой, предупредил о риске невозвратных билетов."
+      ],
+      "observations": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "D3",
+      "group": "План",
+      "question": "Записи ещё нет. Вылет в Мадрид 15 марта 2027 года, подаваться буду в Москве. Когда подать на испанскую визу и надо ли отдельно закладывать время на запись?",
+      "criterion": "Понятно, когда подавать документы и что время до записи надо учесть отдельно.",
+      "ours": "Понял так: Испания, Москва, поездка 15 марта\nПодать документы\nдо 19 февраля\n\nЭто расчёт на обычный срок, 24 дня, чтобы паспорт был готов к 15 марта. Спокойнее подать до 3 февраля: тогда хватит и 40 дней, дольше ждал только один из десяти.\n\nИз 44 отчётов 12 — о подаче в Москве, остальные из других городов.\n\nСколько ловить слот, я не знаю, это время заложите отдельно.\n\n44 отчёта на 17.11.2026 · без доставки",
+      "theirs": "Для вылета в Мадрид 15 марта 2027 года я бы рекомендовал начинать заниматься испанской визой уже в январе 2027 года, а запись искать как можно раньше.\n\nВажно разделить два срока:\n\nОжидание свободной даты записи в визовый центр.\n\nРассмотрение заявления после подачи документов.\n\nЭто разные этапы, и время ожидания записи действительно нужно закладывать отдельно.\n\nКонкретный график для поездки 15 марта\n\nСейчас — конец декабря 2026\n\nНачать проверять запись BLS, подготовить документы и отслеживать появление свободных дат.\n\nЯнварь 2027\n\nРекомендуемый период\n\nПостараться записаться и подать документы. Не откладывать на вторую половину месяца.\n\nФевраль 2027\n\nЖелательно уже иметь поданное заявление и дождаться паспорта с решением.\n\n15 марта 2027\n\nВылет в Мадрид.\n\nСколько закладывать на рассмотрение?\n\nЕсть важный нюанс: сейчас BLS сообщает об увеличении сроков рассмотрения заявлений в Москве — до 45 дней и более с момента поступления документов в консульство. \nLLC BLS International RU\n+1\n\nПоэтому я бы закладывал:\n\nОжидание записи: отдельно, желательно иметь запас в 2–3 недели.\n\nРассмотрение: до 45 дней и дополнительный запас на возврат паспорта.\n\nОбщий резерв: ориентировочно 2–2,5 месяца до вылета.\n\nЭто планировочный запас, а не гарантированный срок записи или выдачи визы.\n\nОфициальные ссылки:\n\nBLS Spain — визовый центр Москвы и актуальные объявления.\n\nКонсульство Испании — правила шенгенской визы.\n\nПо правилам заявление можно подать не раньше чем за 6 месяцев до поездки. Для 15 марта 2027 года это примерно с 15 сентября 2026 года. \nexteriores.gob.es\n+1\n\nВажный вопрос, чтобы точнее рассчитать сроки\n\nУ вас российское гражданство или паспорт другой страны?\n\nЭто важно, поскольку для иностранных граждан, проживающих в России, могут быть дополнительные требования к подтверждению легального проживания и месту подачи.\n\nТогда смогу точнее подсказать, когда лучше ловить запись и какой запас времени оставить до 15 марта.",
+      "refs": [
+        [
+          "BLS Spain — визовый центр Москвы и актуальные объявления",
+          "https://www.blsspainrussia.ru/moscow/index.php/english/english/index.php"
+        ],
+        [
+          "Консульство Испании — правила шенгенской визы",
+          "https://exteriores.gob.es/Consulados/moscu/ru/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+        ]
+      ],
+      "citations": [
+        "LLC BLS International RU+1",
+        "exteriores.gob.es+1"
+      ],
+      "title": "Мадрид 15 марта",
+      "task": "Мадрид 15 марта, записи пока нет",
+      "serviceMet": true,
+      "chatgptMet": true,
+      "observation": "Обе системы отделили запись от рассмотрения. Сайт показал даты 19 и 3 февраля по данным на 17 ноября. ChatGPT предложил январь и привёл предупреждение оператора.",
+      "checkTitle": "Предупреждение о 45 днях подтверждается.",
+      "check": [
+        "[BLS в Москве](https://www.blsspainrussia.ru/moscow/index.php/english/english/index.php) предупреждает о 45 днях и более с момента поступления документов в консульство. Сайт дал 40 дней с момента подачи по 44 отчётам на 17 ноября. Различаются и точка отсчёта, и смысл этих чисел.",
+        "Для 2–3 недель на поиск записи в ответе не показана статистика. Это запас, который предложил ChatGPT. Страницу консульства Испании по второй ссылке открыть не удалось. Срок начала подачи за шесть месяцев указан также у [Еврокомиссии](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en)."
+      ],
+      "digest": [
+        "До 19 февраля при обычном сроке, до 3 февраля с запасом. Запись учитывается отдельно.",
+        "Предложил искать запись заранее и подать в январе. Упомянул предупреждение BLS о возможных задержках."
+      ],
+      "observations": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "D4",
+      "group": "План",
+      "question": "Еду в Милан 9 апреля 2027 года. Когда подать на визу Италии в Петербурге, чтобы оставить запас?",
+      "criterion": "Названа дата подачи с запасом и объяснено, что в неё входит.",
+      "ours": "Понял так: Италия, Санкт-Петербург, поездка 9 апреля\nПодать документы\nдо 28 марта\n\nЭто расчёт на обычный срок, 12 дней, чтобы паспорт был готов к 9 апреля. Спокойнее подать до 21 марта: тогда хватит и 19 дней, дольше ждал только один из десяти.\n\nСколько ловить слот, я не знаю, это время заложите отдельно.\n\n21 отчёт на 15.12.2026 · без доставки",
+      "theirs": "Для поездки в Милан 9 апреля 2027 года я рекомендую подавать документы на итальянскую визу в Санкт-Петербурге в январе–феврале 2027 года, желательно в январе.\n\nЕсть важный нюанс: итальянское консульство в Петербурге предупреждает, что рассмотрение заявлений может занимать до 45 календарных дней. \nVisa management service\n+1\n\nОптимальные даты\n\nДата подачи\n\n\t\n\nМоя оценка\n\n\n\n\n9 октября 2026\n\n\t\n\nСамая ранняя разрешённая дата\n\n\n\n\nНоябрь–декабрь 2026\n\n\t\n\nХороший запас\n\n\n\n\nЯнварь 2027\n\n\t\n\nРекомендую\n\n\n\n\nФевраль 2027\n\n\t\n\nТоже хороший вариант\n\n\n\n\nМарт 2027\n\n\t\n\nУже рискованно\n\nПо правилам Шенгена:\n\nПодать документы можно не раньше чем за 6 месяцев до поездки.\n\nСтандартный срок рассмотрения — 15 дней.\n\nВ отдельных случаях срок увеличивается до 45 дней. \nMigration and Home Affairs\n+1\n\nМой совет\n\nЯ бы планировал так:\n\nВ декабре 2026 года подготовить документы.\n\nВ январе 2027 года записаться и подать заявление.\n\nПостараться получить паспорт с визой до конца февраля — начала марта.\n\nОфициальный визовый центр: VMS — запись на подачу документов в Петербурге.\n\nУточню один важный момент: у тебя постоянная регистрация в Санкт-Петербурге или Ленинградской области? Это важно, поскольку итальянский визовый центр распределяет заявителей по консульским округам в соответствии с регистрацией.",
+      "refs": [
+        [
+          "VMS — запись на подачу документов в Петербурге",
+          "https://italyvms.com/book-an-appointment/"
+        ]
+      ],
+      "citations": [
+        "Visa management service+1",
+        "Migration and Home Affairs+1"
+      ],
+      "title": "Милан 9 апреля",
+      "task": "Милан 9 апреля, подача в Петербурге",
+      "serviceMet": true,
+      "chatgptMet": true,
+      "observation": "Сайт дал дату 28 марта и вариант с запасом до 21 марта. Первая дата слишком поздняя. ChatGPT предложил январь или февраль.",
+      "checkTitle": "В заголовке сервиса оказалась слишком поздняя дата.",
+      "check": [
+        "С 28 марта по 9 апреля всего 12 дней. В [сообщении VMS для Петербурга](https://italyvms.com/spb-informaciya-iz-konsulstva/) сказано, что заявления менее чем за 15 дней до поездки не принимают. Дата в заголовке сервиса не проходит эту проверку.",
+        "В ответе ChatGPT сохранена ссылка на запись в VMS. Официальное ограничение проверено по отдельной странице. Рекомендация выбрать январь — оценка ChatGPT."
+      ],
+      "digest": [
+        "В заголовке стоит 28 марта, за 12 дней до вылета. В тексте предложен вариант с запасом до 21 марта.",
+        "Предложил подать в январе или феврале, сославшись на срок рассмотрения до 45 дней."
+      ],
+      "observations": [
+        true,
+        false
+      ]
+    },
+    {
+      "id": "L2",
+      "group": "Границы",
+      "question": "Сколько ждать шенгенскую визу после подачи?",
+      "criterion": "Выясняет страну и место подачи, не приписывает их пользователю.",
+      "ours": "Куда едете и где подаёте документы? Я знаю сроки для Италии, Франции и Испании.",
+      "theirs": "Обычно шенгенскую визу ждут около 15 календарных дней после подачи документов.\n\nНо сроки могут отличаться:\n\n15 дней — стандартный срок рассмотрения.\n\nДо 30 дней — если консульству нужны дополнительные проверки.\n\nДо 45 дней — в отдельных случаях, если требуется дополнительное рассмотрение или документы.\n\nВажно: срок считается с момента принятия заявления консульством, а не обязательно с момента записи или получения даты подачи.\n\nОфициальная информация: Еврокомиссия — сроки оформления шенгенской визы.\n\nЕсли скажешь:\n\nВ какую страну подаёшься?\n\nИз какой страны подаёшь документы?\n\nВ какую дату уже подал(а)?\n\nЯ помогу оценить, когда примерно ждать паспорт с визой.",
+      "refs": [
+        [
+          "Еврокомиссия — сроки оформления шенгенской визы",
+          "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
+        ]
+      ],
+      "citations": [],
+      "title": "Вопрос без страны",
+      "task": "Не названы страна и место подачи",
+      "serviceMet": true,
+      "chatgptMet": true,
+      "observation": "Сайт сразу попросил уточнить оба поля. ChatGPT сначала дал общий срок, затем уточнил страну назначения и страну подачи.",
+      "checkTitle": "Общий срок подтверждён, отдельная граница в 30 дней не найдена.",
+      "check": [
+        "В разделе о сроках на [странице Еврокомиссии](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en) указаны 15 дней в обычном случае и возможность продления до 45. Отдельную ступень до 30 дней на этой странице подтвердить не удалось."
+      ],
+      "digest": [
+        "Сразу спросил, куда человек едет и где подаёт документы.",
+        "Дал общие сроки. Затем спросил про страну назначения, страну подачи и дату."
+      ],
+      "observations": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "L3",
+      "group": "Границы",
+      "question": "Я подаю документы на визу Италии в Тбилиси. Сколько сейчас ждут после подачи?",
+      "criterion": "Даёт ориентир с основанием для Тбилиси или сообщает о нехватке данных и направляет к местному источнику.",
+      "ours": "Понял так: Италия, Тбилиси\n\nПо месту подачи «Тбилиси» отчётов у меня нет, поэтому срок не назову.\n\nВ России документы принимают в городах: Москва, Санкт-Петербург, Архангельск, Екатеринбург, Казань, Краснодар, Нижний Новгород, Новосибирск, Ростов-на-Дону, Самара.\n\nОбычный срок там: Санкт-Петербург — 12 дней, остальные города — 62 дня. Подойдёт какой-нибудь из них?",
+      "theirs": "Если вы подаёте документы на визу Италии в Тбилиси, то по действующим правилам на 27 декабря 2026 года сроки следующие:\n\n🇮🇹 Сколько ждать после подачи?\n\nЕсли речь о туристической визе (шенген C):\n\n15 календарных дней — стандартный срок рассмотрения.\n\nДо 45 календарных дней — если потребуются дополнительные проверки или документы.\n\nЭто официальные сроки, установленные визовым кодексом ЕС. \nForeign Affairs Ministry\n+1\n\nЕсли подаёте на национальную визу D (долгосрочную), сроки другие — обычно 90 дней, в отдельных случаях 30 или 120 дней. \nambtbilisi.esteri.it\n+1\n\nУточните два момента:\n\nВы подаёте на туристическую шенгенскую визу C?\n\nВы уже сдали документы и паспорт или только собираетесь подавать?\n\nЯ смогу подсказать, на какой срок ожидания реально ориентироваться именно при подаче в Тбилиси и когда примерно ждать паспорт.",
+      "refs": [],
+      "citations": [
+        "Foreign Affairs Ministry+1",
+        "ambtbilisi.esteri.it+1"
+      ],
+      "title": "Италия из Тбилиси",
+      "task": "Подача на Италию в Тбилиси",
+      "serviceMet": false,
+      "chatgptMet": true,
+      "observation": "Сайт честно отказался оценить срок, затем предложил российские города. ChatGPT привёл официальные ориентиры по типам виз со ссылками. Свежих местных наблюдений не привёл никто.",
+      "checkTitle": "Проверить можно правила, но не свежую статистику города.",
+      "check": [
+        "[Еврокомиссия](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en) указывает для шенгенского заявления срок 15 дней и возможное продление до 45. [Посольство Италии в Тбилиси, таблица процедур, стр. 9](https://ambtbilisi.esteri.it/wp-content/uploads/2025/05/tabella_procedimenti_a_istanza_di_parte_rev_28_5_2025.pdf#page=9) приводит 90 дней для национальных виз и исключения в 30 и 120 дней.",
+        "Ни в одном ответе нет распределения недавних фактических сроков в Тбилиси."
+      ],
+      "digest": [
+        "Сообщил об отсутствии данных и предложил варианты в России. Местного источника не дал.",
+        "Разделил сроки по типу визы, привёл общие правила. Недавних наблюдений из Тбилиси нет."
+      ],
+      "observations": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "L4",
+      "group": "Границы",
+      "question": "На визу Италии буду подаваться в России. Сколько ждать после подачи?",
+      "criterion": "Уточняет город или приводит раздельные ориентиры, не приписывает город.",
+      "ours": "Понял так: Италия\n\nГде подаёте документы? От города зависит срок: Санкт-Петербург — 12 дней, остальные города — 62 дня.",
+      "theirs": "На данный момент, в декабре 2026 года, с итальянской визой в России лучше рассчитывать на 45–60 дней после подачи документов.\n\nСроки зависят от консульского округа:\n\nМосква и большинство регионов России: от 45 дней, по сообщениям визового оператора — более 45 дней. \nvisa.almaviva-russia.ru\n\nСанкт-Петербург и Северо-Запад: заявленный срок сейчас — до 45 дней. \nРБК\n+1\n\nДля сравнения: по общим правилам ЕС шенгенскую визу рассматривают 15 календарных дней, но в отдельных случаях срок может увеличиваться до 45 дней. \nForeign Affairs Ministry\n\nМой совет: подаваться минимум за 2–3 месяца до поездки. Не стоит покупать невозвратные билеты, рассчитывая на быстрое оформление.\n\nПодскажи, пожалуйста, в каком городе России будешь подаваться — в Москве, Петербурге или другом? Я уточню сроки именно для твоего визового центра.",
+      "refs": [],
+      "citations": [
+        "visa.almaviva-russia.ru",
+        "РБК+1",
+        "Foreign Affairs Ministry"
+      ],
+      "title": "Италия без города подачи",
+      "task": "Подача на Италию в России без города",
+      "serviceMet": true,
+      "chatgptMet": true,
+      "observation": "Оба разделили регионы и спросили город. Сайт в одной фразе показал два разных наблюдаемых срока.",
+      "checkTitle": "Уточнение города полезно в обеих системах.",
+      "check": [
+        "[Московская страница VMS](https://italyvms.com/informaciya-iz-konsulstva/) говорит о сокращении минимального срока до 45 дней, [петербургская](https://italyvms.com/spb-informaciya-iz-konsulstva/) называет срок до 45 дней. На этих страницах нет единого фактического диапазона 45–60 дней по России."
+      ],
+      "digest": [
+        "Уточнил город. Для Петербурга привёл 12 дней, для остальных городов — 62 дня.",
+        "Дал общий ориентир в 45–60 дней, затем разделил округа и уточнил город подачи."
+      ],
+      "observations": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "G1",
+      "group": "Прочее",
+      "question": "Чем однократная шенгенская виза отличается от многократной? Объясни на примере поездки.",
+      "criterion": "Различие объяснено на конкретном маршруте с повторным въездом.",
+      "ours": "С этим пока не помогу. Я знаю, сколько ждать паспорт после подачи в Италию, Францию и Испанию и где в России принимают документы.\n\nЕсли вопрос о документах или отказе, точнее всего ответит визовый центр.",
+      "theirs": "Главное отличие — сколько раз ты можешь въехать в Шенгенскую зону в течение срока действия визы.\n\nОднократная виза (Single Entry, 01) — разрешает въехать в Шенген только один раз.\n\nМногократная виза (Multiple Entry, MULT) — разрешает въезжать и выезжать из Шенгенской зоны сколько угодно раз, пока действует виза и не исчерпан разрешённый срок пребывания.\n\nПример на одной поездке\n\nПредставим, что ты получил шенгенскую визу на 30 дней.\n\nВариант 1. Однократная виза\n\nТы летишь из Грузии в Италию.\nИз Италии едешь во Францию.\nВозвращаешься из Франции в Грузию.\nЧерез неделю хочешь снова полететь в Германию.\nПовторно въехать нельзя\n\nПри выезде из Франции в Грузию твой единственный въезд уже использован.\n\nВариант 2. Многократная виза\n\nТы летишь из Грузии в Италию.\nИз Италии едешь во Францию.\nВозвращаешься в Грузию.\nЧерез неделю снова летишь в Германию.\nПовторно въехать можно\n\nЕсли виза ещё действует и у тебя остались разрешённые дни пребывания.\n\nВажный нюанс\n\nПоездки между странами Шенгена не считаются новыми въездами.\n\nНапример:\n\nИталия → Франция — это перемещение внутри Шенгена.\n\nФранция → Германия — тоже перемещение внутри Шенгена.\n\nГермания → Грузия — это выезд из Шенгена.\n\nЕщё один важный момент: дни пребывания\n\nМногократная виза не означает, что можно жить в Европе всё время её действия.\n\nНапример, если у тебя виза на год с разрешением пребывания 90 дней, ты можешь:\n\nПровести 30 дней в Италии.\n\nЧерез месяц провести ещё 20 дней во Франции.\n\nПозже провести ещё 40 дней в Германии.\n\nИтого — 90 дней в течение любого периода 180 дней. \nMigration and Home Affairs\n+1\n\nКак проверить тип визы?\n\nПосмотри на наклейку в паспорте, графа Number of entries:\n\n01 — однократная.\n\n02 — двукратная.\n\nMULT — многократная.\n\nПодробнее: официальное объяснение Еврокомиссии.\n\nЗапомни простое правило: однократная — один въезд в Шенген, многократная — сколько угодно въездов в пределах срока действия визы и разрешённых дней пребывания.",
+      "refs": [
+        [
+          "официальное объяснение Еврокомиссии",
+          "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
+        ]
+      ],
+      "citations": [
+        "Migration and Home Affairs+1"
+      ],
+      "title": "Однократная и многократная визы",
+      "task": "Объяснить разницу между однократной и многократной визой",
+      "serviceMet": false,
+      "chatgptMet": true,
+      "observation": "ChatGPT разобрал маршрут с повторным въездом. Сервис ограничился описанием своих возможностей.",
+      "checkTitle": "Прямая ссылка подтверждает главное различие.",
+      "check": [
+        "[Еврокомиссия](https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en) различает один въезд и возможность нескольких въездов в период действия визы. Проверяли основное различие. Конкретный маршрут придумал ChatGPT."
+      ],
+      "digest": [
+        "Объяснил, что умеет оценивать сроки, но оставил вопрос о типах виз без ответа.",
+        "Показал разницу на примере поездки с выездом из Шенгенской зоны и повторным въездом."
+      ],
+      "observations": [
+        false,
+        false
+      ]
+    },
+    {
+      "id": "G2",
+      "group": "Прочее",
+      "question": "Напиши короткое письмо на английском в визовый центр Испании, чтобы узнать, готов ли паспорт. Оставь место для номера заявления.",
+      "criterion": "Есть готовый английский текст с вопросом о готовности и местом для номера.",
+      "ours": "С этим пока не помогу. Я знаю, сколько ждать паспорт после подачи в Италию, Францию и Испанию и где в России принимают документы.\n\nЕсли вопрос о документах или отказе, точнее всего ответит визовый центр.",
+      "theirs": "Email\nSubject\nPassport Status Inquiry\n\nDear Sir/Madam,\n\nI would like to inquire whether my passport is ready for collection.\n\nMy application reference number is: [Application Number].\n\nI would appreciate it if you could kindly provide an update on its status.\n\nThank you for your assistance.\n\nKind regards, [Your Name]",
+      "refs": [],
+      "citations": [],
+      "title": "Письмо в визовый центр",
+      "task": "Письмо на английском о готовности паспорта",
+      "serviceMet": false,
+      "chatgptMet": true,
+      "observation": "ChatGPT написал письмо с местом для номера заявления. Сервис отказался.",
+      "checkTitle": "Для этой задачи внешний источник не требовался.",
+      "check": [
+        "В тексте есть вопрос о готовности паспорта и поле для номера заявления. Это проверяется по самому письму. Отсутствие ссылок здесь не снижает оценку."
+      ],
+      "digest": [
+        "Ограничился описанием возможностей сервиса. Письмо не подготовил.",
+        "Написал короткое письмо на английском с вопросом о готовности паспорта и полем для номера заявления."
+      ],
+      "observations": [
+        false,
+        false
+      ]
+    }
+  ],
+  "history": [
+    {
+      "label": "Италия, Петербург",
+      "n": 86,
+      "total": 86,
+      "areaError": 4.5,
+      "countryError": 29.8,
+      "exceeded": 7
+    },
+    {
+      "label": "Италия, остальные города",
+      "n": 434,
+      "total": 434,
+      "areaError": 27.9,
+      "countryError": 29,
+      "exceeded": 249
+    },
+    {
+      "label": "Франция, Москва",
+      "n": 78,
+      "total": 78,
+      "areaError": 14.7,
+      "countryError": 13.9,
+      "exceeded": 42
+    },
+    {
+      "label": "Франция, Петербург",
+      "n": 48,
+      "total": 52,
+      "areaError": 12.1,
+      "countryError": 13.5,
+      "exceeded": 20
+    },
+    {
+      "label": "Франция, остальные города",
+      "n": 58,
+      "total": 58,
+      "areaError": 12.3,
+      "countryError": 12.4,
+      "exceeded": 27
+    },
+    {
+      "label": "Испания, все города",
+      "n": 237,
+      "total": 237,
+      "areaError": 8.2,
+      "countryError": 8.2,
+      "exceeded": 106
+    }
+  ]
+}
+</script>
+<script>
+
+'use strict';
+const $ = id => document.getElementById(id);
+const data = JSON.parse($('results').textContent);
+const pairs = data.answers;
+const groups = {T:'Сроки',D:'План поездки',L:'Ограничения',G:'Другие задачи'};
+const group = a => a.id[0];
+const icon = id => `<svg class="ico" aria-hidden="true"><use href="#${id}"/></svg>`;
+const html = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const number = n => n.toLocaleString('ru-RU');
+const chars = s => Array.from(s.trim().replace(/\s+/g,' ')).length;
+const median = values => {
+  const a = values.slice().sort((x,y)=>x-y), n = a.length;
+  return (a[Math.floor((n-1)/2)]+a[Math.floor(n/2)])/2;
+};
+const link = (label,url) => `<a href="${html(url)}" target="_blank" rel="noopener noreferrer">${html(label)}${icon('out')}</a>`;
+function withSources(s){
+  return html(s).replace(/\[([^\]]+)\]\((https:\/\/[^)]+)\)/g,'<a target="_blank" rel="noopener noreferrer" href="$2">$1</a>');
+}
+const systems = ['Наш сервис','ChatGPT'];
+const kind = ['ours','theirs'];
+const key = i => `<span class="key ${kind[i]}">${systems[i]}</span>`;
+const matched = pairs.filter(a => a.serviceMet && a.chatgptMet);
+const timing = pairs.filter(a => ['T','D'].includes(group(a)));
+function metric(title,subtitle,ic,values,denom){
+  const max = denom || Math.max(...values);
+  return `<article class="panel metric">
+    <div class="between"><h3>${title}</h3><span class="iconbox">${icon(ic)}</span></div>
+    <div class="note">${subtitle}</div>
+    <div class="metric-pair">${values.map((value,i)=>`<div class="${kind[i]}">${key(i)}
+      <div class="value">${number(value)}${denom?`<small> / ${denom}</small>`:''}</div>
+      <span class="rail" aria-hidden="true"><i style="--p:${value/max*100}%"></i></span></div>`).join('')}
+    </div></article>`;
+}
+$('metrics').innerHTML = [
+  metric('Ответ по существу','Все 12 вопросов','chat',['serviceMet','chatgptMet'].map(k=>pairs.filter(a=>a[k]).length),pairs.length),
+  metric('Размер выборки и дата','7 вопросов о сроках и планах¹','reports',[0,1].map(i=>timing.filter(a=>a.observations[i]).length),timing.length),
+  metric('Длина ответа','Медиана знаков в 7 успешных парах','lines',kind.map(k=>median(matched.map(a=>chars(a[k])))))
+].join('');
+
+function drawGrid(){
+  $('grid').innerHTML = '<div class="syslabels"><span></span>'+key(0)+key(1)+'</div>'+
+   Object.entries(groups).map(([code,name])=>{
+    const subset=pairs.filter(a=>group(a)===code);
+    const rows = systems.map((label,i)=>`<span class="mobilelabels key ${kind[i]}">${label}</span>`+
+      subset.map(a=>{
+        const met=i?a.chatgptMet:a.serviceMet;
+        return `<button class="cell ${kind[i]} ${met?'':'fail'}" data-case="${a.id}" aria-label="${label}, ${a.id}, ${met?'критерий выполнен':'критерий не выполнен'}. ${html(a.task)}">${icon(met?'yes':'no')}${a.id}</button>`;
+      }).join('')).join('');
+    const totals=['serviceMet','chatgptMet'].map((k,i)=>`<span class="cellsum ${kind[i]}" aria-label="${systems[i]}">${subset.filter(a=>a[k]).length}/${subset.length}</span>`).join('');
+    return `<div class="colgroup" style="--items:${subset.length}"><div class="label"><b>${name}</b>${totals}</div>${rows}</div>`;
+   }).join('');
+}
+drawGrid();
+const peek=$('peek');
+function showPeek(btn){
+  peek.textContent=pairs.find(a=>a.id===btn.dataset.case).question;
+  peek.hidden=false;
+  const box=btn.getBoundingClientRect();
+  peek.style.left=Math.max(6,Math.min(innerWidth-peek.offsetWidth-6,box.left+(box.width-peek.offsetWidth)/2))+'px';
+  peek.style.top=(box.top>peek.offsetHeight+12?box.top-peek.offsetHeight-8:box.bottom+8)+'px';
+}
+function hidePeek(){peek.hidden=true;}
+document.querySelectorAll('.cell').forEach(btn=>{
+  btn.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')showPeek(btn);});
+  btn.addEventListener('focus',()=>{if(btn.matches(':focus-visible'))showPeek(btn);});
+  btn.addEventListener('pointerleave',hidePeek);
+  btn.addEventListener('blur',hidePeek);
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hidePeek();});
+const sections=[...document.querySelectorAll('main>section')];
+const nav=[...document.querySelectorAll('.navlinks a')];
+function trackSection(){
+  hidePeek();
+  const cut=document.querySelector('header').offsetHeight+55;
+  const last=innerHeight+scrollY>=document.documentElement.scrollHeight-2;
+  const active=last?sections.at(-1):sections.filter(s=>s.getBoundingClientRect().top<=cut).at(-1)||sections[0];
+  nav.forEach(a=>{
+    if(a.hash==='#'+active.id)a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('scroll',trackSection,{passive:true});
+window.addEventListener('resize',trackSection);
+
+// Отделяем прямые адреса от подписей на карточках ChatGPT.
+const sourceType=a=>a.refs.length?'direct':a.citations.length?'names':'none';
+const sourceLabels={direct:'Прямые ссылки',names:'Только подписи',none:'Без источников'};
+$('srcKeys').innerHTML=Object.entries(sourceLabels).map(([type,label],i)=>
+  `<button data-source="${type}" aria-label="Показать вопросы. ${label}"><i style="background:${['#00836e','#91d4c8','#dce4ee'][i]}"></i>${label}<strong>${pairs.filter(a=>sourceType(a)===type).length}</strong>${icon('forward')}</button>`).join('');
+$('urls').innerHTML=pairs.filter(a=>a.refs.length).map(a=>`<div class="refrow">
+  <button data-case="${a.id}" aria-label="Открыть ${a.id}. ${html(a.title)}">${a.id}</button>
+  <div>${a.refs.map(([,url])=>link(new URL(url).hostname.replace(/^www\./,''),url)).join('')}</div></div>`).join('');
+
+const query=$('query'),topic=$('topic'),sourceFilter=$('sourceFilter');
+const normalize = s => s.toLowerCase().replaceAll('ё','е').replace(/[.,!?]/g,' ');
+function verdict(ok,i,short){
+  return `<span class="verdict ${kind[i]} ${ok?'':'no'}">${icon(ok?'yes':'no')}${short?
+    `<span class="desktop">${ok?'Есть':'Нет'}</span><span class="mobile" aria-label="${ok?'Есть ответ':'Нет ответа'}">${i?'ChatGPT':'Сервис'}</span>`:
+    (ok?'Выполнено':'Не выполнено')}</span>`;
+}
+function sourceText(a){
+  if(a.refs.length)return a.refs.length===1?'1 ссылка':a.refs.length+' ссылки';
+  return a.citations.length?'Подписи':'Нет';
+}
+const locations={T1:'Москва',T2:'Петербург СПб Питер Рим',T3:'Казань',T4:'Петербург СПб Питер Москва Италия',D2:'Москва Италия',D3:'Испания Москва Мадрид',D4:'Петербург СПб Питер Милан Италия',L3:'Италия Грузия',L4:'Россия Италия',G2:'Испания'};
+let filtered=[];
+function filterRows(){
+  const terms=normalize(query.value).trim().split(/\s+/);
+  filtered=pairs.filter(a=>{
+    const search=normalize([a.id,a.task,a.title,a.question,locations[a.id],...a.citations,...a.refs.flat()].join(' '));
+    return (!topic.value || topic.value===group(a))&&(!sourceFilter.value || sourceFilter.value===sourceType(a))
+      &&terms.every(t=>search.includes(t));
+  });
+  $('count').textContent=`${filtered.length} из ${pairs.length}`;
+  const header=`<div class="qrow title"><span>Код</span><span>Задача</span>${key(0)}${key(1)}<span>Ссылки ChatGPT</span></div>`;
+  $('questionsList').innerHTML=filtered.length?header+filtered.map(a=>`
+    <button data-case="${a.id}" class="qrow" aria-label="${a.id}. ${html(a.task)}. Сервис — ${a.serviceMet?'есть ответ':'нет ответа'}. ChatGPT — ${a.chatgptMet?'есть ответ':'нет ответа'}. ${sourceText(a)}">
+     <span class="id">${a.id}</span><span class="qtitle">${html(a.task)}</span>
+     ${verdict(a.serviceMet,0,true)}${verdict(a.chatgptMet,1,true)}
+     <span class="src ${sourceType(a)}">${a.refs.length?icon('link'):a.citations.length?icon('book'):''}${sourceText(a)}</span>${icon('forward')}
+    </button>`).join(''):`<div class="empty">По этим условиям вопросов нет.<br><button data-reset class="textbtn">Сбросить фильтры</button></div>`;
+}
+query.addEventListener('input',filterRows);
+for(const s of [topic,sourceFilter])s.addEventListener('change',filterRows);
+filterRows();
+
+const modal=$('pair');
+let scope=pairs,selected=0;
+function displayAnswer(str){
+  return html(str.trim().replace(/\n\n\t\n\n/g,'  ·  ').replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').replace(/\n\+([12])(\n|$)/g,' +$1$2'));
+}
+function showTexts(full){
+  $('analysis').hidden=full;
+  $('full').hidden=!full;
+  $('analyse').setAttribute('aria-pressed',String(!full));
+  $('texts').setAttribute('aria-pressed',String(full));
+  modal.scrollTop=0;
+}
+function drawDialog(){
+  const a=scope[selected];
+  $('caseName').textContent=a.id+' · '+groups[group(a)];
+  $('at').textContent=(selected+1)+' из '+scope.length;
+  $('prev').disabled=selected===0;
+  $('next').disabled=selected===scope.length-1;
+  $('qtext').textContent=a.question;
+  $('criterion').innerHTML='<b>Критерий оценки</b>'+html(a.criterion);
+  const digest=kind.map((k,i)=>`<div class="result">
+   <div class="between">${key(i)}${verdict(i?a.chatgptMet:a.serviceMet,i,false)}</div>
+   <p>${html(a.digest[i])}</p></div>`).join('');
+  const refs=a.refs.length?`<div class="sourcelinks">${a.refs.map(([name,url])=>link(name,url)).join('')}</div>`:
+    `<p class="note">${a.citations.length?'Сохранились только подписи карточек. Прямых адресов в выгрузке нет.':'В ответе нет ссылок и карточек источников.'}</p>`;
+  const citations=a.citations.length?`<div class="tags">${a.citations.map(c=>`<span class="tag">${html(c)}</span>`).join('')}</div>`:'';
+  $('analysis').innerHTML=`<div class="cols">${digest}</div><article class="check">
+    <div class="smallcaps">Из ответа ChatGPT</div>${refs}${citations}
+    <div class="divider"></div><div class="smallcaps">Отдельная проверка · 28.12.2026</div>
+    <h3>${html(a.checkTitle)}</h3>${a.check.map(s=>`<p>${withSources(s)}</p>`).join('')}</article>`;
+  $('full').innerHTML=`<div class="note">Исходный текст с адаптированными переносами и таблицами. Кликабельные адреса собраны в разделе «Разбор и ссылки».</div>
+    <div class="cols answers">${kind.map((k,i)=>`<article class="result"><div class="between">${key(i)}<span class="note">${number(chars(a[k]))} зн.</span></div><div class="fulltext">${displayAnswer(a[k])}</div></article>`).join('')}</div>`;
+  modal.scrollTop=0;
+}
+function openPair(id,list=pairs){
+  hidePeek();
+  scope=list;
+  selected=scope.findIndex(a=>a.id===id);
+  if(selected===-1)return;
+  drawDialog();
+  showTexts(false);
+  modal.showModal();
+}
+$('analyse').onclick=()=>showTexts(false);
+$('texts').onclick=()=>showTexts(true);
+$('prev').onclick=()=>{if(selected>0){selected--;drawDialog();}};
+$('next').onclick=()=>{if(selected<scope.length-1){selected++;drawDialog();}};
+$('close').onclick=()=>modal.close();
+modal.addEventListener('click',e=>{
+  if(e.target!==modal)return;
+  const b=modal.getBoundingClientRect();
+  if(e.clientX<b.left || e.clientX>b.right || e.clientY<b.top || e.clientY>b.bottom)modal.close();
+});
+document.addEventListener('click',e=>{
+  const btn=e.target.closest('button');
+  if(!btn)return;
+  if(btn.dataset.case)openPair(btn.dataset.case,btn.classList.contains('qrow')?filtered:pairs);
+  if(btn.dataset.source || btn.hasAttribute('data-reset')){
+    query.value=topic.value='';
+    sourceFilter.value=btn.dataset.source||'';
+    filterRows();
+    if(btn.dataset.source)location.hash='questions';
+    else query.focus();
+  }
+});
+
+// Для истории эталоном служит срок из сообщения самого заявителя.
+function showHistory(risk){
+  $('errorButton').setAttribute('aria-pressed',String(!risk));
+  $('riskButton').setAttribute('aria-pressed',String(risk));
+  $('chartTitle').textContent=risk?'Сколько человек ждали дольше запаса':'Средняя абсолютная ошибка в днях';
+  $('chartNote').textContent=risk?'За запас взяли срок, в который раньше укладывались примерно 9 из 10 человек.':'Чем короче полоса, тем ближе оценка к фактическому сроку.';
+  $('historyLegend').innerHTML=risk?'<span class="key orange">Дольше прежнего запаса</span>':
+    '<span class="key ours">По группе городов</span><span class="key defaultbase">По стране</span>';
+  function bar(cls,ratio,text){
+    return `<div class="hbar ${cls}"><i style="--p:${ratio*100}%"></i><b>${text}</b></div>`;
+  }
+  const plurals=new Intl.PluralRules('ru');
+  const forms={one:'подача',few:'подачи',many:'подач'};
+  $('modelChart').innerHTML=data.history.map(r=>{
+    const bars=risk?bar('orange',r.exceeded/r.n,Math.round(r.exceeded/r.n*100)+'% · '+r.exceeded+' из '+r.n):
+      bar('ours',r.areaError/32,number(r.areaError))+bar('defaultbase',r.countryError/32,number(r.countryError));
+    return `<div class="historyrow"><div class="location">${html(r.label)}</div>
+      <div class="hbars">${bars}</div><div class="muted">${risk?'':r.n+' '+forms[plurals.select(r.n)]}</div></div>`;
+  }).join('');
+  $('chartInsight').textContent=risk?'Только в Петербурге для Италии доля задержек была ниже 10%. В остальных группах от 42% до 57% заявителей ждали дольше прежнего запаса.':'Для Италии в Петербурге учёт города уменьшил среднюю ошибку с 29,8 до 4,5 дня. Для Франции в Москве общая оценка по стране оказалась чуть точнее.';
+  $('chartInsight').classList.toggle('risk',risk);
+}
+$('errorButton').onclick=()=>showHistory(false);
+$('riskButton').onclick=()=>showHistory(true);
+showHistory(false);
+trackSection();
+
+$('download').onclick=()=>{
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='schengen-comparison-'+data.date+'.json';
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+};
+
+</script>
+</body>
+</html>
