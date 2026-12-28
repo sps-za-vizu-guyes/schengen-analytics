@@ -41,7 +41,7 @@
 
 - LangChain и LangGraph запрещены курсом. Разрешены LlamaIndex, Haystack, Pydantic AI, DSPy, Instructor и голые SDK.
 - 152-ФЗ: автора сразу заменять на HMAC-SHA256 с солью из `.env`, вырезать телефоны, email, номера паспортов и даты рождения, username не хранить, медиа не скачивать.
-- `data/raw/` и `data/interim/` лежат в `.gitignore`. Тексты постов и сообщений не коммитить, коммитить только код, схемы и агрегаты.
+- `data/raw/` и `data/interim/` лежат в `.gitignore`.
 - Секреты только в `.env`, сам `.env` в `.gitignore`.
 - Telegram ToS: только извлечение и инференс, без дообучения моделей на сообщениях.
 
