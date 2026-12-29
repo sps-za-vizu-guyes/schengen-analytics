@@ -1,7 +1,5 @@
 """Ответ чата по шаблону: код выбирает фразу и подставляет в неё посчитанные числа (решение 41).
 
-Как пишем (решение 49): сначала вывод, потом объяснение, потом один следующий шаг. Чат говорит о себе «я»,
-ничего не обещает и прямо говорит, чего не знает. Абзацы разделяет пустая строка.
 Форма ответа та же, что в app/src/types.ts.
 """
 
@@ -12,14 +10,13 @@ from pydantic import BaseModel, ConfigDict
 from pydantic.alias_generators import to_camel
 
 from api import places, terms
-from api.question import Known, Question, trip_date
+from api.question import Known, Question, submit_date, trip_date
 from etl.slots import cities
 
 EXAMPLES_SHOWN = 5
 
 TERM_LABEL = "От подачи до готового паспорта"
 NO_SLOT_TERM = "Сколько ловить слот, я не знаю, это время заложите отдельно."
-# Кто не вошёл в группу городов, по которой считаем вместе
 EXCEPT = {"кроме Санкт-Петербурга": ", кроме Петербурга", "другие города": ", кроме Москвы и Петербурга", "все города": ""}
 MONTHS = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября",
           "ноября", "декабря"]
@@ -28,7 +25,6 @@ MONTHS_IN = ["январе", "феврале", "марте", "апреле", "м
 ROUGHLY = {range(26, 36): "около месяца", range(41, 50): "около полутора месяцев", range(55, 66): "около двух месяцев",
            range(85, 96): "около трёх месяцев"}
 
-# Подсказки на кнопках. Это обычные реплики: их разбирает модель, как если бы человек написал сам
 ASK_COUNTRY = {"Италия": "А в Италию?", "Франция": "А во Францию?", "Испания": "А в Испанию?"}
 CITY_REPLIES = ["В Москве", "В Петербурге", "В Казани"]
 
@@ -55,9 +51,9 @@ class Answer(CamelModel):
     text: str
     data_date: str | None = None
     evidence: Evidence | None = None
-    understood: str | None = None  # что чат понял, для человека
-    known: Known | None = None     # то же полями, интерфейс вернёт их со следующим вопросом
-    suggestions: list[str] | None = None  # что можно спросить дальше
+    understood: str | None = None
+    known: Known | None = None
+    suggestions: list[str] | None = None
 
 
 HELLO = Answer(text="Привет! Подскажу, сколько ждать паспорт с визой после подачи документов.\n\n"
@@ -92,12 +88,11 @@ def range_text(low: int, high: int) -> str:
 
 
 def of_days(n: int) -> str:
-    """Родительный падеж: хватит 91 дня, 36 дней."""
+    """91 дня, 36 дней."""
     return f"{n} {'дня' if n % 10 == 1 and n % 100 != 11 else 'дней'}"
 
 
 def reports_text(n: int) -> str:
-    """1 отчёт, 2 отчёта, 5 отчётов."""
     if n % 10 == 1 and n % 100 != 11:
         return f"{n} отчёт"
     if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14):
@@ -110,12 +105,11 @@ def day_text(day: date) -> str:
 
 
 def join(*parts: list[str]) -> str:
-    """Каждый список — абзац, пустые пропускаем."""
     return "\n\n".join(" ".join(part) for part in parts if part)
 
 
 def suggest(country: str, group: str, month: int | None = None) -> list[str]:
-    """Другой город, месяц поездки, другие страны. В Испании срок от города не зависит, его не предлагаем."""
+    """В Испании срок от города не зависит, поэтому другой город не предлагаем."""
     found = []
     if len(terms.GROUPS[country]) > 1:
         found.append("А в Москве?" if group == terms.SPB else "А в Петербурге?")
@@ -125,10 +119,11 @@ def suggest(country: str, group: str, month: int | None = None) -> list[str]:
 
 
 def understood_text(question: Question, today: date) -> str | None:
-    """Страна, место подачи и дата: так видно, если чат понял неверно."""
     city = question.city and (cities.normalize(question.city) or question.city)
     trip = trip_date(question, today)
-    parts = [question.country, city, f"поездка {day_text(trip)}" if trip else None]
+    submit = submit_date(question, trip) if trip else None
+    parts = [question.country, city, f"подача {day_text(submit)}" if submit else None,
+             f"поездка {day_text(trip)}" if trip else None]
     return ", ".join(part for part in parts if part) or None
 
 
@@ -148,13 +143,11 @@ def make_evidence(fresh: list[dict], city: str | None) -> Evidence:
 
 
 def count_cities(reports: list[dict], country: str) -> Counter:
-    """Сколько отчётов по каждому городу стоит за сроками страны. Отчёты без города не считаем."""
     fresh = [r for group in terms.GROUPS[country] for r in terms.get_fresh(reports, country, group)]
     return Counter(r["city"] for r in fresh if r["city"])
 
 
 def list_cities(reports: list[dict], country: str | None) -> Answer:
-    """Где в России принимают документы. Страна неизвестна — коротко про все."""
     check = f"Это данные за {places.AS_OF}, перед подачей сверьтесь с сайтом визового центра."
     if country in terms.GROUPS:
         top = ", ".join(f"{city} ({n})" for city, n in count_cities(reports, country).most_common(3))
@@ -169,8 +162,7 @@ def list_cities(reports: list[dict], country: str | None) -> Answer:
 
 
 def ask_city(reports: list[dict], country: str, unknown_city: str | None) -> Answer:
-    """Без города срок не назвать: между группами он отличается в разы. unknown_city — назван, но не из списка:
-    это город России, где документы не принимают, или место за границей, откуда отчётов у нас нет."""
+    """Без города срок не назвать: между группами он отличается в разы."""
     known = [terms.get_term(reports, country, group) for group in terms.GROUPS[country]]
     others = "остальные города" if len(known) > 1 else "все города"
     parts = ", ".join(f"{others if term.group in EXCEPT else term.group} — {days_text(term.days)}"
@@ -192,7 +184,6 @@ FIXED = {"привет": HELLO, "спасибо": THANKS, "пока": BYE, "др
 
 
 def make_answer(question: Question, reports: list[dict], today: date, known: Known | None = None) -> Answer:
-    """known — что было известно до этого вопроса: по нему видно, называл ли чат уже срок."""
     if question.topic in FIXED:
         return FIXED[question.topic]
     if question.topic == "города":
@@ -217,14 +208,18 @@ def make_answer(question: Question, reports: list[dict], today: date, known: Kno
 
     fresh = terms.get_fresh(reports, question.country, group)
     trip = trip_date(question, today)
-    if trip:
+    submit = submit_date(question, trip) if trip else None
+    if submit:
+        label, headline, main, after = fit_text(term, submit, trip, today, reports)
+        month = None
+    elif trip:
         label, headline, main, after = trip_text(term, trip, today, reports)
         month = None
     else:
         label, headline, main = TERM_LABEL, days_text(term.days), term_text(term)
         # Про слот и дату говорим один раз за разговор, иначе каждый ответ заканчивается одинаково
         after = [] if had_term(known) else [NO_SLOT_TERM, "Когда поездка? Подскажу, до какого числа подать документы."]
-        month = (today + timedelta(days=term.high)).month % 12 + 1  # к этому месяцу успевают даже при долгом сроке
+        month = (today + timedelta(days=term.high)).month % 12 + 1
 
     return Answer(label=label, headline=headline, text=join(main, group_text(term, city, fresh), after),
                   data_date=f"{term.as_of:%d.%m.%Y}", evidence=make_evidence(fresh, city),
@@ -237,7 +232,6 @@ def had_term(known: Known | None) -> bool:
 
 
 def term_text(term: terms.Term) -> list[str]:
-    """Что значит срок: на что он похож, какой разброс и куда всё движется."""
     roughly = next((text for days, text in ROUGHLY.items() if term.days in days), None)
     spread = f"у восьми из десяти человек вышло {range_text(term.low, term.high)}."
     if term.high - term.low >= 30:
@@ -254,7 +248,6 @@ def term_text(term: terms.Term) -> list[str]:
 
 
 def group_text(term: terms.Term, city: str | None, fresh: list[dict]) -> list[str]:
-    """По каким городам посчитано и насколько этому можно верить."""
     text = []
     if term.group in EXCEPT:
         others = f"другими городами{EXCEPT[term.group]}"
@@ -275,7 +268,7 @@ def group_text(term: terms.Term, city: str | None, fresh: list[dict]) -> list[st
 
 
 def trip_text(term: terms.Term, trip: date, today: date, reports: list[dict]) -> tuple[str, str, list[str], list[str]]:
-    """Крайний день подачи, чтобы паспорт был готов к поездке: подпись, заголовок, вывод и что делать дальше."""
+    """Крайний день подачи, чтобы паспорт был готов к поездке."""
     usual, careful = trip - timedelta(days=term.days), trip - timedelta(days=term.high)
     if usual < today:
         text = [f"Обычно ждут {days_text(term.days)}, значит, к {day_text(trip)} подать нужно было до {day_text(usual)}."]
@@ -293,6 +286,37 @@ def trip_text(term: terms.Term, trip: date, today: date, reports: list[dict]) ->
         text.append(f"Спокойнее подать до {day_text(careful)}: тогда хватит и {of_days(term.high)}, дольше ждал только "
                     "один из десяти.")
     return "Подать документы", f"до {day_text(usual)}", text, [NO_SLOT_TERM]
+
+
+def fit_text(term: terms.Term, submit: date, trip: date, today: date,
+             reports: list[dict]) -> tuple[str, str, list[str], list[str]]:
+    """Успеет ли паспорт к поездке, если дата подачи уже известна."""
+    label = "Успеет ли паспорт к поездке"
+    ready = submit + timedelta(days=term.days)
+    usual, careful = trip - timedelta(days=term.days), trip - timedelta(days=term.high)
+    text = [f"Обычно ждут {days_text(term.days)}, значит, при подаче {day_text(submit)} паспорт будет готов к {day_text(ready)}."]
+
+    if submit <= careful:
+        late = submit + timedelta(days=term.high)
+        text.append(f"Даже если ждать {days_text(term.high)}, это {day_text(late)}, а поездка {day_text(trip)}. "
+                    "Дольше ждал только один из десяти.")
+        return label, "Должны успеть", text, []
+
+    after = ["Невозвратные билеты лучше пока не покупать."]
+    if submit <= usual:
+        text.append(f"Но у одного из десяти выходило дольше, чем {days_text(term.high)}, тогда к {day_text(trip)} можно не успеть.")
+        if careful >= today:
+            after.insert(0, f"Если получится, подайте до {day_text(careful)}, так спокойнее.")
+        return label, "Рискованно", text, after
+
+    text.append(f"Это позже поездки {day_text(trip)}.")
+    if submit + timedelta(days=term.low) <= trip:
+        text.append(f"Успеть можно, если повезёт: в {days_text(term.low)} или меньше укладывался один из десяти.")
+    if submit >= today:
+        if usual >= today:
+            after.insert(0, f"Чтобы успеть при обычном сроке, подайте до {day_text(usual)}.")
+        after = faster_text(term, trip, submit, reports) + after
+    return label, "Скорее всего, не успеете", text, after
 
 
 def faster_text(term: terms.Term, trip: date, today: date, reports: list[dict]) -> list[str]:

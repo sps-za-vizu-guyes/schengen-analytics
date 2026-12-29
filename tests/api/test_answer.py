@@ -6,8 +6,23 @@ import pytest
 from fastapi.testclient import TestClient
 
 from api import main, places
-from api.answer import FIXED, days_text, make_answer, range_text, reports_text, understood_text
-from api.question import Known, Question, add_known, get_memory, trip_date
+from api.answer import (
+    FIXED,
+    days_text,
+    make_answer,
+    range_text,
+    reports_text,
+    understood_text,
+)
+from api.question import (
+    Known,
+    Question,
+    add_known,
+    find_country,
+    get_memory,
+    submit_date,
+    trip_date,
+)
 from etl import llm
 from etl.slots import cities
 
@@ -16,7 +31,8 @@ READY = date(2026, 12, 10)
 
 
 def question(**fields):
-    empty = {"topic": "срок", "country": None, "city": None, "trip_day": None, "trip_month": None}
+    empty = {"topic": "срок", "country": None, "city": None, "trip_day": None, "trip_month": None,
+             "submit_day": None, "submit_month": None}
     return Question.model_validate(empty | fields)
 
 
@@ -171,6 +187,35 @@ def test_new_fields_replace_known(known, new, expected):
     assert add_known(question(**new), known) == Known(**{"topic": "срок"} | expected)
 
 
+@pytest.mark.parametrize("submit, headline, said", [
+    ((20, 12), "Должны успеть", "паспорт будет готов к 18 февраля"),
+    ((5, 1), "Рискованно", "дольше, чем 65 дней"),
+    ((1, 2), "Скорее всего, не успеете", "Быстрее сейчас"),
+])
+def test_fit_when_both_dates_are_known(submit, headline, said):
+    italy = reports("Италия", "Москва", "кроме Санкт-Петербурга", *[60] * 8, 65, 65, 65) + ITALY[-6:]
+    asked = question(country="Италия", city="Москва", trip_day=10, trip_month=3, submit_day=submit[0], submit_month=submit[1])
+
+    answer = make_answer(asked, italy, TODAY)
+
+    assert answer.headline == headline
+    assert said in answer.text
+
+
+@pytest.mark.parametrize("day, month, expected", [
+    (20, 1, date(2027, 1, 20)), (8, 12, date(2026, 12, 8)), (None, 1, date(2027, 1, 31)),
+    (None, 3, None), (20, 4, None), (None, None, None)])
+def test_submit_date_is_before_trip(day, month, expected):
+    assert submit_date(question(submit_day=day, submit_month=month), date(2027, 3, 10)) == expected
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("Сдали документы на испанскую визу", "Испания"), ("Хочу в Испанию с 20 апреля", "Испания"),
+    ("Италия или Франция?", None), ("виза в Грецию", None)])
+def test_find_country(text, expected):
+    assert find_country(text) == expected
+
+
 def test_understood_shows_what_was_used():
     asked = question(country="Италия", city="Санкт-Петербург", trip_month=3)
     assert understood_text(asked, TODAY) == "Италия, Санкт-Петербург, поездка 1 марта"
@@ -188,7 +233,7 @@ def test_plural():
 def ask(tmp_path, monkeypatch):
     """Отправляет вопрос настоящему серверу с поддельной моделью."""
     monkeypatch.setattr(llm.ask, "__defaults__", (tmp_path / "calls.jsonl",))
-    monkeypatch.setattr(main, "asked", {})  # лимит вопросов у каждого теста свой
+    monkeypatch.setattr(main, "asked", {})
 
     def send(reply, text="Италия, Москва", known=None):
         def create(**kwargs):
@@ -212,6 +257,11 @@ def test_server_returns_shape_expected_by_chat(ask):
     assert set(body["evidence"]["reports"][0]) == {"city", "submitted", "ready", "days"}
 
 
+def test_server_finds_country_missed_by_model(ask):
+    body = ask(question(city="Москва").model_dump_json(), "Когда дадут итальянскую визу в Москве?").json()
+    assert body["understood"] == "Италия, Москва"
+
+
 def test_server_omits_empty_fields(ask):
     assert set(ask(question(topic="другое").model_dump_json()).json()) == {"text"}
 
@@ -229,7 +279,7 @@ def test_server_continues_conversation(ask):
 def test_server_does_not_repeat_answer_when_nothing_understood(ask):
     known = {"topic": "срок", "country": "Италия", "city": "Москва"}
     body = ask(question().model_dump_json(), "А из Нарнии?", known).json()
-    assert set(body) == {"text", "suggestions"}  # без known интерфейс оставит прошлые поля
+    assert set(body) == {"text", "suggestions"}
     assert "прошлый ответ не меняю" in body["text"] and "Италия, Москва" in body["text"]
 
 

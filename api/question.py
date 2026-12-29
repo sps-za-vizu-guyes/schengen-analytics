@@ -1,11 +1,12 @@
 """Разбор вопроса из чата: модель достаёт тему, страну, город подачи и дату поездки, на вопрос не отвечает.
 
-Память разговора — это сами поля, без текстов. Сервер их не хранит: отдаёт вместе с ответом, а интерфейс
-присылает обратно со следующим вопросом.
+Разговор сервер не хранит: поля уходят вместе с ответом, интерфейс присылает их со следующим вопросом.
 """
 
+import calendar
 import hashlib
 import json
+import re
 from datetime import date
 from typing import Literal
 
@@ -29,15 +30,22 @@ topic - о чём вопрос:
 - «пока» - только прощается.
 - «другое» - всё остальное: документы, отказы, шансы получить визу, разговор не о визах.
 
-country - страна, куда нужна виза, в именительном падеже: «во Францию» - «Франция». Назван только город или курорт за границей - пиши его страну: «в Рим» - «Италия». Спрашивают, какие есть данные «по Испании», - тоже пиши страну.
+country - страна, куда нужна виза, в именительном падеже: «во Францию» - «Франция». «Испанская виза» - «Испания». Назван только город или курорт за границей - пиши его страну: «в Рим» - «Италия». Спрашивают, какие есть данные «по Испании», - тоже пиши страну.
 city - место, где человек подаёт документы, полное название в именительном падеже: «в Питере» - «Санкт-Петербург», «мск» - «Москва». Сказано только, где человек живёт, - бери это место. Обычно это город в России, но бывает и другая страна: «из Грузии» - «Грузия». Смотри на вопрос: куда человек едет - «в Лиссабон», «в Стокгольм» - это country, а где или откуда подаётся - «в Тбилиси», «из Тбилиси» - это city.
 trip_day, trip_month - число и номер месяца, когда начинается поездка: «еду 10 марта» - 10 и 3. Назван только месяц - trip_day = null. Дата подачи документов - не поездка.
+submit_day, submit_month - число и номер месяца, когда человек подаёт документы или уже подал: «подача 14 мая» - 14 и 5, «сдал 8 июня» - 8 и 6. Назван только месяц - submit_day = null. Неделю назад, вчера и другие слова без числа и месяца - null.
 
 Пример вопроса:
 Хочу в Барселону на майские, с 1 мая, живу в Казани. Когда подаваться?
 
 Ответ:
-{"topic": "срок", "country": "Испания", "city": "Казань", "trip_day": 1, "trip_month": 5}
+{"topic": "срок", "country": "Испания", "city": "Казань", "trip_day": 1, "trip_month": 5, "submit_day": null, "submit_month": null}
+
+Пример вопроса:
+Сдаю документы на французскую визу в Самаре 3 сентября, вылет 20 октября. Успею?
+
+Ответ:
+{"topic": "срок", "country": "Франция", "city": "Самара", "trip_day": 20, "trip_month": 10, "submit_day": 3, "submit_month": 9}
 
 Сообщение может продолжать разговор. Тогда перед ним стоит строка «Уже известно» с полями из прошлых сообщений.
 По ней понимай, о чём речь, но выписывай только то, что сказано в новом сообщении: остальное null, даже если уже известно.
@@ -48,26 +56,28 @@ trip_day, trip_month - число и номер месяца, когда нач�
 Примеры продолжения:
 Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
 Новое сообщение: а в Уфе?
-Ответ: {"topic": "срок", "country": null, "city": "Уфа", "trip_day": null, "trip_month": null}
+Ответ: {"topic": "срок", "country": null, "city": "Уфа", "trip_day": null, "trip_month": null, "submit_day": null, "submit_month": null}
 
 Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
 Новое сообщение: а из Узбекистана?
-Ответ: {"topic": "срок", "country": null, "city": "Узбекистан", "trip_day": null, "trip_month": null}
+Ответ: {"topic": "срок", "country": null, "city": "Узбекистан", "trip_day": null, "trip_month": null, "submit_day": null, "submit_month": null}
 
 Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
 Новое сообщение: а если в Ташкенте?
-Ответ: {"topic": "срок", "country": null, "city": "Ташкент", "trip_day": null, "trip_month": null}
+Ответ: {"topic": "срок", "country": null, "city": "Ташкент", "trip_day": null, "trip_month": null, "submit_day": null, "submit_month": null}
 
 Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
 Новое сообщение: а в Венецию?
-Ответ: {"topic": "срок", "country": "Италия", "city": null, "trip_day": null, "trip_month": null}
+Ответ: {"topic": "срок", "country": "Италия", "city": null, "trip_day": null, "trip_month": null, "submit_day": null, "submit_month": null}
 
 Уже известно: {"topic": "срок", "country": "Франция", "city": "Самара"}
 Новое сообщение: по каким городам Испании есть данные?
-Ответ: {"topic": "города", "country": "Испания", "city": null, "trip_day": null, "trip_month": null}"""
+Ответ: {"topic": "города", "country": "Испания", "city": null, "trip_day": null, "trip_month": null, "submit_day": null, "submit_month": null}"""
 
 
-ASIDE = ("привет", "спасибо", "пока", "другое")  # разговор ушёл в сторону, память не меняем
+EARLIEST = 183  # раньше чем за полгода до поездки документы не принимают
+COUNTRY_ROOTS = {"итал": "Италия", "франц": "Франция", "испан": "Испания"}
+ASIDE = ("привет", "спасибо", "пока", "другое")
 
 
 class Question(BaseModel):
@@ -76,14 +86,18 @@ class Question(BaseModel):
     city: str | None
     trip_day: int | None = Field(ge=1, le=31)
     trip_month: int | None = Field(ge=1, le=12)
+    submit_day: int | None = Field(ge=1, le=31)
+    submit_month: int | None = Field(ge=1, le=12)
 
 
 class Known(Question):
-    """Что чат понял за разговор. Приходит из браузера, поэтому длина строк ограничена."""
+    """Приходит из браузера, поэтому длина строк ограничена."""
     country: str | None = Field(None, max_length=60)
     city: str | None = Field(None, max_length=60)
     trip_day: int | None = Field(None, ge=1, le=31)
     trip_month: int | None = Field(None, ge=1, le=12)
+    submit_day: int | None = Field(None, ge=1, le=31)
+    submit_month: int | None = Field(None, ge=1, le=12)
 
 
 SCHEMA = json.dumps(Question.model_json_schema(), ensure_ascii=False, sort_keys=True)
@@ -91,42 +105,50 @@ PROMPT_VERSION = hashlib.sha1((PROMPT + SCHEMA).encode()).hexdigest()[:8]
 
 
 def parse_question(client: OpenAI, text: str, known: Known | None = None) -> Question:
-    """Только то, что сказано в этом сообщении. С прошлым объединяет add_known."""
     # Без темы по умолчанию модель считает одно слово «Италия» посторонним вопросом
     about = (known or Known(topic="срок")).model_dump_json(exclude_none=True)
     message = f"Уже известно: {about}\nНовое сообщение: {text}"
-    return llm.ask(client, MODEL, PROMPT, message, Question, PROMPT_VERSION, "chat")
+    question = llm.ask(client, MODEL, PROMPT, message, Question, PROMPT_VERSION, "chat")
+    if question.country is None:  # модель иногда пропускает «испанскую визу»
+        question.country = find_country(text)
+    return question
+
+
+def find_country(text: str) -> str | None:
+    found = [country for root, country in COUNTRY_ROOTS.items() if re.search(rf"\b{root}", text.lower())]
+    return found[0] if len(found) == 1 else None
 
 
 def adds_nothing(question: Question, known: Known | None) -> bool:
-    """Сообщение продолжает тему, но ни страны, ни города, ни даты в нём не нашлось."""
     if known is None or known.topic not in ("срок", "слот"):
         return False
     return question.model_dump(exclude_none=True) == {"topic": known.topic}
 
 
 def add_known(question: Question, known: Known | None) -> Known:
-    """Новое заменяет прежнее, чего в сообщении нет — остаётся. Объединяет код: модель может потерять поле."""
+    """Объединяет код, а не модель: она может потерять поле."""
     new = question.model_dump(exclude_none=True)
-    if new.get("city") in terms.GROUPS:  # «а в Италию?» — это куда едут, а не где подаются
+    if new.get("city") in terms.GROUPS:  # «а в Италию?»
         new["country"] = new.pop("city")
-    if question.topic in ("привет", "спасибо", "пока") and len(new) > 1:  # «спасибо, а в Казани?» — это всё-таки вопрос
+    if question.topic in ("привет", "спасибо", "пока") and len(new) > 1:  # «спасибо, а в Казани?»
         question = question.model_copy(update={"topic": known.topic if known else "срок"})
         new["topic"] = question.topic
     if known is None or question.topic in ASIDE:
         return Known(**new)
     if known.topic == question.topic == "города" and ("city" in new or "trip_month" in new):
-        new["topic"] = "срок"  # посмотрел список городов и выбрал: «тогда в Казани»
-    if question.trip_month:  # после «10 марта» сказали «в апреле» — это уже не 10-е
+        new["topic"] = "срок"  # «тогда в Казани»
+    if question.trip_month:  # было «10 марта», стало «в апреле»
         new["trip_day"] = question.trip_day
+    if question.submit_month:
+        new["submit_day"] = question.submit_day
     return Known(**known.model_dump() | new)
 
 
 def get_memory(question: Known, known: Known | None) -> Known | None:
-    """Что запомнить после ответа. None — ничего нового, у интерфейса остаются прежние поля."""
+    """None — у интерфейса остаются прежние поля."""
     if question.topic in ASIDE:
         return None
-    if question.topic == "о чате":  # это справка, а разговор по-прежнему о сроке
+    if question.topic == "о чате":
         return question.model_copy(update={"topic": known.topic if known else "срок"})
     return question
 
@@ -142,4 +164,16 @@ def trip_date(question: Question, today: date) -> date | None:
             return None
         if found > today:
             return found
+    return None
+
+
+def submit_date(question: Question, trip: date) -> date | None:
+    """Последняя такая дата перед поездкой. Назван только месяц — берём его последний день, так безопаснее."""
+    if question.submit_month is None:
+        return None
+    for year in (trip.year, trip.year - 1):
+        last_day = calendar.monthrange(year, question.submit_month)[1]
+        found = date(year, question.submit_month, min(question.submit_day or last_day, last_day))
+        if found < trip:
+            return found if (trip - found).days <= EARLIEST else None
     return None
